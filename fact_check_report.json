@@ -1,16 +1,9 @@
 {
-  "generated_at": "2026-11-29T02:27:25+00:00",
-  "total_articles": 77,
-  "disputed_articles": 2,
+  "generated_at": "2026-11-29T10:53:42+00:00",
+  "total_articles": 80,
+  "disputed_articles": 1,
   "api_enabled": false,
   "disputed_items": [
-    {
-      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
-      "topic": "climate change",
-      "source": "rss",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-      "fact_checks": []
-    },
     {
       "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
       "topic": "misinformation",
