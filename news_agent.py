@@ -553,8 +553,20 @@ def parallel_fetch(urls):
             return url, fetch_feed(url), None
         except Exception as e:
             return url, None, e
+    urls = list(dict.fromkeys(urls))
+    google = [u for u in urls if "news.google.com" in u]
     with ThreadPoolExecutor(max_workers=12) as pool:
-        return {u: (f, e) for u, f, e in pool.map(one, dict.fromkeys(urls))}
+        results = {u: (f, e) for u, f, e in pool.map(one, [u for u in urls if u not in google])}
+    # Google News answers 503 when hit with many requests at once: ask one feed at a time, retry once
+    for n, url in enumerate(google):
+        if n:
+            time.sleep(1.5)
+        _, feed, err = one(url)
+        if err and "503" in str(err) or err and "429" in str(err):
+            time.sleep(5)
+            _, feed, err = one(url)
+        results[url] = (feed, err)
+    return results
 
 
 def split_google_title(entry):
