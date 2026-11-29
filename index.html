@@ -4,250 +4,377 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Xynex News</title>
+<meta name="theme-color" content="#05060f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
 :root {
-  --bg: #0d1117; --bg2: #161b22; --border: #30363d; --text: #e6edf3;
-  --muted: #8b949e; --accent: #58a6ff; --btn: #21262d; --green: #3fb950;
+  --bg: #05060f; --bg2: rgba(18, 20, 40, .62); --solid: #0d0f22; --line: rgba(140, 150, 255, .14);
+  --text: #eef0ff; --muted: #8d93b8; --dim: #5a6088;
+  --neon1: #7c5cff; --neon2: #00e5ff; --neon3: #ff2e88; --lime: #b6ff3b;
+  --high: #ff3b6b; --med: #ffb020; --low: #23e5a0;
+  --glass-blur: blur(18px) saturate(140%);
+  --shadow: 0 10px 40px rgba(0, 0, 0, .45);
+  --grid: rgba(124, 92, 255, .07);
 }
-body.light {
-  --bg: #ffffff; --bg2: #f6f8fa; --border: #d0d7de; --text: #1f2328;
-  --muted: #57606a; --accent: #0969da; --btn: #eaeef2; --green: #1a7f37;
+:root[data-theme="light"] {
+  --bg: #f3f2ff; --bg2: rgba(255, 255, 255, .72); --solid: #ffffff; --line: rgba(60, 50, 160, .14);
+  --text: #12132b; --muted: #5a5f86; --dim: #8a8fb3;
+  --neon1: #5b3cff; --neon2: #0097b2; --neon3: #e0106a; --lime: #4f8f00;
+  --high: #e0244f; --med: #c77700; --low: #079467;
+  --shadow: 0 10px 30px rgba(40, 30, 120, .12); --grid: rgba(91, 60, 255, .06);
 }
 * { box-sizing: border-box; margin: 0; }
-body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); transition: background .3s, color .3s; }
-header { padding: 14px 20px; background: var(--bg2); border-bottom: 1px solid var(--border);
-         position: sticky; top: 0; z-index: 10; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
-h1 { font-size: 1.2rem; }
-.dot { width: 9px; height: 9px; border-radius: 50%; background: var(--green); animation: pulse 2s infinite; }
-.dot.stale { background: #d29922; }
-@keyframes pulse { 50% { opacity: .3; } }
-#updated { color: var(--muted); font-size: .85rem; }
+html { scroll-behavior: smooth; }
+body { font-family: "Space Grotesk", system-ui, sans-serif; background: var(--bg); color: var(--text);
+       min-height: 100vh; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+.mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+button, select, input { font-family: inherit; }
+
+/* ---------- animated backdrop ---------- */
+.aurora { position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
+.aurora i { position: absolute; width: 55vmax; height: 55vmax; border-radius: 50%; filter: blur(90px); opacity: .38;
+            animation: drift 26s ease-in-out infinite alternate; }
+.aurora i:nth-child(1) { background: var(--neon1); top: -20vmax; left: -15vmax; }
+.aurora i:nth-child(2) { background: var(--neon2); bottom: -25vmax; right: -15vmax; animation-duration: 32s; opacity: .26; }
+.aurora i:nth-child(3) { background: var(--neon3); top: 30%; left: 40%; width: 35vmax; height: 35vmax; animation-duration: 38s; opacity: .18; }
+:root[data-theme="light"] .aurora i { opacity: .16; }
+@keyframes drift { 0% { transform: translate(0, 0) scale(1); } 50% { transform: translate(8vw, 6vh) scale(1.15); } 100% { transform: translate(-6vw, 10vh) scale(.95); } }
+.gridbg { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+          background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+          background-size: 44px 44px; mask-image: radial-gradient(ellipse at 50% 0%, #000 30%, transparent 80%); }
+
+/* ---------- header ---------- */
+header { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+         padding: 12px clamp(16px, 4vw, 40px); background: color-mix(in srgb, var(--bg) 70%, transparent);
+         backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); border-bottom: 1px solid var(--line); }
+.logo { font-weight: 700; font-size: 1.45rem; letter-spacing: .14em; position: relative; line-height: 1;
+        background: linear-gradient(90deg, var(--neon2), var(--neon1), var(--neon3), var(--neon2)); background-size: 300% 100%;
+        -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 8s linear infinite; }
+.logo::after { content: attr(data-text); position: absolute; left: 2px; top: 0; color: var(--neon3); opacity: 0;
+               -webkit-text-fill-color: var(--neon3); animation: glitch 6s steps(1) infinite; clip-path: inset(40% 0 35% 0); }
+@keyframes shine { to { background-position: 300% 0; } }
+@keyframes glitch { 0%, 92%, 100% { opacity: 0; transform: none; } 93% { opacity: .8; transform: translate(-3px, 1px); }
+                    95% { opacity: .8; transform: translate(3px, -1px); clip-path: inset(10% 0 70% 0); } 97% { opacity: 0; } }
+.logo small { font-size: .55rem; letter-spacing: .3em; display: block; margin-top: 4px; -webkit-text-fill-color: var(--muted); }
+.live { display: inline-flex; align-items: center; gap: 7px; font-size: .72rem; font-weight: 700; letter-spacing: .18em;
+        color: var(--low); padding: 5px 10px; border: 1px solid color-mix(in srgb, var(--low) 45%, transparent); border-radius: 99px; }
+.live i { width: 8px; height: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 12px currentColor; animation: pulse 1.6s infinite; }
+.live.stale { color: var(--med); border-color: color-mix(in srgb, var(--med) 45%, transparent); }
+@keyframes pulse { 50% { opacity: .25; transform: scale(.7); } }
+#updated { color: var(--muted); font-size: .8rem; }
 .spacer { flex: 1; }
-.icon-btn { background: var(--btn); color: var(--text); border: 1px solid var(--border);
-            padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: .95rem; }
-.icon-btn:hover { border-color: var(--accent); }
-select.icon-btn { font-size: .85rem; }
+.hbtn { background: var(--bg2); color: var(--text); border: 1px solid var(--line); border-radius: 12px; height: 38px; min-width: 38px;
+        padding: 0 12px; cursor: pointer; font-size: .9rem; transition: border-color .2s, box-shadow .2s, transform .2s; }
+.hbtn:hover { border-color: var(--neon2); box-shadow: 0 0 18px color-mix(in srgb, var(--neon2) 35%, transparent); }
+.hbtn.spin { animation: spin .8s linear; }
+@keyframes spin { to { transform: rotate(360deg); } }
 
-.stats { display: flex; gap: 10px; flex-wrap: wrap; padding: 14px 20px; }
-.stat { background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 10px 16px; min-width: 110px; }
-.stat b { font-size: 1.25rem; display: block; }
-.stat span { color: var(--muted); font-size: .78rem; }
+/* ---------- ticker ---------- */
+.ticker { display: flex; align-items: center; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--high) 9%, transparent); overflow: hidden; }
+.ticker b { flex: 0 0 auto; padding: 9px 16px; font-size: .72rem; letter-spacing: .2em; background: var(--high); color: #fff; z-index: 1;
+            box-shadow: 8px 0 24px color-mix(in srgb, var(--high) 60%, transparent); }
+.ticker-track { display: flex; gap: 48px; white-space: nowrap; animation: marquee var(--dur, 60s) linear infinite; padding-left: 24px; }
+.ticker:hover .ticker-track { animation-play-state: paused; }
+.ticker-track a { color: var(--text); text-decoration: none; font-size: .88rem; }
+.ticker-track a:hover { color: var(--neon2); }
+.ticker-track a span { color: var(--high); margin-right: 8px; }
+@keyframes marquee { to { transform: translateX(-50%); } }
 
-.filters { display: flex; gap: 8px; flex-wrap: wrap; padding: 4px 20px 14px; align-items: center; }
-.filters button, .filters select { background: var(--btn); color: var(--text); border: 1px solid var(--border);
-  padding: 6px 14px; border-radius: 20px; cursor: pointer; font-size: .85rem; }
-.filters button.active { background: #1f6feb; border-color: #1f6feb; color: #fff; }
-.filters select { border-radius: 8px; }
-.sector-row { display: flex; gap: 8px; overflow-x: auto; width: 100%; padding-bottom: 4px; scrollbar-width: thin; }
-.sector-row button { flex: 0 0 auto; }
-.filters input[type="search"] { background: var(--btn); color: var(--text); border: 1px solid var(--border);
-  padding: 7px 14px; border-radius: 20px; font-size: .85rem; min-width: 200px; outline: none; }
-.filters input[type="search"]:focus { border-color: var(--accent); }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px) 60px; }
 
-.tabs { display: flex; gap: 6px; padding: 0 20px 12px; flex-wrap: wrap; }
-.tab { background: var(--btn); color: var(--muted); border: 1px solid var(--border);
-       padding: 7px 16px; border-radius: 10px; cursor: pointer; font-size: .88rem; }
-.tab.active { color: var(--text); border-color: var(--accent); background: var(--bg2); }
-.panel { display: none; }
+/* ---------- stats ---------- */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: 12px; margin: 22px 0 18px; }
+.stat { position: relative; padding: 14px 16px; border-radius: 16px; background: var(--bg2); border: 1px solid var(--line);
+        backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); overflow: hidden; }
+.stat::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: linear-gradient(90deg, transparent, var(--c, var(--neon2)), transparent); }
+.stat b { display: block; font-family: "JetBrains Mono", monospace; font-size: 1.6rem; color: var(--c, var(--text));
+          text-shadow: 0 0 24px color-mix(in srgb, var(--c, var(--neon2)) 50%, transparent); }
+.stat span { font-size: .72rem; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+
+/* ---------- tabs ---------- */
+.tabs { display: flex; gap: 6px; padding: 5px; border-radius: 16px; background: var(--bg2); border: 1px solid var(--line);
+        width: fit-content; max-width: 100%; overflow-x: auto; scrollbar-width: none; margin-bottom: 18px; }
+.tab { flex: 0 0 auto; border: 0; background: transparent; color: var(--muted); padding: 9px 16px; border-radius: 12px; cursor: pointer; font-size: .9rem; font-weight: 500; transition: color .2s, background .2s; }
+.tab:hover { color: var(--text); }
+.tab.active { color: #fff; background: linear-gradient(135deg, var(--neon1), color-mix(in srgb, var(--neon1) 50%, var(--neon3)));
+              box-shadow: 0 6px 24px color-mix(in srgb, var(--neon1) 45%, transparent); }
+.panel { display: none; animation: rise .45s ease both; }
 .panel.active { display: block; }
-.hint { color: var(--muted); font-size: .85rem; padding: 0 20px 10px; max-width: 900px; margin: 0 auto; }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
 
-main { max-width: 900px; margin: 0 auto; padding: 0 16px 60px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; padding: 10px 20px 30px; }
-.chart-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
-.chart-card h3 { font-size: .95rem; margin-bottom: 10px; color: var(--muted); }
-.chart-box { position: relative; height: 220px; }
+/* ---------- filters ---------- */
+.sectors { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 10px; scrollbar-width: thin; }
+.chip { flex: 0 0 auto; border: 1px solid var(--line); background: var(--bg2); color: var(--text); padding: 8px 14px; border-radius: 99px;
+        cursor: pointer; font-size: .85rem; transition: all .2s; }
+.chip:hover { border-color: var(--neon2); }
+.chip.active { background: var(--text); color: var(--bg); border-color: var(--text); box-shadow: 0 0 22px color-mix(in srgb, var(--text) 25%, transparent); }
+.chip em { font-style: normal; opacity: .6; margin-left: 4px; font-size: .75rem; }
+.controls { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0 22px; }
+.controls select, .search { background: var(--bg2); color: var(--text); border: 1px solid var(--line); border-radius: 12px; height: 42px; padding: 0 12px; font-size: .88rem; }
+.search { flex: 1 1 260px; padding-left: 40px; outline: none; background-image: radial-gradient(circle at 20px 50%, transparent 0, transparent 0); }
+.search-wrap { position: relative; flex: 1 1 260px; display: flex; }
+.search-wrap::before { content: "⌕"; position: absolute; left: 14px; top: 50%; transform: translateY(-52%); font-size: 1.2rem; color: var(--muted); }
+.search:focus, .controls select:focus { border-color: var(--neon2); box-shadow: 0 0 0 3px color-mix(in srgb, var(--neon2) 20%, transparent); outline: none; }
+.count-line { color: var(--muted); font-size: .8rem; margin: -8px 0 14px; letter-spacing: .04em; }
 
-.card { background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 12px; }
-.tag { font-size: .72rem; padding: 3px 10px; border-radius: 12px; margin: 0 6px 6px 0; display: inline-block; }
-.sec  { background: #1f6feb33; color: #58a6ff; }
-.high { background: #f8514922; color: #f85149; }
-.med  { background: #d2992233; color: #d29922; }
-.low  { background: #3fb95022; color: #3fb950; }
-.pos  { background: #3fb95022; color: #3fb950; }
-.neg  { background: #f8514922; color: #f85149; }
-.neu  { background: #8b949e22; color: #8b949e; }
-.cat  { background: #8957e522; color: #bc8cff; }
-.early{ background: #ff450022; color: #ff4500; }
-.fc   { background: #d2992233; color: #d29922; }
-.src  { background: #8b949e22; color: var(--muted); }
-h2 { font-size: 1.05rem; margin: 8px 0; }
-h2 a { color: var(--text); text-decoration: none; }
-h2 a:hover { color: var(--accent); }
-.row { font-size: .88rem; margin-top: 6px; color: var(--text); line-height: 1.45; }
-.row b { color: var(--muted); font-weight: 600; }
-.row a { color: var(--accent); }
-.kw { display: inline-block; font-size: .75rem; color: var(--muted); margin-right: 8px; cursor: pointer; }
-.kw:hover { color: var(--accent); }
-.linkbtn { background: none; border: none; color: var(--accent); cursor: pointer; font-size: .82rem; padding: 0; }
-.related { margin-top: 8px; padding-left: 12px; border-left: 2px solid var(--border); font-size: .84rem; }
-.related a { color: var(--muted); display: block; margin: 3px 0; text-decoration: none; }
-.related a:hover { color: var(--accent); }
-.vote-row { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border);
-            display: flex; align-items: center; gap: 8px; font-size: .82rem; color: var(--muted); flex-wrap: wrap; }
-.vote-btn { background: var(--btn); border: 1px solid var(--border); border-radius: 8px;
-            padding: 4px 12px; cursor: pointer; font-size: .85rem; color: var(--text); }
-.vote-btn:hover { border-color: var(--accent); }
-.vote-btn.selected-up { background: #3fb95033; border-color: #3fb950; }
-.vote-btn.selected-down { background: #f8514933; border-color: #f85149; }
-.trend-chip { display: inline-block; background: var(--bg2); border: 1px solid var(--border); color: var(--text);
-              border-radius: 12px; padding: 8px 14px; margin: 0 8px 8px 0; font-size: .85rem; cursor: pointer; text-align: left; }
-.trend-chip:hover { border-color: var(--accent); }
-.trend-chip b { color: var(--accent); }
-.trend-chip small { color: var(--muted); display: block; }
-.table-wrap { overflow-x: auto; padding: 0 20px 30px; }
-table { width: 100%; border-collapse: collapse; font-size: .85rem; max-width: 1000px; margin: 0 auto; }
-th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
-th { color: var(--muted); font-weight: 600; }
-td small { color: var(--muted); display: block; max-width: 320px; word-break: break-word; }
-.bar { height: 8px; border-radius: 4px; background: var(--btn); overflow: hidden; min-width: 80px; }
-.bar i { display: block; height: 100%; background: var(--green); }
-.quiz-q { margin-bottom: 14px; }
-.quiz-opt { display: block; width: 100%; text-align: left; background: var(--btn); color: var(--text);
-            border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; margin: 6px 0; cursor: pointer; font-size: .9rem; }
-.quiz-opt:hover:not(:disabled) { border-color: var(--accent); }
-.quiz-opt.right { background: #3fb95033; border-color: #3fb950; }
-.quiz-opt.wrong { background: #f8514933; border-color: #f85149; }
-.quiz-opt:disabled { cursor: default; }
-footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 24px; }
+/* ---------- hero + bento ---------- */
+.hero { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; margin-bottom: 26px; }
+.hero-side { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.lead { position: relative; min-height: 380px; padding: 30px; border-radius: 26px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end;
+        background: radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, var(--neon1) 55%, transparent), transparent 60%),
+                    radial-gradient(90% 80% at 100% 100%, color-mix(in srgb, var(--neon3) 45%, transparent), transparent 60%), var(--solid);
+        border: 1px solid var(--line); box-shadow: var(--shadow); }
+.lead { padding-top: 60px; }
+.lead::before { content: "LEAD STORY"; position: absolute; top: 22px; left: 30px; font-size: .7rem; letter-spacing: .3em; color: var(--muted); }
+.lead::after { content: "01"; position: absolute; top: -30px; right: 10px; font: 700 11rem/1 "JetBrains Mono", monospace; color: var(--text); opacity: .05; }
+.lead h2 { font-size: clamp(1.5rem, 3vw, 2.4rem); line-height: 1.12; margin: 12px 0; letter-spacing: -.01em; }
+.lead p { color: var(--muted); font-size: 1rem; line-height: 1.5; max-width: 62ch; }
+.mini { position: relative; padding: 18px; border-radius: 20px; background: var(--bg2); border: 1px solid var(--line); overflow: hidden;
+        backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); display: flex; flex-direction: column; gap: 8px; }
+.mini .num { font: 700 .8rem "JetBrains Mono", monospace; color: var(--neon2); }
+.mini h3 { font-size: .98rem; line-height: 1.3; }
+.mini h3 a, .lead h2 a { color: inherit; text-decoration: none; }
+.mini h3 a:hover, .lead h2 a:hover { text-decoration: underline; text-decoration-color: var(--neon2); text-underline-offset: 4px; }
+
+/* ---------- cards ---------- */
+.feed { columns: 3 340px; column-gap: 16px; }
+.card { break-inside: avoid; margin-bottom: 16px; position: relative; padding: 18px 18px 16px; border-radius: 20px; background: var(--bg2);
+        border: 1px solid var(--line); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); overflow: hidden;
+        transition: transform .25s ease, border-color .25s, box-shadow .25s; animation: rise .5s ease both; animation-delay: calc(var(--i, 0) * 35ms); }
+.card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--ic); box-shadow: 0 0 16px var(--ic); }
+.card:hover, .mini:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--ic, var(--neon2)) 60%, transparent);
+                           box-shadow: 0 14px 40px color-mix(in srgb, var(--ic, var(--neon2)) 22%, transparent); }
+.card.high, .mini.high, .lead.high { --ic: var(--high); }
+.card.med, .mini.med, .lead.med { --ic: var(--med); }
+.card.low, .mini.low, .lead.low { --ic: var(--low); }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.pill { font-size: .7rem; padding: 3px 9px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.pill.sec { color: var(--text); background: color-mix(in srgb, var(--neon1) 22%, transparent); border-color: transparent; }
+.pill.imp { color: var(--ic); border-color: color-mix(in srgb, var(--ic) 45%, transparent); background: color-mix(in srgb, var(--ic) 12%, transparent); font-weight: 600; }
+.pill.cat { color: var(--neon2); border-color: color-mix(in srgb, var(--neon2) 35%, transparent); }
+.pill.fc { color: var(--med); border-color: color-mix(in srgb, var(--med) 40%, transparent); }
+.pill.vid { color: var(--neon3); border-color: color-mix(in srgb, var(--neon3) 45%, transparent); }
+.pill.early { color: #ff6a2b; border-color: #ff6a2b66; }
+.src { display: inline-flex; align-items: center; gap: 7px; font-size: .75rem; color: var(--muted); }
+.av { width: 22px; height: 22px; border-radius: 7px; display: grid; place-items: center; font: 700 .62rem "JetBrains Mono", monospace; color: #fff; flex: 0 0 auto; }
+.card h2 { font-size: 1.08rem; line-height: 1.32; margin: 12px 0 8px; letter-spacing: -.005em; }
+.card h2 a { color: var(--text); text-decoration: none; background: linear-gradient(var(--neon2), var(--neon2)) 0 100% / 0 2px no-repeat; transition: background-size .35s; }
+.card h2 a:hover { background-size: 100% 2px; }
+.sum { color: var(--muted); font-size: .9rem; line-height: 1.5; }
+.insight { margin-top: 12px; display: grid; gap: 8px; }
+.insight div { font-size: .85rem; line-height: 1.45; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--text) 4%, transparent); }
+.insight b { display: block; font-size: .65rem; letter-spacing: .18em; color: var(--dim); margin-bottom: 3px; text-transform: uppercase; }
+.sentbar { margin-top: 14px; display: flex; align-items: center; gap: 10px; font-size: .72rem; color: var(--muted); }
+.sentbar .track { flex: 1; height: 5px; border-radius: 99px; position: relative;
+                  background: linear-gradient(90deg, var(--high), color-mix(in srgb, var(--muted) 40%, transparent) 50%, var(--low)); opacity: .55; }
+.sentbar .dot { position: absolute; top: 50%; width: 11px; height: 11px; border-radius: 50%; background: var(--text); transform: translate(-50%, -50%);
+                box-shadow: 0 0 0 3px var(--bg), 0 0 14px var(--text); }
+.kws { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+.kw { font-size: .72rem; color: var(--dim); cursor: pointer; border: 0; background: none; padding: 0; }
+.kw:hover { color: var(--neon2); }
+.linkbtn { background: none; border: 0; color: var(--neon2); cursor: pointer; font-size: .8rem; padding: 0; margin-top: 12px; }
+.related { margin-top: 8px; display: grid; gap: 6px; }
+.related a { font-size: .8rem; color: var(--muted); text-decoration: none; padding-left: 10px; border-left: 2px solid var(--line); }
+.related a:hover { color: var(--text); border-color: var(--neon2); }
+.fcl a { color: var(--neon2); }
+.empty { padding: 60px 20px; text-align: center; color: var(--muted); }
+
+/* ---------- other panels ---------- */
+.hint { color: var(--muted); font-size: .88rem; margin: 0 0 16px; }
+.hint .linkbtn { margin: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.glass { background: var(--bg2); border: 1px solid var(--line); border-radius: 22px; padding: 20px;
+         backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); }
+.glass h3 { font-size: .75rem; letter-spacing: .2em; color: var(--muted); margin-bottom: 14px; text-transform: uppercase; font-weight: 600; }
+.chart-box { position: relative; height: 240px; }
+.trend-cloud { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.trend { border: 1px solid var(--line); background: var(--bg2); color: var(--text); border-radius: 16px; padding: 12px 16px; cursor: pointer; text-align: left;
+         transition: all .2s; font-size: calc(.85rem + var(--w, 0) * .5rem); }
+.trend:hover { border-color: var(--neon3); box-shadow: 0 0 24px color-mix(in srgb, var(--neon3) 30%, transparent); transform: translateY(-2px); }
+.trend b { background: linear-gradient(90deg, var(--neon2), var(--neon3)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.trend small { display: block; color: var(--muted); font-size: .7rem; margin-top: 3px; }
+.quiz { max-width: 760px; margin: 0 auto; display: grid; gap: 14px; }
+.quiz-head { text-align: center; padding: 30px 20px; }
+.quiz-head h2 { font-size: 1.8rem; }
+.score { font: 700 3rem "JetBrains Mono", monospace; background: linear-gradient(90deg, var(--neon2), var(--lime)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.qopt { display: block; width: 100%; text-align: left; background: color-mix(in srgb, var(--text) 4%, transparent); color: var(--text); border: 1px solid var(--line);
+        border-radius: 14px; padding: 12px 14px; margin-top: 8px; cursor: pointer; font-size: .92rem; transition: all .2s; }
+.qopt:hover:not(:disabled) { border-color: var(--neon2); transform: translateX(4px); }
+.qopt.right { border-color: var(--low); background: color-mix(in srgb, var(--low) 16%, transparent); }
+.qopt.wrong { border-color: var(--high); background: color-mix(in srgb, var(--high) 14%, transparent); }
+.qopt:disabled { cursor: default; }
+.qx { margin-top: 10px; font-size: .85rem; color: var(--muted); }
+.qx a { color: var(--neon2); }
+.health { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.hcard { padding: 14px 16px; border-radius: 16px; background: var(--bg2); border: 1px solid var(--line); }
+.hcard.bad { border-color: color-mix(in srgb, var(--high) 40%, transparent); }
+.hcard h4 { font-size: .92rem; display: flex; justify-content: space-between; gap: 8px; }
+.hcard small { display: block; color: var(--muted); font-size: .72rem; margin-top: 4px; word-break: break-word; }
+.hbar { height: 5px; border-radius: 99px; background: color-mix(in srgb, var(--text) 8%, transparent); margin-top: 10px; overflow: hidden; }
+.hbar i { display: block; height: 100%; background: linear-gradient(90deg, var(--neon2), var(--low)); }
+footer { text-align: center; color: var(--dim); font-size: .8rem; padding: 30px 0 10px; letter-spacing: .08em; }
+
+@media (max-width: 980px) {
+  .hero { grid-template-columns: 1fr; }
+  .lead { min-height: 300px; }
+}
 @media (max-width: 600px) {
-  .filters input[type="search"] { min-width: 100%; }
-  main { padding: 0 10px 40px; }
-  header, .stats, .filters, .tabs, .grid { padding-left: 12px; padding-right: 12px; }
-  .stats, .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-  .stat, .tab { flex: 0 0 auto; }
-  .stat { min-width: 96px; padding: 8px 12px; }
-  .stat b { font-size: 1.05rem; }
+  header { gap: 10px; }
+  #updated { order: 9; width: 100%; }
+  .stats { display: flex; overflow-x: auto; scrollbar-width: none; margin: 16px 0 14px; }
+  .stat { flex: 0 0 112px; padding: 10px 12px; }
+  .stat b { font-size: 1.2rem; }
+  .hero-side { grid-template-columns: 1fr; }
+  .lead { padding: 52px 20px 20px; min-height: 260px; }
+  .lead::before { left: 20px; top: 20px; }
+  .lead::after { font-size: 7rem; }
+  .controls select { flex: 1 1 30%; min-width: 0; }
+  .feed { columns: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 </style>
 </head>
 <body>
+<div class="aurora"><i></i><i></i><i></i></div>
+<div class="gridbg"></div>
+
 <header>
-  <div class="dot" id="liveDot"></div>
-  <h1>⚡ Xynex News</h1>
-  <span id="updated">Loading...</span>
+  <div class="logo" data-text="XYNEX">XYNEX<small>WORLD NEWS RADAR</small></div>
+  <span class="live" id="live"><i></i>LIVE</span>
+  <span id="updated" class="mono">connecting…</span>
   <div class="spacer"></div>
-  <select class="icon-btn" id="langSel" title="Translate headlines" hidden></select>
-  <button class="icon-btn" id="refreshBtn" title="Refresh now">🔄</button>
-  <button class="icon-btn" id="themeBtn" title="Toggle dark/light mode">🌙</button>
+  <select class="hbtn" id="langSel" title="Translate headlines" hidden></select>
+  <button class="hbtn" id="refreshBtn" title="Refresh now">⟳</button>
+  <button class="hbtn" id="themeBtn" title="Toggle light/dark">☾</button>
 </header>
+<div class="ticker" id="ticker" hidden><b>BREAKING</b><div class="ticker-track" id="tickerTrack"></div></div>
 
-<div class="stats" id="stats"></div>
+<div class="wrap">
+  <div class="stats" id="stats"></div>
 
-<div class="tabs">
-  <button class="tab active" data-tab="news">📰 News Feed</button>
-  <button class="tab" data-tab="foryou">⭐ For You</button>
-  <button class="tab" data-tab="analytics">📊 Analytics</button>
-  <button class="tab" data-tab="trends">📈 Trends</button>
-  <button class="tab" data-tab="history">🕒 History</button>
-  <button class="tab" data-tab="quiz">🧠 Quiz</button>
-  <button class="tab" data-tab="health">🩺 Source Health</button>
+  <nav class="tabs">
+    <button class="tab active" data-tab="news">Feed</button>
+    <button class="tab" data-tab="foryou">For You</button>
+    <button class="tab" data-tab="analytics">Analytics</button>
+    <button class="tab" data-tab="trends">Trends</button>
+    <button class="tab" data-tab="history">History</button>
+    <button class="tab" data-tab="quiz">Quiz</button>
+    <button class="tab" data-tab="health">Sources</button>
+  </nav>
+
+  <section class="panel active" id="panel-news">
+    <div class="sectors" id="sectors"></div>
+    <div class="controls" id="controls"></div>
+    <div id="hero"></div>
+    <p class="count-line mono" id="countLine"></p>
+    <div class="feed" id="feed"></div>
+  </section>
+
+  <section class="panel" id="panel-foryou">
+    <p class="hint" id="foryouHint"></p>
+    <div class="feed" id="foryouFeed"></div>
+  </section>
+
+  <section class="panel" id="panel-analytics"><div class="grid">
+    <div class="glass"><h3>Impact</h3><div class="chart-box"><canvas id="chImpact"></canvas></div></div>
+    <div class="glass"><h3>Sentiment</h3><div class="chart-box"><canvas id="chSent"></canvas></div></div>
+    <div class="glass"><h3>Stories per section</h3><div class="chart-box"><canvas id="chSector"></canvas></div></div>
+    <div class="glass"><h3>Top sources</h3><div class="chart-box"><canvas id="chSource"></canvas></div></div>
+    <div class="glass"><h3>Source reliability</h3><div class="chart-box"><canvas id="chHealth"></canvas></div></div>
+  </div></section>
+
+  <section class="panel" id="panel-trends">
+    <p class="hint">What the world is talking about right now. Tap a keyword to see the stories.</p>
+    <div class="trend-cloud" id="trendChips"></div>
+    <div class="glass"><h3>Top keywords</h3><div class="chart-box" style="height:320px"><canvas id="chTrends"></canvas></div></div>
+  </section>
+
+  <section class="panel" id="panel-history">
+    <p class="hint" id="historyHint">How impact and mood changed over time.</p>
+    <div class="grid">
+      <div class="glass"><h3>Impact over time</h3><div class="chart-box"><canvas id="chHistImpact"></canvas></div></div>
+      <div class="glass"><h3>Global mood over time</h3><div class="chart-box"><canvas id="chHistSent"></canvas></div></div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-quiz"><div class="quiz" id="quizBox"></div></section>
+
+  <section class="panel" id="panel-health">
+    <p class="hint" id="healthHint"></p>
+    <div class="health" id="healthBody"></div>
+  </section>
+
+  <footer>XYNEX · made by Armaan with ♥</footer>
 </div>
-
-<div class="panel active" id="panel-news">
-  <div class="filters" id="filters"></div>
-  <main id="feed"></main>
-</div>
-
-<div class="panel" id="panel-foryou">
-  <p class="hint" id="foryouHint"></p>
-  <main id="foryouFeed"></main>
-</div>
-
-<div class="panel" id="panel-analytics"><div class="grid">
-  <div class="chart-card"><h3>Impact Distribution</h3><div class="chart-box"><canvas id="chImpact"></canvas></div></div>
-  <div class="chart-card"><h3>Sentiment Analysis</h3><div class="chart-box"><canvas id="chSent"></canvas></div></div>
-  <div class="chart-card"><h3>Sector Breakdown</h3><div class="chart-box"><canvas id="chSector"></canvas></div></div>
-  <div class="chart-card"><h3>Source Distribution</h3><div class="chart-box"><canvas id="chSource"></canvas></div></div>
-  <div class="chart-card"><h3>Prediction Accuracy (your votes)</h3><div class="chart-box"><canvas id="chAcc"></canvas></div></div>
-  <div class="chart-card"><h3>Source Reliability</h3><div class="chart-box"><canvas id="chHealth"></canvas></div></div>
-</div></div>
-
-<div class="panel" id="panel-trends">
-  <p class="hint">Click a keyword to see the matching stories.</p>
-  <div style="padding: 0 20px 10px" id="trendChips"></div>
-  <div class="chart-card" style="margin: 10px 20px"><h3>Trending Keywords</h3>
-    <div class="chart-box" style="height:300px"><canvas id="chTrends"></canvas></div></div>
-</div>
-
-<div class="panel" id="panel-history">
-  <p class="hint" id="historyHint">How impact and sentiment changed across the stored snapshots.</p>
-  <div class="grid">
-    <div class="chart-card"><h3>Impact over time</h3><div class="chart-box"><canvas id="chHistImpact"></canvas></div></div>
-    <div class="chart-card"><h3>Average sentiment over time</h3><div class="chart-box"><canvas id="chHistSent"></canvas></div></div>
-  </div>
-</div>
-
-<div class="panel" id="panel-quiz"><main id="quizBox"></main></div>
-
-<div class="panel" id="panel-health">
-  <div class="table-wrap"><table><thead><tr><th>Source</th><th>Status</th><th>Success rate</th><th>Last success</th><th>Last failure</th></tr></thead>
-  <tbody id="healthBody"></tbody></table></div>
-</div>
-
-<footer>Made by Armaan with ❤️</footer>
 
 <script>
 let ALL = [], DATA = {}, HISTORY = [], BYID = {};
 let currentFilter = "All", srcFilter = "all", impFilter = "all", sentFilter = "all", query = "";
-const DEFAULT_SECTORS = ["World","Markets","Tech/AI","Crypto","Science","Health"];
-const sectorList = () => ["All", ...(DATA.sectors || DEFAULT_SECTORS)];
-const ORDER = {"🔴":0,"🟡":1,"🟢":2};
-const LANG_NAMES = {es:"Español",fr:"Français",de:"Deutsch",it:"Italiano",pt:"Português",ru:"Русский",ja:"日本語",
-  zh:"中文",ko:"한국어",ar:"العربية",hi:"हिन्दी",bn:"বাংলা",ur:"اردو",ta:"தமிழ்"};
+const DEFAULT_SECTORS = ["World", "Markets", "Tech/AI", "Crypto", "Science", "Health"];
+const SECTOR_ICON = { All: "◎", World: "🌍", India: "🇮🇳", Asia: "🌏", Europe: "🇪🇺", Americas: "🌎", Africa: "🌍", "Middle East": "🕌",
+  Markets: "📈", "Tech/AI": "🤖", Crypto: "₿", Science: "🔬", Health: "🩺", Sports: "🏆", Entertainment: "🎬" };
+const SOURCE_LABEL = { rss: "News sites", google_news: "Google News", youtube: "YouTube", reddit: "Reddit", hacker_news: "Hacker News", producthunt: "Product Hunt" };
+const ORDER = { "🔴": 0, "🟡": 1, "🟢": 2 };
+const LANG_NAMES = { es: "Español", fr: "Français", de: "Deutsch", it: "Italiano", pt: "Português", ru: "Русский", ja: "日本語",
+  zh: "中文", ko: "한국어", ar: "العربية", hi: "हिन्दी", bn: "বাংলা", ur: "اردو", ta: "தமிழ்" };
 const charts = {};
 const expanded = new Set();
+let activeTab = "news";
 
-/* ---------- safe storage + escaping ---------- */
+/* ---------- helpers ---------- */
 function store(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch (e) { return fallback; } }
 function save(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? esc(u) : "#";
+const cut = (s, n) => (s = String(s || "")).length > n ? s.slice(0, n - 1) + "…" : s;
+const impClass = i => i?.includes("High") ? "high" : i?.includes("Low") ? "low" : "med";
+const sentClass = l => l?.startsWith("Positive") ? "pos" : l?.startsWith("Negative") ? "neg" : "neu";
+const sectorList = () => ["All", ...(DATA.sectors || DEFAULT_SECTORS)];
+function hue(str) { let h = 0; for (const c of String(str)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; }
+function avatar(name) {
+  const initials = String(name || "?").replace(/^YouTube · /, "").split(/\s+/).map(w => w[0]).join("").slice(0, 2).toUpperCase();
+  return `<span class="av" style="background:hsl(${hue(name)} 70% 45%)">${esc(initials)}</span>`;
+}
+function timeAgo(s) {
+  const t = Date.parse(s); if (!t) return "";
+  const m = Math.round((Date.now() - t) / 60000);
+  if (m < 1) return "just now"; if (m < 60) return m + "m ago"; if (m < 1440) return Math.round(m / 60) + "h ago";
+  return Math.round(m / 1440) + "d ago";
+}
 let lang = store("xynex-lang", "en");
+const tr = i => (lang !== "en" ? (i.translations || {})[lang] : null) || {};
+const titleOf = i => tr(i).title || i.title;
+const summaryOf = i => tr(i).summary || i.summary_short || "";
 
 /* ---------- theme ---------- */
 const themeBtn = document.getElementById("themeBtn");
 function applyTheme(light) {
-  document.body.classList.toggle("light", light);
-  themeBtn.textContent = light ? "☀️" : "🌙";
+  document.documentElement.dataset.theme = light ? "light" : "dark";
+  themeBtn.textContent = light ? "☀" : "☾";
   save("xynex-theme", light ? "light" : "dark");
   redrawVisibleCharts();
 }
-themeBtn.onclick = () => applyTheme(!document.body.classList.contains("light"));
-if (store("xynex-theme", "dark") === "light") applyTheme(true);
+themeBtn.onclick = () => applyTheme(document.documentElement.dataset.theme !== "light");
+applyTheme(store("xynex-theme", "dark") === "light");
 
 /* ---------- tabs ---------- */
-let activeTab = "news";
 function showTab(name) {
   activeTab = name;
   document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x.dataset.tab === name));
   document.querySelectorAll(".panel").forEach(x => x.classList.toggle("active", x.id === "panel-" + name));
-  redrawVisibleCharts();
   if (name === "foryou") renderForYou();
+  redrawVisibleCharts();
 }
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => showTab(t.dataset.tab));
 function redrawVisibleCharts() {
   if (activeTab === "analytics") drawCharts();
   if (activeTab === "trends") drawTrendChart();
   if (activeTab === "history") drawHistory();
-}
-
-/* ---------- voting (stored in your browser) ---------- */
-function getVotes() { return store("xynex-votes", {}); }
-function vote(id, val) {
-  const v = getVotes();
-  if (v[id] === val) delete v[id]; else v[id] = val;   // click again to undo
-  save("xynex-votes", v);
-  rerenderFeeds();
-}
-function voteCounts() {
-  const vals = Object.values(getVotes());
-  return { up: vals.filter(x => x === "up").length, down: vals.filter(x => x === "down").length };
-}
-function accuracyText() {
-  const {up, down} = voteCounts(), n = up + down;
-  return n ? Math.round(up / n * 100) + "% (" + up + "/" + n + ")" : "No votes yet";
 }
 
 /* ---------- personalization (stored in your browser) ---------- */
@@ -261,43 +388,38 @@ function trackClick(id) {
   save("xynex-profile", p);
 }
 function interestScore(it, p) {
-  const s = (p.sectors[it.sector] || 0) * 2 + (it.keywords || []).reduce((a, k) => a + (p.keywords[k] || 0), 0);
-  return s + (3 - (ORDER[it.impact?.[0]] ?? 1));
+  return (p.sectors[it.sector] || 0) * 2 + (it.keywords || []).reduce((a, k) => a + (p.keywords[k] || 0), 0) + (3 - (ORDER[it.impact?.[0]] ?? 1));
 }
 function renderForYou() {
-  const p = getProfile(), reads = p.read.length;
-  const hint = document.getElementById("foryouHint");
-  if (!reads) {
-    hint.textContent = "Open a few stories and this tab will learn which sectors and topics you like. Showing top-impact stories for now.";
-  } else {
+  const p = getProfile(), reads = p.read.length, hint = document.getElementById("foryouHint");
+  if (!reads) hint.textContent = "Open a few stories and this page learns what you like. Showing the biggest stories for now.";
+  else {
     const top = Object.entries(p.sectors).sort((a, b) => b[1] - a[1]).slice(0, 3).map(x => x[0]).join(", ");
-    hint.innerHTML = `Based on ${reads} stories you opened (favourite sectors: ${esc(top)}). ` +
-      `<button class="linkbtn" onclick="resetProfile()">Reset</button>`;
+    hint.innerHTML = `Tuned from ${reads} stories you opened · you like <b>${esc(top)}</b> · <button class="linkbtn" onclick="resetProfile()">reset</button>`;
   }
   const readSet = new Set(p.read);
-  const list = ALL.filter(i => !readSet.has(i.id))
-    .map(i => [interestScore(i, p), i]).sort((a, b) => b[0] - a[0]).slice(0, 20).map(x => x[1]);
-  document.getElementById("foryouFeed").innerHTML = list.map(card).join("") ||
-    "<p style='padding:20px;color:var(--muted)'>You've read everything — check back after the next update.</p>";
+  const list = ALL.filter(i => !readSet.has(i.id)).map(i => [interestScore(i, p), i]).sort((a, b) => b[0] - a[0]).slice(0, 24).map(x => x[1]);
+  document.getElementById("foryouFeed").innerHTML = list.map(card).join("") || `<p class="empty">You've read everything. Check back after the next update.</p>`;
 }
 function resetProfile() { save("xynex-profile", { sectors: {}, keywords: {}, read: [] }); renderForYou(); }
 
-/* ---------- load data ---------- */
+/* ---------- load ---------- */
 async function load() {
+  const btn = document.getElementById("refreshBtn");
+  btn.classList.remove("spin"); void btn.offsetWidth; btn.classList.add("spin");
   try {
     const r = await fetch("news.json?ts=" + Date.now(), { cache: "no-store" });
     if (!r.ok) throw new Error(r.status);
     DATA = await r.json();
-  } catch (e) {
-    document.getElementById("updated").textContent = "Waiting for first update...";
-    return;
-  }
+  } catch (e) { document.getElementById("updated").textContent = "waiting for first update…"; return; }
   ALL = DATA.items || [];
   BYID = Object.fromEntries(ALL.map(i => [i.id, i]));
   const ageMin = DATA.updated_iso ? (Date.now() - Date.parse(DATA.updated_iso)) / 60000 : 0;
-  document.getElementById("liveDot").classList.toggle("stale", ageMin > 60);
-  document.getElementById("updated").textContent = "Updated: " + (DATA.updated || "") + (ageMin > 60 ? " (stale)" : "");
-  renderLangs(); renderFilters(); rerenderFeeds(); renderTrends(); renderHealth(); renderQuiz();
+  const live = document.getElementById("live");
+  live.classList.toggle("stale", ageMin > 60);
+  live.lastChild.textContent = ageMin > 60 ? "STALE" : "LIVE";
+  document.getElementById("updated").textContent = "updated " + (DATA.updated || "");
+  renderLangs(); renderTicker(); renderStats(); renderFilters(); rerenderFeeds(); renderTrends(); renderHealth(); renderQuiz();
   redrawVisibleCharts();
   try {
     const h = await fetch("history_index.json?ts=" + Date.now(), { cache: "no-store" });
@@ -307,208 +429,251 @@ async function load() {
 document.getElementById("refreshBtn").onclick = load;
 
 function renderLangs() {
-  const sel = document.getElementById("langSel");
-  const langs = DATA.translations || [];
+  const sel = document.getElementById("langSel"), langs = DATA.translations || [];
   sel.hidden = !langs.length;
   if (!langs.length) { lang = "en"; return; }
   if (lang !== "en" && !langs.includes(lang)) lang = "en";
-  sel.innerHTML = `<option value="en">🌐 English</option>` +
-    langs.map(l => `<option value="${esc(l)}" ${l === lang ? "selected" : ""}>🌐 ${esc(LANG_NAMES[l] || l)}</option>`).join("");
-  sel.onchange = () => { lang = sel.value; save("xynex-lang", lang); rerenderFeeds(); };
+  sel.innerHTML = `<option value="en">EN</option>` + langs.map(l => `<option value="${esc(l)}" ${l === lang ? "selected" : ""}>${esc(LANG_NAMES[l] || l)}</option>`).join("");
+  sel.onchange = () => { lang = sel.value; save("xynex-lang", lang); renderTicker(); rerenderFeeds(); };
 }
 
+function renderTicker() {
+  const top = ALL.filter(i => impClass(i.impact) === "high").slice(0, 14);
+  const el = document.getElementById("ticker");
+  el.hidden = !top.length;
+  if (!top.length) return;
+  const items = top.map(i => `<a href="${safeUrl(i.link)}" target="_blank" rel="noopener" onclick="trackClick('${esc(i.id)}')"><span>●</span>${esc(titleOf(i))}</a>`).join("");
+  const track = document.getElementById("tickerTrack");
+  track.innerHTML = items + items;  // doubled for a seamless loop
+  track.style.setProperty("--dur", Math.max(40, top.length * 7) + "s");
+}
+
+let shownStats = {};
 function renderStats() {
   const s = DATA.stats || {};
-  document.getElementById("stats").innerHTML = [
-    [s.rss ?? 0, "📡 News sites"], [s.google_news ?? 0, "🗞️ Google News"], [s.reddit ?? 0, "🔺 Reddit posts"],
-    [s.social ?? 0, "💬 Social & video"], [s.duplicates_found ?? 0, "🔁 Similar stories"],
-    [s.trends_detected ?? 0, "📈 Trends"], [s.ai_analyzed ?? 0, "🤖 AI analyzed"],
-    [s.fact_check_flags ?? 0, "🔎 Fact-check flags"], [accuracyText(), "🎯 Prediction accuracy"]
-  ].map(x => `<div class="stat"><b>${esc(x[0])}</b><span>${x[1]}</span></div>`).join("");
+  const tiles = [
+    ["total", ALL.length, "stories", "var(--neon2)"],
+    ["high", ALL.filter(i => impClass(i.impact) === "high").length, "high impact", "var(--high)"],
+    ["sectors", (DATA.sectors || []).length || new Set(ALL.map(i => i.sector)).size, "sections", "var(--neon1)"],
+    ["sources", new Set(ALL.map(i => i.source_name || i.source)).size, "sources", "var(--lime)"],
+    ["gnews", s.google_news ?? 0, "google news", "var(--neon2)"],
+    ["social", (s.social ?? 0) + (s.reddit ?? 0), "social + video", "var(--neon3)"],
+    ["ai", s.ai_analyzed ?? 0, "ai analyzed", "var(--neon1)"],
+    ["fc", s.fact_check_flags ?? 0, "to verify", "var(--med)"],
+  ];
+  document.getElementById("stats").innerHTML = tiles.map(([k, v, label, c]) =>
+    `<div class="stat" style="--c:${c}"><b data-k="${k}" data-v="${+v || 0}">${shownStats[k] ?? 0}</b><span>${label}</span></div>`).join("");
+  document.querySelectorAll(".stat b").forEach(b => countUp(b, shownStats[b.dataset.k] ?? 0, +b.dataset.v, k => shownStats[b.dataset.k] = k));
+}
+function countUp(el, from, to, done) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || from === to) { el.textContent = to; done(to); return; }
+  const t0 = performance.now(), dur = 900;
+  const step = now => {
+    const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+    el.textContent = Math.round(from + (to - from) * e);
+    if (p < 1) requestAnimationFrame(step); else done(to);
+  };
+  requestAnimationFrame(step);
 }
 
 function renderFilters() {
-  const sources = [...new Set(ALL.map(i => i.source))];
-  const label = {rss: "News sites (RSS)", google_news: "Google News", youtube: "YouTube", reddit: "Reddit", hacker_news: "Hacker News", producthunt: "Product Hunt"};
-  const opt = (v, t, cur) => `<option value="${esc(v)}" ${v === cur ? "selected" : ""}>${esc(t)}</option>`;
   if (currentFilter !== "All" && !sectorList().includes(currentFilter)) currentFilter = "All";
-  document.getElementById("filters").innerHTML = `<div class="sector-row">` + sectorList().map(s =>
-    `<button class="${s === currentFilter ? 'active' : ''}" data-sector="${esc(s)}">${esc(s)}</button>`).join("") + `</div>
-    <select id="fSrc">${opt("all", "All sources", srcFilter)}${sources.map(s => opt(s, label[s] || s, srcFilter)).join("")}</select>
-    <select id="fImp">${opt("all", "All impact", impFilter)}${["High", "Medium", "Low"].map((x, n) => opt(x, ["🔴","🟡","🟢"][n] + " " + x, impFilter)).join("")}</select>
-    <select id="fSent">${opt("all", "All sentiment", sentFilter)}${opt("pos", "Positive 😊", sentFilter)}${opt("neu", "Neutral 😐", sentFilter)}${opt("neg", "Negative 😞", sentFilter)}</select>
-    <input type="search" id="fQuery" placeholder="🔍 Search news..." value="${esc(query)}">`;
-  document.querySelectorAll("#filters [data-sector]").forEach(b => b.onclick = () => { currentFilter = b.dataset.sector; renderFilters(); render(); });
+  const counts = {}; ALL.forEach(i => counts[i.sector] = (counts[i.sector] || 0) + 1);
+  document.getElementById("sectors").innerHTML = sectorList().map(s =>
+    `<button class="chip ${s === currentFilter ? "active" : ""}" data-sector="${esc(s)}">${SECTOR_ICON[s] || "•"} ${esc(s)}<em>${s === "All" ? ALL.length : counts[s] || 0}</em></button>`).join("");
+  document.querySelectorAll("#sectors .chip").forEach(b => b.onclick = () => { currentFilter = b.dataset.sector; renderFilters(); render(); });
+  const sources = [...new Set(ALL.map(i => i.source))];
+  const opt = (v, t, cur) => `<option value="${esc(v)}" ${v === cur ? "selected" : ""}>${esc(t)}</option>`;
+  document.getElementById("controls").innerHTML = `
+    <div class="search-wrap"><input type="search" class="search" id="fQuery" placeholder="Search the world's news…" value="${esc(query)}"></div>
+    <select id="fSrc">${opt("all", "Source", srcFilter)}${sources.map(s => opt(s, SOURCE_LABEL[s] || s, srcFilter)).join("")}</select>
+    <select id="fImp">${opt("all", "Impact", impFilter)}${["High", "Medium", "Low"].map(x => opt(x, x + " impact", impFilter)).join("")}</select>
+    <select id="fSent">${opt("all", "Mood", sentFilter)}${opt("pos", "Positive", sentFilter)}${opt("neu", "Neutral", sentFilter)}${opt("neg", "Negative", sentFilter)}</select>`;
   document.getElementById("fSrc").onchange = e => { srcFilter = e.target.value; render(); };
   document.getElementById("fImp").onchange = e => { impFilter = e.target.value; render(); };
   document.getElementById("fSent").onchange = e => { sentFilter = e.target.value; render(); };
   document.getElementById("fQuery").oninput = e => { query = e.target.value.toLowerCase(); render(); };
 }
-function searchFor(q) { query = q.toLowerCase(); currentFilter = "All"; renderFilters(); render(); showTab("news"); window.scrollTo(0, 0); }
-
-function impClass(i) { return i?.includes('High') ? 'high' : i?.includes('Low') ? 'low' : 'med'; }
-function sentClass(l) { return l?.startsWith('Positive') ? 'pos' : l?.startsWith('Negative') ? 'neg' : 'neu'; }
+function searchFor(q) { query = q.toLowerCase(); currentFilter = "All"; renderFilters(); render(); showTab("news"); window.scrollTo({ top: 0, behavior: "smooth" }); }
 function toggleRelated(id) { expanded.has(id) ? expanded.delete(id) : expanded.add(id); rerenderFeeds(); }
 
-function card(i) {
-  const v = getVotes()[i.id];
-  const tr = lang !== "en" ? (i.translations || {})[lang] : null;
-  const title = tr?.title || i.title, summary = tr?.summary || i.summary_short;
-  const related = (i.related || []).map(id => BYID[id]).filter(Boolean);
-  const checks = i.fact_checks || [];
-  return `<div class="card">
-    <span class="tag sec">${esc(i.sector)}</span>
-    <span class="tag ${impClass(i.impact)}">${esc(i.impact || "🟡 Medium")}</span>
-    <span class="tag ${sentClass(i.sentiment_label)}">${esc(i.sentiment_label || "Neutral 😐")} ${typeof i.sentiment_score === "number" ? "(" + i.sentiment_score.toFixed(2) + ")" : ""}</span>
-    ${i.category ? `<span class="tag cat">${esc(i.category)}</span>` : ""}
-    ${i.source === 'reddit' ? '<span class="tag early">⚡ early</span>' : ''}
-    ${i.source === 'youtube' ? '<span class="tag early">▶ video</span>' : ''}
-    ${i.fact_check_needed ? `<span class="tag fc" title="Mentions a topic that is often subject to misinformation">🔎 Check facts: ${esc(i.disputed_topic)}</span>` : ""}
-    ${i.source_name ? `<span class="tag src">${esc(i.source_name.length > 30 ? i.source_name.slice(0, 29) + "…" : i.source_name)}</span>` : ""}
-    <h2><a href="${safeUrl(i.link)}" target="_blank" rel="noopener" onclick="trackClick('${esc(i.id)}')">${esc(title)}</a></h2>
-    ${summary ? `<div class="row">${esc(summary)}</div>` : ""}
-    ${i.why ? `<div class="row"><b>❓ Why it matters:</b> ${esc(i.why)}</div>` : ""}
-    ${i.effect ? `<div class="row"><b>💥 Effect:</b> ${esc(i.effect)}</div>` : ""}
-    ${checks.length ? `<div class="row"><b>✅ Fact-checks:</b> ${checks.map(c =>
-        `<a href="${safeUrl(c.url)}" target="_blank" rel="noopener">${esc(c.publisher)}: ${esc(c.rating)}</a>`).join(" · ")}</div>` : ""}
-    ${(i.keywords || []).length ? `<div class="row">${i.keywords.map(k => `<span class="kw" onclick="searchFor('${esc(k)}')">#${esc(k)}</span>`).join("")}</div>` : ""}
-    ${related.length ? `<div class="row"><button class="linkbtn" onclick="toggleRelated('${esc(i.id)}')">🔁 ${related.length} similar ${related.length > 1 ? "stories" : "story"}${i.cross_sector ? " (cross-sector)" : ""} ${expanded.has(i.id) ? "▲" : "▼"}</button>
-      ${expanded.has(i.id) ? `<div class="related">${related.map(r => `<a href="${safeUrl(r.link)}" target="_blank" rel="noopener" onclick="trackClick('${esc(r.id)}')">[${esc(r.source_name || r.sector)}] ${esc(r.title)}</a>`).join("")}</div>` : ""}</div>` : ""}
-    <div class="vote-row">Was this impact prediction right?
-      <button class="vote-btn ${v === 'up' ? 'selected-up' : ''}" onclick="vote('${esc(i.id)}','up')">👍 Yes</button>
-      <button class="vote-btn ${v === 'down' ? 'selected-down' : ''}" onclick="vote('${esc(i.id)}','down')">👎 No</button>
-    </div>
-  </div>`;
+function badges(i) {
+  return `<span class="pill sec">${SECTOR_ICON[i.sector] || ""} ${esc(i.sector)}</span>
+    <span class="pill imp">${esc((i.impact || "🟡 Medium").replace(/^\S+\s/, ""))}</span>
+    ${i.category ? `<span class="pill cat">${esc(cut(i.category, 24))}</span>` : ""}
+    ${i.source === "youtube" ? `<span class="pill vid">▶ video</span>` : ""}
+    ${i.source === "reddit" ? `<span class="pill early">⚡ early</span>` : ""}
+    ${i.fact_check_needed ? `<span class="pill fc" title="Topic often targeted by misinformation">⚠ verify: ${esc(i.disputed_topic)}</span>` : ""}`;
+}
+function sourceLine(i) {
+  const name = i.source_name || SOURCE_LABEL[i.source] || i.source;
+  const ago = timeAgo(i.published);
+  return `<span class="src">${avatar(name)}${esc(cut(name, 28))}${ago ? ` · ${esc(ago)}` : ""}</span>`;
+}
+function link(i, text) {
+  return `<a href="${safeUrl(i.link)}" target="_blank" rel="noopener" onclick="trackClick('${esc(i.id)}')">${esc(text)}</a>`;
 }
 
-function render() {
+function card(i, n = 0) {
+  const related = (i.related || []).map(id => BYID[id]).filter(Boolean);
+  const checks = i.fact_checks || [];
+  const s = typeof i.sentiment_score === "number" ? i.sentiment_score : 0;
+  return `<article class="card ${impClass(i.impact)}" style="--i:${Math.min(n, 12)}">
+    <div class="meta">${badges(i)}</div>
+    <h2>${link(i, titleOf(i))}</h2>
+    ${summaryOf(i) ? `<p class="sum">${esc(summaryOf(i))}</p>` : ""}
+    ${i.why || i.effect ? `<div class="insight">
+      ${i.why ? `<div><b>Why it matters</b>${esc(i.why)}</div>` : ""}
+      ${i.effect ? `<div><b>Ripple effect</b>${esc(i.effect)}</div>` : ""}</div>` : ""}
+    ${checks.length ? `<div class="insight fcl"><div><b>Fact-checks</b>${checks.map(c => `<a href="${safeUrl(c.url)}" target="_blank" rel="noopener">${esc(c.publisher)}: ${esc(c.rating)}</a>`).join(" · ")}</div></div>` : ""}
+    <div class="sentbar">${sourceLine(i)}<span class="spacer"></span><span title="Mood ${s.toFixed(2)}">mood</span>
+      <span class="track" style="max-width:90px"><span class="dot" style="left:${((s + 1) / 2 * 100).toFixed(1)}%"></span></span></div>
+    ${(i.keywords || []).length ? `<div class="kws">${i.keywords.map(k => `<button class="kw" onclick="searchFor('${esc(k)}')">#${esc(k)}</button>`).join("")}</div>` : ""}
+    ${related.length ? `<button class="linkbtn" onclick="toggleRelated('${esc(i.id)}')">⧉ ${related.length} similar ${related.length > 1 ? "stories" : "story"}${i.cross_sector ? " across sections" : ""} ${expanded.has(i.id) ? "▴" : "▾"}</button>
+      ${expanded.has(i.id) ? `<div class="related">${related.map(r => link(r, `${r.source_name || r.sector}: ${titleOf(r)}`)).join("")}</div>` : ""}` : ""}
+  </article>`;
+}
+
+function filtered() {
   let list = currentFilter === "All" ? ALL : ALL.filter(i => i.sector === currentFilter);
   if (srcFilter !== "all") list = list.filter(i => i.source === srcFilter);
   if (impFilter !== "all") list = list.filter(i => (i.impact || "🟡 Medium").includes(impFilter));
   if (sentFilter !== "all") list = list.filter(i => sentClass(i.sentiment_label) === sentFilter);
-  if (query) list = list.filter(i => [i.title, i.summary_short, i.summary, i.category, i.source_name, (i.keywords || []).join(" ")]
-      .join(" ").toLowerCase().includes(query));
-  list = [...list].sort((a, b) => (ORDER[a.impact?.[0]] ?? 1) - (ORDER[b.impact?.[0]] ?? 1));
-  document.getElementById("feed").innerHTML = list.map(card).join("") ||
-    "<p style='padding:20px;color:var(--muted)'>No news matches these filters.</p>";
-  renderStats();
+  if (query) list = list.filter(i => [i.title, titleOf(i), i.summary_short, i.summary, i.category, i.source_name, (i.keywords || []).join(" ")]
+    .join(" ").toLowerCase().includes(query));
+  return [...list].sort((a, b) => (ORDER[a.impact?.[0]] ?? 1) - (ORDER[b.impact?.[0]] ?? 1));
+}
+
+function render() {
+  const list = filtered();
+  const showHero = !query && srcFilter === "all" && impFilter === "all" && sentFilter === "all" && list.length > 6;
+  const heroItems = showHero ? list.slice(0, 5) : [];
+  const rest = showHero ? list.slice(5) : list;
+  document.getElementById("hero").innerHTML = showHero ? (() => {
+    const [lead, ...side] = heroItems;
+    return `<div class="hero">
+      <div class="lead ${impClass(lead.impact)}"><div class="meta">${badges(lead)}</div>
+        <h2>${link(lead, titleOf(lead))}</h2>${summaryOf(lead) ? `<p>${esc(summaryOf(lead))}</p>` : ""}
+        <div class="sentbar">${sourceLine(lead)}</div></div>
+      <div class="hero-side">${side.map((i, n) => `<div class="mini ${impClass(i.impact)}">
+        <span class="num">0${n + 2}</span><div class="meta"><span class="pill sec">${SECTOR_ICON[i.sector] || ""} ${esc(i.sector)}</span></div>
+        <h3>${link(i, titleOf(i))}</h3>${sourceLine(i)}</div>`).join("")}</div></div>`;
+  })() : "";
+  document.getElementById("countLine").textContent = list.length
+    ? `${list.length} ${list.length === 1 ? "story" : "stories"}${currentFilter !== "All" ? " in " + currentFilter : ""}${query ? ` matching “${query}”` : ""}` : "";
+  document.getElementById("feed").innerHTML = rest.map(card).join("") ||
+    (heroItems.length ? "" : `<p class="empty">Nothing matches these filters. Try another section or search.</p>`);
 }
 function rerenderFeeds() { render(); if (activeTab === "foryou") renderForYou(); if (activeTab === "analytics") drawCharts(); }
 
 /* ---------- trends ---------- */
 function renderTrends() {
-  const trends = DATA.trends || [];
-  document.getElementById("trendChips").innerHTML = trends.map(t => {
-    const sectors = Array.isArray(t.sectors) ? t.sectors.join(" · ") : "";
-    return `<button class="trend-chip" onclick="searchFor('${esc(t.keyword)}')"><b>#${esc(t.keyword)}</b> ×${esc(t.frequency)}<small>${esc(sectors)} — ${esc(t.article_count)} articles</small></button>`;
-  }).join("") || "<p style='color:var(--muted)'>No trends detected yet.</p>";
+  const trends = DATA.trends || [], max = Math.max(1, ...trends.map(t => t.frequency || 0));
+  document.getElementById("trendChips").innerHTML = trends.map(t =>
+    `<button class="trend" style="--w:${((t.frequency || 0) / max).toFixed(2)}" onclick="searchFor('${esc(t.keyword)}')"><b>#${esc(t.keyword)}</b>
+      <small>${esc(t.article_count)} stories · ${esc((Array.isArray(t.sectors) ? t.sectors : []).slice(0, 3).join(", "))}</small></button>`).join("")
+    || `<p class="empty">No trends yet.</p>`;
 }
 
 /* ---------- source health ---------- */
-function fmtTime(t) { return t && t !== "None" ? String(t).replace("T", " ").slice(0, 16) + " UTC" : "—"; }
-function shortSource(s) { try { return new URL(s).hostname.replace(/^www\.|^feeds\./, ""); } catch (e) { return s; } }
+function fmtTime(t) { return t && t !== "None" ? String(t).replace("T", " ").slice(0, 16) + " UTC" : "never"; }
+function shortSource(s) { try { const u = new URL(s); return u.hostname === "news.google.com" ? "Google News " + (u.searchParams.get("gl") || "") + (u.pathname.includes("topic") ? " · " + u.pathname.split("/").pop().toLowerCase() : "") : u.hostname.replace(/^www\.|^feeds\./, ""); } catch (e) { return s; } }
 function renderHealth() {
   const rows = DATA.source_health || [];
+  const ok = rows.filter(h => h.healthy).length;
+  document.getElementById("healthHint").textContent = rows.length ? `${ok} of ${rows.length} sources healthy. Failing ones are listed first.` : "";
   document.getElementById("healthBody").innerHTML = rows.map(h => {
-    const total = (h.success_count || 0) + (h.failure_count || 0);
-    const rate = total ? Math.round((h.success_count || 0) / total * 100) : 0;
-    const ok = h.healthy ?? (h.last_success && (!h.last_failure || h.last_success >= h.last_failure));
-    return `<tr><td>${esc(shortSource(h.source))}<small>${esc(h.sector || "")}</small></td>
-      <td>${ok ? "🟢 Healthy" : "🔴 Failing"}${!ok && h.last_error ? `<small>${esc(h.last_error)}</small>` : ""}</td>
-      <td><div class="bar"><i style="width:${rate}%"></i></div> ${rate}% <small>${esc(h.success_count || 0)} ok / ${esc(h.failure_count || 0)} failed</small></td>
-      <td>${esc(fmtTime(h.last_success))}</td>
-      <td>${esc(fmtTime(h.last_failure))}</td></tr>`;
-  }).join("") || "<tr><td colspan='5'>No source data yet.</td></tr>";
+    const total = (h.success_count || 0) + (h.failure_count || 0), rate = total ? Math.round((h.success_count || 0) / total * 100) : 0;
+    const good = h.healthy ?? (h.last_success && (!h.last_failure || h.last_success >= h.last_failure));
+    return `<div class="hcard ${good ? "" : "bad"}"><h4><span>${esc(shortSource(h.source))}</span><span>${good ? "🟢" : "🔴"}</span></h4>
+      <small>${esc(h.sector || "")} · ${rate}% success · last ok ${esc(fmtTime(h.last_success))}</small>
+      ${!good && h.last_error ? `<small>${esc(cut(h.last_error, 140))}</small>` : ""}
+      <div class="hbar"><i style="width:${rate}%"></i></div></div>`;
+  }).join("") || `<p class="empty">No source data yet.</p>`;
 }
 
 /* ---------- quiz ---------- */
 function renderQuiz() {
-  const q = DATA.quiz || {};
-  const answers = store("xynex-quiz", {});
-  const mine = answers.date === q.date ? answers.picks || {} : {};
-  const qs = q.questions || [];
+  const q = DATA.quiz || {}, qs = q.questions || [];
+  const saved = store("xynex-quiz", {}), mine = saved.date === q.date ? saved.picks || {} : {};
   const score = qs.filter((x, n) => mine[n] === x.answer).length, done = Object.keys(mine).length;
-  document.getElementById("quizBox").innerHTML = !qs.length ? "<p style='padding:20px;color:var(--muted)'>No quiz yet — it's generated with the next update.</p>" :
-    `<div class="card"><h2>🧠 Daily News Quiz — ${esc(q.date)}</h2>
-     <div class="row">${done === qs.length ? `You scored <b>${score}/${qs.length}</b>. New quiz tomorrow!` : `Answered ${done}/${qs.length}`}</div></div>` +
+  document.getElementById("quizBox").innerHTML = !qs.length ? `<p class="empty">No quiz yet. It's generated with the next update.</p>` :
+    `<div class="glass quiz-head"><h2>Daily World Quiz</h2><p class="hint mono">${esc(q.date)}</p>
+      ${done === qs.length ? `<div class="score">${score}/${qs.length}</div><p class="hint">New quiz tomorrow.</p>` : `<p class="hint">${done}/${qs.length} answered</p>`}</div>` +
     qs.map((x, n) => {
       const picked = mine[n];
-      return `<div class="card quiz-q"><div class="row"><b>Q${n + 1}.</b> ${esc(x.question)}</div>
+      return `<div class="glass"><h3>Question ${n + 1}</h3><div>${esc(x.question)}</div>
         ${x.options.map((o, k) => {
           const cls = picked === undefined ? "" : o === x.answer ? "right" : o === picked ? "wrong" : "";
-          return `<button class="quiz-opt ${cls}" ${picked !== undefined ? "disabled" : ""} data-q="${n}" data-o="${k}">${esc(o)}</button>`;
+          return `<button class="qopt ${cls}" ${picked !== undefined ? "disabled" : ""} data-q="${n}" data-o="${k}">${esc(o)}</button>`;
         }).join("")}
-        ${picked !== undefined && x.explanation ? `<div class="row"><b>Why:</b> ${esc(x.explanation)} ${x.link ? `<a href="${safeUrl(x.link)}" target="_blank" rel="noopener">Read →</a>` : ""}</div>` : ""}
-      </div>`;
+        ${picked !== undefined && x.explanation ? `<p class="qx">${esc(x.explanation)} ${x.link ? `<a href="${safeUrl(x.link)}" target="_blank" rel="noopener">Read →</a>` : ""}</p>` : ""}</div>`;
     }).join("");
-  document.querySelectorAll(".quiz-opt[data-q]").forEach(b => b.onclick = () => {
-    const n = +b.dataset.q, choice = qs[n].options[+b.dataset.o];
-    save("xynex-quiz", { date: q.date, picks: { ...mine, [n]: choice } });
+  document.querySelectorAll(".qopt[data-q]").forEach(b => b.onclick = () => {
+    const n = +b.dataset.q;
+    save("xynex-quiz", { date: q.date, picks: { ...mine, [n]: qs[n].options[+b.dataset.o] } });
     renderQuiz();
   });
 }
 
 /* ---------- charts ---------- */
 function cvars() {
-  const cs = getComputedStyle(document.body);
-  return { text: cs.getPropertyValue("--text").trim(), muted: cs.getPropertyValue("--muted").trim(), border: cs.getPropertyValue("--border").trim() };
+  const cs = getComputedStyle(document.documentElement), v = n => cs.getPropertyValue(n).trim();
+  return { text: v("--text"), muted: v("--muted"), line: v("--line"), high: v("--high"), med: v("--med"), low: v("--low"),
+           n1: v("--neon1"), n2: v("--neon2"), n3: v("--neon3"), lime: v("--lime") };
 }
-function mk(id, cfg) { if (typeof Chart === "undefined") return; if (charts[id]) charts[id].destroy(); charts[id] = new Chart(document.getElementById(id), cfg); }
-function baseOpts(extra = {}) {
-  const {text, muted, border} = cvars();
-  return Object.assign({ maintainAspectRatio: false, plugins: { legend: { labels: { color: text } } } }, extra,
-    extra.scales === false ? { scales: undefined } : { scales: Object.assign({
-      x: { ticks: { color: muted }, grid: { display: false } },
-      y: { ticks: { color: muted }, grid: { color: border + "55" }, beginAtZero: true } }, extra.scales || {}) });
+function mk(id, cfg) { if (typeof Chart === "undefined") return;
+  Chart.defaults.font.family = '"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif'; if (charts[id]) charts[id].destroy(); charts[id] = new Chart(document.getElementById(id), cfg); }
+function axes(c, extra = {}) {
+  return { x: { ticks: { color: c.muted, font: { family: "Space Grotesk" } }, grid: { display: false }, border: { display: false }, ...(extra.x || {}) },
+           y: { ticks: { color: c.muted, font: { family: "Space Grotesk" } }, grid: { color: c.line }, border: { display: false }, beginAtZero: true, ...(extra.y || {}) } };
 }
+const legend = c => ({ labels: { color: c.text, usePointStyle: true, pointStyle: "circle", font: { family: "Space Grotesk" } } });
 const count = fn => { const m = {}; ALL.forEach(i => { const k = fn(i) || "Unknown"; m[k] = (m[k] || 0) + 1; }); return m; };
-function pie(id, m, colors) {
-  mk(id, { type: "doughnut", data: { labels: Object.keys(m), datasets: [{ data: Object.values(m), backgroundColor: colors, borderWidth: 0 }] },
-    options: { ...baseOpts({ scales: false }), cutout: "60%" } });
+function donut(id, m, colors) {
+  const c = cvars();
+  mk(id, { type: "doughnut", data: { labels: Object.keys(m), datasets: [{ data: Object.values(m), backgroundColor: colors, borderWidth: 0, hoverOffset: 8 }] },
+    options: { maintainAspectRatio: false, cutout: "68%", plugins: { legend: { ...legend(c), position: "right" } } } });
 }
-function bar(id, m, color, horizontal) {
-  mk(id, { type: "bar", data: { labels: Object.keys(m), datasets: [{ data: Object.values(m), backgroundColor: color, borderRadius: 6 }] },
-    options: { ...baseOpts(), indexAxis: horizontal ? "y" : "x", plugins: { legend: { display: false } } } });
+function bars(id, m, color, horizontal) {
+  const c = cvars();
+  mk(id, { type: "bar", data: { labels: Object.keys(m), datasets: [{ data: Object.values(m), backgroundColor: color, borderRadius: 8, maxBarThickness: 34 }] },
+    options: { maintainAspectRatio: false, indexAxis: horizontal ? "y" : "x", plugins: { legend: { display: false } },
+      scales: horizontal ? axes(c, { x: { grid: { color: c.line } }, y: { grid: { display: false }, ticks: { color: c.muted, autoSkip: false } } }) : axes(c) } });
 }
 function drawCharts() {
   if (!ALL.length) return;
-  const impacts = count(i => i.impact || "🟡 Medium");
-  const impOrdered = Object.fromEntries(["🔴 High", "🟡 Medium", "🟢 Low"].filter(k => impacts[k]).map(k => [k, impacts[k]]));
-  pie("chImpact", impOrdered, ["#f85149", "#d29922", "#3fb950"].filter((c, n) => impacts[["🔴 High", "🟡 Medium", "🟢 Low"][n]]));
-  bar("chSent", count(i => i.sentiment_label), "#8957e5");
-  bar("chSector", count(i => i.sector), "#1f6feb");
-  const srcCounts = Object.entries(count(i => i.source_name || i.source)).sort((a, b) => b[1] - a[1]);
-  const srcTop = Object.fromEntries(srcCounts.slice(0, 9).map(([k, v]) => [k.length > 22 ? k.slice(0, 21) + "…" : k, v]));
-  const srcRest = srcCounts.slice(9).reduce((a, x) => a + x[1], 0);
-  if (srcRest) srcTop["Other"] = srcRest;
-  pie("chSource", srcTop, ["#58a6ff", "#ff4500", "#d29922", "#3fb950", "#bc8cff", "#f85149", "#8b949e", "#1f6feb", "#db61a2", "#2ea043"]);
-  const {up, down} = voteCounts();
-  pie("chAcc", up + down ? { "👍 Correct": up, "👎 Wrong": down } : { "No votes yet": 1 }, up + down ? ["#3fb950", "#f85149"] : ["#8b949e55"]);
-  const h = DATA.source_health || [];
-  const healthy = h.filter(x => x.healthy).length;
-  pie("chHealth", h.length ? { "🟢 Healthy": healthy, "🔴 Failing": h.length - healthy } : { "No data": 1 }, ["#3fb950", "#f85149"]);
+  const c = cvars();
+  const imp = count(i => impClass(i.impact));
+  donut("chImpact", { High: imp.high || 0, Medium: imp.med || 0, Low: imp.low || 0 }, [c.high, c.med, c.low]);
+  const sent = count(i => sentClass(i.sentiment_label));
+  bars("chSent", { Positive: sent.pos || 0, Neutral: sent.neu || 0, Negative: sent.neg || 0 }, [c.low, c.muted, c.high]);
+  const order = DATA.sectors || Object.keys(count(i => i.sector)), sc = count(i => i.sector);
+  bars("chSector", Object.fromEntries(order.map(s => [s, sc[s] || 0])), c.n1, true);
+  const src = Object.entries(count(i => i.source_name || i.source)).sort((a, b) => b[1] - a[1]).slice(0, 10);
+  bars("chSource", Object.fromEntries(src.map(([k, v]) => [cut(k, 18), v])), c.n2, true);
+  const h = DATA.source_health || [], healthy = h.filter(x => x.healthy).length;
+  donut("chHealth", h.length ? { Healthy: healthy, Failing: h.length - healthy } : { "No data": 1 }, [c.low, c.high]);
 }
 function drawTrendChart() {
-  const t = (DATA.trends || []).slice(0, 10);
-  bar("chTrends", Object.fromEntries(t.map(x => ["#" + x.keyword, x.frequency])), "#3fb950", true);
+  const t = (DATA.trends || []).slice(0, 12);
+  bars("chTrends", Object.fromEntries(t.map(x => ["#" + x.keyword, x.frequency])), cvars().n3, true);
 }
 function drawHistory() {
   const pts = HISTORY;
-  document.getElementById("historyHint").textContent = pts.length
-    ? `How impact and sentiment changed across ${pts.length} stored snapshots (IST).`
-    : "No history snapshots yet.";
+  document.getElementById("historyHint").textContent = pts.length ? `Across ${pts.length} snapshots (IST).` : "No history yet.";
   if (!pts.length) return;
-  const labels = pts.map(p => p.time.slice(5, 16).replace("_", " ").replace(/-(\d\d)$/, ":$1"));
-  const line = (label, data, color) => ({ label, data, borderColor: color, backgroundColor: color + "33", tension: .3, pointRadius: 0, fill: false });
-  mk("chHistImpact", { type: "line", data: { labels, datasets: [
-      line("🔴 High", pts.map(p => p.high), "#f85149"), line("🟡 Medium", pts.map(p => p.medium), "#d29922"), line("🟢 Low", pts.map(p => p.low), "#3fb950")] },
-    options: baseOpts({ scales: { x: { ticks: { color: cvars().muted, maxTicksLimit: 8 }, grid: { display: false } } } }) });
-  mk("chHistSent", { type: "line", data: { labels, datasets: [line("Avg sentiment", pts.map(p => p.avg_sentiment), "#8957e5")] },
-    options: baseOpts({ scales: { x: { ticks: { color: cvars().muted, maxTicksLimit: 8 }, grid: { display: false } }, y: { ticks: { color: cvars().muted }, grid: { color: cvars().border + "55" } } } }) });
+  const c = cvars(), labels = pts.map(p => p.time.slice(5, 16).replace("_", " ").replace(/-(\d\d)$/, ":$1"));
+  const line = (label, data, color, fill) => ({ label, data, borderColor: color, backgroundColor: color + "22", tension: .35, pointRadius: 0, borderWidth: 2, fill });
+  const xTicks = { x: { ticks: { color: c.muted, maxTicksLimit: 6 } } };
+  mk("chHistImpact", { type: "line", data: { labels, datasets: [line("High", pts.map(p => p.high), c.high, false), line("Medium", pts.map(p => p.medium), c.med, false), line("Low", pts.map(p => p.low), c.low, false)] },
+    options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false }, plugins: { legend: legend(c) }, scales: axes(c, xTicks) } });
+  mk("chHistSent", { type: "line", data: { labels, datasets: [line("Average mood", pts.map(p => p.avg_sentiment), c.n2, true)] },
+    options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false }, plugins: { legend: { display: false } }, scales: axes(c, { ...xTicks, y: { beginAtZero: false } }) } });
 }
 
 load();
-setInterval(load, 60000);        // refresh every minute
+setInterval(load, 60000);
 </script>
 </body>
 </html>
