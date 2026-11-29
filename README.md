@@ -11,6 +11,7 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 - **Automatic Updates** - Runs every 10 minutes via GitHub Actions
 
 ### AI-Powered Analysis
+- **Today in 60 Seconds** - An AI-written briefing of the five biggest events, refreshed about hourly
 - **Impact Scoring** - Uses Google Gemini API to classify articles as High/Medium/Low impact (results are cached per article, so only new stories use API quota)
 - **Sentiment Analysis** - Detects positive, neutral, and negative tones with confidence scores
 - **Auto-Summarization** - Generates concise summaries and categorized insights
@@ -19,7 +20,9 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 ### Smart Deduplication
 - **Semantic Similarity Detection** - Uses TF-IDF vectorization to find near-duplicate stories
 - **Content Hashing** - Prevents exact duplicate entries
-- **Cross-sector Tracking** - Identifies same story reported across sectors; each card links to its similar stories
+- **One Card per Event** - Stories about the same event from different outlets are grouped into one card with an "Also covered by" list
+- **Story Photos** - Images pulled from each feed (media tags, enclosures or inline images); events without one borrow a photo from another outlet
+- **Fresh Only** - Entries older than 7 days are skipped
 
 ### Trend Detection
 - **Trending Keywords** - Real-time trending topic extraction

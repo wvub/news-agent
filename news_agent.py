@@ -383,6 +383,57 @@ def find_similar_articles(items, threshold=0.4):
     return pairs
 
 
+CLUSTER_THRESHOLD = 0.33     # similarity to the lead story of an event
+CLUSTER_CHAIN = 0.5          # or this similar to any story already in the event
+
+
+def cluster_events(items):
+    """Group stories about the same event. Each event gets one primary story (the best one);
+    the others are listed under it as "also covered by". Returns the number of events with >1 story."""
+    for it in items:
+        it.update(primary=True, event_of=None, coverage=[])
+    if len(items) < 2:
+        return 0
+    texts = [f"{it['title']} {it['title']} {it['summary'][:300]}" for it in items]
+    try:
+        sim = cosine_similarity(TfidfVectorizer(stop_words="english", max_features=5000).fit_transform(texts))
+    except ValueError:
+        return 0
+    rank = {"🔴": 0, "🟡": 1, "🟢": 2}
+
+    def quality(n):
+        it = items[n]
+        return (rank.get((it.get("impact") or "🟡")[0], 1), it["source"] == "youtube", not it.get("image"),
+                not it.get("ai_analyzed"), -len(it.get("summary_short") or it.get("summary") or ""))
+
+    used, events = set(), 0
+    for i in sorted(range(len(items)), key=quality):
+        if i in used:
+            continue
+        used.add(i)
+        members = [j for j in range(len(items)) if j not in used and sim[i][j] >= CLUSTER_THRESHOLD]
+        members += [j for j in range(len(items)) if j not in used and j not in members
+                    and any(sim[m][j] >= CLUSTER_CHAIN for m in members)]
+        if not members:
+            continue
+        events += 1
+        used.update(members)
+        group = [i] + members
+        # prefer a written article (with a photo and AI analysis) as the event's main card
+        best = min(group, key=lambda n: (items[n]["source"] == "youtube", not items[n].get("image"),
+                                         not items[n].get("ai_analyzed"), quality(n)))
+        if best != i and rank.get((items[best].get("impact") or "🟡")[0], 1) > rank.get((items[i].get("impact") or "🟡")[0], 1):
+            items[best]["impact"] = items[i]["impact"]  # the event is as big as its biggest report
+        members = [n for n in group if n != best]
+        lead = items[best]
+        for j in sorted(members, key=quality):
+            items[j].update(primary=False, event_of=lead["id"])
+            lead["coverage"].append(items[j]["id"])
+        if not lead.get("image"):  # borrow a photo from another outlet covering the same event
+            lead["image"] = next((items[j]["image"] for j in members if items[j].get("image")), "")
+    return events
+
+
 def attach_related(items, pairs):
     related = defaultdict(set)
     for i, j, _ in pairs:
@@ -422,7 +473,59 @@ def detect_trends(items, top_n=15):
     return trends[:top_n]
 
 
-def make_item(sector, title, link, summary, published, source, source_name):
+MAX_AGE_DAYS = 7  # skip stale entries (some feeds keep years-old articles)
+
+
+def is_stale(entry):
+    t = entry.get("published_parsed") or entry.get("updated_parsed")
+    if not t:
+        return False
+    try:
+        return datetime(*t[:6], tzinfo=timezone.utc) < datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
+    except (TypeError, ValueError):
+        return False
+
+
+_IMG_EXT = re.compile(r"\.(jpe?g|png|webp|gif|avif)(\?|$)", re.I)
+
+
+def _upgrade_image(url):
+    # BBC thumbnails are 240px wide; the same image exists at 976px
+    return re.sub(r"(ichef\.bbci\.co\.uk/(?:ace/standard|news))/\d{2,4}/", r"\1/976/", url)
+
+
+def extract_image(entry):
+    """Best-effort story image from an RSS/Atom entry (media tags, enclosures, or <img> in the HTML)."""
+    candidates = []
+    for key in ("media_content", "media_thumbnail"):
+        for m in entry.get(key) or []:
+            url = m.get("url", "")
+            kind = (m.get("type") or m.get("medium") or "").lower()
+            if url and ("image" in kind or key == "media_thumbnail" or _IMG_EXT.search(url)):
+                try:
+                    width = int(m.get("width") or 0)
+                except ValueError:
+                    width = 0
+                candidates.append((width, url))
+    for l in entry.get("links") or []:
+        if (l.get("type") or "").startswith("image/") and l.get("href"):
+            candidates.append((0, l["href"]))
+    for e in entry.get("enclosures") or []:
+        if (e.get("type") or "").startswith("image/") and e.get("href"):
+            candidates.append((0, e["href"]))
+    if not candidates:
+        html = entry.get("summary", "") + " ".join(c.get("value", "") for c in entry.get("content") or [])
+        for m in re.finditer(r"<img[^>]+src=[\"']([^\"']+)[\"']", html, re.I):
+            candidates.append((0, unescape(m.group(1))))
+    for _, url in sorted(candidates, key=lambda c: -c[0]):
+        if url.startswith("//"):
+            url = "https:" + url
+        if url.startswith("http") and not re.search(r"pixel|tracking|feedburner|1x1|spacer|blank\.gif", url, re.I):
+            return _upgrade_image(url)
+    return ""
+
+
+def make_item(sector, title, link, summary, published, source, source_name, image=""):
     title = clean_html(title)
     summary = clean_html(summary)[:500]
     score, label = analyze_sentiment(f"{title} {summary}")
@@ -438,6 +541,7 @@ def make_item(sector, title, link, summary, published, source, source_name):
         "sentiment_score": score,
         "sentiment_label": label,
         "keywords": [k for k, _ in extract_keywords(f"{title} {title} {summary}")],
+        "image": image,
     }
 
 
@@ -484,6 +588,8 @@ def fetch_items(seen):
                 if count >= MAX_PER_SECTOR or depth >= len(entries):
                     continue
                 e = entries[depth]
+                if is_stale(e):
+                    continue
                 source, source_name, summary = "rss", name, e.get("summary", "")
                 if "news.google.com" in url:
                     title, source_name = split_google_title(e)
@@ -495,7 +601,8 @@ def fetch_items(seen):
                     continue
                 seen.add(key)
                 items.append(make_item(sector, title, e.get("link", ""), summary,
-                                       e.get("published", e.get("updated", "")), source, source_name))
+                                       e.get("published", e.get("updated", "")), source, source_name,
+                                       extract_image(e)))
                 count += 1
                 added_this_round = True
             depth += 1
@@ -583,7 +690,9 @@ def fetch_reddit_items(seen):
                     if d.get("created_utc"):
                         published = datetime.fromtimestamp(d["created_utc"], timezone.utc).strftime(
                             "%a, %d %b %Y %H:%M:%S GMT")
-                    items.append(make_item(sector, title, link, summary, published, "reddit", name))
+                    thumb = d.get("thumbnail") or ""
+                    items.append(make_item(sector, title, link, summary, published, "reddit", name,
+                                           thumb if thumb.startswith("http") else ""))
                     added += 1
                 log_source_success(name, sector, added)
             except Exception as e:
@@ -607,14 +716,14 @@ def fetch_social_items(seen):
                 break
             title = (e.get("title") or "").strip()
             key = title_key(title)
-            if not title or key in seen:
+            if not title or key in seen or is_stale(e):
                 continue
             seen.add(key)
             summary = clean_html(e.get("summary", "") or e.get("media_description", ""))
             if source == "hacker_news":
                 summary = ""  # HN RSS summary is just a "Comments" link
             items.append(make_item(sector, title, e.get("link", ""), f"[{name}] {summary}".strip(),
-                                   e.get("published", e.get("updated", "")), source, name))
+                                   e.get("published", e.get("updated", "")), source, name, extract_image(e)))
             added += 1
         log_source_success(name, sector, added)
     return items
@@ -845,6 +954,59 @@ def build_history_index():
     return points
 
 
+BRIEF_MAX_AGE_MIN = 55
+
+
+def load_previous_brief():
+    try:
+        with open(NEWS_FILE) as f:
+            return json.load(f).get("brief") or {}
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def generate_brief(items, previous):
+    """'Today in 60 seconds': an AI summary of the biggest events, refreshed about once an hour."""
+    if previous.get("generated"):
+        try:
+            age = (datetime.now(timezone.utc) - datetime.fromisoformat(previous["generated"])).total_seconds() / 60
+            if age < BRIEF_MAX_AGE_MIN:
+                ids = {i["id"] for i in items}
+                if all(p.get("story_id") in ids for p in previous.get("points", [])):
+                    return previous
+        except ValueError:
+            pass
+    if not GEMINI_KEY:
+        return previous or {}
+    rank = {"🔴": 0, "🟡": 1, "🟢": 2}
+    top = sorted([i for i in items if i.get("primary", True) and i.get("ai_analyzed")],
+                 key=lambda i: (rank.get((i.get("impact") or "🟡")[0], 1), -len(i.get("coverage", []))))[:30]
+    if len(top) < 5:
+        return previous or {}
+    payload = [{"id": n, "title": i["title"], "section": i["sector"], "why": i.get("why", ""),
+                "outlets": 1 + len(i.get("coverage", []))} for n, i in enumerate(top)]
+    prompt = f"""You write a 60-second world news briefing for a busy reader.
+From these stories, pick the 5 most important for the world right now (prefer stories covered by more outlets,
+and spread across regions/topics). Return ONLY JSON:
+{{"headline": "one punchy line (max 12 words) capturing today's biggest theme",
+  "points": [{{"id": <input id>, "text": "one plain-English sentence, max 28 words, saying what happened and why it matters"}}]}}
+
+Stories: {json.dumps(payload, ensure_ascii=False)}"""
+    try:
+        data = json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", gemini_generate(prompt, temperature=0.3).strip()))
+        points = []
+        for p in data.get("points", [])[:5]:
+            n = int(p.get("id", -1))
+            if 0 <= n < len(top) and p.get("text"):
+                points.append({"text": str(p["text"])[:300], "sector": top[n]["sector"], "story_id": top[n]["id"]})
+        if len(points) >= 3:
+            print(f"  ✓ Brief written ({len(points)} points)")
+            return {"generated": utc_now_iso(), "headline": str(data.get("headline", ""))[:140], "points": points}
+    except Exception as e:
+        print(f"  ✗ Brief error: {e}")
+    return previous or {}
+
+
 def load_previous_items():
     try:
         with open(NEWS_FILE) as f:
@@ -892,6 +1054,14 @@ def main():
     print("[AI] Analyzing impact with Gemini...")
     items = analyze_with_ai(items, cache)
 
+    print("[Process] Grouping stories about the same event...")
+    events = cluster_events(items)
+    print(f"  ✓ {events} events covered by several outlets "
+          f"({sum(1 for i in items if not i['primary'])} stories folded in)")
+
+    print("[AI] Writing the 60-second brief...")
+    brief = generate_brief(items, load_previous_brief())
+
     print("[Fact-check] Flagging sensitive claims...")
     items = fact_checker.flag_disputed_claims(items, cache)
     fact_report = fact_checker.generate_fact_check_report(items)
@@ -925,6 +1095,8 @@ def main():
             "reddit": len(reddit_items),
             "social": len(social_items),
             "duplicates_found": len(pairs),
+            "multi_source_events": events,
+            "with_image": sum(1 for i in items if i.get("image")),
             "trends_detected": len(trends),
             "ai_analyzed": sum(1 for i in items if i.get("ai_analyzed")),
             "fact_check_flags": fact_report["disputed_articles"],
@@ -932,6 +1104,7 @@ def main():
         "trends": trends,
         "source_health": health_list(),
         "quiz": quiz,
+        "brief": brief,
         "items": items,
     }
 
