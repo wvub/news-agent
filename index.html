@@ -176,7 +176,6 @@ footer b { color: var(--red); }
       <span id="totals"></span>
       <div class="hd-tools">
         <select class="tool" id="langSel" title="Translate headlines" hidden></select>
-        <button class="tool" id="refreshBtn" title="Refresh now">Refresh</button>
       </div>
     </div>
   </header>
@@ -338,13 +337,6 @@ async function load() {
     if (h.ok) { HISTORY = (await h.json()).points || []; if (activeTab === "history") drawHistory(); }
   } catch (e) {}
 }
-document.getElementById("refreshBtn").onclick = async () => {
-  const btn = document.getElementById("refreshBtn"), before = DATA.updated_iso;
-  btn.disabled = true; btn.textContent = "Refreshing…";
-  await load();
-  btn.textContent = !DATA.updated_iso ? "Failed — retry" : DATA.updated_iso !== before ? "New stories ✓" : "Up to date ✓";
-  setTimeout(() => { btn.textContent = "Refresh"; btn.disabled = false; }, 2500);
-};
 
 function renderLangs() {
   const sel = document.getElementById("langSel"), langs = DATA.translations || [];
