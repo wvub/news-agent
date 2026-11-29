@@ -248,7 +248,6 @@ const LANG_NAMES = { es: "Español", fr: "Français", de: "Deutsch", it: "Italia
   zh: "中文", ko: "한국어", ar: "العربية", hi: "हिन्दी", bn: "বাংলা", ur: "اردو", ta: "தமிழ்" };
 const charts = {};
 const expanded = new Set();
-let activeTab = "news";
 
 /* ---------- helpers ---------- */
 function store(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch (e) { return fallback; } }
@@ -318,8 +317,6 @@ function resetProfile() { save("xynex-profile", { sectors: {}, keywords: {}, rea
 
 /* ---------- load ---------- */
 async function load() {
-  const btn = document.getElementById("refreshBtn");
-  btn.classList.remove("spin"); void btn.offsetWidth; btn.classList.add("spin");
   try {
     const r = await fetch("news.json?ts=" + Date.now(), { cache: "no-store" });
     if (!r.ok) throw new Error(r.status);
