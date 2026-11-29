@@ -15,6 +15,7 @@ import re
 import sqlite3
 import time
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from html import unescape
 
@@ -43,21 +44,68 @@ def utc_now_iso():
 
 
 # ========== CONFIG ==========
+def gnews(country="US", topic=None, lang="en"):
+    """Google News RSS: aggregates thousands of publishers. topic: WORLD, NATION,
+    BUSINESS, TECHNOLOGY, ENTERTAINMENT, SPORTS, SCIENCE, HEALTH or None (top stories)."""
+    base = "https://news.google.com/rss"
+    path = f"/headlines/section/topic/{topic}" if topic else ""
+    return f"{base}{path}?hl={lang}-{country}&gl={country}&ceid={country}:{lang}"
+
+
 SECTORS = {
     "World": [
         "https://feeds.bbci.co.uk/news/world/rss.xml",
         "https://www.aljazeera.com/xml/rss/all.xml",
         "https://feeds.npr.org/1004/rss.xml",
+        gnews("US", "WORLD"),
+    ],
+    "India": [
+        "https://feeds.feedburner.com/ndtvnews-top-stories",
+        "https://www.thehindu.com/news/national/feeder/default.rss",
+        "https://indianexpress.com/section/india/feed/",
+        gnews("IN"),
+    ],
+    "Asia": [
+        "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+        "https://www.scmp.com/rss/91/feed",
+        "https://www.channelnewsasia.com/rssfeeds/8395986",
+        gnews("SG"),
+    ],
+    "Europe": [
+        "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+        "https://rss.dw.com/rdf/rss-en-all",
+        "https://www.france24.com/en/europe/rss",
+        gnews("GB"),
+    ],
+    "Americas": [
+        "https://feeds.npr.org/1001/rss.xml",
+        "https://www.cbc.ca/webfeed/rss/rss-topstories",
+        "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+        gnews("US", "NATION"),
+    ],
+    "Africa": [
+        "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+        "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+        "https://www.premiumtimesng.com/feed",
+        gnews("NG"),
+    ],
+    "Middle East": [
+        "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+        "https://www.middleeasteye.net/rss",
+        "https://www.timesofisrael.com/feed/",
+        gnews("AE"),
     ],
     "Markets": [
         "https://feeds.marketwatch.com/marketwatch/topstories/",
         "https://www.cnbc.com/id/100003114/device/rss/rss.html",
         "https://feeds.bloomberg.com/markets/news.rss",
+        gnews("US", "BUSINESS"),
     ],
     "Tech/AI": [
         "https://techcrunch.com/feed/",
         "https://www.theverge.com/rss/index.xml",
         "https://feeds.arstechnica.com/arstechnica/index",
+        gnews("US", "TECHNOLOGY"),
     ],
     "Crypto": [
         "https://www.coindesk.com/arc/outboundfeeds/rss/",
@@ -74,6 +122,17 @@ SECTORS = {
         "https://www.who.int/rss-feeds/news-english.xml",
         "https://www.statnews.com/feed/",
         "https://www.sciencedaily.com/rss/health_medicine.xml",
+        gnews("US", "HEALTH"),
+    ],
+    "Sports": [
+        "https://feeds.bbci.co.uk/sport/rss.xml",
+        "https://www.espn.com/espn/rss/news",
+        gnews("US", "SPORTS"),
+    ],
+    "Entertainment": [
+        "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+        "https://variety.com/feed/",
+        gnews("US", "ENTERTAINMENT"),
     ],
 }
 
@@ -93,7 +152,12 @@ FEED_NAMES = {
     "techcrunch.com": "TechCrunch", "theverge.com": "The Verge", "arstechnica.com": "Ars Technica",
     "coindesk.com": "CoinDesk", "cointelegraph.com": "Cointelegraph", "decrypt.co": "Decrypt",
     "sciencedaily.com": "ScienceDaily", "space.com": "Space.com", "nature.com": "Nature",
-    "phys.org": "Phys.org", "who.int": "WHO", "statnews.com": "STAT",
+    "phys.org": "Phys.org", "news.google.com": "Google News", "ndtv.com": "NDTV",
+    "feedburner.com": "NDTV", "thehindu.com": "The Hindu", "indianexpress.com": "Indian Express",
+    "scmp.com": "SCMP", "channelnewsasia.com": "CNA", "dw.com": "DW", "france24.com": "France 24",
+    "cbc.ca": "CBC", "allafrica.com": "AllAfrica", "premiumtimesng.com": "Premium Times",
+    "middleeasteye.net": "Middle East Eye", "timesofisrael.com": "Times of Israel", "espn.com": "ESPN",
+    "variety.com": "Variety", "who.int": "WHO", "statnews.com": "STAT",
 }
 
 
@@ -105,10 +169,14 @@ def feed_display_name(url, title):
     return clean_html(title)[:30] or host
 
 
-SOCIAL_SOURCES = {
-    "hacker_news": ("Hacker News", "https://hnrss.org/frontpage"),
-    "producthunt": ("Product Hunt", "https://www.producthunt.com/feed"),
-}
+# Platform sources: (source id, display name, feed url, sector)
+SOCIAL_SOURCES = [
+    ("hacker_news", "Hacker News", "https://hnrss.org/frontpage", "Tech/AI"),
+    ("producthunt", "Product Hunt", "https://www.producthunt.com/feed", "Tech/AI"),
+    ("youtube", "YouTube · Al Jazeera", "https://www.youtube.com/feeds/videos.xml?channel_id=UCNye-wNBqNL5ZzHSJj3l8Bg", "World"),
+    ("youtube", "YouTube · DW News", "https://www.youtube.com/feeds/videos.xml?channel_id=UCknLrEdhRCp1aegoMqRaCZg", "Europe"),
+    ("youtube", "YouTube · BBC News", "https://www.youtube.com/feeds/videos.xml?channel_id=UC16niRr50-MSBwiO3YDb3RA", "World"),
+]
 
 BROWSER_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
@@ -130,8 +198,8 @@ GEMINI_PREFERRED = [m for m in [os.environ.get("GEMINI_MODEL", "").strip(),
                                 "gemini-flash-latest", "gemini-flash-lite-latest"] if m]
 GEMINI_BATCH = 20
 GEMINI_TIMEOUT = 60
-AI_TIME_BUDGET = 240  # seconds per run; unfinished items are retried next run
-AI_MAX_NEW_ITEMS = int(os.environ.get("AI_MAX_NEW_ITEMS", "100"))
+AI_TIME_BUDGET = 300  # seconds per run; unfinished items are retried next run
+AI_MAX_NEW_ITEMS = int(os.environ.get("AI_MAX_NEW_ITEMS", "200"))
 
 TRANSLATE_LANGS = [l.strip() for l in os.environ.get("TRANSLATE_LANGS", "").split(",") if l.strip()]
 
@@ -221,7 +289,7 @@ def log_source_failure(source, sector, error):
 def configured_sources():
     names = {url for urls in SECTORS.values() for url in urls}
     names |= {f"r/{sub}" for subs in REDDIT_SUBS.values() for sub in subs}
-    names |= {name for name, _ in SOCIAL_SOURCES.values()}
+    names |= {name for _, name, _, _ in SOCIAL_SOURCES}
     return names
 
 
@@ -375,17 +443,40 @@ def make_item(sector, title, link, summary, published, source, source_name):
 
 
 # ========== RSS ==========
+def parallel_fetch(urls):
+    """Fetch many feeds at once. Returns {url: (feed, error)}."""
+    def one(url):
+        try:
+            return url, fetch_feed(url), None
+        except Exception as e:
+            return url, None, e
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        return {u: (f, e) for u, f, e in pool.map(one, dict.fromkeys(urls))}
+
+
+def split_google_title(entry):
+    """Google News titles look like 'Headline - Publisher'."""
+    title = (entry.get("title") or "").strip()
+    publisher = (entry.get("source") or {}).get("title", "")
+    if publisher and title.endswith(" - " + publisher):
+        title = title[: -len(publisher) - 3].strip()
+    elif " - " in title:
+        title, publisher = title.rsplit(" - ", 1)
+    return title, publisher.strip() or "Google News"
+
+
 def fetch_items(seen):
     items = []
+    fetched = parallel_fetch([u for urls in SECTORS.values() for u in urls])
     for sector, urls in SECTORS.items():
         per_feed = {}
         for url in urls:
-            try:
-                feed = fetch_feed(url)
-                per_feed[url] = (feed_display_name(url, feed.feed.get("title", "")), feed.entries)
-                log_source_success(url, sector, len(feed.entries))
-            except Exception as e:
-                log_source_failure(url, sector, e)
+            feed, err = fetched[url]
+            if err:
+                log_source_failure(url, sector, err)
+                continue
+            per_feed[url] = (feed_display_name(url, feed.feed.get("title", "")), feed.entries)
+            log_source_success(url, sector, len(feed.entries))
         # round-robin across feeds so one source can't fill the whole sector
         count, depth = 0, 0
         while count < MAX_PER_SECTOR and depth < MAX_PER_FEED:
@@ -394,13 +485,18 @@ def fetch_items(seen):
                 if count >= MAX_PER_SECTOR or depth >= len(entries):
                     continue
                 e = entries[depth]
-                title = (e.get("title") or "").strip()
+                source, source_name, summary = "rss", name, e.get("summary", "")
+                if "news.google.com" in url:
+                    title, source_name = split_google_title(e)
+                    source, summary = "google_news", ""  # Google's summary just repeats the headline
+                else:
+                    title = (e.get("title") or "").strip()
                 key = title_key(title)
                 if not title or key in seen:
                     continue
                 seen.add(key)
-                items.append(make_item(sector, title, e.get("link", ""), e.get("summary", ""),
-                                       e.get("published", e.get("updated", "")), "rss", name))
+                items.append(make_item(sector, title, e.get("link", ""), summary,
+                                       e.get("published", e.get("updated", "")), source, source_name))
                 count += 1
                 added_this_round = True
             depth += 1
@@ -500,27 +596,28 @@ def fetch_reddit_items(seen):
 # ========== SOCIAL ==========
 def fetch_social_items(seen):
     items = []
-    for source, (name, url) in SOCIAL_SOURCES.items():
-        try:
-            feed = fetch_feed(url)
-            added = 0
-            for e in feed.entries:
-                if added >= SOCIAL_PER_SOURCE:
-                    break
-                title = (e.get("title") or "").strip()
-                key = title_key(title)
-                if not title or key in seen:
-                    continue
-                seen.add(key)
-                summary = clean_html(e.get("summary", ""))
-                if source == "hacker_news":
-                    summary = ""  # HN RSS summary is just a "Comments" link
-                items.append(make_item("Tech/AI", title, e.get("link", ""), f"[{name}] {summary}".strip(),
-                                       e.get("published", e.get("updated", "")), source, name))
-                added += 1
-            log_source_success(name, "Tech/AI", added)
-        except Exception as e:
-            log_source_failure(name, "Tech/AI", e)
+    feeds = parallel_fetch([url for _, _, url, _ in SOCIAL_SOURCES])
+    for source, name, url, sector in SOCIAL_SOURCES:
+        feed, err = feeds[url]
+        if err:
+            log_source_failure(name, sector, err)
+            continue
+        added = 0
+        for e in feed.entries:
+            if added >= SOCIAL_PER_SOURCE:
+                break
+            title = (e.get("title") or "").strip()
+            key = title_key(title)
+            if not title or key in seen:
+                continue
+            seen.add(key)
+            summary = clean_html(e.get("summary", "") or e.get("media_description", ""))
+            if source == "hacker_news":
+                summary = ""  # HN RSS summary is just a "Comments" link
+            items.append(make_item(sector, title, e.get("link", ""), f"[{name}] {summary}".strip(),
+                                   e.get("published", e.get("updated", "")), source, name))
+            added += 1
+        log_source_success(name, sector, added)
     return items
 
 
@@ -822,8 +919,10 @@ def main():
         "count": len(items),
         "ai_model": _working_model if GEMINI_KEY else None,
         "translations": TRANSLATE_LANGS if GEMINI_KEY else [],
+        "sectors": list(SECTORS),
         "stats": {
-            "rss": len(rss_items),
+            "rss": sum(1 for i in rss_items if i["source"] == "rss"),
+            "google_news": sum(1 for i in rss_items if i["source"] == "google_news"),
             "reddit": len(reddit_items),
             "social": len(social_items),
             "duplicates_found": len(pairs),
