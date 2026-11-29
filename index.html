@@ -351,8 +351,9 @@ async function load() {
   BYID = Object.fromEntries(ALL.map(i => [i.id, i]));
   const ageMin = DATA.updated_iso ? (Date.now() - Date.parse(DATA.updated_iso)) / 60000 : 0;
   const live = document.getElementById("live");
-  live.classList.toggle("stale", ageMin > 60);
-  live.textContent = ageMin > 60 ? "Stale" : "Live";
+  const stale = ageMin > 150;  // updates run hourly; GitHub sometimes starts them late
+  live.classList.toggle("stale", stale);
+  live.textContent = stale ? "Stale" : "Live";
   document.getElementById("updated").textContent = DATA.updated || "";
   document.getElementById("totals").textContent = `${ALL.length} stories · ${new Set(ALL.map(srcName)).size} sources`;
   renderLangs(); renderFilters(); rerenderFeeds(); renderTrends(); renderHealth(); renderQuiz();
@@ -571,7 +572,7 @@ function drawHistory() {
 }
 
 load();
-setInterval(load, 60000);
+setInterval(load, 5 * 60000);  // check for the hourly update every 5 minutes
 </script>
 </body>
 </html>
