@@ -99,6 +99,26 @@ nav.sections { display: flex; border-bottom: 1px solid var(--ink); overflow-x: a
 .linkbtn { border: 0; background: none; padding: 0; margin-top: 10px; font-size: .78rem; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .linkbtn:hover { color: var(--red); }
 .related { margin-top: 8px; display: grid; gap: 6px; }
+.pic { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--wash); margin-bottom: 12px; }
+.lead .pic { margin: 0 0 22px; }
+.list .thumb { width: 92px; height: 62px; object-fit: cover; background: var(--wash); margin-left: 14px; flex: 0 0 auto; }
+.list article { align-items: start; }
+.list .row { display: flex; justify-content: space-between; }
+.also { margin-top: 10px; font-size: .78rem; line-height: 1.5; }
+.also b { font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; display: block; color: var(--red); }
+.also a { font-weight: 700; text-decoration: none; }
+.also a:hover { color: var(--red); }
+.brief { display: grid; grid-template-columns: 260px 1fr; gap: 0 28px; padding: 26px 0; border-bottom: 6px solid var(--ink); }
+.brief .label { font-weight: 800; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--red); }
+.brief .label + h2 { font-weight: 800; font-size: 1.9rem; line-height: 1.02; letter-spacing: -.04em; margin-top: 10px; }
+.brief .when { font-size: .74rem; color: var(--grey); margin-top: 12px; font-weight: 500; }
+.brief ol { list-style: none; padding: 0; counter-reset: b; display: grid; gap: 0; }
+.brief li { counter-increment: b; display: grid; grid-template-columns: 46px 1fr; padding: 11px 0; border-top: 1px solid var(--ink); font-size: 1rem; line-height: 1.45; font-weight: 500; }
+.brief li:first-child { border-top: 0; padding-top: 0; }
+.brief li::before { content: counter(b, decimal-leading-zero); font-weight: 800; color: var(--light); font-size: 1.3rem; letter-spacing: -.04em; line-height: 1.1; }
+.brief li a { text-decoration: none; }
+.brief li a:hover { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.brief li small { display: block; color: var(--grey); font-size: .74rem; margin-top: 2px; }
 .related a { font-size: .8rem; text-decoration: none; padding-left: 10px; border-left: 2px solid var(--light); }
 .related a:hover { border-color: var(--red); }
 .empty { padding: 60px 0; font-size: 1.2rem; font-weight: 700; }
@@ -158,6 +178,9 @@ footer b { color: var(--red); }
   .grid2 { grid-template-columns: 1fr; }
   .cards { grid-template-columns: 1fr; }
   .facts { grid-template-columns: 1fr; }
+  .brief { grid-template-columns: 1fr; gap: 14px; }
+  .brief .label + h2 { font-size: 1.5rem; }
+  .list .thumb { width: 72px; height: 52px; }
   .controls { grid-template-columns: 1fr 1fr 1fr; }
   .controls input { grid-column: 1 / -1; border-right: 0; border-bottom: 1px solid var(--ink); }
   .controls select { padding: 0 8px; font-size: .8rem; }
@@ -193,6 +216,7 @@ footer b { color: var(--red); }
   <section class="panel active" id="panel-news">
     <nav class="sections" id="sections"></nav>
     <div class="controls" id="controls"></div>
+    <div id="brief"></div>
     <div id="front"></div>
     <div class="count" id="countLine"></div>
     <div class="cards" id="feed"></div>
@@ -264,7 +288,7 @@ function timeAgo(s) {
   const t = Date.parse(s); if (!t) return "";
   const m = Math.round((Date.now() - t) / 60000);
   if (m < 1) return "just now"; if (m < 60) return m + "m ago"; if (m < 1440) return Math.round(m / 60) + "h ago";
-  return Math.round(m / 1440) + "d ago";
+  return m < 43200 ? Math.round(m / 1440) + "d ago" : "";
 }
 let lang = store("xynex-lang", "en");
 const tr = i => (lang !== "en" ? (i.translations || {})[lang] : null) || {};
@@ -310,7 +334,7 @@ function renderForYou() {
     hint.innerHTML = `Based on ${reads} stories you opened. You read most about ${esc(top)}. <button class="linkbtn" onclick="resetProfile()">Reset</button>`;
   }
   const readSet = new Set(p.read);
-  const list = ALL.filter(i => !readSet.has(i.id)).map(i => [interestScore(i, p), i]).sort((a, b) => b[0] - a[0]).slice(0, 24).map(x => x[1]);
+  const list = ALL.filter(i => !readSet.has(i.id) && i.primary !== false).map(i => [interestScore(i, p), i]).sort((a, b) => b[0] - a[0]).slice(0, 24).map(x => x[1]);
   document.getElementById("foryouFeed").innerHTML = list.map(card).join("") || `<p class="empty">You've read everything. Check back after the next update.</p>`;
 }
 function resetProfile() { save("xynex-profile", { sectors: {}, keywords: {}, read: [] }); renderForYou(); }
@@ -365,13 +389,31 @@ function renderFilters() {
   document.getElementById("fQuery").oninput = e => { query = e.target.value.toLowerCase(); render(); };
 }
 function searchFor(q) { query = q.toLowerCase(); currentFilter = "All"; renderFilters(); render(); showTab("news"); window.scrollTo({ top: 0 }); }
+const pic = (i, cls = "pic") => i.image ? `<img class="${cls}" src="${safeUrl(i.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
+function also(i) {
+  const cov = (i.coverage || []).map(id => BYID[id]).filter(Boolean);
+  if (!cov.length) return "";
+  const names = [...new Map(cov.map(c => [srcName(c), c])).values()];
+  const shown = expanded.has(i.id) ? names : names.slice(0, 3);
+  return `<div class="also"><b>Also covered by ${names.length} more</b>${shown.map(c => link(c, srcName(c))).join(", ")}${names.length > 3
+    ? ` <button class="linkbtn" style="margin:0" onclick="toggleRelated('${esc(i.id)}')">${expanded.has(i.id) ? "less" : "+" + (names.length - 3)}</button>` : ""}</div>`;
+}
+const bigness = i => (i.coverage || []).length;
+function renderBrief() {
+  const b = DATA.brief || {}, pts = (b.points || []).filter(p => BYID[p.story_id] || p.text);
+  const show = pts.length >= 3 && currentFilter === "All" && !query && srcFilter === "all" && impFilter === "all" && sentFilter === "all";
+  document.getElementById("brief").innerHTML = !show ? "" : `<section class="brief">
+    <div><div class="label">■ Today in 60 seconds</div><h2>${esc(b.headline || "The world right now")}</h2>
+      <div class="when">Written by AI ${esc(timeAgo(b.generated) || "")}</div></div>
+    <ol>${pts.map(p => { const s = BYID[p.story_id];
+      return `<li><span>${s ? link(s, p.text) : esc(p.text)}<small>${esc(p.sector || "")}${s ? " — " + esc(srcName(s)) : ""}</small></span></li>`; }).join("")}</ol></section>`;
+}
 function toggleRelated(id) { expanded.has(id) ? expanded.delete(id) : expanded.add(id); rerenderFeeds(); }
 
 function card(i) {
-  const related = (i.related || []).map(id => BYID[id]).filter(Boolean);
   const checks = i.fact_checks || [];
   return `<article class="card ${imp(i)}">
-    ${meta(i)}
+    ${pic(i)}${meta(i)}
     <h3>${link(i, titleOf(i))}</h3>
     ${summaryOf(i) ? `<p>${esc(summaryOf(i))}</p>` : ""}
     ${i.why ? `<div class="why"><b>Why it matters</b>${esc(i.why)}</div>` : ""}
@@ -379,22 +421,26 @@ function card(i) {
     ${i.fact_check_needed ? `<span class="flag" title="Topic often targeted by misinformation">Verify: ${esc(i.disputed_topic)}</span>` : ""}
     ${checks.length ? `<div class="fcl">Fact-checks: ${checks.map(c => `<a href="${safeUrl(c.url)}" target="_blank" rel="noopener">${esc(c.publisher)} — ${esc(c.rating)}</a>`).join(", ")}</div>` : ""}
     ${(i.keywords || []).length ? `<div class="kws">${i.keywords.map(k => `<button class="kw" onclick="searchFor('${esc(k)}')">#${esc(k)}</button>`).join("")}</div>` : ""}
-    ${related.length ? `<button class="linkbtn" onclick="toggleRelated('${esc(i.id)}')">${related.length} similar ${related.length > 1 ? "stories" : "story"} ${expanded.has(i.id) ? "−" : "+"}</button>
-      ${expanded.has(i.id) ? `<div class="related">${related.map(r => link(r, `${srcName(r)}: ${titleOf(r)}`)).join("")}</div>` : ""}` : ""}
+    ${also(i)}
   </article>`;
 }
 
 function filtered() {
-  let list = currentFilter === "All" ? ALL : ALL.filter(i => i.sector === currentFilter);
+  const narrowed = query || srcFilter !== "all";
+  // one card per event: hide stories folded into another, unless that event's main card lives in another section
+  let list = ALL.filter(i => narrowed || i.primary !== false ||
+    (currentFilter !== "All" && (BYID[i.event_of] || {}).sector !== currentFilter));
+  if (currentFilter !== "All") list = list.filter(i => i.sector === currentFilter);
   if (srcFilter !== "all") list = list.filter(i => i.source === srcFilter);
   if (impFilter !== "all") list = list.filter(i => impWord(i) === impFilter);
   if (sentFilter !== "all") list = list.filter(i => sentClass(i.sentiment_label) === sentFilter);
   if (query) list = list.filter(i => [i.title, titleOf(i), i.summary_short, i.summary, i.category, i.source_name, (i.keywords || []).join(" ")]
     .join(" ").toLowerCase().includes(query));
-  return [...list].sort((a, b) => ORDER[imp(a)] - ORDER[imp(b)]);
+  return [...list].sort((a, b) => ORDER[imp(a)] - ORDER[imp(b)] || bigness(b) - bigness(a) || !!b.image - !!a.image);
 }
 
 function render() {
+  renderBrief();
   const list = filtered();
   const showFront = !query && srcFilter === "all" && impFilter === "all" && sentFilter === "all" && list.length >= 8;
   const front = showFront ? list.slice(0, 7) : [];
@@ -405,13 +451,13 @@ function render() {
     const sections = currentFilter === "All" ? (DATA.sectors || []).length : 1;
     document.getElementById("front").innerHTML = `
       <div class="front">
-        <article class="lead"><div class="num">01 / ${esc(lead.sector)}</div>
+        <article class="lead">${pic(lead)}<div class="num">01 / ${esc(lead.sector)}${bigness(lead) ? ` — ${bigness(lead) + 1} outlets` : ""}</div>
           <h2>${link(lead, titleOf(lead))}</h2>${summaryOf(lead) ? `<p class="dek">${esc(summaryOf(lead))}</p>` : ""}
           ${lead.why || lead.effect ? `<div class="facts">${lead.why ? `<div><b>Why it matters</b>${esc(lead.why)}</div>` : ""}${lead.effect ? `<div><b>Effect</b>${esc(lead.effect)}</div>` : ""}</div>` : ""}
-          ${meta(lead)}</article>
-        <div class="list">${side.map((i, n) => `<article><span class="n">${pad(n + 2)}</span><div><h3>${link(i, titleOf(i))}</h3>${meta(i)}</div></article>`).join("")}</div>
+          ${meta(lead)}${also(lead)}</article>
+        <div class="list">${side.map((i, n) => `<article><span class="n">${pad(n + 2)}</span><div class="row"><div><h3>${link(i, titleOf(i))}</h3>${meta(i)}${bigness(i) ? `<div class="m">+${bigness(i)} more ${bigness(i) > 1 ? "outlets" : "outlet"}</div>` : ""}</div>${pic(i, "thumb")}</div></article>`).join("")}</div>
       </div>
-      <div class="band"><div><b>${list.length}</b><span>Stories</span></div><div><b>${high}</b><span>High impact</span></div>
+      <div class="band"><div><b>${list.length}</b><span>Events</span></div><div><b>${high}</b><span>High impact</span></div>
         <div><b>${sections}</b><span>${sections === 1 ? "Section" : "Sections"}</span></div><div><b>${new Set(list.map(srcName)).size}</b><span>Sources</span></div></div>`;
   } else document.getElementById("front").innerHTML = "";
   document.getElementById("countLine").innerHTML = showFront ? "More stories" :
