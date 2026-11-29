@@ -37,10 +37,9 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 - **Health Dashboard** - Visual indicator of source reliability
 
 ### Interactive Dashboard
-- **Dark Mode** - Theme toggle with localStorage persistence
+- **Neon UI** - Animated aurora backdrop, breaking-news ticker, lead story + bento grid, glass cards, dark/light themes
 - **Advanced Filtering** - By sector, source, impact, sentiment, and free text search
 - **Analytics Dashboard** - Charts for impact distribution, sentiment analysis, sector breakdown, source breakdown
-- **Prediction Voting** - Users can validate AI predictions
 - **For You** - Learns your favourite sectors/topics from the stories you open (stored in your browser)
 - **Daily Quiz** - Trivia generated from the day's headlines
 - **Fact-check Flags** - Highlights stories on misinformation-prone topics, with Google Fact Check results when a key is set
@@ -49,10 +48,6 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 - **Real-time Refresh** - Auto-updates every minute
 - **Responsive Design** - Mobile-friendly interface
 
-### Predictions & Voting
-- **Impact Predictions** - AI predicts which stories will be most significant
-- **User Validation** - Community voting on prediction accuracy
-- **Accuracy Tracking** - Measures model performance over time
 
 ## 🚀 Quick Start
 
@@ -153,7 +148,6 @@ Timestamped snapshots: `news_2026-09-12_12-30-45.json`
 4. **Source Distribution** - Pie chart showing contribution by source
 5. **Trend Timeline** - Top keywords with mention frequency
 6. **Source Health** - Success/failure rates for each feed
-7. **Prediction Accuracy** - How well AI predictions match actual impact
 
 ## 🔧 Configuration
 

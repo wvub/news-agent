@@ -92,7 +92,6 @@ SECTORS = {
     "Middle East": [
         "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
         "https://www.middleeasteye.net/rss",
-        "https://www.timesofisrael.com/feed/",
         gnews("AE"),
     ],
     "Markets": [
@@ -126,7 +125,7 @@ SECTORS = {
     ],
     "Sports": [
         "https://feeds.bbci.co.uk/sport/rss.xml",
-        "https://www.espn.com/espn/rss/news",
+        "https://www.skysports.com/rss/12040",
         gnews("US", "SPORTS"),
     ],
     "Entertainment": [
@@ -156,7 +155,7 @@ FEED_NAMES = {
     "feedburner.com": "NDTV", "thehindu.com": "The Hindu", "indianexpress.com": "Indian Express",
     "scmp.com": "SCMP", "channelnewsasia.com": "CNA", "dw.com": "DW", "france24.com": "France 24",
     "cbc.ca": "CBC", "allafrica.com": "AllAfrica", "premiumtimesng.com": "Premium Times",
-    "middleeasteye.net": "Middle East Eye", "timesofisrael.com": "Times of Israel", "espn.com": "ESPN",
+    "middleeasteye.net": "Middle East Eye", "timesofisrael.com": "Times of Israel", "skysports.com": "Sky Sports",
     "variety.com": "Variety", "who.int": "WHO", "statnews.com": "STAT",
 }
 
