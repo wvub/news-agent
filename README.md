@@ -8,7 +8,7 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 - **50+ feeds across 14 sections** (world regions, markets, tech, crypto, science, health, sports, entertainment) plus Google News, which pulls from thousands of publishers
 - **Reddit Integration** - Captures rising posts from relevant subreddits before mainstream media (30-60 min faster)
 - **Social Sources** - Hacker News, Product Hunt trending
-- **Automatic Updates** - Runs every 10 minutes via GitHub Actions
+- **Automatic Updates** - Runs every hour via GitHub Actions
 
 ### AI-Powered Analysis
 - **Today in 60 Seconds** - An AI-written briefing of the five biggest events, refreshed about hourly
@@ -86,7 +86,7 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 
 5. **Access Your News Dashboard**
    - Visit `https://<your-username>.github.io/news-agent/`
-   - Updates every 10 minutes automatically
+   - Updates every hour automatically
 
 ## 📊 Data Structure
 
@@ -140,7 +140,7 @@ Stores full article history with:
 
 ### `/history/` Directory
 Timestamped snapshots: `news_2026-09-12_12-30-45.json`
-- Keeps last 100 snapshots (≈16 hours of data at 10-min intervals)
+- Keeps last 100 snapshots (≈4 days of data at hourly updates)
 - Enables time-series analysis and trend tracking
 
 ## 📈 Analytics Available
@@ -228,7 +228,7 @@ X/Twitter and Instagram aren't included: neither offers a free API for reading p
 
 - **Fetch Time**: ~30 seconds (30+ RSS feeds + Reddit)
 - **Analysis Time**: ~20 seconds (Gemini API calls)
-- **Total Run Time**: ~60 seconds per 10-minute cycle
+- **Total Run Time**: ~2 minutes per hourly update
 - **Data Size**: ~5-10 MB per 24 hours (100 snapshots)
 - **API Costs**: Free (Gemini free tier, GitHub Actions free for public repos)
 
