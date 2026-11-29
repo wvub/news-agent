@@ -39,6 +39,8 @@ select.icon-btn { font-size: .85rem; }
   padding: 6px 14px; border-radius: 20px; cursor: pointer; font-size: .85rem; }
 .filters button.active { background: #1f6feb; border-color: #1f6feb; color: #fff; }
 .filters select { border-radius: 8px; }
+.sector-row { display: flex; gap: 8px; overflow-x: auto; width: 100%; padding-bottom: 4px; scrollbar-width: thin; }
+.sector-row button { flex: 0 0 auto; }
 .filters input[type="search"] { background: var(--btn); color: var(--text); border: 1px solid var(--border);
   padding: 7px 14px; border-radius: 20px; font-size: .85rem; min-width: 200px; outline: none; }
 .filters input[type="search"]:focus { border-color: var(--accent); }
@@ -113,6 +115,10 @@ footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 24p
   .filters input[type="search"] { min-width: 100%; }
   main { padding: 0 10px 40px; }
   header, .stats, .filters, .tabs, .grid { padding-left: 12px; padding-right: 12px; }
+  .stats, .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .stat, .tab { flex: 0 0 auto; }
+  .stat { min-width: 96px; padding: 8px 12px; }
+  .stat b { font-size: 1.05rem; }
 }
 </style>
 </head>
@@ -185,7 +191,8 @@ footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 24p
 <script>
 let ALL = [], DATA = {}, HISTORY = [], BYID = {};
 let currentFilter = "All", srcFilter = "all", impFilter = "all", sentFilter = "all", query = "";
-const SECTORS = ["All","World","Markets","Tech/AI","Crypto","Science","Health"];
+const DEFAULT_SECTORS = ["World","Markets","Tech/AI","Crypto","Science","Health"];
+const sectorList = () => ["All", ...(DATA.sectors || DEFAULT_SECTORS)];
 const ORDER = {"🔴":0,"🟡":1,"🟢":2};
 const LANG_NAMES = {es:"Español",fr:"Français",de:"Deutsch",it:"Italiano",pt:"Português",ru:"Русский",ja:"日本語",
   zh:"中文",ko:"한국어",ar:"العربية",hi:"हिन्दी",bn:"বাংলা",ur:"اردو",ta:"தமிழ்"};
@@ -313,8 +320,8 @@ function renderLangs() {
 function renderStats() {
   const s = DATA.stats || {};
   document.getElementById("stats").innerHTML = [
-    [s.rss ?? 0, "📡 RSS articles"], [s.reddit ?? 0, "🔺 Reddit posts"],
-    [s.social ?? 0, "💬 Social"], [s.duplicates_found ?? 0, "🔁 Similar stories"],
+    [s.rss ?? 0, "📡 News sites"], [s.google_news ?? 0, "🗞️ Google News"], [s.reddit ?? 0, "🔺 Reddit posts"],
+    [s.social ?? 0, "💬 Social & video"], [s.duplicates_found ?? 0, "🔁 Similar stories"],
     [s.trends_detected ?? 0, "📈 Trends"], [s.ai_analyzed ?? 0, "🤖 AI analyzed"],
     [s.fact_check_flags ?? 0, "🔎 Fact-check flags"], [accuracyText(), "🎯 Prediction accuracy"]
   ].map(x => `<div class="stat"><b>${esc(x[0])}</b><span>${x[1]}</span></div>`).join("");
@@ -322,10 +329,11 @@ function renderStats() {
 
 function renderFilters() {
   const sources = [...new Set(ALL.map(i => i.source))];
-  const label = {rss: "RSS", reddit: "Reddit", hacker_news: "Hacker News", producthunt: "Product Hunt"};
+  const label = {rss: "News sites (RSS)", google_news: "Google News", youtube: "YouTube", reddit: "Reddit", hacker_news: "Hacker News", producthunt: "Product Hunt"};
   const opt = (v, t, cur) => `<option value="${esc(v)}" ${v === cur ? "selected" : ""}>${esc(t)}</option>`;
-  document.getElementById("filters").innerHTML = SECTORS.map(s =>
-    `<button class="${s === currentFilter ? 'active' : ''}" data-sector="${esc(s)}">${esc(s)}</button>`).join("") + `
+  if (currentFilter !== "All" && !sectorList().includes(currentFilter)) currentFilter = "All";
+  document.getElementById("filters").innerHTML = `<div class="sector-row">` + sectorList().map(s =>
+    `<button class="${s === currentFilter ? 'active' : ''}" data-sector="${esc(s)}">${esc(s)}</button>`).join("") + `</div>
     <select id="fSrc">${opt("all", "All sources", srcFilter)}${sources.map(s => opt(s, label[s] || s, srcFilter)).join("")}</select>
     <select id="fImp">${opt("all", "All impact", impFilter)}${["High", "Medium", "Low"].map((x, n) => opt(x, ["🔴","🟡","🟢"][n] + " " + x, impFilter)).join("")}</select>
     <select id="fSent">${opt("all", "All sentiment", sentFilter)}${opt("pos", "Positive 😊", sentFilter)}${opt("neu", "Neutral 😐", sentFilter)}${opt("neg", "Negative 😞", sentFilter)}</select>
@@ -354,6 +362,7 @@ function card(i) {
     <span class="tag ${sentClass(i.sentiment_label)}">${esc(i.sentiment_label || "Neutral 😐")} ${typeof i.sentiment_score === "number" ? "(" + i.sentiment_score.toFixed(2) + ")" : ""}</span>
     ${i.category ? `<span class="tag cat">${esc(i.category)}</span>` : ""}
     ${i.source === 'reddit' ? '<span class="tag early">⚡ early</span>' : ''}
+    ${i.source === 'youtube' ? '<span class="tag early">▶ video</span>' : ''}
     ${i.fact_check_needed ? `<span class="tag fc" title="Mentions a topic that is often subject to misinformation">🔎 Check facts: ${esc(i.disputed_topic)}</span>` : ""}
     ${i.source_name ? `<span class="tag src">${esc(i.source_name.length > 30 ? i.source_name.slice(0, 29) + "…" : i.source_name)}</span>` : ""}
     <h2><a href="${safeUrl(i.link)}" target="_blank" rel="noopener" onclick="trackClick('${esc(i.id)}')">${esc(title)}</a></h2>

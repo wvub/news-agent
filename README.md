@@ -5,7 +5,7 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 ## 🌟 Features
 
 ### Data Collection
-- **30+ RSS Feeds** from BBC, Reuters, Bloomberg, Al Jazeera, TechCrunch, The Verge, and more
+- **50+ feeds across 14 sections** (world regions, markets, tech, crypto, science, health, sports, entertainment) plus Google News, which pulls from thousands of publishers
 - **Reddit Integration** - Captures rising posts from relevant subreddits before mainstream media (30-60 min faster)
 - **Social Sources** - Hacker News, Product Hunt trending
 - **Automatic Updates** - Runs every 10 minutes via GitHub Actions
@@ -175,12 +175,19 @@ REDDIT_MIN_SCORE = 20     # Min Reddit score to include
 
 ## 🌐 Supported News Sectors
 
-- **World** - BBC, Al Jazeera, Reuters
-- **Markets** - MarketWatch, Yahoo Finance, Bloomberg
-- **Tech/AI** - TechCrunch, The Verge, Ars Technica
-- **Crypto** - CoinDesk, Cointelegraph
-- **Science** - ScienceDaily, Space.com, Nature
-- **Health** - WHO, Medical News Today, NIH
+- **World** - BBC, Al Jazeera, NPR, Google News World
+- **Regions** - India (NDTV, The Hindu, Indian Express), Asia (BBC Asia, SCMP, CNA), Europe (BBC Europe, DW, France 24), Americas (NPR, CBC, BBC Latin America), Africa (BBC Africa, AllAfrica, Premium Times), Middle East (BBC, Middle East Eye, Times of Israel), each also with that region's Google News edition
+- **Markets** - MarketWatch, CNBC, Bloomberg, Google News Business
+- **Tech/AI** - TechCrunch, The Verge, Ars Technica, Google News Technology, Hacker News, Product Hunt
+- **Crypto** - CoinDesk, Cointelegraph, Decrypt
+- **Science** - ScienceDaily, Space.com, Nature, Phys.org
+- **Health** - WHO, STAT, ScienceDaily Health, Google News Health
+- **Sports** - BBC Sport, ESPN, Google News Sports
+- **Entertainment** - BBC Entertainment, Variety, Google News Entertainment
+- **Video** - YouTube channels of Al Jazeera, DW News and BBC News
+- **Reddit** - rising posts (needs Reddit API keys, see CONFIG.md)
+
+X/Twitter and Instagram aren't included: neither offers a free API for reading posts.
 
 ## 🔐 Privacy & Security
 
