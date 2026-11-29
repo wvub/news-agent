@@ -33,7 +33,8 @@ header { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 
 #updated, #totals { margin-left: 12px; }
 .hd-tools { display: flex; gap: 8px; justify-content: flex-end; margin-top: 6px; }
 .tool { border: 1px solid var(--ink); background: var(--paper); height: 30px; padding: 0 10px; font-size: .75rem; font-weight: 700; cursor: pointer; }
-.tool:hover { background: var(--ink); color: var(--paper); }
+.tool:hover:not(:disabled) { background: var(--ink); color: var(--paper); }
+.tool:disabled { cursor: default; color: var(--red); border-color: var(--red); }
 
 /* ---------- tabs + sections ---------- */
 .tabs { display: flex; gap: 0; border-bottom: 1px solid var(--ink); overflow-x: auto; scrollbar-width: none; }
@@ -337,7 +338,13 @@ async function load() {
     if (h.ok) { HISTORY = (await h.json()).points || []; if (activeTab === "history") drawHistory(); }
   } catch (e) {}
 }
-document.getElementById("refreshBtn").onclick = load;
+document.getElementById("refreshBtn").onclick = async () => {
+  const btn = document.getElementById("refreshBtn"), before = DATA.updated_iso;
+  btn.disabled = true; btn.textContent = "Refreshing…";
+  await load();
+  btn.textContent = !DATA.updated_iso ? "Failed — retry" : DATA.updated_iso !== before ? "New stories ✓" : "Up to date ✓";
+  setTimeout(() => { btn.textContent = "Refresh"; btn.disabled = false; }, 2500);
+};
 
 function renderLangs() {
   const sel = document.getElementById("langSel"), langs = DATA.translations || [];
