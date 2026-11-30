@@ -426,7 +426,7 @@ async function load() {
     DATA = await r.json();
   } catch (e) { document.getElementById("updated").textContent = "Waiting for first update…"; return; }
   ALL = DATA.items || [];
-  BYID = Object.fromEntries(ALL.map(i => [i.id, i]));
+  BYID = Object.fromEntries([...(DATA.trump_archive || []), ...ALL].map(i => [i.id, i]));
   const ageMin = DATA.updated_iso ? (Date.now() - Date.parse(DATA.updated_iso)) / 60000 : 0;
   const live = document.getElementById("live");
   const stale = ageMin > 150;  // updates run hourly; GitHub sometimes starts them late
@@ -638,12 +638,14 @@ async function mountGlobe() {
     .htmlElementVisibilityModifier((el, visible) => { el.style.opacity = visible ? 1 : 0; el.style.pointerEvents = visible ? "auto" : "none"; })
     .ringLat(d => d.lat).ringLng(d => d.lon).ringColor(() => t => `rgba(255,42,26,${(1 - t) * 0.9})`)
     .ringMaxRadius(d => 3 + Math.sqrt(d.items.length) * 1.5).ringPropagationSpeed(2.2).ringRepeatPeriod(1300);
+  try { G.lights().forEach(l => l.intensity *= l.isAmbientLight ? 2.2 : 1.25); } catch (e) {}
   const c = G.controls(); c.enableZoom = false; c.autoRotate = !reduceMotion; c.autoRotateSpeed = 0.55;
   c.addEventListener("start", () => { c.autoRotate = false; resumeAt = Date.now() + 6000; showTip(null); });
-  setInterval(() => { if (G && !reduceMotion && !c.autoRotate && Date.now() > resumeAt) c.autoRotate = true; }, 1000);
   G.pointOfView({ lat: 22, lng: 35, altitude: 1.75 });
-  sizeGlobe(); new ResizeObserver(sizeGlobe).observe(wrap);
-  new IntersectionObserver(es => es[0].isIntersecting ? G.resumeAnimation() : G.pauseAnimation()).observe(wrap);
+  const g = G, ro = new ResizeObserver(sizeGlobe), io = new IntersectionObserver(es => es[0].isIntersecting ? g.resumeAnimation() : g.pauseAnimation());
+  ro.observe(wrap); io.observe(wrap); sizeGlobe();
+  const timer = setInterval(() => { if (!reduceMotion && !c.autoRotate && Date.now() > resumeAt) c.autoRotate = true; }, 1000);
+  g._cleanup = () => { ro.disconnect(); io.disconnect(); clearInterval(timer); g.pauseAnimation(); };
   updateGlobe();
 }
 function updateGlobe() {
@@ -654,7 +656,7 @@ function updateGlobe() {
 }
 function renderMap(list, opts = {}) {
   const el = document.getElementById("worldmap");
-  if (!opts.show) { if (G) { G.pauseAnimation(); G._destructor && G._destructor(); } G = null; el.innerHTML = ""; GSPOTS = []; return; }
+  if (!opts.show) { if (G) { G._cleanup && G._cleanup(); G._destructor && G._destructor(); } G = null; el.innerHTML = ""; GSPOTS = []; return; }
   const by = {};
   list.forEach(i => placesOf(i).forEach(name => (by[name] = by[name] || []).push(i)));
   GSPOTS = PLACES.filter(p => by[p.name]).map(p => ({ name: p.name, lon: p.lon, lat: p.lat, items: by[p.name], war: by[p.name].some(i => topicsOf(i).includes("War")) }));
@@ -719,7 +721,8 @@ function renderTrump(list) {
 function filtered() {
   const narrowed = query || srcFilter !== "all";
   // one card per event: hide stories folded into another, unless that event's main card lives in another section
-  let list = ALL.filter(i => narrowed || i.primary !== false ||
+  const base = currentFilter === "Donald Trump" ? ALL.concat(DATA.trump_archive || []) : ALL;
+  let list = base.filter(i => narrowed || i.primary !== false ||
     (currentFilter !== "All" && !inSection(BYID[i.event_of] || {}, currentFilter)));
   if (currentFilter !== "All") list = list.filter(i => inSection(i, currentFilter));
   if (placeFilter) list = list.filter(i => placesOf(i).includes(placeFilter));
