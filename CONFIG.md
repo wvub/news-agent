@@ -19,8 +19,8 @@ when its settings are present and is skipped quietly otherwise.
 
 ## Email digest
 Add addresses to `emails` in `subscribers.json`. `settings.frequency` is `daily` or `weekly`
-(`weekday`: 0 = Monday), and `time` + `timezone` set when it goes out. The workflow runs every
-hour and sends once per period after that time; `digest_state.json` records the last send.
+(`weekday`: 0 = Monday), and `time` + `timezone` set when it goes out. The workflow runs 3 times
+a day and sends once per period after that time; `digest_state.json` records the last send.
 Preview locally with `python email_digest.py --preview`.
 
 ## Local run

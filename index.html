@@ -438,7 +438,7 @@ async function load() {
   BYID = Object.fromEntries([...(DATA.trump_archive || []), ...ALL].map(i => [i.id, i]));
   const ageMin = DATA.updated_iso ? (Date.now() - Date.parse(DATA.updated_iso)) / 60000 : 0;
   const live = document.getElementById("live");
-  const stale = ageMin > 150;  // updates run hourly; GitHub sometimes starts them late
+  const stale = ageMin > 14 * 60;  // updates run 3 times a day; GitHub sometimes starts them late
   live.classList.toggle("stale", stale);
   live.textContent = stale ? "Stale" : "Live";
   document.getElementById("updated").textContent = DATA.updated || "";
@@ -645,6 +645,46 @@ function showTip(sp, ev) {
   tip.style.display = "block";
   tip.style.left = Math.max(0, Math.min(ev.clientX - rb.left + 14, rb.width - 330)) + "px"; tip.style.top = (ev.clientY - rb.top + 14) + "px";
 }
+/* live day & night: the real sun position lights one side, city lights glow on the other */
+const SUN = { x: 0, y: 0, z: 1 };
+function sunPosition(date = new Date()) {
+  const start = Date.UTC(date.getUTCFullYear(), 0, 0), doy = (date - start) / 864e5;
+  const decl = -23.44 * Math.cos(2 * Math.PI / 365 * (doy + 10));                       // where the sun is overhead (latitude)
+  const hours = date.getUTCHours() + date.getUTCMinutes() / 60 + date.getUTCSeconds() / 3600;
+  const lng = -15 * (hours - 12), lat = decl, r = Math.PI / 180;                         // ... and longitude
+  SUN.x = Math.cos(lat * r) * Math.sin(lng * r); SUN.y = Math.sin(lat * r); SUN.z = Math.cos(lat * r) * Math.cos(lng * r);
+  return { lat, lng };
+}
+function addDayNight(g) {
+  const old = g.globeMaterial();
+  if (!old || !old.map || old.userData.dayNight) return;
+  // the library doesn't expose three.js directly; borrow the ShaderMaterial class from its atmosphere
+  let Shader = null;
+  g.scene().traverse(o => { if (!Shader && o.material && o.material.type === "ShaderMaterial") Shader = o.material.constructor; });
+  if (!Shader) return;
+  const day = old.map, img = new Image(), night = new day.constructor(img);   // a brand-new texture, not a clone
+  night.colorSpace = day.colorSpace; night.anisotropy = day.anisotropy;
+  img.onload = () => { night.needsUpdate = true; mat.uniforms.nightReady.value = 1; };
+  img.src = "assets/earth-night.jpg";
+  sunPosition();
+  const mat = new Shader({
+    uniforms: { dayMap: { value: day }, nightMap: { value: night }, sunDir: { value: SUN }, nightReady: { value: 0 } },
+    vertexShader: `varying vec3 vN; varying vec2 vUv;
+      void main() { vN = normalize(mat3(modelMatrix) * normal); vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+    fragmentShader: `uniform sampler2D dayMap; uniform sampler2D nightMap; uniform vec3 sunDir; uniform float nightReady;
+      varying vec3 vN; varying vec2 vUv;
+      void main() {
+        float k = smoothstep(-0.12, 0.2, dot(normalize(vN), normalize(sunDir)));
+        vec3 d = texture2D(dayMap, vUv).rgb;
+        vec3 n = mix(d * 0.08, texture2D(nightMap, vUv).rgb * 1.4 + d * 0.05, nightReady);
+        gl_FragColor = vec4(mix(n, d * 1.08, k), 1.0);
+        #include <colorspace_fragment>
+      }`,
+  });
+  mat.userData.dayNight = true;
+  g.globeMaterial(mat);
+  g._sunTimer = setInterval(() => sunPosition(window.__sunTime ? new Date(window.__sunTime) : new Date()), 60000);
+}
 function flyTo(name) {
   const p = PLACES.find(x => x.name === name); if (!p || !G) return;
   G.controls().autoRotate = false; resumeAt = Date.now() + 8000;
@@ -668,13 +708,15 @@ async function mountGlobe() {
     .ringLat(d => d.lat).ringLng(d => d.lon).ringColor(() => t => `rgba(255,42,26,${(1 - t) * 0.9})`)
     .ringMaxRadius(d => 3 + Math.sqrt(d.items.length) * 1.5).ringPropagationSpeed(2.2).ringRepeatPeriod(1300);
   try { G.lights().forEach(l => l.intensity *= l.isAmbientLight ? 2.2 : 1.25); } catch (e) {}
+  const g0 = G;
+  G.onGlobeReady(() => addDayNight(g0));
   const c = G.controls(); c.enableZoom = false; c.autoRotate = !reduceMotion; c.autoRotateSpeed = 0.55;
   c.addEventListener("start", () => { c.autoRotate = false; resumeAt = Date.now() + 6000; showTip(null); });
   G.pointOfView({ lat: 22, lng: 35, altitude: 1.75 });
   const g = G, ro = new ResizeObserver(sizeGlobe), io = new IntersectionObserver(es => es[0].isIntersecting ? g.resumeAnimation() : g.pauseAnimation());
   ro.observe(wrap); io.observe(wrap); sizeGlobe();
   const timer = setInterval(() => { if (!reduceMotion && !c.autoRotate && Date.now() > resumeAt) c.autoRotate = true; }, 1000);
-  g._cleanup = () => { ro.disconnect(); io.disconnect(); clearInterval(timer); g.pauseAnimation(); };
+  g._cleanup = () => { ro.disconnect(); io.disconnect(); clearInterval(timer); clearInterval(g._sunTimer); g.pauseAnimation(); };
   updateGlobe();
 }
 function updateGlobe() {
@@ -692,7 +734,7 @@ function renderMap(list, opts = {}) {
   const hot = [...GSPOTS].sort((a, b) => b.items.length - a.items.length || b.war - a.war).slice(0, 8);
   if (!el.querySelector("#globeWrap")) {
     el.innerHTML = `<section class="worldmap"><div class="wm-grid">
-      <div class="wm-globe"><div id="globeWrap" aria-label="Spinning Earth showing where today's news is happening"></div><div class="wm-hint">Drag to spin — tap a dot</div></div>
+      <div class="wm-globe"><div id="globeWrap" aria-label="Spinning Earth showing where today's news is happening"></div><div class="wm-hint">Live day &amp; night — drag to spin — tap a dot</div></div>
       <div class="wm-side"><div class="wm-head"><div><div class="label" id="wmLabel"></div><h2 id="wmTitle"></h2></div>
         <div class="wm-key"><span><i style="background:var(--red)"></i>Conflict</span><span><i style="background:var(--ink)"></i>Other news</span></div></div>
         <div class="hot" id="wmHot"></div><div id="wmPlace"></div></div></div><div class="wm-tip" id="wmTip"></div></section>`;
@@ -903,7 +945,7 @@ function drawHistory() {
 }
 
 load();
-setInterval(load, 5 * 60000);  // check for the hourly update every 5 minutes
+setInterval(load, 15 * 60000);  // check for a new update every 15 minutes
 </script>
 </body>
 </html>
