@@ -41,6 +41,8 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 
 ### Interactive Dashboard
 - **Live Earth** - A spinning 3D Earth (NASA Blue Marble) with live day and night (the sun's real position; city lights on the night side), and a dot for every country in the news: red, pulsing dots are conflicts. Tap a dot or a hotspot to fly there and read its stories
+- **Connection Arcs** - Animated arcs between countries named in the same story (red for conflict); hover an arc to see the stories
+- **Live Earthquakes & Space Station** - M4.5+ earthquakes from the USGS (refreshed every 10 minutes) pulse on the globe, and the International Space Station moves along its real orbit (wheretheiss.at, every 5 seconds)
 - **War** - Armed conflict and ceasefire news from every region, with a conflict map and a list of active zones
 - **Donald Trump** - A day-by-day timeline of the last 30 days, with filters for war & peace, economy, courts, immigration, politics and world leaders
 - **Neon UI** - Animated aurora backdrop, breaking-news ticker, lead story + bento grid, glass cards, dark/light themes
