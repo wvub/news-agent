@@ -1,14 +1,28 @@
 {
-  "generated_at": "2026-11-30T03:33:21+00:00",
-  "total_articles": 189,
-  "disputed_articles": 1,
+  "generated_at": "2026-11-30T11:24:29+00:00",
+  "total_articles": 215,
+  "disputed_articles": 3,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "Indonesia’s Prabowo says ex-police chief Listyo ‘wanted to kill’ him in treason plot",
-      "topic": "conspiracy",
+      "title": "Human traffickers increasingly target girls online, UN report finds",
+      "topic": "deepfake",
       "source": "rss",
-      "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376229/indonesias-prabowo-says-ex-police-chief-listyo-wanted-kill-him-treason-plot",
+      "link": "https://www.france24.com/en/europe/20261130-human-traffickers-increasingly-target-girls-online-un-report-finds",
+      "fact_checks": []
+    },
+    {
+      "title": "Congo-Kinshasa: Can Africa Achieve Greater Health Sovereignty?",
+      "topic": "vaccines",
+      "source": "rss",
+      "link": "https://allafrica.com/stories/202611300152.html",
+      "fact_checks": []
+    },
+    {
+      "title": "Sarkozy appeals five-year sentence in Libya campaign funding case",
+      "topic": "conspiracy",
+      "source": "youtube",
+      "link": "https://www.youtube.com/shorts/GW2a09ACFDA",
       "fact_checks": []
     }
   ]

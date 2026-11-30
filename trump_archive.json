@@ -1,0 +1,820 @@
+{
+ "since": "2026-11-30T11:24:27+00:00",
+ "items": [
+  {
+   "id": "16d236bd5f24cc2b8bb2440b61d20ce7",
+   "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
+   "link": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Mon, 30 Nov 2026 11:00:01 GMT",
+   "image": "",
+   "summary_short": "The U.S. hemp industry faces an existential crisis as marijuana and alcohol giants lobby for influence in Washington.",
+   "why": "A multibillion-dollar industry faces potential extinction due to regulatory and lobbyist battles.",
+   "effect": "U.S. hemp businesses face severe operational threats from competing industries in Washington.",
+   "impact": "🟡 Medium",
+   "category": "Industry Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "hemp",
+    "industry",
+    "trump",
+    "allies",
+    "battling"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "c079ece417b3748d7ea2617fccff7bc7",
+   "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+   "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Mon, 30 Nov 2026 10:30:01 GMT",
+   "image": "",
+   "summary_short": "Nvidia CEO Jensen Huang faces a hostile U.S. Congress following his reinstatement.",
+   "why": "Congressional scrutiny of major tech executives impacts regulatory and corporate policies.",
+   "effect": "Nvidia and the broader tech sector navigate heightened political and congressional pressure.",
+   "impact": "🟡 Medium",
+   "category": "Congressional Hearing",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "congress",
+    "faces",
+    "huang",
+    "jensen",
+    "embattled"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.133,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "49388d5077d98b3d06abdf4f2a8c755c",
+   "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+   "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+   "sector": "Crypto",
+   "source": "rss",
+   "source_name": "Decrypt",
+   "published": "Mon, 30 Nov 2026 10:29:56 +0000",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/11/world-liberty-financial-wlfi-trump-decrypt-style-gID_7.jpg",
+   "summary_short": "The Trump-backed WLFI token halved in value over the weekend following liquidation issues and insider cashing out.",
+   "why": "High-profile political association links a major token crash to insider actions and exchange liquidations.",
+   "effect": "Holders of the Trump-backed WLFI token lose significant value in a weekend plunge.",
+   "impact": "🟡 Medium",
+   "category": "Crypto Crash",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "wlfi",
+    "halves",
+    "happened",
+    "plunge",
+    "token"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "28547d0d880ad9e3c8223e4e28ea5802",
+   "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+   "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Mon, 30 Nov 2026 09:12:54 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg",
+   "summary_short": "Kim Jong Un's visit to China raises questions about potential future meetings with Donald Trump.",
+   "why": "Diplomatic engagements involving North Korea and China impact US foreign policy.",
+   "effect": "Affects US-North Korean relations and regional diplomatic strategies.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "jong",
+    "meeting",
+    "trump",
+    "visit"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.312,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "e454225258f747a5ff5135e583a9d111",
+   "title": "Morning update",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-685",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Mon, 30 Nov 2026 07:29:21 +0000",
+   "image": "",
+   "summary_short": "US President Trump noted it was possible Iran accessed Starlink satellite internet at a conflict's outset.",
+   "why": "It touches upon geopolitical conflict communications and satellite technology infrastructure.",
+   "effect": "US and regional actors assess potential unauthorized tech access during conflicts.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "morning",
+    "spacex",
+    "access",
+    "allegations",
+    "celebrations"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.208,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "0762e3ea7613ad820b50f76bec784342",
+   "title": "Tiffany Trump’s Thanksgiving Photos Reveal Intriguing Guest At Mar-a-Lago",
+   "link": "https://www.msn.com/en-us/news/other/tiffany-trump-s-thanksgiving-photos-reveal-intriguing-guest-at-mar-a-lago/ar-AA2iwXCI",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Mon, 30 Nov 2026 03:03:53 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.8d6a5f9b1657503636c6cd6ba6ef2417&pid=News",
+   "summary_short": "Holiday photos shared by Tiffany Trump revealed an unexpected guest at Mar-a-Lago.",
+   "why": "Celebrity gossip with no public policy or economic impact.",
+   "effect": "Affects public curiosity surrounding the Trump family's social gatherings.",
+   "impact": "🟢 Low",
+   "category": "Celebrity News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "guest",
+    "intriguing",
+    "mar-a-lago",
+    "photos"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "bb5981924092ece1be988ec42cd83c29",
+   "title": "Spain’s right triumphs, cheering Trump and sending shockwaves across Europe",
+   "link": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Mon, 30 Nov 2026 03:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.3Q_jCxozKnqduKvvVtctig&pid=News",
+   "summary_short": "Spain's right-wing electoral victory sent shockwaves across Europe and was celebrated by international conservatives.",
+   "why": "Signals a broader right-wing political momentum across Europe.",
+   "effect": "European right-wing movements feel emboldened ahead of upcoming continental elections following Spain's vote.",
+   "impact": "🟡 Medium",
+   "category": "European Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "europe",
+    "right",
+    "cheering",
+    "sending",
+    "shockwaves"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.19,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "c8dce6265f5992ec3057f6e1a66f0f07",
+   "title": "What Democrats have learned from a decade of investigating Trump",
+   "link": "https://www.cnn.com/2026/11/30/politics/democrats-trump-impeachment-lessons",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN",
+   "published": "Mon, 30 Nov 2026 03:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.N7CXGsnqg5sfD4LtnveoyA&pid=News",
+   "summary_short": "Democrats learn strategic lessons from a decade of investigating Donald Trump as they prepare to take power.",
+   "why": "Informs legislative strategy and oversight priorities for congressional Democrats.",
+   "effect": "Incoming House Speaker Hakeem Jeffries and congressional Democrats reevaluate their approach to investigating political opponents.",
+   "impact": "🟢 Low",
+   "category": "Congressional Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "investigating",
+    "decade",
+    "learned",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "f322ac0e4c5053d4124b2cfa94b74bdf",
+   "title": "With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace",
+   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Mon, 30 Nov 2026 02:05:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Ot2aIna7UjBEjj2vBVZ64Q&pid=News",
+   "summary_short": "Amid stalled Gaza cease-fire talks, President Trump convened a Board of Peace to pressure Israeli leadership.",
+   "why": "Involves international diplomacy and efforts to resolve an active violent conflict in the Middle East.",
+   "effect": "Affects Middle Eastern stability and US foreign policy as pressure mounts for a Gaza truce.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "gaza",
+    "peace",
+    "trump",
+    "board",
+    "cease-fire"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "fef02853d3b7a9287d47041a422ca111",
+   "title": "Donald Trump & Wife Melania’s Thanksgiving Clip Raises Eyebrows",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/donald-trump-wife-melania-thanksgiving-093330565.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 30 Nov 2026 01:33:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.z9V8BEVlddaDhK5lCqE5-Q&pid=News",
+   "summary_short": "A Thanksgiving video clip featuring Donald Trump and Melania Trump walking separately sparked social media discussion.",
+   "why": "Generates minor entertainment and social media gossip.",
+   "effect": "Social media users comment on public appearances by Donald and Melania Trump.",
+   "impact": "🟢 Low",
+   "category": "Celebrity News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "clip",
+    "donald",
+    "melania",
+    "thanksgiving"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.043,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "cfde89be42dae661465f9302a8081649",
+   "title": "Trump taunts Sánchez over Spanish election defeat",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelRPVDVZa2Jjc09WZ2dtcHNCbzdmUS03cnJpN1c2c2MxV01vcjQtTmxWUl9fRUQySDlKUWxRWlQ1MEU4VnF1b2hNaEVERVF2VkVxR2lxQlFlOWFOamthS05BcmFBQUI1eHhleEJqaXZuak5CbVQxc0g1SmJVVFJHTWRfTzQ2enNyb2NHWm9hSmFVMDJ3bl92R2psUWV3c2c?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "POLITICO.eu",
+   "published": "Mon, 30 Nov 2026 00:18:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump publicly taunts Spanish leader Sánchez following an election defeat.",
+   "why": "Diplomatic friction between US political figures and foreign leaders carries minor policy impact.",
+   "effect": "Affects US-Spain diplomatic perceptions and media discourse.",
+   "impact": "🟢 Low",
+   "category": "Diplomatic Tensions",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "defeat",
+    "election",
+    "spanish",
+    "taunts",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "fd3884d82ab0fc59023b16aa18dc4584",
+   "title": "Trump Promised To Protect Medicare. Now His Administration Is Targeting Nearly $200 Billion In Insurer Payments",
+   "link": "https://www.forbes.com/sites/richardfowler/2026/11/30/trump-promised-to-protect-medicare-now-his-administration-is-targeting-nearly-200-billion-in-insurer-payments/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Forbes",
+   "published": "Mon, 30 Nov 2026 00:03:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.XqpR5VIHzOxexOQRjoMjgQ&pid=News",
+   "summary_short": "The Trump administration is targeting nearly $200 billion in insurer payments alongside broader healthcare spending cuts.",
+   "why": "Impacts healthcare funding and insurance payments for millions of Americans reliant on Medicare and Medicaid.",
+   "effect": "Affects health insurers, beneficiaries, and federal healthcare budgets through substantial proposed payment cuts.",
+   "impact": "🔴 High",
+   "category": "Healthcare Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "billion",
+    "medicare",
+    "nearly",
+    "trump",
+    "administration"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "3480dbb0535edaed9b2aa1eb98e52abc",
+   "title": "Scott Jennings says Republicans in Trump administration interested in running for president in 2028 should resign",
+   "link": "https://www.primetimer.com/news/scott-jennings-says-republicans-in-trump-administration-interested-in-running-for-president-in-2028-should-resign",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Sun, 29 Nov 2026 23:50:00 GMT",
+   "image": "",
+   "summary_short": "Commentator Scott Jennings suggested that administration officials eyeing a 2028 presidential run should resign.",
+   "why": "Political commentary regarding future presidential ambitions among current administration officials.",
+   "effect": "Affects prospective Republican candidates and internal party dynamics heading toward 2028.",
+   "impact": "🟢 Low",
+   "category": "Political Commentary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "jennings",
+    "scott",
+    "administration",
+    "interested",
+    "president"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.194,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "451ec0df979b27ab86246e19d7e45f71",
+   "title": "Trump cheers Pedro Sánchez's loss in Spain: \"He deserves to lose\"",
+   "link": "https://www.aol.com/articles/trump-cheers-pedro-nchezs-loss-233547000.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AOL",
+   "published": "Sun, 29 Nov 2026 20:20:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.bp9tY8fIhVt2dGcD8tcmPw&pid=News",
+   "summary_short": "Donald Trump publicly cheered the defeat of Spanish leader Pedro Sánchez following conservative electoral gains.",
+   "why": "Demonstrates international political alignments between right-wing figures.",
+   "effect": "Spanish conservative politicians receive validation from US political figures following election shifts.",
+   "impact": "🟢 Low",
+   "category": "International Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "cheers",
+    "deserves",
+    "lose",
+    "loss"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "a870ff796e3e20347f155f7dcb6a4ab3",
+   "title": "Former 'Below Deck' Star Calls on Trump Administration to Investigate Bravo Over Alleged Workplace Abuse",
+   "link": "https://www.msn.com/en-us/news/other/former-below-deck-star-calls-on-trump-administration-to-investigate-bravo-over-alleged-workplace-abuse/ar-AA2ivwnL",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "TheWrap on MSN",
+   "published": "Sun, 29 Nov 2026 18:04:06 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.7294c264cf8691cacd3b1e5d3bba804b&pid=News",
+   "summary_short": "A former reality TV star urged the Trump administration to investigate alleged workplace abuse in the industry.",
+   "why": "A reality television personality petitioning the government for a niche entertainment industry investigation.",
+   "effect": "Affects reality TV production companies and federal law enforcement if an inquiry is formally opened.",
+   "impact": "🟢 Low",
+   "category": "Industry Investigation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bravo",
+    "deck",
+    "former",
+    "star",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "186ac68a25d5d11c47f4cf8e0ebac01d",
+   "title": "Donald Trump mourns 'good friend' Mike Love as new details emerge in star's death",
+   "link": "https://www.aol.com/articles/donald-trump-mourns-good-friend-041100000.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AOL",
+   "published": "Sun, 29 Nov 2026 16:00:00 GMT",
+   "image": "",
+   "summary_short": "President Donald Trump paid tribute to late Beach Boys member Mike Love following his death at age 85.",
+   "why": "Marks the passing of a notable cultural figure with presidential condolences.",
+   "effect": "Fans and public figures mourn the death of Beach Boys member Mike Love.",
+   "impact": "🟢 Low",
+   "category": "Obituary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "love",
+    "mike",
+    "trump",
+    "death"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.307,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "1070dea81d5b82787d5747d5c55e9686",
+   "title": "Trump Administration's Top DHS Lawyer Pushes Back as States Move to Prosecute ICE Agents: 'Unconstitutional'",
+   "link": "https://radaronline.com/p/trump-administrations-lawyer-states-prosecute-ice-agents-unconstitutional/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Radar Online",
+   "published": "Sun, 29 Nov 2026 12:12:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.dE5a0o5z8vXlJNZ9nUBh2Q&pid=News",
+   "summary_short": "A top DHS lawyer condemned state-level prosecutions of ICE agents as unconstitutional.",
+   "why": "Highlights a major constitutional clash between state prosecutors and federal immigration enforcement authorities.",
+   "effect": "Affects federal ICE agents and state legal systems as prosecutions move forward in Minnesota.",
+   "impact": "🟡 Medium",
+   "category": "Legal Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agents",
+    "lawyer",
+    "move",
+    "prosecute",
+    "unconstitutional"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.033,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "286fc22860b46af2eb9f870cba4e0a40",
+   "title": "Hassett says Trump administration to investigate allegations of partisan civil servants manipulating data",
+   "link": "https://www.msn.com/en-us/news/other/hassett-says-trump-administration-to-investigate-allegations-of-partisan-civil-servants-manipulating-data/ar-AA2iuc3G",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Washington Examiner on MSN",
+   "published": "Sun, 29 Nov 2026 11:43:54 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.NnhvpE56eryS9Oj59HrggA&pid=News",
+   "summary_short": "The Trump administration announced plans to investigate allegations that civil servants manipulated data to harm the president.",
+   "why": "Questions the integrity of federal agencies and statistical reporting mechanisms used by the government.",
+   "effect": "Affects civil servants and government agencies by triggering potential federal investigations into data manipulation.",
+   "impact": "🟡 Medium",
+   "category": "Government Investigation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "allegations",
+    "civil",
+    "data",
+    "hassett"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "11a3cf55e63dbc2b741bd444ab6b1bbe",
+   "title": "Donald Trump Sparks Backlash from Critics After Demanding AI Be Renamed 'Super Intelligence': 'Resist the Language Police'",
+   "link": "https://radaronline.com/p/donald-trump-backlash-ai-renamed-super-intelligence/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Radar Online",
+   "published": "Sun, 29 Nov 2026 08:17:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.u5H-LGQd9i_Rmt6SgiZPRg&pid=News",
+   "summary_short": "Donald Trump faced conservative backlash after demanding that artificial intelligence be renamed 'Super Intelligence'.",
+   "why": "Reflects ongoing public debates over artificial intelligence terminology and governance.",
+   "effect": "Donald Trump faces conservative criticism after suggesting artificial intelligence be renamed 'Super Intelligence'.",
+   "impact": "🟢 Low",
+   "category": "AI Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "intelligence",
+    "backlash",
+    "demanding",
+    "donald",
+    "renamed"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.022,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "789beb05b3b71f98ac939f4eef4ce09d",
+   "title": "Tiffany Trump shares glimpse into lavish Mar-a-Lago Thanksgiving bash with sweet snaps as dad Donald is on grandpa dut",
+   "link": "https://www.the-sun.com/news/17376606/tiffany-trump-thanksgiving-donald-trump-mar-a-lago/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The US Sun",
+   "published": "Sun, 29 Nov 2026 07:37:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.O1BuTOBFzz8DqrHp0J9xGA&pid=News",
+   "summary_short": "Tiffany Trump shared photos of a lavish Thanksgiving family celebration at Mar-a-Lago featuring Donald Trump.",
+   "why": "Offers personal lifestyle glimpses of a political family.",
+   "effect": "Social media followers view private family celebrations at the Mar-a-Lago estate.",
+   "impact": "🟢 Low",
+   "category": "Celebrity News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "grandpa",
+    "lavish",
+    "mar-a-lago"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.243,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "324c32ab10df4914c42ed11c56fac44e",
+   "title": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
+   "link": "https://www.msn.com/en-us/news/other/trump-admin-sued-over-bid-to-unmask-ice-critics-including-one-who-wrote-i-want-to-kill-ice/ar-AA2iqJ3b",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Sat, 28 Nov 2026 13:29:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.RotJu-vxJ3BA12IEEav4fQ&pid=News",
+   "summary_short": "The ACLU sued the Trump administration over subpoenas attempting to unmask anonymous critics of ICE.",
+   "why": "Involves fundamental First Amendment rights and government overreach regarding anonymous speech.",
+   "effect": "Affects online critics and tech companies whose user data is targeted by federal grand jury subpoenas.",
+   "impact": "🟡 Medium",
+   "category": "Civil Liberties",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "critics",
+    "sued",
+    "trump",
+    "unmask",
+    "admin"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "f3ceff7722f54ef52e3a795a0f072680",
+   "title": "Donald Trump says ‘Act of God’ destroyed D.C. golf course amid bitter court fight",
+   "link": "https://www.msn.com/en-us/sports/golf/donald-trump-says-act-of-god-destroyed-dc-golf-course-amid-bitter-court-fight/ar-AA2ir7Hz",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Golfweek on MSN",
+   "published": "Sat, 28 Nov 2026 10:37:52 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.cG1lFehXH59N1UEcY8fxqg&pid=News",
+   "summary_short": "Donald Trump claimed a storm destroyed a D.C. golf course amid an ongoing legal battle over renovations.",
+   "why": "Involves a minor legal dispute over property damage without broad economic or social consequences.",
+   "effect": "Affects Trump's ongoing legal battles regarding local golf course renovations.",
+   "impact": "🟢 Low",
+   "category": "Legal Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "destroyed",
+    "golf",
+    "trump",
+    "bitter",
+    "course"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "8648791c2681963fe0a4d373fbdeefa1",
+   "title": "ACLU Accuses Trump Administration of Secretly Targeting ICE Critics as Dozens of Subpoenas Seek Their Identities",
+   "link": "https://radaronline.com/p/aclu-trump-targeting-ice-critics-dozens-subpoenas-seek-their-identities/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Radar Online",
+   "published": "Sat, 28 Nov 2026 04:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.YIp20QT433BN4m4Uu3w0FQ&pid=News",
+   "summary_short": "The ACLU accused the administration of secretly subpoenaing tech companies to identify online critics of ICE.",
+   "why": "Raises significant privacy and free speech concerns regarding government surveillance of online dissent.",
+   "effect": "Affects tech users and civil rights advocates by exposing social media critics to federal scrutiny.",
+   "impact": "🟡 Medium",
+   "category": "Civil Liberties",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "aclu",
+    "subpoenas",
+    "accuses",
+    "administration",
+    "critics"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.169,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "ab9597cb7c0045e96a4ff713d4c254fa",
+   "title": "Donald Trump’s Approval Rating Erodes Among His Core Coalition",
+   "link": "https://www.newsweek.com/donald-trump-approval-rating-erodes-core-coalition-12771391",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Sat, 28 Nov 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.8xPnj9z8lffkViL6CiR6pw&pid=News",
+   "summary_short": "Midterm analysis reveals an erosion in Donald Trump's approval rating among his core voter coalition.",
+   "why": "Indicates potential shifts in voter loyalty within key political coalitions.",
+   "effect": "Donald Trump experiences a drop in approval ratings among his core non-college base.",
+   "impact": "🟡 Medium",
+   "category": "Political Polling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "among",
+    "trump",
+    "approval",
+    "coalition",
+    "core"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.8,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "f4f918095e9fb57bf488fcae41c48ffe",
+   "title": "Donald Trump Jr criticizes Netflix over racy 'Hunting Wives' Thanksgiving post",
+   "link": "https://www.msn.com/en-us/entertainment/celebrities/donald-trump-jr-criticizes-netflix-over-racy-hunting-wives-thanksgiving-post/ar-AA2inuFb",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Fri, 27 Nov 2026 13:30:23 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.xHNk4B1Ceq7yCTmM6IxZ6A&pid=News",
+   "summary_short": "Donald Trump Jr. publicly criticized Netflix on social media over a racy Thanksgiving promotional post.",
+   "why": "Highlights cultural friction between public figures and corporate media content.",
+   "effect": "Netflix faces public criticism from Donald Trump Jr. over promotional social media posts.",
+   "impact": "🟢 Low",
+   "category": "Media Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "hunting",
+    "netflix",
+    "thanksgiving",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.5,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "9dba9ccb6127ff69a437965037a5f1b2",
+   "title": "ACLU seeks court order blocking Trump administration’s efforts to unmask ICE critics on social media",
+   "link": "https://www.denverpost.com/2026/11/27/aclu-ice-lawsuit/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Denver Post",
+   "published": "Fri, 27 Nov 2026 07:59:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Cy-amauQrGTAPjjbdRDkVw&pid=News",
+   "summary_short": "The ACLU requested a court order to block administration efforts to unmask social media critics of ICE.",
+   "why": "Seeks judicial intervention to protect free speech rights from alleged government overreach.",
+   "effect": "Affects the Department of Justice and Homeland Security by attempting to halt social media unmasking efforts.",
+   "impact": "🟡 Medium",
+   "category": "Civil Liberties",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "court",
+    "order",
+    "seeks",
+    "aclu",
+    "administration"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.044,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "4e2613d333323c60707625dd2552cb19",
+   "title": "Could Donald Trump And Abdul El-Sayed Really Team Up On Universal Healthcare?",
+   "link": "https://www.msn.com/en-us/news/other/could-donald-trump-and-abdul-el-sayed-really-team-up-on-universal-healthcare/ar-AA2imzSZ",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Fri, 27 Nov 2026 04:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.x_rQsQMhQSi16ijtG02nmw&pid=News",
+   "summary_short": "Discussions between Donald Trump and Democrat Abdul El-Sayed spark speculation about universal healthcare cooperation.",
+   "why": "Suggests surprising bipartisan policy discussions on healthcare reform.",
+   "effect": "Voters and policymakers debate the feasibility of an unlikely healthcare partnership.",
+   "impact": "🟡 Medium",
+   "category": "Healthcare Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "abdul",
+    "donald",
+    "el-sayed",
+    "healthcare",
+    "really"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "a2e8b12430f829b4de577725ecdf1c21",
+   "title": "Will the Trump administration try to sell national parks? They won't say.",
+   "link": "https://www.msn.com/en-us/news/other/will-the-trump-administration-try-to-sell-national-parks-they-won-t-say/ar-AA2imRUH",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "SFGATE on MSN",
+   "published": "Fri, 27 Nov 2026 04:00:12 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0PbuPS2xCpiyUQPBzQ7ziw&pid=News",
+   "summary_short": "The Interior Department declined to clarify whether a new plan would attempt to sell national park lands.",
+   "why": "Concerns the potential commercialization or sale of federally protected public lands.",
+   "effect": "Affects public land conservationists and the Department of the Interior's land management policies.",
+   "impact": "🟡 Medium",
+   "category": "Public Lands",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "national",
+    "parks",
+    "sell",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "e32c182df6af2f154c84392012928a83",
+   "title": "Donald Trump’s ‘Despicable’ Iran War Remark To U.S. Service Member Sparks Backlash",
+   "link": "https://www.huffpost.com/entry/donald-trump-iran-comment-reaction_n_6b092979e4b01f494a036ec4",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost",
+   "published": "Fri, 27 Nov 2026 03:40:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.TqJMw2esdtfYujkko8SLVg&pid=News",
+   "summary_short": "Donald Trump drew backlash for remarks about an Iran war timeline made during a Thanksgiving call with troops.",
+   "why": "Raises concerns over foreign policy statements and troop morale during active conflicts.",
+   "effect": "U.S. service members and critics react to controversial statements regarding military conflicts.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "backlash",
+    "donald",
+    "iran",
+    "service",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-11-30T11:24:27+00:00"
+  }
+ ]
+}
