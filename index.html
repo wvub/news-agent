@@ -171,16 +171,19 @@ footer strong { font-weight: 800; letter-spacing: -.02em; }
 .wm-head h2 { font-weight: 800; font-size: 1.9rem; letter-spacing: -.04em; line-height: 1; margin-top: 6px; }
 .wm-key { display: flex; gap: 16px; font-size: .74rem; font-weight: 500; color: var(--grey); align-items: center; }
 .wm-key i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
-.wm-svg { width: 100%; height: auto; display: block; overflow: visible; }
-.wm-svg .land { fill: #cfcfcf; }
-.wm-svg .mk { cursor: pointer; }
-.wm-svg .mk circle.dot { fill: var(--ink); stroke: #fff; stroke-width: 3; }
-.wm-svg .mk.war circle.dot { fill: var(--red); }
-.wm-svg .mk.on circle.dot { stroke: var(--ink); stroke-width: 5; }
-.wm-svg .mk .pulse { pointer-events: none; fill: none; stroke: var(--red); stroke-width: 3; transform-box: fill-box; transform-origin: center; animation: wmpulse 2.4s ease-out infinite; }
-.wm-svg .mk text.n { fill: #fff; font: 800 15px Inter, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
-.wm-svg .mk text.lbl { fill: var(--ink); font: 800 14px Inter, Arial, sans-serif; letter-spacing: .04em; pointer-events: none; paint-order: stroke; stroke: #fff; stroke-width: 5px; }
-@keyframes wmpulse { from { transform: scale(1); opacity: .9; } to { transform: scale(2.6); opacity: 0; } }
+.wm-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) 1fr; gap: 0 40px; align-items: center; }
+.wm-globe { position: relative; }
+#globe { width: 100%; aspect-ratio: 1; display: block; touch-action: none; cursor: grab; }
+#globe:active { cursor: grabbing; }
+.wm-hint { text-align: center; font-size: .72rem; font-weight: 500; color: var(--grey); margin-top: 6px; }
+.hot { border-top: 4px solid var(--ink); }
+.hs { width: 100%; display: grid; grid-template-columns: 40px 1fr auto; gap: 10px; align-items: center; text-align: left; border: 0; border-bottom: 1px solid var(--ink); background: none; padding: 10px 0; cursor: pointer; }
+.hs .n { font-weight: 800; color: var(--light); font-size: 1.2rem; letter-spacing: -.04em; }
+.hs b { display: block; font-size: 1rem; font-weight: 800; letter-spacing: -.02em; }
+.hs small { display: block; font-size: .78rem; color: var(--grey); margin-top: 2px; line-height: 1.35; }
+.hs .c { font-weight: 800; font-size: 1.4rem; letter-spacing: -.04em; }
+.hs .c.war { color: var(--red); }
+.hs:hover b, .hs.on b { color: var(--red); }
 .wm-tip { position: absolute; pointer-events: none; background: var(--ink); color: #fff; padding: 12px 14px; max-width: 320px; font-size: .8rem; line-height: 1.4; z-index: 5; display: none; }
 .wm-tip b { display: block; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--red); margin-bottom: 6px; }
 .wm-tip div + div { margin-top: 6px; padding-top: 6px; border-top: 1px solid #333; }
@@ -219,8 +222,9 @@ footer strong { font-weight: 800; letter-spacing: -.02em; }
   .topic-head { grid-template-columns: 1fr; } .topic-head .big { text-align: left; }
   .day { grid-template-columns: 1fr; gap: 10px; }
   .tl { grid-template-columns: 1fr 84px; } .tl img { width: 84px; height: 60px; }
-  .wm-svg .mk text.lbl { display: none; } .wm-svg .mk text.n { font-size: 20px; }
-  .wm-key span:last-child { display: none; }
+  .wm-grid { grid-template-columns: 1fr; }
+  .wm-side { margin-top: 10px; }
+  .hs small { display: none; }
 }
 @media (max-width: 900px) {
   .w { padding: 0 16px; }
@@ -564,69 +568,155 @@ function placesOf(i) {
   const t = [i.title, i.summary_short || i.summary].join(" ");
   return (i._places = PLACES.filter(p => p.re.test(t) || (p.cs && p.cs.test(t))).map(p => p.name));
 }
-const wmX = lon => (lon - MAP.LON_L) / MAP.STEP * 10, wmY = lat => (MAP.LAT_TOP - lat) / MAP.STEP * 10;
-let wmLand = null;
-function landDots() {
-  if (wmLand) return wmLand;
-  let out = "", k = 0;
+/* globe: orthographic projection of the land-dot grid, drawn on a canvas */
+const GL = { lon: -20, lat: 18, auto: true, idleAt: 0, spots: [], dragging: false, raf: 0, visible: true, fly: null, hover: null };
+let landPts = null;
+function landPoints() {
+  if (landPts) return landPts;
+  const pts = []; let k = 0;
   for (const ch of MAP.hex) {
     const v = parseInt(ch, 16);
     for (let b = 3; b >= 0; b--, k++) if (v >> b & 1) {
       const r = Math.floor(k / MAP.cols), c = k % MAP.cols;
-      if (r < MAP.rows) out += `<circle class="land" cx="${c * 10 + 5}" cy="${r * 10 + 5}" r="3.1"/>`;
+      if (r >= MAP.rows) continue;
+      const lat = MAP.LAT_TOP - r * MAP.STEP - MAP.STEP / 2;
+      if (c % Math.max(1, Math.round(1 / Math.cos(lat * Math.PI / 180))) !== 0) continue;  // keep dots evenly spaced near the poles
+      let lon = MAP.LON_L + c * MAP.STEP + MAP.STEP / 2; if (lon > 180) lon -= 360;
+      pts.push([lon * Math.PI / 180, lat * Math.PI / 180]);
     }
   }
-  return (wmLand = out);
+  return (landPts = pts);
+}
+function project(lonR, latR, R, cx, cy) {
+  const l0 = GL.lon * Math.PI / 180, p0 = GL.lat * Math.PI / 180, dl = lonR - l0;
+  const cosc = Math.sin(p0) * Math.sin(latR) + Math.cos(p0) * Math.cos(latR) * Math.cos(dl);
+  return [cx + R * Math.cos(latR) * Math.sin(dl), cy - R * (Math.cos(p0) * Math.sin(latR) - Math.sin(p0) * Math.cos(latR) * Math.cos(dl)), cosc];
+}
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function drawGlobe(t) {
+  const cv = document.getElementById("globe"); if (!cv) return;
+  const dpr = window.devicePixelRatio || 1, size = cv.clientWidth;
+  if (cv.width !== Math.round(size * dpr)) { cv.width = cv.height = Math.round(size * dpr); }
+  const ctx = cv.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, size, size);
+  const R = size / 2 - 4, cx = size / 2, cy = size / 2, now = t || performance.now();
+  if (GL.fly) {   // animate towards a chosen country
+    const f = Math.min(1, (now - GL.fly.t0) / 900), e = 1 - Math.pow(1 - f, 3);
+    GL.lon = GL.fly.lon0 + (GL.fly.lon1 - GL.fly.lon0) * e; GL.lat = GL.fly.lat0 + (GL.fly.lat1 - GL.fly.lat0) * e;
+    if (f >= 1) GL.fly = null;
+  } else if (GL.auto && !GL.dragging && !reduceMotion && now - GL.idleAt > 4000) GL.lon = (GL.lon + 0.06) % 360;
+  // sphere
+  ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.fillStyle = "#f4f4f4"; ctx.fill();
+  ctx.lineWidth = 2; ctx.strokeStyle = "#0a0a0a"; ctx.stroke();
+  // land dots
+  const dot = Math.max(1.1, R / 150);
+  ctx.fillStyle = "#b9b9b9";
+  for (const [lo, la] of landPoints()) {
+    const [x, y, c] = project(lo, la, R, cx, cy);
+    if (c <= 0) continue;
+    ctx.globalAlpha = 0.35 + 0.65 * c; ctx.beginPath(); ctx.arc(x, y, dot * (0.6 + 0.4 * c), 0, Math.PI * 2); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+  // markers
+  const scale = R / 260, labels = [];
+  GL.spots.forEach(sp => {
+    const [x, y, c] = project(sp.lon * Math.PI / 180, sp.lat * Math.PI / 180, R, cx, cy);
+    sp.screen = c > 0.05 ? { x, y, r: (6 + Math.sqrt(sp.items.length) * 5) * Math.max(scale, .75) } : null;
+  });
+  [...GL.spots].filter(sp => sp.screen).sort((a, b) => a.items.length - b.items.length).forEach(sp => {
+    const { x, y, r } = sp.screen, col = sp.war ? "#ff2a1a" : "#0a0a0a";
+    if (sp.war && !reduceMotion) {
+      const ph = (((now / 1600) + sp.lon / 90) % 1 + 1) % 1;
+      ctx.beginPath(); ctx.arc(x, y, r * (1 + ph * 1.8), 0, Math.PI * 2); ctx.strokeStyle = `rgba(255,42,26,${0.8 * (1 - ph)})`; ctx.lineWidth = 2.5; ctx.stroke();
+    }
+    ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill();
+    ctx.lineWidth = sp.name === placeFilter || sp === GL.hover ? 4 : 2.5; ctx.strokeStyle = sp.name === placeFilter || sp === GL.hover ? "#0a0a0a" : "#fff"; ctx.stroke();
+    if (r >= 11) { ctx.fillStyle = "#fff"; ctx.font = `800 ${Math.round(r * 0.95)}px Inter, Arial, sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(sp.items.length, x, y + 1); }
+    labels.push(sp);
+  });
+  // labels for the busiest visible places, without overlaps
+  ctx.font = `800 ${Math.max(11, Math.round(12 * scale))}px Inter, Arial, sans-serif`; ctx.textBaseline = "middle";
+  const placed = [];
+  labels.sort((a, b) => b.items.length - a.items.length).slice(0, 8).forEach(sp => {
+    const { x, y, r } = sp.screen, txt = sp.name.toUpperCase(), w = ctx.measureText(txt).width;
+    for (const side of [1, -1]) {
+      const x0 = side > 0 ? x + r + 6 : x - r - 6 - w, box = [x0 - 3, y - 9, x0 + w + 3, y + 9];
+      if (x0 < 2 || x0 + w > size - 2) continue;
+      if (placed.some(b => box[0] < b[2] && b[0] < box[2] && box[1] < b[3] && b[1] < box[3])) continue;
+      if (GL.spots.some(o => o !== sp && o.screen && Math.hypot(o.screen.x - Math.max(box[0], Math.min(o.screen.x, box[2])), o.screen.y - Math.max(box[1], Math.min(o.screen.y, box[3]))) < o.screen.r)) continue;
+      placed.push(box);
+      ctx.lineWidth = 4; ctx.strokeStyle = "rgba(244,244,244,.95)"; ctx.textAlign = "left"; ctx.strokeText(txt, x0, y); ctx.fillStyle = "#0a0a0a"; ctx.fillText(txt, x0, y);
+      break;
+    }
+  });
+}
+function globeLoop(t) {
+  cancelAnimationFrame(GL.raf);
+  if (!document.getElementById("globe")) return;
+  if (GL.visible && !document.hidden) drawGlobe(t);
+  if (!reduceMotion || GL.fly || GL.dragging) GL.raf = requestAnimationFrame(globeLoop);
+}
+function flyTo(name) {
+  const p = PLACES.find(x => x.name === name); if (!p) return;
+  let target = p.lon; while (target - GL.lon > 180) target -= 360; while (GL.lon - target > 180) target += 360;
+  GL.fly = { t0: performance.now(), lon0: GL.lon, lat0: GL.lat, lon1: target, lat1: Math.max(-35, Math.min(45, p.lat)) };
+  GL.idleAt = performance.now() + 6000;
+  if (reduceMotion) { GL.lon = target; GL.lat = GL.fly.lat1; GL.fly = null; drawGlobe(); } else globeLoop();
+}
+function spotAt(cv, ev) {
+  const rb = cv.getBoundingClientRect(), x = ev.clientX - rb.left, y = ev.clientY - rb.top;
+  return [...GL.spots].filter(s => s.screen).sort((a, b) => a.screen.r - b.screen.r).find(s => Math.hypot(s.screen.x - x, s.screen.y - y) <= Math.max(s.screen.r, 12));
+}
+function showTip(sp, ev) {
+  const tip = document.getElementById("wmTip"), box = document.querySelector(".worldmap");
+  if (!sp) { tip.style.display = "none"; return; }
+  tip.innerHTML = `<b>${esc(sp.name)} — ${sp.items.length} ${sp.items.length > 1 ? "stories" : "story"}</b>` + sp.items.slice(0, 3).map(i => `<div>${esc(cut(titleOf(i), 110))}</div>`).join("");
+  const rb = box.getBoundingClientRect();
+  tip.style.display = "block";
+  tip.style.left = Math.max(0, Math.min(ev.clientX - rb.left + 14, rb.width - 330)) + "px"; tip.style.top = (ev.clientY - rb.top + 14) + "px";
+}
+function wireGlobe() {
+  const cv = document.getElementById("globe"); if (!cv || cv.dataset.wired) return; cv.dataset.wired = 1;
+  let start = null, moved = false;
+  cv.addEventListener("pointerdown", e => { start = { x: e.clientX, y: e.clientY, lon: GL.lon, lat: GL.lat }; moved = false; GL.dragging = true; GL.fly = null; cv.setPointerCapture(e.pointerId); globeLoop(); });
+  cv.addEventListener("pointermove", e => {
+    if (start) {
+      const dx = e.clientX - start.x, dy = e.clientY - start.y;
+      if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
+      const k = 180 / cv.clientWidth;
+      GL.lon = start.lon - dx * k; GL.lat = Math.max(-60, Math.min(70, start.lat + dy * k));
+      if (reduceMotion) drawGlobe();
+    } else if (e.pointerType === "mouse") { GL.hover = spotAt(cv, e) || null; cv.style.cursor = GL.hover ? "pointer" : "grab"; showTip(GL.hover, e); }
+  });
+  const end = e => {
+    if (start && !moved) { const sp = spotAt(cv, e); if (sp) { showTip(sp, e); setPlace(placeFilter === sp.name ? null : sp.name); } }
+    start = null; GL.dragging = false; GL.idleAt = performance.now();
+  };
+  cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
+  cv.addEventListener("pointerleave", () => { GL.hover = null; showTip(null); });
+  new IntersectionObserver(es => { GL.visible = es[0].isIntersecting; if (GL.visible) globeLoop(); }).observe(cv);
 }
 function renderMap(list, opts = {}) {
   const el = document.getElementById("worldmap");
-  if (!opts.show) { el.innerHTML = ""; return; }
+  if (!opts.show) { el.innerHTML = ""; GL.spots = []; return; }
   const by = {};
   list.forEach(i => placesOf(i).forEach(name => (by[name] = by[name] || []).push(i)));
-  const spots = PLACES.filter(p => by[p.name]).map(p => ({ ...p, items: by[p.name], war: by[p.name].some(i => topicsOf(i).includes("War")) }))
-    .sort((a, b) => a.items.length - b.items.length);
-  const W = MAP.cols * 10, H = MAP.rows * 10;
-  // label the busiest places, right of the dot (or left near the edge), skipping any that would overlap
-  const boxes = spots.map(sp => { const r = 7 + Math.sqrt(sp.items.length) * 6.5; return [wmX(sp.lon) - r, wmY(sp.lat) - r, wmX(sp.lon) + r, wmY(sp.lat) + r]; });
-  const hit = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
-  const labels = {};
-  [...spots].sort((a, b) => b.items.length - a.items.length).slice(0, 12).forEach(sp => {
-    const r = 7 + Math.sqrt(sp.items.length) * 6.5, x = wmX(sp.lon), y = wmY(sp.lat), w = sp.name.length * 9.6 + 4;
-    for (const side of [1, -1]) {
-      const x0 = side > 0 ? x + r + 6 : x - r - 6 - w, box = [x0, y - 9, x0 + w, y + 9];
-      if (x0 < 0 || x0 + w > W) continue;
-      const others = boxes.filter(bx => !(bx[0] === x - r && bx[1] === y - r));
-      if ([...Object.values(labels).map(l => l.box), ...others].some(bx => hit(box, bx))) continue;
-      labels[sp.name] = { x: side > 0 ? x0 : x0 + w, anchor: side > 0 ? "start" : "end", box }; break;
-    }
-  });
-  el.innerHTML = `<section class="worldmap">
-    <div class="wm-head"><div><div class="label">■ ${esc(opts.label || "The world now")}</div><h2>${esc(opts.title || `${spots.length} countries in the news`)}</h2></div>
-      <div class="wm-key"><span><i style="background:var(--red)"></i>Conflict</span><span><i style="background:var(--ink)"></i>Other news</span><span>Tap a dot to read</span></div></div>
-    <svg class="wm-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="World map of where today's news is happening">${landDots()}
-    ${spots.map(sp => {
-      const n = sp.items.length, r = 7 + Math.sqrt(n) * 6.5, x = wmX(sp.lon), y = wmY(sp.lat);
-      return `<g class="mk ${sp.war ? "war" : ""} ${placeFilter === sp.name ? "on" : ""}" data-place="${esc(sp.name)}">
-        ${sp.war ? `<circle class="pulse" cx="${x}" cy="${y}" r="${r}"/>` : ""}<circle class="dot" cx="${x}" cy="${y}" r="${r}"/>
-        ${r >= 14 ? `<text class="n" x="${x}" y="${y}">${n}</text>` : ""}
-        ${labels[sp.name] ? `<text class="lbl" x="${labels[sp.name].x}" y="${y + 5}" text-anchor="${labels[sp.name].anchor}">${esc(sp.name.toUpperCase())}</text>` : ""}</g>`;
-    }).join("")}</svg><div class="wm-tip" id="wmTip"></div>
-    ${placeFilter ? `<div class="placebar">Showing stories about ${esc(placeFilter)} <button onclick="setPlace(null)">✕ Clear</button></div>` : ""}</section>`;
-  const tip = document.getElementById("wmTip"), box = el.querySelector(".worldmap");
-  el.querySelectorAll(".mk").forEach(g => {
-    const sp = spots.find(s => s.name === g.dataset.place);
-    g.onmouseenter = e => {
-      tip.innerHTML = `<b>${esc(sp.name)} — ${sp.items.length} ${sp.items.length > 1 ? "stories" : "story"}</b>` +
-        sp.items.slice(0, 3).map(i => `<div>${esc(cut(titleOf(i), 110))}</div>`).join("");
-      tip.style.display = "block";
-    };
-    g.onmousemove = e => {
-      const rb = box.getBoundingClientRect(), x = e.clientX - rb.left + 14;
-      tip.style.left = Math.min(x, rb.width - 330) + "px"; tip.style.top = (e.clientY - rb.top + 14) + "px";
-    };
-    g.onmouseleave = () => tip.style.display = "none";
-    g.onclick = () => setPlace(placeFilter === sp.name ? null : sp.name);
-  });
+  GL.spots = PLACES.filter(p => by[p.name]).map(p => ({ ...p, items: by[p.name], war: by[p.name].some(i => topicsOf(i).includes("War")) }));
+  const hot = [...GL.spots].sort((a, b) => b.items.length - a.items.length || b.war - a.war).slice(0, 8);
+  if (!el.querySelector("#globe")) {
+    el.innerHTML = `<section class="worldmap"><div class="wm-grid">
+      <div class="wm-globe"><canvas id="globe" aria-label="Spinning globe showing where today's news is happening"></canvas><div class="wm-hint">Drag to spin — tap a dot</div></div>
+      <div class="wm-side"><div class="wm-head"><div><div class="label" id="wmLabel"></div><h2 id="wmTitle"></h2></div>
+        <div class="wm-key"><span><i style="background:var(--red)"></i>Conflict</span><span><i style="background:var(--ink)"></i>Other news</span></div></div>
+        <div class="hot" id="wmHot"></div><div id="wmPlace"></div></div></div><div class="wm-tip" id="wmTip"></div></section>`;
+    wireGlobe();
+  }
+  document.getElementById("wmLabel").textContent = "■ " + (opts.label || "The world now");
+  document.getElementById("wmTitle").textContent = opts.title || `${GL.spots.length} countries in the news`;
+  document.getElementById("wmHot").innerHTML = hot.map((sp, n) => `<button class="hs ${sp.name === placeFilter ? "on" : ""}" data-place="${esc(sp.name)}">
+    <span class="n">${pad(n + 1)}</span><span><b>${esc(sp.name)}</b><small>${esc(cut(titleOf(sp.items[0]), 70))}</small></span><span class="c ${sp.war ? "war" : ""}">${sp.items.length}</span></button>`).join("");
+  document.querySelectorAll("#wmHot .hs").forEach(b => b.onclick = () => { flyTo(b.dataset.place); setPlace(placeFilter === b.dataset.place ? null : b.dataset.place); });
+  document.getElementById("wmPlace").innerHTML = placeFilter ? `<div class="placebar">Showing stories about ${esc(placeFilter)} <button onclick="setPlace(null)">✕ Clear</button></div>` : "";
+  globeLoop();
 }
 function setPlace(name) {
   placeFilter = name; render();
