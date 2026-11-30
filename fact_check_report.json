@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-11-29T21:51:33+00:00",
-  "total_articles": 172,
-  "disputed_articles": 0,
+  "generated_at": "2026-11-30T03:33:21+00:00",
+  "total_articles": 189,
+  "disputed_articles": 1,
   "api_enabled": false,
-  "disputed_items": []
+  "disputed_items": [
+    {
+      "title": "Indonesia’s Prabowo says ex-police chief Listyo ‘wanted to kill’ him in treason plot",
+      "topic": "conspiracy",
+      "source": "rss",
+      "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376229/indonesias-prabowo-says-ex-police-chief-listyo-wanted-kill-him-treason-plot",
+      "fact_checks": []
+    }
+  ]
 }

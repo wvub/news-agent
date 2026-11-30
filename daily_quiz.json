@@ -1,69 +1,69 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.\"?",
-      "answer": "Crypto",
+      "question": "Which sector does this story belong to: \"Ebola deaths surpass 6,000 in DR Congo’s worst outbreak\"?",
+      "answer": "Health",
       "options": [
-        "World",
-        "Markets",
-        "Crypto",
-        "Tech/AI"
+        "Health",
+        "Entertainment",
+        "Europe",
+        "India"
       ],
-      "explanation": "Withholding technical findings from a $1.4B breach hampers industry-wide security transparency.",
-      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "explanation": "Massive loss of life in a severe regional epidemic.",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHljMnhuQ0ptNm9DYnUxbGg2Um1jZGFXSkM0SVhsVF9QbjJaMG1DQnkwdEVvdGZXOHFQaGcyNU11Y0psXzVoWXdDRkJFX2tPNGg5RXBVdVVzZ0pCN3RqRWJ2dVdqUGNfOWxMNWFaeXk2STdVbngyMGhtVEtkTWNlSnptVTlrWEp2VHdDeHEwS3M0TV9icTcyazU2TdIBoAFBVV95cUxObU1URjF3Uko3SEpJV1d4OFNqQTJLejJSSjZ4SWtYQWEyNmExQW5SZkVZREUtWXFNRWhlMXg2SDBweXZFNU9jdUQxVEYxck1VOTFsc29PQzd4U2U5aEFLT0owYmtRN1JFbGZUVTVqdnBXMkwtSXNDeHdyaHpVYUlJU1lXblZrNVY3SzlEOGd0TTkwSFNrTGhSZWVWdVJ3UXMx?oc=5",
       "difficulty": "easy"
     },
     {
       "question": "Which of these was a Health headline today?",
-      "answer": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
+      "answer": "New once-daily pill slashes “bad” cholesterol by up to 65%",
       "options": [
-        "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
-        "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-        "Iran reportedly used Starlink in military operations against U.S.",
-        "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation"
+        "Jensen Huang goes before Congress this week. Here’s what lawmakers want to know.",
+        "Can Kenya's rising political star turn popularity into a presidential bid?",
+        "New once-daily pill slashes “bad” cholesterol by up to 65%",
+        "Sudan: 14 Sudanese Civilians Killed in West Kordofan Drone Strikes"
       ],
-      "explanation": "Combats dangerous health misinformation on a global scale during a major pandemic.",
-      "link": "https://www.who.int/news/item/23-09-2020-managing-the-covid-19-infodemic-promoting-healthy-behaviours-and-mitigating-the-harm-from-misinformation-and-disinformation",
+      "explanation": "Offers millions of patients a convenient, highly effective oral alternative to injectable cholesterol treatments.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Why Spain's upcoming election matters to the world\"?",
-      "answer": "World",
+      "question": "Which sector does this story belong to: \"Delimitation Bill LIVE Updates: MPs To Vote In Favour, Against Of Centre's Delimitation Bi\"?",
+      "answer": "India",
       "options": [
-        "Crypto",
-        "Markets",
-        "World",
+        "India",
+        "Europe",
+        "Tech/AI",
         "Science"
       ],
-      "explanation": "Spain's political stability directly influences European Union policies and broader continental economic health.",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+      "explanation": "Constitutional amendments and delimitation bills reshape national parliamentary representation and political power structures.",
+      "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-today-parliament-special-session-discussion-pm-modi-rahul-gandhi-bjp-congress-reactions-delimitation-latest-news-12394349#publisher=newsstand",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a World headline today?",
-      "answer": "Sudan's lost generation: War is stealing the childhood of millions",
+      "question": "Which of these was a Crypto headline today?",
+      "answer": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
       "options": [
-        "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-        "The stories we’re grateful for this year",
-        "Sudan's lost generation: War is stealing the childhood of millions",
-        "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization"
+        "Israel to seek death penalty for Palestinian in first case under new law",
+        "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+        "Spain's conservative party wins, but will need far-right to govern",
+        "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption"
       ],
-      "explanation": "Millions of children face severe famine, displacement, and educational collapse with generational consequences.",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+      "explanation": "Addresses potential AI threats to global digital security.",
+      "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"COVID-19 disrupting mental health services in most countries, WHO survey\"?",
-      "answer": "Health",
+      "question": "Which sector does this story belong to: \"Spain's conservatives and far-right win general election\"?",
+      "answer": "Europe",
       "options": [
-        "World",
-        "Tech/AI",
-        "Health",
-        "Science"
+        "Sports",
+        "Markets",
+        "Europe",
+        "Americas"
       ],
-      "explanation": "Exposes a widespread global health crisis where mental health care collapsed during high pandemic demand.",
-      "link": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey",
+      "explanation": "A major shift in government leadership alters national policy direction and strengthens the political right in Europe.",
+      "link": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
       "difficulty": "easy"
     }
   ],
