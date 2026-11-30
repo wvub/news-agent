@@ -8,7 +8,7 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 - **50+ feeds across 14 sections** (world regions, markets, tech, crypto, science, health, sports, entertainment) plus Google News, which pulls from thousands of publishers
 - **Reddit Integration** - Captures rising posts from relevant subreddits before mainstream media (30-60 min faster)
 - **Social Sources** - Hacker News, Product Hunt trending
-- **Automatic Updates** - Runs every hour via GitHub Actions
+- **Automatic Updates** - Runs 3 times a day (about 8 am, 2 pm and 8 pm IST) via GitHub Actions
 
 ### AI-Powered Analysis
 - **Today in 60 Seconds** - An AI-written briefing of the five biggest events, refreshed about hourly
@@ -40,7 +40,7 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 - **Health Dashboard** - Visual indicator of source reliability
 
 ### Interactive Dashboard
-- **Live Earth** - A spinning 3D Earth (NASA Blue Marble) with a dot for every country in the news: red, pulsing dots are conflicts. Tap a dot or a hotspot to fly there and read its stories
+- **Live Earth** - A spinning 3D Earth (NASA Blue Marble) with live day and night (the sun's real position; city lights on the night side), and a dot for every country in the news: red, pulsing dots are conflicts. Tap a dot or a hotspot to fly there and read its stories
 - **War** - Armed conflict and ceasefire news from every region, with a conflict map and a list of active zones
 - **Donald Trump** - A day-by-day timeline of the last 30 days, with filters for war & peace, economy, courts, immigration, politics and world leaders
 - **Neon UI** - Animated aurora backdrop, breaking-news ticker, lead story + bento grid, glass cards, dark/light themes
@@ -89,7 +89,7 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 
 5. **Access Your News Dashboard**
    - Visit `https://<your-username>.github.io/news-agent/`
-   - Updates every hour automatically
+   - Updates 3 times a day automatically
 
 ## 📊 Data Structure
 
@@ -143,7 +143,7 @@ Stores full article history with:
 
 ### `/history/` Directory
 Timestamped snapshots: `news_2026-09-12_12-30-45.json`
-- Keeps last 100 snapshots (≈4 days of data at hourly updates)
+- Keeps last 100 snapshots (about a month at 3 updates a day)
 - Enables time-series analysis and trend tracking
 
 ## 📈 Analytics Available
@@ -231,7 +231,7 @@ X/Twitter and Instagram aren't included: neither offers a free API for reading p
 
 - **Fetch Time**: ~30 seconds (30+ RSS feeds + Reddit)
 - **Analysis Time**: ~20 seconds (Gemini API calls)
-- **Total Run Time**: ~2 minutes per hourly update
+- **Total Run Time**: ~2 minutes per update
 - **Data Size**: ~5-10 MB per 24 hours (100 snapshots)
 - **API Costs**: Free (Gemini free tier, GitHub Actions free for public repos)
 
