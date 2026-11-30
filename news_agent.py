@@ -180,7 +180,8 @@ TOPIC_SECTIONS = ["War", "Donald Trump"]
 TOPIC_FEEDS = [
     ("Donald Trump", "America", bing_news("Donald Trump")),
     ("Donald Trump", "America", bing_news("Trump administration")),
-    ("War", "World", bing_news("war airstrike OR ceasefire OR troops")),
+    ("War", "World", bing_news("war")),
+    ("War", "World", bing_news("ceasefire")),
 ]
 TOPIC_PER_FEED = 12
 TRUMP_ARCHIVE_FILE = "trump_archive.json"
