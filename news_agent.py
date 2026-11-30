@@ -17,6 +17,7 @@ import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from html import unescape
 
 import feedparser
@@ -77,7 +78,7 @@ SECTORS = {
         "https://www.france24.com/en/europe/rss",
         gnews("GB"),
     ],
-    "Americas": [
+    "America": [
         "https://feeds.npr.org/1001/rss.xml",
         "https://www.cbc.ca/webfeed/rss/rss-topstories",
         "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
@@ -166,6 +167,119 @@ def feed_display_name(url, title):
         if host == domain or host.endswith("." + domain):
             return name
     return clean_html(title)[:30] or host
+
+
+def bing_news(query):
+    """Bing News search as RSS: links point through Bing, the real URL is in the 'url' parameter."""
+    from urllib.parse import quote_plus
+    return f"https://www.bing.com/news/search?q={quote_plus(query)}&format=rss&setlang=en-US"
+
+
+# Topic sections. Stories are tagged by AI + keywords from every feed; these searches add more.
+TOPIC_SECTIONS = ["War", "Donald Trump"]
+TOPIC_FEEDS = [
+    ("Donald Trump", "America", bing_news("Donald Trump")),
+    ("Donald Trump", "America", bing_news("Trump administration")),
+    ("War", "World", bing_news("war airstrike OR ceasefire OR troops")),
+]
+TOPIC_PER_FEED = 12
+TRUMP_ARCHIVE_FILE = "trump_archive.json"
+TRUMP_ARCHIVE_DAYS = 30
+
+WAR_STRONG = re.compile(r"\b(airstrikes?|air strikes?|drone (?:strike|attack)s?|shelling|bombardment|bombing|ceasefire|cease-fire|truce|"
+                        r"invasion|invaded|troops|missiles?|hostages?|front ?line|artillery|armed forces|armed groups?|militants?|"
+                        r"rebels?|insurgents?|hamas|hezbollah|houthis?|rsf|genocide|massacre|warships?|war crimes?|"
+                        r"killed in (?:an? )?(?:strike|attack|raid|bombing))\b", re.I)
+WAR_WEAK = re.compile(r"\b(war|wars|warfare|military|army|soldiers|conflict|fighting|clashes|coup|nato|offensive|"
+                      r"nuclear weapons?|defen[cs]e pact|occupation)\b", re.I)
+NOT_WAR = re.compile(r"\b(trade|price|culture|tariff|console|streaming|talent|bidding|chip|browser|format) wars?\b", re.I)
+TRUMP_RE = re.compile(r"\btrump\b", re.I)
+
+
+def war_score(text):
+    text = NOT_WAR.sub("", text)
+    return len(WAR_STRONG.findall(text)) * 2 + len({w.lower() for w in WAR_WEAK.findall(text)})
+
+
+def tag_topics(items):
+    """War / Donald Trump tags: the AI's judgement when we have it, keyword rules otherwise."""
+    for it in items:
+        text = " ".join(str(it.get(k) or "") for k in ("title", "summary", "summary_short", "why"))
+        topics = set(it.get("topics_hint") or [])
+        ai_war, ai_trump = it.get("ai_war"), it.get("ai_trump")
+        if ai_war is True or (ai_war is None and war_score(text) >= 2 and it["sector"] not in ("Sports", "Entertainment")):
+            topics.add("War")
+        if ai_trump is True or TRUMP_RE.search(text):
+            topics.add("Donald Trump")
+        it["topics"] = [t for t in TOPIC_SECTIONS if t in topics]
+    return items
+
+
+def update_trump_archive(items):
+    """Keep every Donald Trump story for 30 days so the section covers a full month."""
+    try:
+        with open(TRUMP_ARCHIVE_FILE) as f:
+            arch = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        arch = {}
+    since = arch.get("since") or utc_now_iso()
+    stored = {i["id"]: i for i in arch.get("items", [])}
+    now = datetime.now(timezone.utc)
+    keep = ("id", "title", "link", "sector", "source", "source_name", "published", "image", "summary_short",
+            "why", "effect", "impact", "category", "topics", "keywords", "sentiment_label", "sentiment_score")
+    for it in items:
+        if "Donald Trump" in it.get("topics", []):
+            entry = {k: it.get(k) for k in keep}
+            entry["first_seen"] = stored.get(it["id"], {}).get("first_seen") or utc_now_iso()
+            stored[it["id"]] = entry
+
+    def when(e):
+        for v in (e.get("published"), e.get("first_seen")):
+            try:
+                return parsedate_to_datetime(v) if v and not v[:4].isdigit() else datetime.fromisoformat(v)
+            except (TypeError, ValueError):
+                continue
+        return now
+    fresh = [e for e in stored.values() if now - when(e) <= timedelta(days=TRUMP_ARCHIVE_DAYS)]
+    fresh.sort(key=when, reverse=True)
+    with open(TRUMP_ARCHIVE_FILE, "w") as f:
+        json.dump({"since": since, "items": fresh}, f, indent=1, ensure_ascii=False)
+    return since, fresh
+
+
+def fetch_topic_items(seen):
+    """Extra stories for the War and Donald Trump sections from news searches."""
+    from urllib.parse import parse_qs, urlparse
+    items = []
+    fetched = parallel_fetch([u for _, _, u in TOPIC_FEEDS])
+    for topic, sector, url in TOPIC_FEEDS:
+        name = f"Bing News: {topic}"
+        feed, err = fetched[url]
+        if err:
+            log_source_failure(url, sector, err)
+            continue
+        added = 0
+        for e in feed.entries:
+            if added >= TOPIC_PER_FEED:
+                break
+            title = (e.get("title") or "").strip()
+            key = title_key(title)
+            if not title or key in seen or is_stale(e):
+                continue
+            seen.add(key)
+            link = e.get("link", "")
+            real = parse_qs(urlparse(link).query).get("url")
+            if real:
+                link = real[0]
+            publisher = clean_html(e.get("news_source") or e.get("source", {}).get("title", "") or "") or "Bing News"
+            image = e.get("news_image") or extract_image(e)
+            it = make_item(sector, title, link, e.get("summary", ""), e.get("published", ""), "rss", publisher,
+                           image if str(image).startswith("http") else "")
+            it["topics_hint"] = [topic]
+            items.append(it)
+            added += 1
+        log_source_success(url, sector, added)
+    return items
 
 
 # Platform sources: (source id, display name, feed url, sector)
@@ -289,6 +403,7 @@ def configured_sources():
     names = {url for urls in SECTORS.values() for url in urls}
     names |= {f"r/{sub}" for subs in REDDIT_SUBS.values() for sub in subs}
     names |= {name for _, name, _, _ in SOCIAL_SOURCES}
+    names |= {url for _, _, url in TOPIC_FEEDS}
     return names
 
 
@@ -743,7 +858,7 @@ def fetch_social_items(seen):
 
 # ========== AI ANALYSIS (Gemini REST API, cached per article) ==========
 VALID_IMPACTS = {"high": "🔴 High", "medium": "🟡 Medium", "low": "🟢 Low"}
-AI_FIELDS = ("impact", "why", "effect", "summary_short", "category")
+AI_FIELDS = ("impact", "why", "effect", "summary_short", "category", "ai_war", "ai_trump")
 
 
 def normalize_impact(value):
@@ -894,6 +1009,8 @@ Return ONLY a JSON array with one object per item, each with exactly these keys:
 - "effect": who or what it affects and how, max 20 words
 - "summary_short": a 1-2 sentence neutral summary
 - "category": a specific 1-3 word category (e.g. "Market Crash", "AI Breakthrough", "Geopolitical Tension")
+- "war": true if the story is about armed conflict, military action, attacks, or war/ceasefire diplomacy; otherwise false
+- "trump": true if Donald Trump or his administration is a main subject of the story; otherwise false
 
 News items: {json.dumps(payload, ensure_ascii=False)}"""
         try:
@@ -912,7 +1029,9 @@ News items: {json.dumps(payload, ensure_ascii=False)}"""
                 it.update(impact=normalize_impact(a.get("impact")), why=str(a.get("why", ""))[:200],
                           effect=str(a.get("effect", ""))[:200],
                           summary_short=str(a.get("summary_short", ""))[:400] or it["summary"][:160],
-                          category=str(a.get("category", "News"))[:40] or "News", ai_analyzed=True)
+                          category=str(a.get("category", "News"))[:40] or "News", ai_analyzed=True,
+                          ai_war=a.get("war") if isinstance(a.get("war"), bool) else None,
+                          ai_trump=a.get("trump") if isinstance(a.get("trump"), bool) else None)
             print(f"  ✓ Batch {start // GEMINI_BATCH + 1}: analyzed {len(by_id)}/{len(batch)} ({_working_model})")
         except Exception as e:
             print(f"  ✗ AI error: {e}")
@@ -1047,7 +1166,11 @@ def main():
     social_items = fetch_social_items(seen)
     print(f"  ✓ Got {len(social_items)} social items")
 
-    items = rss_items + reddit_items + social_items
+    print("[Fetch] War and Donald Trump searches...")
+    topic_items = fetch_topic_items(seen)
+    print(f"  ✓ Got {len(topic_items)} topic items")
+
+    items = rss_items + reddit_items + social_items + topic_items
     save_health()
 
     if not items and cache:
@@ -1065,6 +1188,12 @@ def main():
 
     print("[AI] Analyzing impact with Gemini...")
     items = analyze_with_ai(items, cache)
+
+    tag_topics(items)
+    print(f"  ✓ Tagged {sum('War' in i['topics'] for i in items)} war and "
+          f"{sum('Donald Trump' in i['topics'] for i in items)} Donald Trump stories")
+    trump_since, trump_archive = update_trump_archive(items)
+    print(f"  ✓ Trump archive: {len(trump_archive)} stories since {trump_since[:10]}")
 
     print("[Process] Grouping stories about the same event...")
     events = cluster_events(items)
@@ -1100,12 +1229,14 @@ def main():
         "count": len(items),
         "ai_model": _working_model if GEMINI_KEY else None,
         "translations": TRANSLATE_LANGS if GEMINI_KEY else [],
-        "sectors": list(SECTORS),
+        "sectors": [s for s in SECTORS][:1] + TOPIC_SECTIONS + [s for s in SECTORS][1:],
+        "trump_since": trump_since,
         "stats": {
             "rss": sum(1 for i in rss_items if i["source"] == "rss"),
             "google_news": sum(1 for i in rss_items if i["source"] == "google_news"),
             "reddit": len(reddit_items),
             "social": len(social_items),
+            "topic_search": len(topic_items),
             "duplicates_found": len(pairs),
             "multi_source_events": events,
             "with_image": sum(1 for i in items if i.get("image")),
@@ -1117,13 +1248,15 @@ def main():
         "source_health": health_list(),
         "quiz": quiz,
         "brief": brief,
+        # older Donald Trump stories (up to 30 days) that are no longer in the live feeds
+        "trump_archive": [e for e in trump_archive if e["id"] not in {i["id"] for i in items}],
         "items": items,
     }
 
     with open(NEWS_FILE, "w") as f:
         json.dump(output, f, indent=1, ensure_ascii=False)
     news_quiz.save_quiz(quiz)
-    save_snapshot(output)
+    save_snapshot({k: v for k, v in output.items() if k != "trump_archive"})
     points = build_history_index()
     pathlib.Path(".nojekyll").touch()
 

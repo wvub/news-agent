@@ -35,6 +35,8 @@ python -m http.server 8000   # then open http://localhost:8000
 - `news.json` — the dashboard feed
 - `history/` — timestamped snapshots (last 100) and `history_index.json` (summary used by the History tab)
 - `source_health.json` — per-feed success/failure counts, persisted between runs
+- `trump_archive.json` — every Donald Trump story from the last 30 days (feeds only carry recent stories)
+- `assets/earth.jpg` — the globe's Earth texture (NASA Blue Marble, public domain)
 - `daily_quiz.json` — the day's quiz (also embedded in `news.json`)
 - `fact_check_report.json` — stories flagged for fact-checking
 - `news_history.db` — local SQLite archive (gitignored, so it only grows on machines where you run the agent yourself)

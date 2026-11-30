@@ -163,6 +163,78 @@ footer { border-top: 6px solid var(--ink); padding: 16px 0 30px; display: flex; 
 footer b { color: var(--red); }
 footer strong { font-weight: 800; letter-spacing: -.02em; }
 
+
+/* ---------- world map ---------- */
+.worldmap { padding: 24px 0 18px; border-bottom: 6px solid var(--ink); position: relative; }
+.wm-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 12px; }
+.wm-head .label { font-weight: 800; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--red); }
+.wm-head h2 { font-weight: 800; font-size: 1.9rem; letter-spacing: -.04em; line-height: 1; margin-top: 6px; }
+.wm-key { display: flex; gap: 16px; font-size: .74rem; font-weight: 500; color: var(--grey); align-items: center; }
+.wm-key i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.wm-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) 1fr; gap: 0 40px; align-items: center; }
+.wm-globe { position: relative; overflow: hidden; }
+#globeWrap { width: 100%; aspect-ratio: 1; max-width: 620px; margin: 0 auto; touch-action: pan-y; cursor: grab;
+  background: radial-gradient(circle at 50% 50%, rgba(140,196,255,.18), transparent 62%); }
+#globeWrap:active { cursor: grabbing; }
+#globeWrap canvas { display: block; }
+.gm { position: relative; display: grid; place-items: center; border-radius: 50%; border: 2px solid #fff; background: var(--ink); color: #fff; padding: 0;
+  font: 800 12px Inter, Arial, sans-serif; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.35); transition: opacity .25s; }
+.gm.war { background: var(--red); }
+.gm span { font-size: max(10px, calc(var(--s) * .45)); }
+.gm.on { border-color: var(--ink); outline: 3px solid #fff; }
+.gm em { position: absolute; left: calc(100% + 6px); top: 50%; transform: translateY(-50%); font-style: normal; font: 800 11px Inter, Arial, sans-serif;
+  letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.9), 0 0 2px rgba(0,0,0,.9); pointer-events: none; }
+.wm-hint { text-align: center; font-size: .72rem; font-weight: 500; color: var(--grey); margin-top: 6px; }
+.hot { border-top: 4px solid var(--ink); }
+.hs { width: 100%; display: grid; grid-template-columns: 40px 1fr auto; gap: 10px; align-items: center; text-align: left; border: 0; border-bottom: 1px solid var(--ink); background: none; padding: 10px 0; cursor: pointer; }
+.hs .n { font-weight: 800; color: var(--light); font-size: 1.2rem; letter-spacing: -.04em; }
+.hs b { display: block; font-size: 1rem; font-weight: 800; letter-spacing: -.02em; }
+.hs small { display: block; font-size: .78rem; color: var(--grey); margin-top: 2px; line-height: 1.35; }
+.hs .c { font-weight: 800; font-size: 1.4rem; letter-spacing: -.04em; }
+.hs .c.war { color: var(--red); }
+.hs:hover b, .hs.on b { color: var(--red); }
+.wm-tip { position: absolute; pointer-events: none; background: var(--ink); color: #fff; padding: 12px 14px; max-width: 320px; font-size: .8rem; line-height: 1.4; z-index: 5; display: none; }
+.wm-tip b { display: block; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--red); margin-bottom: 6px; }
+.wm-tip div + div { margin-top: 6px; padding-top: 6px; border-top: 1px solid #333; }
+.placebar { display: flex; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--ink); font-weight: 700; font-size: .9rem; }
+.placebar button { border: 1px solid var(--ink); background: none; padding: 4px 10px; font-weight: 700; cursor: pointer; font-size: .78rem; }
+.placebar button:hover { background: var(--ink); color: #fff; }
+
+/* ---------- topic sections ---------- */
+.topic-head { padding: 28px 0 20px; border-bottom: 6px solid var(--ink); display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: end; }
+.topic-head .label { font-weight: 800; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--red); }
+.topic-head h2 { font-weight: 800; font-size: clamp(2.6rem, 7vw, 5.6rem); letter-spacing: -.05em; line-height: .9; margin-top: 8px; }
+.topic-head p { color: var(--grey); margin-top: 12px; font-size: .95rem; max-width: 62ch; }
+.topic-head .big { text-align: right; } .topic-head .big b { display: block; font-size: 4rem; font-weight: 800; letter-spacing: -.05em; line-height: 1; color: var(--red); }
+.topic-head .big span { font-size: .78rem; font-weight: 500; }
+.zones { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0 28px; padding: 8px 0 18px; border-bottom: 1px solid var(--ink); }
+.zone { border: 0; border-top: 1px solid var(--ink); background: none; text-align: left; padding: 12px 0; cursor: pointer; display: flex; justify-content: space-between; align-items: baseline; }
+.zone b { font-size: 1.05rem; font-weight: 800; letter-spacing: -.02em; } .zone span { font-weight: 800; color: var(--red); font-size: 1.3rem; }
+.zone:hover b { color: var(--red); }
+.chips { display: flex; gap: 0; border-bottom: 1px solid var(--ink); overflow-x: auto; scrollbar-width: none; }
+.chips button { flex: 0 0 auto; border: 0; background: none; padding: 12px 20px 12px 0; font-weight: 700; font-size: .86rem; cursor: pointer; }
+.chips button sup { color: var(--grey); font-weight: 500; margin-left: 2px; }
+.chips button.on { color: var(--red); }
+.timeline { padding: 10px 0 30px; }
+.day { display: grid; grid-template-columns: 170px 1fr; gap: 0 28px; border-top: 4px solid var(--ink); padding: 14px 0 6px; }
+.day h3 { font-size: 1.5rem; font-weight: 800; letter-spacing: -.04em; line-height: 1; }
+.day h3 small { display: block; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--grey); margin-top: 6px; }
+.tl { display: grid; grid-template-columns: 1fr 120px; gap: 16px; padding: 0 0 14px; margin-bottom: 14px; border-bottom: 1px solid var(--light); }
+.tl:last-child { border-bottom: 0; }
+.tl h4 { font-size: 1.15rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.22; }
+.tl h4 a { text-decoration: none; } .tl h4 a:hover { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.tl p { font-size: .9rem; line-height: 1.5; color: #2a2a2a; margin-top: 6px; }
+.tl .tag { display: inline-block; font-size: .66rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; background: var(--ink); color: #fff; padding: 3px 7px; margin-top: 8px; margin-right: 4px; }
+.tl .tag.red { background: var(--red); }
+.tl img { width: 120px; height: 80px; object-fit: cover; background: var(--wash); }
+@media (max-width: 700px) {
+  .topic-head { grid-template-columns: 1fr; } .topic-head .big { text-align: left; }
+  .day { grid-template-columns: 1fr; gap: 10px; }
+  .tl { grid-template-columns: 1fr 84px; } .tl img { width: 84px; height: 60px; }
+  .wm-grid { grid-template-columns: 1fr; }
+  .wm-side { margin-top: 10px; }
+  .hs small { display: none; }
+}
 @media (max-width: 900px) {
   .w { padding: 0 16px; }
   .lead, .list { grid-column: 1 / 13; border-right: 0; padding-right: 0; }
@@ -217,7 +289,9 @@ footer strong { font-weight: 800; letter-spacing: -.02em; }
   <section class="panel active" id="panel-news">
     <nav class="sections" id="sections"></nav>
     <div class="controls" id="controls"></div>
+    <div id="topicHead"></div>
     <div id="brief"></div>
+    <div id="worldmap"></div>
     <div id="front"></div>
     <div class="count" id="countLine"></div>
     <div class="cards" id="feed"></div>
@@ -283,7 +357,11 @@ const cut = (s, n) => (s = String(s || "")).length > n ? s.slice(0, n - 1) + "�
 const imp = i => i.impact?.includes("High") ? "high" : i.impact?.includes("Low") ? "low" : "med";
 const impWord = i => ({ high: "High", med: "Medium", low: "Low" })[imp(i)];
 const sentClass = l => l?.startsWith("Positive") ? "pos" : l?.startsWith("Negative") ? "neg" : "neu";
-const sectorList = () => ["All", ...(DATA.sectors || DEFAULT_SECTORS)];
+const sectorList = () => {
+  const base = (DATA.sectors || DEFAULT_SECTORS).map(x => x === "Americas" ? "America" : x).filter(x => !TOPICS.includes(x));
+  const at = Math.max(0, base.indexOf("World") + 1);
+  return ["All", ...base.slice(0, at), ...TOPICS, ...base.slice(at)];
+};
 const pad = n => String(n).padStart(2, "0");
 function timeAgo(s) {
   const t = Date.parse(s); if (!t) return "";
@@ -348,7 +426,7 @@ async function load() {
     DATA = await r.json();
   } catch (e) { document.getElementById("updated").textContent = "Waiting for first update…"; return; }
   ALL = DATA.items || [];
-  BYID = Object.fromEntries(ALL.map(i => [i.id, i]));
+  BYID = Object.fromEntries([...(DATA.trump_archive || []), ...ALL].map(i => [i.id, i]));
   const ageMin = DATA.updated_iso ? (Date.now() - Date.parse(DATA.updated_iso)) / 60000 : 0;
   const live = document.getElementById("live");
   const stale = ageMin > 150;  // updates run hourly; GitHub sometimes starts them late
@@ -377,7 +455,7 @@ function renderFilters() {
   if (currentFilter !== "All" && !sectorList().includes(currentFilter)) currentFilter = "All";
   document.getElementById("sections").innerHTML = sectorList().map(s =>
     `<button class="sec ${s === currentFilter ? "on" : ""}" data-sector="${esc(s)}">${esc(s)}</button>`).join("");
-  document.querySelectorAll("#sections .sec").forEach(b => b.onclick = () => { currentFilter = b.dataset.sector; renderFilters(); render(); });
+  document.querySelectorAll("#sections .sec").forEach(b => b.onclick = () => { currentFilter = b.dataset.sector; placeFilter = null; trumpTopic = "All"; renderFilters(); render(); });
   const sources = [...new Set(ALL.map(i => i.source))];
   const opt = (v, t, cur) => `<option value="${esc(v)}" ${v === cur ? "selected" : ""}>${esc(t)}</option>`;
   document.getElementById("controls").innerHTML = `
@@ -427,12 +505,227 @@ function card(i) {
   </article>`;
 }
 
+
+/* ---------- topics: War and Donald Trump ---------- */
+const TOPICS = ["War", "Donald Trump"];
+const WAR_STRONG = /\b(airstrikes?|air strikes?|drone (?:strike|attack)s?|shelling|bombardment|bombing|ceasefire|cease-fire|truce|invasion|invaded|troops|missiles?|hostages?|front ?line|artillery|armed forces|armed groups?|militants?|rebels?|insurgents?|hamas|hezbollah|houthis?|rsf|genocide|massacre|warships?|war crimes?|killed in (?:an? )?(?:strike|attack|raid|bombing))\b/gi;
+const WAR_WEAK = /\b(war|wars|warfare|military|army|soldiers|conflict|fighting|clashes|coup|nato|offensive|nuclear weapons?|defen[cs]e pact|occupation)\b/gi;
+const NOT_WAR = /\b(trade|price|culture|tariff|console|streaming|talent|bidding|chip|browser|format) wars?\b/gi;
+function warScore(t) {
+  t = t.replace(NOT_WAR, "");
+  return (t.match(WAR_STRONG) || []).length * 2 + new Set((t.match(WAR_WEAK) || []).map(w => w.toLowerCase())).size;
+}
+const TRUMP_RE = /\btrump\b/i;
+function topicsOf(i) {
+  if (Array.isArray(i.topics)) return i.topics;
+  const t = [i.title, i.summary, i.summary_short, i.why].join(" "), out = [];
+  if (warScore(t) >= 2 && !["Sports", "Entertainment"].includes(i.sector)) out.push("War");
+  if (TRUMP_RE.test(t)) out.push("Donald Trump");
+  return (i.topics = out);
+}
+const inSection = (i, f) => f === "All" || i.sector === f || (f === "Americas" && i.sector === "America") || topicsOf(i).includes(f);
+const TRUMP_TOPICS = [
+  ["War & peace", /\b(war|peace|ceasefire|ukraine|russia|putin|zelensky|israel|gaza|hamas|iran|nato|troops|military|missile|strike)\b/i],
+  ["Economy & trade", /\b(tariffs?|trade|economy|economic|inflation|fed|federal reserve|stocks?|markets?|tax|taxes|jobs|prices|dollar)\b/i],
+  ["Courts & law", /\b(court|judge|lawsuit|legal|indict\w*|trial|ruling|supreme court|justice department|doj|prosecutors?|pardon)\b/i],
+  ["Immigration", /\b(immigra\w*|border|deport\w*|migrants?|asylum|ice)\b/i],
+  ["Politics", /\b(election|congress|senate|house|republicans?|democrats?|midterms?|polls?|campaign|cabinet|white house|governor|vote)\b/i],
+  ["World leaders", /\b(china|xi|india|modi|europe|eu|summit|diplomat\w*|foreign|macron|starmer|meets?|talks|visit)\b/i],
+];
+let trumpTopic = "All";
+
+/* ---------- live world map ---------- */
+const PLACES = [
+  ["United States", "united states|american|americans|white house|pentagon|congress|trump|biden|washington dc", -98, 39, "US|U\\.S\\.|USA"],
+  ["Canada", "canada|canadian|ottawa|carney", -100, 57], ["Mexico", "mexico|mexican", -102, 23], ["Cuba", "cuba|cuban", -79, 22],
+  ["Haiti", "haiti|haitian", -72.5, 19], ["Venezuela", "venezuela|venezuelan|maduro", -66, 7], ["Colombia", "colombia|colombian", -74, 4],
+  ["Brazil", "brazil|brazilian|lula", -52, -10], ["Peru", "peru|peruvian", -75, -9], ["Chile", "chile|chilean", -71, -33],
+  ["Argentina", "argentina|argentine|argentinian|milei", -64, -34],
+  ["United Kingdom", "britain|british|england|scotland|wales|london|downing street|starmer", -2, 53, "UK|U\\.K\\."], ["Ireland", "ireland|irish", -8, 53],
+  ["France", "france|french|paris|macron", 2, 47], ["Spain", "spain|spanish|spaniards|madrid|sánchez|sanchez", -4, 40],
+  ["Portugal", "portugal|portuguese", -8, 39.5], ["Germany", "germany|german|berlin|merz", 10, 51], ["Italy", "italy|italian|rome|meloni", 12.5, 42.5],
+  ["Netherlands", "netherlands|dutch|amsterdam", 5.3, 52.2], ["Belgium", "belgium|belgian|brussels", 4.5, 50.6], ["Switzerland", "switzerland|swiss|geneva", 8.2, 46.8],
+  ["Poland", "poland|polish|warsaw", 19, 52], ["Sweden", "sweden|swedish", 16, 62], ["Norway", "norway|norwegian", 9, 61], ["Finland", "finland|finnish", 26, 64],
+  ["Denmark", "denmark|danish|greenland", 10, 56], ["Hungary", "hungary|hungarian|orban|orbán", 19.5, 47], ["Romania", "romania|romanian", 25, 46],
+  ["Serbia", "serbia|serbian", 21, 44], ["Greece", "greece|greek|athens", 22, 39], ["Ukraine", "ukraine|ukrainian|kyiv|kiev|zelensky|zelenskyy", 31, 49],
+  ["Russia", "russia|russian|moscow|kremlin|putin", 45, 57], ["Turkey", "türkiye|turkish|ankara|istanbul|erdogan|erdoğan", 35, 39, "Turkey"],
+  ["Armenia", "armenia|armenian", 45, 40.1], ["Azerbaijan", "azerbaijan|azerbaijani", 47.5, 40.3], ["Kazakhstan", "kazakhstan|kazakh", 67, 48],
+  ["Israel", "israel|israeli|israelis|netanyahu|jerusalem|tel aviv|eisenkot|idf", 35, 31.8], ["Gaza / Palestine", "gaza|palestinian|palestinians|palestine|west bank|hamas", 33.6, 30.6],
+  ["Lebanon", "lebanon|lebanese|beirut|hezbollah", 36, 34.2], ["Syria", "syria|syrian|damascus", 38.5, 35], ["Iraq", "iraq|iraqi|baghdad", 44, 33],
+  ["Iran", "iran|iranian|iranians|tehran|khamenei", 53, 32.5], ["Saudi Arabia", "saudi|riyadh|jeddah", 45, 24], ["Yemen", "yemen|yemeni|houthi|houthis", 48, 15.5],
+  ["UAE", "emirates|emirati|dubai|abu dhabi", 54, 24, "UAE"], ["Qatar", "qatar|qatari|doha", 51.2, 25.3],
+  ["Egypt", "egypt|egyptian|cairo", 30, 27], ["Libya", "libya|libyan", 17, 27], ["Tunisia", "tunisia|tunisian", 9.5, 34], ["Algeria", "algeria|algerian", 3, 28],
+  ["Morocco", "morocco|moroccan", -6, 32], ["Sudan", "sudan|sudanese|khartoum|darfur|rsf|el fasher", 30, 15], ["Ethiopia", "ethiopia|ethiopian", 39.5, 9],
+  ["Somalia", "somalia|somali", 46, 6], ["Kenya", "kenya|kenyan|nairobi|ruto", 38, 0.5], ["Uganda", "uganda|ugandan", 32.3, 1.4], ["Tanzania", "tanzania|tanzanian", 35, -6],
+  ["DR Congo", "congo|congolese|kinshasa|goma|m23", 23.6, -2.9, "DRC"], ["Nigeria", "nigeria|nigerian|nigerians|lagos|abuja|tinubu|inec", 8, 9.5],
+  ["Ghana", "ghana|ghanaian", -1, 7.9], ["Mali", "mali|malian|bamako", -2, 17], ["Niger", "niger|nigerien", 8, 17], ["Burkina Faso", "burkina", -1.6, 12.3],
+  ["South Africa", "south africa|south african|johannesburg|cape town|ramaphosa", 25, -29],
+  ["India", "india|indian|indians|delhi|mumbai|modi|bjp|lok sabha|rahul gandhi|kerala|tamil nadu|bengal", 78, 22],
+  ["Pakistan", "pakistan|pakistani|islamabad|karachi|lahore", 69, 30], ["Afghanistan", "afghanistan|afghan|taliban|kabul", 66, 34],
+  ["Bangladesh", "bangladesh|bangladeshi|dhaka", 90, 24], ["Nepal", "nepal|nepali|nepalese|kathmandu", 84, 28], ["Sri Lanka", "sri lanka|sri lankan|colombo", 80.7, 7.8],
+  ["China", "china|chinese|beijing|xi jinping|shanghai", 104, 35], ["Taiwan", "taiwan|taiwanese|taipei", 121, 23.7], ["Hong Kong", "hong kong", 114.2, 22.3],
+  ["North Korea", "north korea|north korean|pyongyang|kim jong", 127, 40], ["South Korea", "south korea|south korean|seoul", 127.8, 36.5],
+  ["Japan", "japan|japanese|tokyo|takaichi", 138, 36], ["Philippines", "philippines|philippine|filipino|manila|duterte|marcos", 122, 12],
+  ["Vietnam", "vietnam|vietnamese|hanoi", 106, 16], ["Thailand", "thailand|thai|bangkok", 101, 15], ["Myanmar", "myanmar|burma|burmese", 96, 21],
+  ["Malaysia", "malaysia|malaysian|kuala lumpur", 102, 4], ["Singapore", "singapore|singaporean", 103.8, 1.35], ["Indonesia", "indonesia|indonesian|jakarta", 113, -1],
+  ["Australia", "australia|australian|australians|sydney|canberra|melbourne|albanese", 134, -25], ["New Zealand", "new zealand", 172, -41],
+].map(([name, words, lon, lat, cs]) => ({ name, lon, lat, re: new RegExp(`\\b(?:${words})\\b`, "i"), cs: cs ? new RegExp(`\\b(?:${cs})\\b`) : null }));
+let placeFilter = null;
+function placesOf(i) {
+  if (i._places) return i._places;
+  const t = [i.title, i.summary_short || i.summary].join(" ");
+  return (i._places = PLACES.filter(p => p.re.test(t) || (p.cs && p.cs.test(t))).map(p => p.name));
+}
+/* globe: a real Earth (NASA Blue Marble texture) rendered with globe.gl / three.js, loaded only when needed */
+const GLOBE_LIB = "https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js";
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let globeLib = null, G = null, GSPOTS = [], resumeAt = 0;
+function loadGlobeLib() {
+  return globeLib || (globeLib = new Promise((ok, fail) => {
+    const sc = document.createElement("script"); sc.src = GLOBE_LIB; sc.onload = ok; sc.onerror = fail; document.head.appendChild(sc);
+  }));
+}
+function labelled(spots) {
+  const out = new Set(), taken = [];
+  [...spots].sort((a, b) => b.items.length - a.items.length).forEach(sp => {
+    const max = ((document.getElementById("globeWrap") || {}).clientWidth || 600) < 480 ? 5 : 8;
+    if (out.size >= max || taken.some(t => Math.hypot(t.lon - sp.lon, t.lat - sp.lat) < 11)) return;
+    out.add(sp.name); taken.push(sp);
+  });
+  return out;
+}
+function markerEl(sp) {
+  const n = sp.items.length, w = (document.getElementById("globeWrap") || {}).clientWidth || 600;
+  const size = Math.round((12 + Math.sqrt(n) * 6) * Math.max(0.75, Math.min(1, w / 560)));
+  const el = document.createElement("button");
+  el.className = `gm ${sp.war ? "war" : ""} ${placeFilter === sp.name ? "on" : ""}`;
+  el.style.width = el.style.height = size + "px"; el.style.setProperty("--s", size + "px");
+  el.setAttribute("aria-label", `${sp.name}: ${n} ${n > 1 ? "stories" : "story"}`);
+  el.innerHTML = `${size >= 19 ? `<span>${n}</span>` : ""}${sp.label ? `<em>${esc(sp.name)}</em>` : ""}`;
+  el.onpointerenter = e => e.pointerType === "mouse" && showTip(sp, e);
+  el.onpointerleave = () => showTip(null);
+  el.onclick = e => { e.stopPropagation(); showTip(null); flyTo(sp.name); setPlace(placeFilter === sp.name ? null : sp.name); };
+  return el;
+}
+function showTip(sp, ev) {
+  const tip = document.getElementById("wmTip"), box = document.querySelector(".worldmap");
+  if (!tip) return;
+  if (!sp) { tip.style.display = "none"; return; }
+  tip.innerHTML = `<b>${esc(sp.name)} — ${sp.items.length} ${sp.items.length > 1 ? "stories" : "story"}</b>` + sp.items.slice(0, 3).map(i => `<div>${esc(cut(titleOf(i), 110))}</div>`).join("");
+  const rb = box.getBoundingClientRect();
+  tip.style.display = "block";
+  tip.style.left = Math.max(0, Math.min(ev.clientX - rb.left + 14, rb.width - 330)) + "px"; tip.style.top = (ev.clientY - rb.top + 14) + "px";
+}
+function flyTo(name) {
+  const p = PLACES.find(x => x.name === name); if (!p || !G) return;
+  G.controls().autoRotate = false; resumeAt = Date.now() + 8000;
+  G.pointOfView({ lat: Math.max(-35, Math.min(50, p.lat)), lng: p.lon, altitude: 1.6 }, reduceMotion ? 0 : 1000);
+}
+function sizeGlobe() {
+  const wrap = document.getElementById("globeWrap"); if (!wrap || !G) return;
+  const w = Math.round(wrap.clientWidth); G.width(w).height(w);
+}
+async function mountGlobe() {
+  const wrap = document.getElementById("globeWrap"); if (!wrap || wrap.dataset.mounted) return;
+  wrap.dataset.mounted = 1;
+  try { await loadGlobeLib(); } catch (e) { wrap.innerHTML = `<p class="empty">The globe could not load. The list still works.</p>`; return; }
+  if (!document.body.contains(wrap)) return;
+  G = Globe({ animateIn: !reduceMotion })(wrap)
+    .backgroundColor("rgba(0,0,0,0)")
+    .globeImageUrl("assets/earth.jpg")
+    .showAtmosphere(true).atmosphereColor("#8cc4ff").atmosphereAltitude(0.16)
+    .htmlLat(d => d.lat).htmlLng(d => d.lon).htmlAltitude(0.005).htmlElement(markerEl)
+    .htmlElementVisibilityModifier((el, visible) => { el.style.opacity = visible ? 1 : 0; el.style.pointerEvents = visible ? "auto" : "none"; })
+    .ringLat(d => d.lat).ringLng(d => d.lon).ringColor(() => t => `rgba(255,42,26,${(1 - t) * 0.9})`)
+    .ringMaxRadius(d => 3 + Math.sqrt(d.items.length) * 1.5).ringPropagationSpeed(2.2).ringRepeatPeriod(1300);
+  try { G.lights().forEach(l => l.intensity *= l.isAmbientLight ? 2.2 : 1.25); } catch (e) {}
+  const c = G.controls(); c.enableZoom = false; c.autoRotate = !reduceMotion; c.autoRotateSpeed = 0.55;
+  c.addEventListener("start", () => { c.autoRotate = false; resumeAt = Date.now() + 6000; showTip(null); });
+  G.pointOfView({ lat: 22, lng: 35, altitude: 1.75 });
+  const g = G, ro = new ResizeObserver(sizeGlobe), io = new IntersectionObserver(es => es[0].isIntersecting ? g.resumeAnimation() : g.pauseAnimation());
+  ro.observe(wrap); io.observe(wrap); sizeGlobe();
+  const timer = setInterval(() => { if (!reduceMotion && !c.autoRotate && Date.now() > resumeAt) c.autoRotate = true; }, 1000);
+  g._cleanup = () => { ro.disconnect(); io.disconnect(); clearInterval(timer); g.pauseAnimation(); };
+  updateGlobe();
+}
+function updateGlobe() {
+  if (!G) return;
+  const lab = labelled(GSPOTS);
+  const data = GSPOTS.map(sp => ({ ...sp, label: lab.has(sp.name) }));
+  G.htmlElementsData(data).ringsData(reduceMotion ? [] : data.filter(d => d.war));
+}
+function renderMap(list, opts = {}) {
+  const el = document.getElementById("worldmap");
+  if (!opts.show) { if (G) { G._cleanup && G._cleanup(); G._destructor && G._destructor(); } G = null; el.innerHTML = ""; GSPOTS = []; return; }
+  const by = {};
+  list.forEach(i => placesOf(i).forEach(name => (by[name] = by[name] || []).push(i)));
+  GSPOTS = PLACES.filter(p => by[p.name]).map(p => ({ name: p.name, lon: p.lon, lat: p.lat, items: by[p.name], war: by[p.name].some(i => topicsOf(i).includes("War")) }));
+  const hot = [...GSPOTS].sort((a, b) => b.items.length - a.items.length || b.war - a.war).slice(0, 8);
+  if (!el.querySelector("#globeWrap")) {
+    el.innerHTML = `<section class="worldmap"><div class="wm-grid">
+      <div class="wm-globe"><div id="globeWrap" aria-label="Spinning Earth showing where today's news is happening"></div><div class="wm-hint">Drag to spin — tap a dot</div></div>
+      <div class="wm-side"><div class="wm-head"><div><div class="label" id="wmLabel"></div><h2 id="wmTitle"></h2></div>
+        <div class="wm-key"><span><i style="background:var(--red)"></i>Conflict</span><span><i style="background:var(--ink)"></i>Other news</span></div></div>
+        <div class="hot" id="wmHot"></div><div id="wmPlace"></div></div></div><div class="wm-tip" id="wmTip"></div></section>`;
+    G = null; mountGlobe();
+  }
+  document.getElementById("wmLabel").textContent = "■ " + (opts.label || "The world now");
+  document.getElementById("wmTitle").textContent = opts.title || `${GSPOTS.length} countries in the news`;
+  document.getElementById("wmHot").innerHTML = hot.map((sp, n) => `<button class="hs ${sp.name === placeFilter ? "on" : ""}" data-place="${esc(sp.name)}">
+    <span class="n">${pad(n + 1)}</span><span><b>${esc(sp.name)}</b><small>${esc(cut(titleOf(sp.items[0]), 70))}</small></span><span class="c ${sp.war ? "war" : ""}">${sp.items.length}</span></button>`).join("");
+  document.querySelectorAll("#wmHot .hs").forEach(b => b.onclick = () => { flyTo(b.dataset.place); setPlace(placeFilter === b.dataset.place ? null : b.dataset.place); });
+  document.getElementById("wmPlace").innerHTML = placeFilter ? `<div class="placebar">Showing stories about ${esc(placeFilter)} <button onclick="setPlace(null)">✕ Clear</button></div>` : "";
+  updateGlobe();
+}
+function setPlace(name) {
+  placeFilter = name; render();
+  if (name) document.getElementById("countLine").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+/* ---------- topic section headers ---------- */
+function renderTopicHead(list) {
+  const el = document.getElementById("topicHead");
+  if (currentFilter === "War") {
+    const zones = {};
+    list.forEach(i => placesOf(i).filter(n => n !== "United States").forEach(n => zones[n] = (zones[n] || 0) + 1));
+    const top = Object.entries(zones).sort((a, b) => b[1] - a[1]).slice(0, 12);
+    el.innerHTML = `<div class="topic-head"><div><div class="label">■ Section</div><h2>War</h2>
+      <p>Armed conflict, military moves and ceasefire talks from every region, gathered from all our sources.</p></div>
+      <div class="big"><b>${list.length}</b><span>stories right now</span></div></div>
+      ${top.length ? `<div class="zones">${top.map(([n, c]) => `<button class="zone" onclick="setPlace('${esc(n)}')"><b>${esc(n)}</b><span>${c}</span></button>`).join("")}</div>` : ""}`;
+  } else el.innerHTML = "";
+}
+function dayKey(i) { const t = Date.parse(i.published) || Date.parse(i.first_seen) || Date.now(); return new Date(t).toISOString().slice(0, 10); }
+function renderTrump(list) {
+  const counts = Object.fromEntries(TRUMP_TOPICS.map(([n, re]) => [n, list.filter(i => re.test([i.title, i.summary_short, i.summary].join(" "))).length]));
+  const shown = trumpTopic === "All" ? list : list.filter(i => TRUMP_TOPICS.find(t => t[0] === trumpTopic)[1].test([i.title, i.summary_short, i.summary].join(" ")));
+  const days = {};
+  [...shown].sort((a, b) => (Date.parse(b.published) || 0) - (Date.parse(a.published) || 0)).forEach(i => (days[dayKey(i)] = days[dayKey(i)] || []).push(i));
+  const since = DATA.trump_since ? new Date(DATA.trump_since) : null;
+  document.getElementById("topicHead").innerHTML = `<div class="topic-head"><div><div class="label">■ Section — the last 30 days</div><h2>Donald<br>Trump</h2>
+    <p>Every major story about the US president from all our sources: war and peace, the economy, the courts, immigration and more.${since ? ` Archive running since ${since.toLocaleDateString("en-GB", { day: "numeric", month: "short" })}.` : ""}</p></div>
+    <div class="big"><b>${list.length}</b><span>stories</span></div></div>
+    <div class="chips"><button class="${trumpTopic === "All" ? "on" : ""}" data-t="All">All<sup>${list.length}</sup></button>${TRUMP_TOPICS.map(([n]) =>
+      `<button class="${trumpTopic === n ? "on" : ""}" data-t="${esc(n)}">${esc(n)}<sup>${counts[n]}</sup></button>`).join("")}</div>`;
+  document.querySelectorAll(".chips button").forEach(b => b.onclick = () => { trumpTopic = b.dataset.t; render(); });
+  document.getElementById("front").innerHTML = `<div class="timeline">${Object.entries(days).map(([d, its]) => {
+    const dt = new Date(d + "T12:00:00Z");
+    return `<div class="day"><h3>${dt.toLocaleDateString("en-GB", { day: "numeric", month: "short" })}<small>${dt.toLocaleDateString("en-GB", { weekday: "long" })} — ${its.length} ${its.length > 1 ? "stories" : "story"}</small></h3><div>
+      ${its.map(i => `<div class="tl"><div><h4>${link(i, titleOf(i))}</h4>${summaryOf(i) ? `<p>${esc(summaryOf(i))}</p>` : ""}${meta(i)}
+        ${TRUMP_TOPICS.filter(([, re]) => re.test([i.title, i.summary_short, i.summary].join(" "))).slice(0, 2).map(([n]) => `<span class="tag ${n === "War & peace" ? "red" : ""}">${esc(n)}</span>`).join("")}</div>${pic(i, "")}</div>`).join("")}
+    </div></div>`; }).join("") || `<p class="empty">No stories in this topic yet.</p>`}</div>`;
+  document.getElementById("countLine").innerHTML = "";
+  document.getElementById("feed").innerHTML = "";
+}
+
 function filtered() {
   const narrowed = query || srcFilter !== "all";
   // one card per event: hide stories folded into another, unless that event's main card lives in another section
-  let list = ALL.filter(i => narrowed || i.primary !== false ||
-    (currentFilter !== "All" && (BYID[i.event_of] || {}).sector !== currentFilter));
-  if (currentFilter !== "All") list = list.filter(i => i.sector === currentFilter);
+  const base = currentFilter === "Donald Trump" ? ALL.concat(DATA.trump_archive || []) : ALL;
+  let list = base.filter(i => narrowed || i.primary !== false ||
+    (currentFilter !== "All" && !inSection(BYID[i.event_of] || {}, currentFilter)));
+  if (currentFilter !== "All") list = list.filter(i => inSection(i, currentFilter));
+  if (placeFilter) list = list.filter(i => placesOf(i).includes(placeFilter));
   if (srcFilter !== "all") list = list.filter(i => i.source === srcFilter);
   if (impFilter !== "all") list = list.filter(i => impWord(i) === impFilter);
   if (sentFilter !== "all") list = list.filter(i => sentClass(i.sentiment_label) === sentFilter);
@@ -444,7 +737,16 @@ function filtered() {
 function render() {
   renderBrief();
   const list = filtered();
-  const showFront = !query && srcFilter === "all" && impFilter === "all" && sentFilter === "all" && list.length >= 8;
+  const plain = !query && srcFilter === "all" && impFilter === "all" && sentFilter === "all";
+  if (currentFilter === "Donald Trump") { renderMap([], {}); return renderTrump(list); }
+  renderTopicHead(list);
+  if (currentFilter === "All" || currentFilter === "War") {
+    const placeless = placeFilter ? (() => { const keep = placeFilter; placeFilter = null; const l = filtered(); placeFilter = keep; return l; })() : list;
+    renderMap(placeless, currentFilter === "War"
+      ? { show: plain, label: "Conflict map", title: "Where the fighting is" }
+      : { show: plain });
+  } else renderMap([], {});
+  const showFront = plain && !placeFilter && list.length >= 8;
   const front = showFront ? list.slice(0, 7) : [];
   const rest = showFront ? list.slice(7) : list;
   if (showFront) {

@@ -40,6 +40,9 @@ An intelligent news aggregation system that fetches, analyzes, and visualizes ne
 - **Health Dashboard** - Visual indicator of source reliability
 
 ### Interactive Dashboard
+- **Live Earth** - A spinning 3D Earth (NASA Blue Marble) with a dot for every country in the news: red, pulsing dots are conflicts. Tap a dot or a hotspot to fly there and read its stories
+- **War** - Armed conflict and ceasefire news from every region, with a conflict map and a list of active zones
+- **Donald Trump** - A day-by-day timeline of the last 30 days, with filters for war & peace, economy, courts, immigration, politics and world leaders
 - **Neon UI** - Animated aurora backdrop, breaking-news ticker, lead story + bento grid, glass cards, dark/light themes
 - **Advanced Filtering** - By sector, source, impact, sentiment, and free text search
 - **Analytics Dashboard** - Charts for impact distribution, sentiment analysis, sector breakdown, source breakdown
@@ -173,7 +176,7 @@ REDDIT_MIN_SCORE = 20     # Min Reddit score to include
 ## 🌐 Supported News Sectors
 
 - **World** - BBC, Al Jazeera, NPR, Google News World
-- **Regions** - India (NDTV, The Hindu, Indian Express), Asia (BBC Asia, SCMP, CNA), Europe (BBC Europe, DW, France 24), Americas (NPR, CBC, BBC Latin America), Africa (BBC Africa, AllAfrica, Premium Times), Middle East (BBC, Middle East Eye, Times of Israel), each also with that region's Google News edition
+- **Regions** - India (NDTV, The Hindu, Indian Express), Asia (BBC Asia, SCMP, CNA), Europe (BBC Europe, DW, France 24), America (NPR, CBC, BBC Latin America), Africa (BBC Africa, AllAfrica, Premium Times), Middle East (BBC, Middle East Eye, Times of Israel), each also with that region's Google News edition
 - **Markets** - MarketWatch, CNBC, Bloomberg, Google News Business
 - **Tech/AI** - TechCrunch, The Verge, Ars Technica, Google News Technology, Hacker News, Product Hunt
 - **Crypto** - CoinDesk, Cointelegraph, Decrypt
