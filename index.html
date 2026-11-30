@@ -178,7 +178,7 @@ footer strong { font-weight: 800; letter-spacing: -.02em; }
 .wm-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 12px; }
 .wm-head .label { font-weight: 800; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--red); }
 .wm-head h2 { font-weight: 800; font-size: 1.9rem; letter-spacing: -.04em; line-height: 1; margin-top: 6px; }
-.wm-key { display: flex; gap: 16px; font-size: .74rem; font-weight: 500; color: var(--grey); align-items: center; }
+.wm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .74rem; font-weight: 500; color: var(--grey); align-items: center; }
 .wm-key i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
 .wm-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) 1fr; gap: 0 40px; align-items: center; }
 .wm-globe { position: relative; overflow: hidden; }
@@ -189,6 +189,21 @@ footer strong { font-weight: 800; letter-spacing: -.02em; }
 .gm { position: relative; display: grid; place-items: center; border-radius: 50%; border: 2px solid #fff; background: var(--ink); color: #fff; padding: 0;
   font: 800 12px Inter, Arial, sans-serif; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.35); transition: opacity .25s; }
 .gm.war { background: var(--red); }
+.gq { position: relative; border-radius: 50%; background: #ff9f1a; border: 2px solid #fff; padding: 0; cursor: pointer; box-shadow: 0 0 0 3px rgba(255,159,26,.35); transition: opacity .25s; }
+.gq em { position: absolute; left: calc(100% + 5px); top: 50%; transform: translateY(-50%); font: 800 10px Inter, Arial, sans-serif; font-style: normal; color: #fff; white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(0,0,0,.9); pointer-events: none; }
+.giss { position: relative; display: flex; align-items: center; gap: 3px; transition: opacity .25s; filter: drop-shadow(0 1px 3px rgba(0,0,0,.6)); cursor: default; }
+.giss span { font-size: 20px; line-height: 1; }
+.giss em { font: 800 10px Inter, Arial, sans-serif; font-style: normal; color: #fff; letter-spacing: .08em; background: #1f6feb; padding: 2px 5px; }
+.arc-tip { background: var(--ink); color: #fff; padding: 10px 12px; max-width: 300px; font: 500 12px/1.4 Inter, Arial, sans-serif; }
+.arc-tip b { display: block; color: var(--red); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
+.arc-tip div + div { margin-top: 4px; }
+.wm-key i.k-arc { width: 18px; height: 3px; border-radius: 0; background: linear-gradient(90deg, #d4d4d4, var(--ink)); vertical-align: 2px; }
+.wm-key i.k-q, .wm-live i.k-q { background: #ff9f1a; }
+.wm-live { display: flex; flex-direction: column; gap: 4px; font-size: .78rem; font-weight: 500; color: var(--grey); margin: -2px 0 12px; }
+.wm-live:empty { display: none; }
+.wm-live i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 7px; vertical-align: -1px; }
+.wm-live i.k-iss { background: #1f6feb; }
 .gm span { font-size: max(10px, calc(var(--s) * .45)); }
 .gm.on { border-color: var(--ink); outline: 3px solid #fff; }
 .gm em { position: absolute; left: calc(100% + 6px); top: 50%; transform: translateY(-50%); font-style: normal; font: 800 11px Inter, Arial, sans-serif;
@@ -703,10 +718,23 @@ async function mountGlobe() {
     .backgroundColor("rgba(0,0,0,0)")
     .globeImageUrl("assets/earth.jpg")
     .showAtmosphere(true).atmosphereColor("#8cc4ff").atmosphereAltitude(0.16)
-    .htmlLat(d => d.lat).htmlLng(d => d.lon).htmlAltitude(0.005).htmlElement(markerEl)
+    .htmlLat(d => d.lat).htmlLng(d => d.lon).htmlAltitude(d => d.kind === "iss" ? 0.07 : 0.005)
+    .htmlElement(d => d.kind === "quake" ? quakeEl(d) : d.kind === "iss" ? issEl(d) : markerEl(d))
     .htmlElementVisibilityModifier((el, visible) => { el.style.opacity = visible ? 1 : 0; el.style.pointerEvents = visible ? "auto" : "none"; })
-    .ringLat(d => d.lat).ringLng(d => d.lon).ringColor(() => t => `rgba(255,42,26,${(1 - t) * 0.9})`)
-    .ringMaxRadius(d => 3 + Math.sqrt(d.items.length) * 1.5).ringPropagationSpeed(2.2).ringRepeatPeriod(1300);
+    .ringLat(d => d.lat).ringLng(d => d.lon)
+    .ringColor(d => d.kind === "quake" ? (t => `rgba(255,159,26,${(1 - t) * 0.95})`) : (t => `rgba(255,42,26,${(1 - t) * 0.9})`))
+    .ringMaxRadius(d => d.kind === "quake" ? 1.5 + (d.mag - 4) * 1.6 : 3 + Math.sqrt(d.items.length) * 1.5)
+    .ringPropagationSpeed(d => d.kind === "quake" ? 1.4 : 2.2).ringRepeatPeriod(d => d.kind === "quake" ? 1800 : 1300)
+    // connection arcs: countries named in the same stories
+    .arcStartLat(d => d.a.lat).arcStartLng(d => d.a.lon).arcEndLat(d => d.b.lat).arcEndLng(d => d.b.lon)
+    .arcColor(d => d.war ? ["rgba(255,42,26,0.25)", "rgba(255,42,26,0.95)"] : ["rgba(255,255,255,0.2)", "rgba(255,255,255,0.9)"])
+    .arcStroke(d => Math.min(0.9, 0.3 + d.items.length * 0.12)).arcAltitudeAutoScale(0.32)
+    .arcDashLength(0.45).arcDashGap(0.25).arcDashInitialGap(() => Math.random()).arcDashAnimateTime(d => reduceMotion ? 0 : 2600)
+    .arcLabel(d => `<div class="arc-tip"><b>${esc(d.a.name)} ↔ ${esc(d.b.name)} — ${d.items.length} ${d.items.length > 1 ? "stories" : "story"}</b>${d.items.slice(0, 2).map(i => `<div>${esc(cut(titleOf(i), 90))}</div>`).join("")}</div>`)
+    .onArcClick(d => setPlace(d.b.name))
+    // the space station's recent orbit
+    .pathPoints(d => d.points).pathPointLat(p => p[0]).pathPointLng(p => p[1]).pathPointAlt(() => 0.07)
+    .pathColor(() => ["rgba(140,196,255,0)", "rgba(140,196,255,0.9)"]).pathStroke(1.2).pathTransitionDuration(0);
   try { G.lights().forEach(l => l.intensity *= l.isAmbientLight ? 2.2 : 1.25); } catch (e) {}
   const g0 = G;
   G.onGlobeReady(() => addDayNight(g0));
@@ -716,14 +744,108 @@ async function mountGlobe() {
   const g = G, ro = new ResizeObserver(sizeGlobe), io = new IntersectionObserver(es => es[0].isIntersecting ? g.resumeAnimation() : g.pauseAnimation());
   ro.observe(wrap); io.observe(wrap); sizeGlobe();
   const timer = setInterval(() => { if (!reduceMotion && !c.autoRotate && Date.now() > resumeAt) c.autoRotate = true; }, 1000);
-  g._cleanup = () => { ro.disconnect(); io.disconnect(); clearInterval(timer); clearInterval(g._sunTimer); g.pauseAnimation(); };
+  g._cleanup = () => { ro.disconnect(); io.disconnect(); clearInterval(timer); clearInterval(g._sunTimer); clearInterval(g._liveTimer); g.pauseAnimation(); };
   updateGlobe();
+  if (GL_OPTS.live) startLive(g);
 }
+let GL_OPTS = {}, GARCS = [];
+const LIVE = { quakes: [], iss: null, track: [] };
 function updateGlobe() {
   if (!G) return;
   const lab = labelled(GSPOTS);
   const data = GSPOTS.map(sp => ({ ...sp, label: lab.has(sp.name) }));
-  G.htmlElementsData(data).ringsData(reduceMotion ? [] : data.filter(d => d.war));
+  const live = GL_OPTS.live ? [...LIVE.quakes, ...(LIVE.iss ? [LIVE.iss] : [])] : [];
+  G.htmlElementsData([...data, ...live])
+   .ringsData(reduceMotion ? [] : [...data.filter(d => d.war), ...(GL_OPTS.live ? LIVE.quakes.filter(q => q.mag >= 5) : [])])
+   .arcsData(GARCS)
+   .pathsData(GL_OPTS.live && LIVE.track.length > 1 ? [{ points: LIVE.track }] : []);
+}
+// pairs of countries that appear in the same story, strongest links first
+function buildArcs(list, warOnly) {
+  const pairs = {};
+  list.forEach(i => {
+    const ps = [...new Set(placesOf(i))].slice(0, 4);
+    for (let a = 0; a < ps.length; a++) for (let b = a + 1; b < ps.length; b++) {
+      const key = [ps[a], ps[b]].sort().join("|");
+      (pairs[key] = pairs[key] || []).push(i);
+    }
+  });
+  const byName = Object.fromEntries(PLACES.map(p => [p.name, p]));
+  return Object.entries(pairs).map(([k, items]) => {
+    const [a, b] = k.split("|").map(n => byName[n]);
+    return { a, b, items, war: items.some(i => topicsOf(i).includes("War")) };
+  }).filter(x => x.a && x.b && Math.hypot(x.a.lon - x.b.lon, x.a.lat - x.b.lat) > 4 && (!warOnly || x.war))
+    .sort((x, y) => y.items.length - x.items.length || y.war - x.war).slice(0, 24);
+}
+/* ---------- live layer: earthquakes (USGS) and the International Space Station ---------- */
+const QUAKES_URL = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson";
+const ISS_URL = "https://api.wheretheiss.at/v1/satellites/25544";
+async function loadQuakes() {
+  try {
+    const r = await fetch(QUAKES_URL); if (!r.ok) return;
+    LIVE.quakes = ((await r.json()).features || []).map(f => ({
+      kind: "quake", lat: f.geometry.coordinates[1], lon: f.geometry.coordinates[0], depth: f.geometry.coordinates[2],
+      mag: +f.properties.mag || 0, place: f.properties.place || "", time: f.properties.time, url: f.properties.url,
+    })).filter(q => q.mag >= 4.5 && isFinite(q.lat) && isFinite(q.lon)).sort((a, b) => b.mag - a.mag).slice(0, 40);
+  } catch (e) {}
+}
+async function loadIss(first) {
+  try {
+    if (first) {  // the last ~90 minutes = about one orbit, as a trail
+      const now = Math.floor(Date.now() / 1000), ts = Array.from({ length: 10 }, (_, k) => now - (9 - k) * 540).join(",");
+      const r = await fetch(`${ISS_URL}/positions?timestamps=${ts}&units=kilometers`);
+      if (r.ok) LIVE.track = (await r.json()).map(p => [p.latitude, p.longitude]);
+    }
+    const r = await fetch(ISS_URL); if (!r.ok) return;
+    const p = await r.json();
+    if (!LIVE.iss) LIVE.iss = { kind: "iss", lat: p.latitude, lon: p.longitude };
+    else { LIVE.iss.lat = p.latitude; LIVE.iss.lon = p.longitude; }       // same object, so the dot glides
+    LIVE.iss.speed = Math.round(p.velocity || 27600); LIVE.iss.alt = Math.round(p.altitude || 420);
+    LIVE.iss.over = p.visibility === "daylight" ? "in sunlight" : "in Earth's shadow";
+    LIVE.track = [...LIVE.track, [p.latitude, p.longitude]].slice(-40);
+  } catch (e) {}
+}
+async function startLive(g) {
+  await Promise.all([loadQuakes(), loadIss(true)]);
+  if (G !== g) return;
+  updateGlobe(); renderLiveLine();
+  let tick = 0;
+  g._liveTimer = setInterval(async () => {
+    if (G !== g || document.hidden) return;
+    tick++;
+    await loadIss(false);
+    if (tick % 120 === 0) await loadQuakes();    // quakes every 10 minutes, the ISS every 5 seconds
+    if (G === g) { updateGlobe(); if (tick % 12 === 0) renderLiveLine(); }
+  }, 5000);
+}
+function quakeEl(q) {
+  const el = document.createElement("button");
+  const size = Math.round(8 + (q.mag - 4) * 6);
+  el.className = "gq"; el.style.width = el.style.height = size + "px";
+  el.setAttribute("aria-label", `Earthquake magnitude ${q.mag.toFixed(1)}, ${q.place}`);
+  el.innerHTML = q.mag >= 5.5 ? `<em>M${q.mag.toFixed(1)}</em>` : "";
+  el.onpointerenter = e => e.pointerType === "mouse" && showLiveTip(`<b>Earthquake — M${q.mag.toFixed(1)}</b><div>${esc(q.place)}</div><div>${esc(timeAgo(new Date(q.time).toISOString()))} · ${Math.round(q.depth)} km deep</div>`, e);
+  el.onpointerleave = () => showTip(null);
+  el.onclick = e => { e.stopPropagation(); if (q.url) window.open(q.url, "_blank", "noopener"); };
+  return el;
+}
+function issEl(s) {
+  const el = document.createElement("div");
+  el.className = "giss"; el.innerHTML = `<span>🛰</span><em>ISS</em>`;
+  el.onpointerenter = e => e.pointerType === "mouse" && showLiveTip(`<b>International Space Station</b><div>${s.alt || 420} km up · ${(s.speed || 27600).toLocaleString()} km/h</div><div>${esc(s.over || "")}</div>`, e);
+  el.onpointerleave = () => showTip(null);
+  return el;
+}
+function showLiveTip(html, ev) {
+  const tip = document.getElementById("wmTip"), box = document.querySelector(".worldmap"); if (!tip) return;
+  const rb = box.getBoundingClientRect(); tip.innerHTML = html; tip.style.display = "block";
+  tip.style.left = Math.max(0, Math.min(ev.clientX - rb.left + 14, rb.width - 330)) + "px"; tip.style.top = (ev.clientY - rb.top + 14) + "px";
+}
+function renderLiveLine() {
+  const el = document.getElementById("wmLive"); if (!el) return;
+  const q = LIVE.quakes, big = q[0];
+  el.innerHTML = (q.length ? `<span><i class="k-q"></i>${q.length} earthquake${q.length > 1 ? "s" : ""} M4.5+ today${big ? ` — strongest M${big.mag.toFixed(1)} ${esc(big.place.replace(/^\d+ km [NSEW]+ of /, "near "))}` : ""}</span>` : "") +
+    (LIVE.iss ? `<span><i class="k-iss"></i>Space station live — ${(LIVE.iss.speed || 27600).toLocaleString()} km/h</span>` : "");
 }
 function renderMap(list, opts = {}) {
   const el = document.getElementById("worldmap");
@@ -731,12 +853,17 @@ function renderMap(list, opts = {}) {
   const by = {};
   list.forEach(i => placesOf(i).forEach(name => (by[name] = by[name] || []).push(i)));
   GSPOTS = PLACES.filter(p => by[p.name]).map(p => ({ name: p.name, lon: p.lon, lat: p.lat, items: by[p.name], war: by[p.name].some(i => topicsOf(i).includes("War")) }));
+  GL_OPTS = { live: !!opts.live };
+  GARCS = buildArcs(list, !!opts.warOnly);
   const hot = [...GSPOTS].sort((a, b) => b.items.length - a.items.length || b.war - a.war).slice(0, 8);
+  if (el.querySelector("#globeWrap") && el.dataset.mode !== (opts.live ? "live" : "plain")) { if (G) { G._cleanup && G._cleanup(); G._destructor && G._destructor(); } G = null; el.innerHTML = ""; }
+  el.dataset.mode = opts.live ? "live" : "plain";
   if (!el.querySelector("#globeWrap")) {
     el.innerHTML = `<section class="worldmap"><div class="wm-grid">
-      <div class="wm-globe"><div id="globeWrap" aria-label="Spinning Earth showing where today's news is happening"></div><div class="wm-hint">Live day &amp; night — drag to spin — tap a dot</div></div>
+      <div class="wm-globe"><div id="globeWrap" aria-label="Spinning Earth showing where today's news is happening"></div><div class="wm-hint">Live day &amp; night${opts.live ? " · earthquakes · space station" : ""} — drag to spin — tap a dot</div></div>
       <div class="wm-side"><div class="wm-head"><div><div class="label" id="wmLabel"></div><h2 id="wmTitle"></h2></div>
-        <div class="wm-key"><span><i style="background:var(--red)"></i>Conflict</span><span><i style="background:var(--ink)"></i>Other news</span></div></div>
+        <div class="wm-key"><span><i style="background:var(--red)"></i>Conflict</span><span><i style="background:var(--ink)"></i>Other news</span><span><i class="k-arc"></i>Linked in a story</span>${opts.live ? `<span><i class="k-q"></i>Earthquake</span>` : ""}</div></div>
+        <div class="wm-live" id="wmLive"></div>
         <div class="hot" id="wmHot"></div><div id="wmPlace"></div></div></div><div class="wm-tip" id="wmTip"></div></section>`;
     G = null; mountGlobe();
   }
@@ -745,6 +872,7 @@ function renderMap(list, opts = {}) {
   document.getElementById("wmHot").innerHTML = hot.map((sp, n) => `<button class="hs ${sp.name === placeFilter ? "on" : ""}" data-place="${esc(sp.name)}">
     <span class="n">${pad(n + 1)}</span><span><b>${esc(sp.name)}</b><small>${esc(cut(titleOf(sp.items[0]), 70))}</small></span><span class="c ${sp.war ? "war" : ""}">${sp.items.length}</span></button>`).join("");
   document.querySelectorAll("#wmHot .hs").forEach(b => b.onclick = () => { flyTo(b.dataset.place); setPlace(placeFilter === b.dataset.place ? null : b.dataset.place); });
+  renderLiveLine();
   document.getElementById("wmPlace").innerHTML = placeFilter ? `<div class="placebar">Showing stories about ${esc(placeFilter)} <button onclick="setPlace(null)">✕ Clear</button></div>` : "";
   updateGlobe();
 }
@@ -814,8 +942,8 @@ function render() {
   if (currentFilter === "All" || currentFilter === "War") {
     const placeless = placeFilter ? (() => { const keep = placeFilter; placeFilter = null; const l = filtered(); placeFilter = keep; return l; })() : list;
     renderMap(placeless, currentFilter === "War"
-      ? { show: plain, label: "Conflict map", title: "Where the fighting is" }
-      : { show: plain });
+      ? { show: plain, label: "Conflict map", title: "Where the fighting is", warOnly: true }
+      : { show: plain, live: true });
   } else renderMap([], {});
   const showFront = plain && !placeFilter && list.length >= 8;
   const front = showFront ? list.slice(0, 7) : [];
