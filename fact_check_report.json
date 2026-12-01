@@ -1,16 +1,9 @@
 {
-  "generated_at": "2026-11-30T11:24:29+00:00",
-  "total_articles": 215,
-  "disputed_articles": 3,
+  "generated_at": "2026-12-01T04:48:37+00:00",
+  "total_articles": 217,
+  "disputed_articles": 4,
   "api_enabled": false,
   "disputed_items": [
-    {
-      "title": "Human traffickers increasingly target girls online, UN report finds",
-      "topic": "deepfake",
-      "source": "rss",
-      "link": "https://www.france24.com/en/europe/20261130-human-traffickers-increasingly-target-girls-online-un-report-finds",
-      "fact_checks": []
-    },
     {
       "title": "Congo-Kinshasa: Can Africa Achieve Greater Health Sovereignty?",
       "topic": "vaccines",
@@ -19,10 +12,24 @@
       "fact_checks": []
     },
     {
-      "title": "Sarkozy appeals five-year sentence in Libya campaign funding case",
+      "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+      "topic": "misinformation",
+      "source": "rss",
+      "link": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
+      "fact_checks": []
+    },
+    {
+      "title": "French appeals court upholds Sarkozy's five-year sentence over Libyan campaign funding",
       "topic": "conspiracy",
       "source": "youtube",
-      "link": "https://www.youtube.com/shorts/GW2a09ACFDA",
+      "link": "https://www.youtube.com/shorts/i7lR3m6Osng",
+      "fact_checks": []
+    },
+    {
+      "title": "Fact check: Donald Trump credited stocks for a $3B rise in his net worth while in office",
+      "topic": "fact check",
+      "source": "rss",
+      "link": "https://www.msn.com/en-us/money/top-stocks/fact-check-donald-trump-credited-stocks-for-a-3b-rise-in-his-net-worth-while-in-office/ar-AA2iwX9k",
       "fact_checks": []
     }
   ]

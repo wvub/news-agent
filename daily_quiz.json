@@ -1,69 +1,69 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Ebola deaths surpass 6,000 in DR Congo’s worst outbreak\"?",
-      "answer": "Health",
+      "question": "Which sector does this story belong to: \"Gaza parents take desperate steps to save diabetic children\"?",
+      "answer": "Middle East",
       "options": [
-        "Health",
-        "Entertainment",
-        "Europe",
-        "India"
+        "Crypto",
+        "America",
+        "Middle East",
+        "Entertainment"
       ],
-      "explanation": "Massive loss of life in a severe regional epidemic.",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHljMnhuQ0ptNm9DYnUxbGg2Um1jZGFXSkM0SVhsVF9QbjJaMG1DQnkwdEVvdGZXOHFQaGcyNU11Y0psXzVoWXdDRkJFX2tPNGg5RXBVdVVzZ0pCN3RqRWJ2dVdqUGNfOWxMNWFaeXk2STdVbngyMGhtVEtkTWNlSnptVTlrWEp2VHdDeHEwS3M0TV9icTcyazU2TdIBoAFBVV95cUxObU1URjF3Uko3SEpJV1d4OFNqQTJLejJSSjZ4SWtYQWEyNmExQW5SZkVZREUtWXFNRWhlMXg2SDBweXZFNU9jdUQxVEYxck1VOTFsc29PQzd4U2U5aEFLT0owYmtRN1JFbGZUVTVqdnBXMkwtSXNDeHdyaHpVYUlJU1lXblZrNVY3SzlEOGd0TTkwSFNrTGhSZWVWdVJ3UXMx?oc=5",
+      "explanation": "It highlights a critical, life-threatening humanitarian shortage affecting vulnerable children in a conflict zone.",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-parents-take-desperate-steps-save-diabetic-children",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Health headline today?",
-      "answer": "New once-daily pill slashes “bad” cholesterol by up to 65%",
+      "question": "Which of these was a Middle East headline today?",
+      "answer": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
       "options": [
-        "Jensen Huang goes before Congress this week. Here’s what lawmakers want to know.",
-        "Can Kenya's rising political star turn popularity into a presidential bid?",
-        "New once-daily pill slashes “bad” cholesterol by up to 65%",
-        "Sudan: 14 Sudanese Civilians Killed in West Kordofan Drone Strikes"
+        "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+        "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+        "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+        "Estonia shuts border crossings with Russia | BBC News"
       ],
-      "explanation": "Offers millions of patients a convenient, highly effective oral alternative to injectable cholesterol treatments.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
+      "explanation": "Cross-border military strikes threaten regional energy supplies and shipping lanes.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Delimitation Bill LIVE Updates: MPs To Vote In Favour, Against Of Centre's Delimitation Bi\"?",
-      "answer": "India",
+      "question": "Which sector does this story belong to: \"Chinese Property Stocks Soar as Traders Eye Fresh Stimulus\"?",
+      "answer": "Markets",
       "options": [
-        "India",
-        "Europe",
-        "Tech/AI",
-        "Science"
-      ],
-      "explanation": "Constitutional amendments and delimitation bills reshape national parliamentary representation and political power structures.",
-      "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-today-parliament-special-session-discussion-pm-modi-rahul-gandhi-bjp-congress-reactions-delimitation-latest-news-12394349#publisher=newsstand",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Crypto headline today?",
-      "answer": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-      "options": [
-        "Israel to seek death penalty for Palestinian in first case under new law",
-        "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-        "Spain's conservative party wins, but will need far-right to govern",
-        "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption"
-      ],
-      "explanation": "Addresses potential AI threats to global digital security.",
-      "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Spain's conservatives and far-right win general election\"?",
-      "answer": "Europe",
-      "options": [
-        "Sports",
         "Markets",
-        "Europe",
-        "Americas"
+        "Entertainment",
+        "Health",
+        "Africa"
       ],
-      "explanation": "A major shift in government leadership alters national policy direction and strengthens the political right in Europe.",
-      "link": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+      "explanation": "It signals potential market recovery and investor sentiment shifts in a critical global real estate sector.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Markets headline today?",
+      "answer": "China restricts exports of humanoid robots — and underlying tech",
+      "options": [
+        "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+        "China restricts exports of humanoid robots — and underlying tech",
+        "Israel allows initial Gaza stabilization force deployment as ceasefire plan stalls",
+        "Why is the keyboard and telephone numbers in a different order? (2020)"
+      ],
+      "explanation": "Export controls restrict global access to advanced humanoid robotics and critical foundational technology.",
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Indonesia adds mangroves to its US$80 billion sea wall plan. Can it save sinking Java?\"?",
+      "answer": "Asia",
+      "options": [
+        "Asia",
+        "America",
+        "Europe",
+        "Africa"
+      ],
+      "explanation": "Massive infrastructure projects protect millions of citizens and vast coastal areas from sinking.",
+      "link": "https://www.scmp.com/week-asia/health-environment/article/3376378/indonesia-adds-mangroves-its-us80-billion-sea-wall-plan-can-it-save-sinking-java",
       "difficulty": "easy"
     }
   ],

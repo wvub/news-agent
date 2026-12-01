@@ -2,6 +2,426 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "3558ef61d9264e9268c9bb017e15f8da",
+   "title": "Kim Jong Un's first state visit to China: What's at stake for Beijing and Pyongyang?",
+   "link": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-first-state-visit-stakes-6595041",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "CNA",
+   "published": "Tue, 01 Dec 2026 12:33:35 +0800",
+   "image": "https://dam.mediacorp.sg/image/upload/s--NBL_FiFj--/c_crop,h_1125,w_2000,x_0,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/01/2026-11-30t213823z_658158370_rc2lyoawh3uh_rtrmadp_3_china-northkorea.jpg?itok=pJ5Wyrwn",
+   "summary_short": "Kim Jong Un's first state visit to China highlights strategic coordination between Beijing and Pyongyang.",
+   "why": "High-level diplomatic visits shape East Asian geopolitical stability and international alliances.",
+   "effect": "Beijing and Pyongyang coordinate diplomatic strategies amidst shifting US-China relations.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "beijing",
+    "pyongyang",
+    "china",
+    "jong",
+    "stake"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.006,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "a28704776717d45203c51827963ec45b",
+   "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+   "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+   "sector": "Crypto",
+   "source": "rss",
+   "source_name": "CoinDesk",
+   "published": "Tue, 01 Dec 2026 04:24:06 +0000",
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/84a461bc77fdc8be2e55a8cfa0a0aa196e958396-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+   "summary_short": "Trump Media has borrowed $450 million backed by its bitcoin holdings to retire previous debt used for coin purchases.",
+   "why": "Involves corporate debt leveraging and large cryptocurrency holdings by a public company.",
+   "effect": "Trump Media takes on financial exposure by borrowing against its Bitcoin assets.",
+   "impact": "🟡 Medium",
+   "category": "Corporate Finance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bitcoin",
+    "borrows",
+    "debt",
+    "media",
+    "million"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "f58cb71fff9ba66b85bee411e87c6de8",
+   "title": "'Better Not To Interfere': Emmanuel Macron Warns Trump Over Poll Remarks",
+   "link": "https://www.ndtv.com/world-news/french-presidential-elections-better-not-to-interfere-president-emmanuel-macron-warns-us-president-donald-trump-over-poll-remarks-us-france-relations-12399662#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Tue, 01 Dec 2026 09:42:09 +0530",
+   "image": "https://c.ndtvimg.com/2026-12/l4mhg1hps_emmanuel-macron-donald-trump_625x300_01_December_26.jpeg",
+   "summary_short": "Emmanuel Macron warns Donald Trump against interfering in European political poll remarks.",
+   "why": "Demonstrates diplomatic friction between Western allies regarding political commentary.",
+   "effect": "Affects Franco-American diplomatic relations and international political rhetoric.",
+   "impact": "🟢 Low",
+   "category": "Diplomatic Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "emmanuel",
+    "macron",
+    "better",
+    "interfere",
+    "poll"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.167,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "5e32b44992d8ec68e94c45c20c6b65d6",
+   "title": "US issues rare warning over risks of doing business in China",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Tue, 01 Dec 2026 01:55:03 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
+   "summary_short": "The US issued a rare warning regarding the risks of conducting business in China.",
+   "why": "US warnings affect bilateral trade relations and corporate investment decisions in China.",
+   "effect": "Multinational businesses face increased caution and risk assessment when operating in China.",
+   "impact": "🔴 High",
+   "category": "US-China Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "business",
+    "china",
+    "issues",
+    "rare",
+    "risks"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.244,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "285d010146afa0a1ba8d6e25a55800f8",
+   "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
+   "link": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
+   "sector": "Health",
+   "source": "rss",
+   "source_name": "STAT",
+   "published": "Tue, 01 Dec 2026 00:37:14 +0000",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/09/GettyImages-1227710420-1-1024x576.jpg",
+   "summary_short": "Sara Brenner has been appointed acting commissioner of the FDA by health secretary Robert F. Kennedy Jr.",
+   "why": "It affects regulatory policy and leadership at a major federal health agency.",
+   "effect": "",
+   "impact": "🔴 High",
+   "category": "Public Health",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "acting",
+    "brenner",
+    "sara",
+    "ally",
+    "commissioner"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "0a7ea595189cfca9ed23d63759ea4984",
+   "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0ljMThua3Q2SWM1WmNXTjlfSVB3WHFaMmJVSl9sYzd4ajVCSzRGYTFwMjF5VnJSM1RoYWw0S19CSzlRZnNRMnBLUWtRLVlldmRNVTUxNThzcW5lZXo5Vmo3U0xLa0JpaWwtcVpYUzN0RzBSMWdmSE1DckNBOFhKaFNmRUFCcERxdTh5UmNjSm9tOWw3NVg4VGhuRFZqRUNlenc0cDV3TVVMYzdvMWlPUE1NZ3I1THlaNXc?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Mon, 30 Nov 2026 23:16:42 GMT",
+   "image": "",
+   "summary_short": "Investor losses reached $1.8 billion after a Trump-linked crypto token plummeted in value.",
+   "why": "Massive financial losses totaling $1.8 billion impact numerous retail crypto investors.",
+   "effect": "Individual investors suffer significant financial losses following a sharp drop in a political cryptocurrency.",
+   "impact": "🔴 High",
+   "category": "Crypto Market Crash",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "billion",
+    "crypto",
+    "investor",
+    "losses",
+    "plummets"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "eab5b8d0909bf75f376c6275902f8b68",
+   "title": "Macron to Trump: Don’t ‘interfere’ in French elections",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ2MtdUZ3ajRJRDdwbmxOWDVpYVNad3JzSzBGV3pmWldkU3dXeTNnUkJIVzA2RUdvQUl2aGFmaTZnRmZWeGliMUwtTzlYd1lwRHVGUXg4WmllMGlpS09FQ1dmcFl0UHpuWXE4ckVSenFkZXNFekZ1MUlpcXZTam1iQWFLSm1ONkxnSVhqTlpzU1RzaXl0WHZJSk42amp4TTVVdC1R?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "Politico",
+   "published": "Mon, 30 Nov 2026 20:54:00 GMT",
+   "image": "",
+   "summary_short": "Emmanuel Macron warned Donald Trump not to interfere in French elections.",
+   "why": "Addresses international political interference in national elections.",
+   "effect": "French and American diplomatic relations are tested by election warnings.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Tensions",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "elections",
+    "french",
+    "interfere",
+    "macron",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "873f559e8771cb59b25ee45b3221f933",
+   "title": "List of Democrats Voting for Trump-Appointed Judge Who Dodged 2020 Question",
+   "link": "https://www.newsweek.com/list-of-democrats-voting-for-trump-appointed-judge-who-dodged-2020-question-12781214",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Mon, 30 Nov 2026 18:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.UuM8n0IKzEBG_6lZIbM2EQ&pid=News",
+   "summary_short": "A list reveals which Democrats voted to confirm a federal judge who dodged 2020 election questions.",
+   "why": "It highlights bipartisan dynamics in judicial confirmations.",
+   "effect": "Democrats who voted for a controversial judge face scrutiny from constituents.",
+   "impact": "🟢 Low",
+   "category": "Judicial Confirmation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "judge",
+    "dodged",
+    "list",
+    "question"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "0bd8bec96f8982e09966df26f9e4720a",
+   "title": "Donald Trump Jr. explains gash above eyebrow after Thanksgiving incident",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-jr-explains-gash-above-eyebrow-after-thanksgiving-incident/ar-AA2iANNB",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Mon, 30 Nov 2026 18:43:43 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ggwYFWrfS6UyIes9grZvsg&pid=News",
+   "summary_short": "Donald Trump Jr. explained how he received a gash above his eyebrow after walking into a door.",
+   "why": "It is a minor personal anecdote about a public figure's minor injury.",
+   "effect": "Donald Trump Jr. deals with a minor facial gash.",
+   "impact": "🟢 Low",
+   "category": "Celebrity News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "explains",
+    "eyebrow",
+    "gash"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "10787cd580f0c649979b41ff0417afde",
+   "title": "Trump’s Oval Office Gold Obsession Gets a Festive Upgrade",
+   "link": "https://www.msn.com/en-us/news/other/trump-s-oval-office-gold-obsession-gets-a-festive-upgrade/ar-AA2iA54Q",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Mon, 30 Nov 2026 18:42:16 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.-3f4o3u35YN1AM4Sv91P6Q&pid=News",
+   "summary_short": "President Donald Trump's gold-themed Oval Office received a festive Christmas tree upgrade.",
+   "why": "It is a lighthearted detail regarding the presidential office decor.",
+   "effect": "The White House Oval Office environment receives a festive seasonal modification.",
+   "impact": "🟢 Low",
+   "category": "White House Decor",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "office",
+    "oval",
+    "festive",
+    "trump",
+    "upgrade"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "4a18fc57644294a4bca09eae66e5f988",
+   "title": "Trump administration names Dr. Sara Brenner, an RFK Jr. ally, as temporary FDA head",
+   "link": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News",
+   "published": "Mon, 30 Nov 2026 18:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Elyd9tormbHpIQ--psBHeA&pid=News",
+   "summary_short": "The Trump administration appointed Dr. Sara Brenner, an RFK Jr. ally, as the temporary head of the FDA.",
+   "why": "Changes in health agency leadership affect federal regulatory oversight and public health decisions.",
+   "effect": "Dr. Sara Brenner takes charge of the FDA as acting commissioner under the Trump administration.",
+   "impact": "🟡 Medium",
+   "category": "Health Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "brenner",
+    "sara",
+    "trump",
+    "administration",
+    "ally"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "1b99c5ff42cc35ea08e125ba1a8eef3a",
+   "title": "Former Trump ally Alex Jones predicts Republican Party could die",
+   "link": "https://www.yahoo.com/news/politics/articles/former-trump-ally-alex-jones-230808429.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 30 Nov 2026 15:08:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.tgVEEhvZ2PaYuOPQcl75mg&pid=News",
+   "summary_short": "Former ally Alex Jones warned that the Republican Party could collapse if it fails to decouple from Donald Trump.",
+   "why": "It reflects ongoing internal divisions and strategic debates within the Republican Party.",
+   "effect": "Republican party strategists and supporters navigate party identity following recent election losses.",
+   "impact": "🟡 Medium",
+   "category": "Republican Party",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "alex",
+    "jones",
+    "party",
+    "republican",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "99dcf8ab253cd9e5c4edd6bb17b763b9",
+   "title": "‘The View’ Drags Donald Trump Into His Son’s Netflix Controversy",
+   "link": "https://www.aol.com/articles/view-drags-donald-trump-son-212310000.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AOL",
+   "published": "Mon, 30 Nov 2026 13:23:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.PJYvOVDVs3ynuZkAndQmlg&pid=News",
+   "summary_short": "Hosts of 'The View' criticized Donald Trump over his son's comments on a Netflix show promotion.",
+   "why": "It is a pop-culture media dispute involving political figures' families.",
+   "effect": "Talk show hosts and media commentators debate social media commentary by Donald Trump Jr.",
+   "impact": "🟢 Low",
+   "category": "Media Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "netflix",
+    "view",
+    "controversy"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "654a1ef1502f557571d4c03e86819a3f",
+   "title": "Donald Trump Sparks Health Concerns as Critics Claim President Looks 'Very Wet' and 'Sweaty' in Daughter Tiffany's Thanksgiving Photo",
+   "link": "https://www.aol.com/articles/donald-trump-sparks-health-concerns-202332000.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AOL",
+   "published": "Mon, 30 Nov 2026 12:25:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.GLT7K4-zUthIme2TcmpmVQ&pid=News",
+   "summary_short": "A family Thanksgiving photo sparked online speculation from critics questioning Donald Trump's physical appearance.",
+   "why": "It reflects public and media scrutiny over the health and appearance of political leaders.",
+   "effect": "Donald Trump faces online speculation regarding his physical appearance.",
+   "impact": "🟢 Low",
+   "category": "Political Rumors",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "critics",
+    "donald",
+    "photo",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "6f2df3595267175f0e21a40805725649",
+   "title": "Trump says film and TV production credit legislation is ‘going to happen’",
+   "link": "https://www.dailynews.com/2026/11/30/trump-says-film-and-tv-production-credit-legislation-is-going-to-happen/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Daily News",
+   "published": "Mon, 30 Nov 2026 11:44:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.lYkAcsKVaj09VKRoZMniQA&pid=News",
+   "summary_short": "President Trump stated that legislation to bring entertainment production back to the U.S. is progressing.",
+   "why": "Proposed entertainment legislation could impact domestic media production economics.",
+   "effect": "The U.S. film and television production industry may see regulatory and tax incentive changes.",
+   "impact": "🟢 Low",
+   "category": "Entertainment Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "legislation",
+    "production",
+    "credit",
+    "film",
+    "going"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.086,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
    "id": "16d236bd5f24cc2b8bb2440b61d20ce7",
    "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
    "link": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
@@ -114,6 +534,91 @@
    "first_seen": "2026-11-30T11:24:27+00:00"
   },
   {
+   "id": "d6d6b350b0721c7487078cc4a29b9086",
+   "title": "Trump administration names RFK Jr. ally to lead FDA on temporary basis",
+   "link": "https://www.bostonherald.com/2026/11/30/temporary-fda-commissioner/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Boston Herald",
+   "published": "Mon, 30 Nov 2026 08:44:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.w27tuUoWazgpsYZvNLFQuA&pid=News",
+   "summary_short": "The Trump administration appointed an RFK Jr. ally to temporarily lead the FDA.",
+   "why": "Leadership changes at the FDA impact federal health regulations and public policy.",
+   "effect": "The U.S. public and health sector experience temporary leadership adjustments under the Trump administration.",
+   "impact": "🟡 Medium",
+   "category": "Health Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "temporary",
+    "trump",
+    "ally",
+    "basis"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "036fc17c210b4b067976666242831127",
+   "title": "Israel allows initial Gaza stabilization force deployment as ceasefire plan stalls",
+   "link": "https://www.yahoo.com/news/politics/articles/israel-allows-initial-gaza-stabilization-162744062.html",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 30 Nov 2026 08:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.YcsFUGNyvFm8oPc5Wl-f7g&pid=News",
+   "summary_short": "Senior officials with the body overseeing the U.S.-brokered ceasefire in Gaza were briefing the United Nations and President Donald Trump separately on Monday a",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "gaza",
+    "allows",
+    "deployment",
+    "force"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "79c20e56b4c815b4b382b3e10266bb5c",
+   "title": "Jennings: 2028 hopefuls like Vance, Rubio should resign from Trump administration",
+   "link": "https://thehill.com/homenews/campaign/6248505-scott-jennings-jd-vance-marco-rubio-2028-ambitions-trump-analysis/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Hill",
+   "published": "Mon, 30 Nov 2026 07:45:00 GMT",
+   "image": "",
+   "summary_short": "Commentator Scott Jennings suggested potential 2028 candidates should resign from the Trump administration.",
+   "why": "It discusses political ethics and campaign strategy for potential future presidential candidates.",
+   "effect": "Administration officials eyeing higher office face pressure regarding potential conflicts of interest.",
+   "impact": "🟢 Low",
+   "category": "Political Strategy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "jennings",
+    "trump",
+    "hopefuls",
+    "resign"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
    "id": "e454225258f747a5ff5135e583a9d111",
    "title": "Morning update",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-685",
@@ -141,6 +646,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.208,
    "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "48b9a7f2aae54553241cd3f18913ed4e",
+   "title": "Donald Trump Laughs Off Questions About Supporting JD Vance's 2028 Bid After Golf Day with Veep",
+   "link": "https://radaronline.com/p/donald-trump-laughs-off-questions-about-supporting-jd-vance-2028-bid/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Radar Online",
+   "published": "Mon, 30 Nov 2026 05:04:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.To7kPaXIPvebFknZJ8P8WA&pid=News",
+   "summary_short": "Donald Trump laughed off questions about supporting J.D. Vance's potential 2028 presidential bid.",
+   "why": "It touches on future presidential succession speculation within the administration.",
+   "effect": "Political observers gain insight into Donald Trump's stance on potential 2028 candidates.",
+   "impact": "🟢 Low",
+   "category": "2028 Election",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "golf",
+    "questions",
+    "trump",
+    "vance"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.312,
+   "first_seen": "2026-12-01T04:48:36+00:00"
   },
   {
    "id": "0762e3ea7613ad820b50f76bec784342",
@@ -227,6 +760,34 @@
    "first_seen": "2026-11-30T11:24:27+00:00"
   },
   {
+   "id": "720931661c4c00b0143e153e49f83583",
+   "title": "With little to show from years of investigating Trump, Democrats now wonder if retribution is the way",
+   "link": "https://www.cnn.com/2026/11/30/politics/democrats-trump-impeachment-lessons",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN",
+   "published": "Mon, 30 Nov 2026 03:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.N7CXGsnqg5sfD4LtnveoyA&pid=News",
+   "summary_short": "Democrats in Congress are reconsidering the utility of investigating Donald Trump as they prepare to take power.",
+   "why": "It highlights congressional strategy shifts regarding oversight and political investigations.",
+   "effect": "Incoming Democratic congressional leaders weigh the risks of pursuing political retributions and investigations.",
+   "impact": "🟡 Medium",
+   "category": "Congressional Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "investigating",
+    "little",
+    "retribution",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.062,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
    "id": "f322ac0e4c5053d4124b2cfa94b74bdf",
    "title": "With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace",
    "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
@@ -254,6 +815,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "44981eab879810626efffa84d4d6c529",
+   "title": "Fact check: Donald Trump credited stocks for a $3B rise in his net worth while in office",
+   "link": "https://www.msn.com/en-us/money/top-stocks/fact-check-donald-trump-credited-stocks-for-a-3b-rise-in-his-net-worth-while-in-office/ar-AA2iwX9k",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Houston Chronicle on MSN",
+   "published": "Mon, 30 Nov 2026 02:00:12 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.dkufVnd3R8g_IKeGHm6_-A&pid=News",
+   "summary_short": "Fact-checkers clarified that cryptocurrency ventures, rather than stocks, drove most of Donald Trump's net worth gains.",
+   "why": "It clarifies the financial history and asset growth of a prominent political figure.",
+   "effect": "Public understanding of Donald Trump's wealth sources is corrected through financial disclosures.",
+   "impact": "🟢 Low",
+   "category": "Financial Fact-Check",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "stocks",
+    "trump",
+    "check",
+    "credited"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.035,
+   "first_seen": "2026-12-01T04:48:36+00:00"
   },
   {
    "id": "fef02853d3b7a9287d47041a422ca111",
@@ -564,6 +1153,35 @@
    "first_seen": "2026-11-30T11:24:27+00:00"
   },
   {
+   "id": "a4d866b20097231383d2e17a3c85c91b",
+   "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
+   "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Sun, 29 Nov 2026 02:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jAW9oeWjCjVNLdzbw3YROw&pid=News",
+   "summary_short": "The G.O.P. faces an internal civil war regarding the MAGA movement following election setbacks.",
+   "why": "Internal ideological conflicts can redefine major political parties and future election cycles.",
+   "effect": "The Republican party faces factional debates over the future of the MAGA movement.",
+   "impact": "🟡 Medium",
+   "category": "Party Politics",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "maga",
+    "movement",
+    "civil",
+    "faces",
+    "future"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
    "id": "324c32ab10df4914c42ed11c56fac44e",
    "title": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
    "link": "https://www.msn.com/en-us/news/other/trump-admin-sued-over-bid-to-unmask-ice-critics-including-one-who-wrote-i-want-to-kill-ice/ar-AA2iqJ3b",
@@ -815,6 +1433,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "3701ab2bb4682339fb291fb13ee1fe47",
+   "title": "Israel intensifies assassinations in Gaza as US urges Netanyahu to proceed with ceasefire plan",
+   "link": "https://www.msn.com/en-us/news/other/israel-intensifies-assassinations-in-gaza-as-us-urges-netanyahu-to-proceed-with-ceasefire-plan/ar-AA2iiARn",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Thu, 26 Nov 2026 06:56:27 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.qmJfbDzXVveGk0n4jZfTvQ&pid=News",
+   "summary_short": "Israel has intensified its campaign of targeted assassinations in Gaza, striking and killing Hamas commanders and political leaders, as the Trump administration",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "assassinations",
+    "gaza",
+    "israel",
+    "netanyahu",
+    "urges"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-01T04:48:36+00:00"
   }
  ]
 }
