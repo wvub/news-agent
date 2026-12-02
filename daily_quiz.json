@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Gaza parents take desperate steps to save diabetic children\"?",
-      "answer": "Middle East",
+      "question": "Which sector does this story belong to: \"Long-expected MLB lockout is coming tonight\"?",
+      "answer": "Sports",
       "options": [
-        "Crypto",
-        "America",
-        "Middle East",
-        "Entertainment"
-      ],
-      "explanation": "It highlights a critical, life-threatening humanitarian shortage affecting vulnerable children in a conflict zone.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-parents-take-desperate-steps-save-diabetic-children",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Middle East headline today?",
-      "answer": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "options": [
-        "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-        "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
-        "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
-        "Estonia shuts border crossings with Russia | BBC News"
-      ],
-      "explanation": "Cross-border military strikes threaten regional energy supplies and shipping lanes.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Chinese Property Stocks Soar as Traders Eye Fresh Stimulus\"?",
-      "answer": "Markets",
-      "options": [
-        "Markets",
+        "Sports",
         "Entertainment",
-        "Health",
-        "Africa"
+        "Africa",
+        "World"
       ],
-      "explanation": "It signals potential market recovery and investor sentiment shifts in a critical global real estate sector.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus",
+      "explanation": "A lockout disrupts the entire baseball season and impacts millions of fans.",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaXJrcHRMVm1ZUllCbzE2MXUzOUlwV3BQNUx2bkxFUHJXWGVMU3laem9rdVdoWm1uUEF0RGE2QVFXbk1CSG1PbXJsMDc1c3I5UmhvZjczRk4tLVcyR2pzdFM2VTdieDdKeGtrWnBVQmVCZXowQXdBWmpxbDVCNElzUzNjSUFQR092OENhck9vY2tIR0ZMdlB4MFAzZ0I1TWZ3T05sZG1sTzc?oc=5",
       "difficulty": "easy"
     },
     {
       "question": "Which of these was a Markets headline today?",
-      "answer": "China restricts exports of humanoid robots — and underlying tech",
+      "answer": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
       "options": [
-        "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
-        "China restricts exports of humanoid robots — and underlying tech",
-        "Israel allows initial Gaza stabilization force deployment as ceasefire plan stalls",
-        "Why is the keyboard and telephone numbers in a different order? (2020)"
+        "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+        "China’s J-15T carrier fighter switches from Russian engines to home-grown WS-10",
+        "Analysis:Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
+        "OpenAI models beat UK’s toughest-ever cybersecurity test"
       ],
-      "explanation": "Export controls restrict global access to advanced humanoid robotics and critical foundational technology.",
-      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "explanation": "Raises critical questions about tech industry compliance with export laws and federal oversight.",
+      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Indonesia adds mangroves to its US$80 billion sea wall plan. Can it save sinking Java?\"?",
-      "answer": "Asia",
+      "question": "Which sector does this story belong to: \"Nvidia CEO Jensen Huang grilled by US lawmakers over China links\"?",
+      "answer": "Europe",
       "options": [
-        "Asia",
-        "America",
+        "Africa",
+        "Tech/AI",
         "Europe",
-        "Africa"
+        "Sports"
       ],
-      "explanation": "Massive infrastructure projects protect millions of citizens and vast coastal areas from sinking.",
-      "link": "https://www.scmp.com/week-asia/health-environment/article/3376378/indonesia-adds-mangroves-its-us80-billion-sea-wall-plan-can-it-save-sinking-java",
+      "explanation": "Scrutiny of major semiconductor firms impacts global AI development and US-China tech trade.",
+      "link": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Europe headline today?",
+      "answer": "Warren Buffett: Oracle of Omaha dies",
+      "options": [
+        "Warren Buffett: Oracle of Omaha dies",
+        "Mass trial of more than 560 alleged gang members begins in El Salvador",
+        "MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows",
+        "Newborn dies of congenital measles for first time in the U.S. as cases surge in Wisconsin"
+      ],
+      "explanation": "The death of a legendary billionaire investor marks a historic loss for global finance.",
+      "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans\"?",
+      "answer": "Crypto",
+      "options": [
+        "India",
+        "Science",
+        "Middle East",
+        "Crypto"
+      ],
+      "explanation": "Addresses existential safety risks surrounding artificial general intelligence.",
+      "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
       "difficulty": "easy"
     }
   ],

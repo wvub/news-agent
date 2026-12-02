@@ -2,6 +2,622 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "05edbd57450be245f61d9db5a8d01764",
+   "title": "Watch: Trump says he and Eisenkot on 'same wavelength' on Iran",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-trump-says-he-and-eisenkot-same-wavelength-iran",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Wed, 02 Dec 2026 05:49:53 +0000",
+   "image": "",
+   "summary_short": "US President Trump stated he was on the same wavelength as Israeli politician Gadi Eisenkot regarding Iran.",
+   "why": "Aligns US foreign policy messaging with specific Israeli opposition political figures.",
+   "effect": "US-Israel diplomatic relations and regional Middle East strategy.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "trump",
+    "iran",
+    "wavelength",
+    "watch"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.193,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "88e193e1d949c41d9bdc913cc657f44f",
+   "title": "North Korea and China pledged closer ties in Kim's first state visit",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Wed, 02 Dec 2026 05:04:02 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
+   "summary_short": "North Korea and China pledged closer ties during Kim Jong Un's first state visit.",
+   "why": "Closer ties between Beijing and Pyongyang alter regional security and diplomatic leverage.",
+   "effect": "North Korea and China strengthen bilateral cooperation, affecting US regional diplomacy.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Alliance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "closer",
+    "korea",
+    "north",
+    "pledged"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.175,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "aa16001eaa772110539c6e4efa29f573",
+   "title": "White House Confirms Lutnick Will Testify, Reversing Earlier Refusal",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVDFMbF9aY2U2TmcyM0dGRWp4VVJGS2J1SDI1RTZhR21ET19sWmxKckpicmFnejlDTGk3am5aNGxwS2V1NFZ6cklyZ2ZaZnhjUWNLckMyWDlPWXNHRXFreExndzhnckNnNkg1czJyZm9rd3I5Ny1jdnVObFl3eUFXRTdQanc4UQ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Wed, 02 Dec 2026 03:51:03 GMT",
+   "image": "",
+   "summary_short": "The White House reversed its stance and confirmed that Lutnick will testify before lawmakers.",
+   "why": "Involves key administration figures testifying before Congress on sensitive policy matters.",
+   "effect": "The White House and congressional investigators navigate executive branch transparency.",
+   "impact": "🟡 Medium",
+   "category": "Political Testimony",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "confirms",
+    "earlier",
+    "house",
+    "lutnick",
+    "refusal"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "e63003ee2ee7da31d43ea38e35709c09",
+   "title": "Trump says Turkiye has agreed to give up Russian S-400 missile systems to regain F-35 access",
+   "link": "https://www.youtube.com/shorts/nusw09ICEus",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-02T03:18:38+00:00",
+   "image": "https://i3.ytimg.com/vi/nusw09ICEus/hqdefault.jpg",
+   "summary_short": "President Trump announced Turkey agreed to drop Russian S-400 systems to rejoin the F-35 jet program.",
+   "why": "Shifts geopolitical military alliances between the US, NATO, and Turkey.",
+   "effect": "Turkey, the US military, and NATO relations affected by potential F-35 program reentry.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "turkiye",
+    "access",
+    "agreed",
+    "give"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.185,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "397bbe077cff47689d72a7d9983d0a8d",
+   "title": "Mamdani says Trump is “wrong” about London's safety. #BBCNews",
+   "link": "https://www.youtube.com/shorts/NWoGRSuB55Q",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-02T02:08:16+00:00",
+   "image": "https://i3.ytimg.com/vi/NWoGRSuB55Q/hqdefault.jpg",
+   "summary_short": "Mamdani publicly disagreed with Donald Trump's remarks regarding the safety of London.",
+   "why": "Public disagreement between political figures highlights differing perceptions of urban safety.",
+   "effect": "US-UK political discourse is influenced by conflicting claims about London.",
+   "impact": "🟢 Low",
+   "category": "Political Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bbcnews",
+    "london",
+    "mamdani",
+    "safety",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.5,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "1e8e35684e8573d5952a2a7cddd0cabb",
+   "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM2xveGZMWXVnZE5WYU9sLUxQSmxRV1ZrRTZlTHNVNFB1bVhfdTJDYmo2Vmh0ODh2Z2R0YlFZMWpjeDB4aVNFNlNSVHpIbkl4Wkk2aFdqWXEtN2E0Z3NmZUc2QkxWMFJFSml1LV9QVjZLT0N2bnZUcUlxVzBWLWgyT3lfN0RuUQ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "NPR",
+   "published": "Tue, 01 Dec 2026 23:06:41 GMT",
+   "image": "",
+   "summary_short": "Congress sent a sweeping environmental permitting bill directly to President Trump's desk.",
+   "why": "Legislation alters regulatory permitting processes, impacting environmental policy.",
+   "effect": "US industrial developers, environmental groups, and government regulators.",
+   "impact": "🟡 Medium",
+   "category": "Legislation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "desk",
+    "environmentalists",
+    "house",
+    "permitting"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "d70c4f86ff6e50c085d6f692ac8bf103",
+   "title": "Congress passed a giant infrastructure bill",
+   "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "The Verge",
+   "published": "2026-12-01T17:59:01-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307117838.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary_short": "Congress passed a major infrastructure bill aimed at fast-tracking power projects for energy-hungry AI data centers.",
+   "why": "Significantly accelerates energy and power project development to support energy-intensive artificial intelligence data centers.",
+   "effect": "Energy providers and AI firms benefit from streamlined federal rules for building critical power infrastructure.",
+   "impact": "🔴 High",
+   "category": "Infrastructure Legislation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "infrastructure",
+    "congress",
+    "giant",
+    "passed"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "3f255ecbe29dd1837df6ba338aae788a",
+   "title": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
+   "link": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
+   "sector": "Health",
+   "source": "rss",
+   "source_name": "STAT",
+   "published": "Tue, 01 Dec 2026 22:31:54 +0000",
+   "image": "https://www.statnews.com/wp-content/uploads/2019/11/AP_19203644950677-1024x576.jpg",
+   "summary_short": "MAHA-aligned doctors Sara Brenner and Jeff Vacirca are set to take on major FDA roles.",
+   "why": "Shapes the leadership and regulatory direction of major U.S. health agencies.",
+   "effect": "Federal health regulators and public health sectors adjust to new ideological appointments.",
+   "impact": "🟡 Medium",
+   "category": "Health Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "know",
+    "lead",
+    "picks",
+    "stat",
+    "brenner"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.099,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "c554656dd10232014af6d71330a6341d",
+   "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+   "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+   "sector": "Crypto",
+   "source": "rss",
+   "source_name": "CoinDesk",
+   "published": "Tue, 01 Dec 2026 22:21:42 +0000",
+   "image": "https://cdn.sanity.io/images/s3y3vcno/production/e6a479e8a6bf55e1ed95d1bcac3dfdd338fcd666-1159x805.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+   "summary_short": "A U.S. Senate committee advanced Trump's SEC nominees toward final confirmation.",
+   "why": "Shapes the future regulatory leadership of U.S. financial markets.",
+   "effect": "The SEC prepares for new leadership under Trump-appointed nominees.",
+   "impact": "🟡 Medium",
+   "category": "Regulatory Appointment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "committee",
+    "confirmation",
+    "final",
+    "picks",
+    "senate"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "f24e0c064540da16f452a527712feb1c",
+   "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xNzJoczFLSHN6cE9hMVhWRUdRdWZ1MFZhNW5CZ3FLcGVIWUZWbF9SSXJISENnQ0RBck5pclJSaGJjMV9TQndmeXM4NXNoRzVsQ3lOWVJpcFRoeEczVmNaTjN0VXRHMW03WF9GSkxJX3FjYzBTWEk4bXBwWdIBgAFBVV95cUxQb2JZNGpkNzVlUzFSTHhMN1YzZFNpRU5EN2V5c2NpbmxGcFIwbGo5OTAwTjRSNHdqUTAxdy0xVWdCMU5ySGpEVE1GQ0hDNENJd0xKd3VRRVdLY2JEMmhoVHhJN29ZczkzY1RTdW5CNDZvRDNxaVNGZUx6SklwWG95Tw?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "CNBC",
+   "published": "Tue, 01 Dec 2026 18:00:14 GMT",
+   "image": "",
+   "summary_short": "Despite billions raised from donors, many eligible children have yet to claim funds from Trump Accounts.",
+   "why": "Reveals large-scale philanthropic or financial vehicle capitalization alongside widespread administrative underutilization.",
+   "effect": "Eligible families miss out on distributed funds while donors contribute heavily to the initiative.",
+   "impact": "🟡 Medium",
+   "category": "Financial Accounts",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accounts",
+    "billions",
+    "children",
+    "claimed",
+    "donors"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.281,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "a1531c0fec13e4b273e5e955bc0c34bc",
+   "title": "Did FCC give Musk's SpaceX permission for up to 1M orbital data centers?",
+   "link": "https://www.msn.com/en-us/news/other/did-fcc-give-musks-spacex-permission-for-up-to-1m-orbital-data-centers/ar-AA2iFiiE",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Snopes on MSN",
+   "published": "Tue, 01 Dec 2026 16:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.r5A_AdN9XW2cS1T2Kq27eQ&pid=News",
+   "summary_short": "The FCC established deadlines regarding SpaceX's plans for orbital data centers.",
+   "why": "Regulatory approvals for novel space-based infrastructure set technological precedents.",
+   "effect": "SpaceX and the telecommunications sector advance toward long-term orbital infrastructure goals.",
+   "impact": "🟢 Low",
+   "category": "Space Tech",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "data",
+    "orbital",
+    "spacex",
+    "centers",
+    "give"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "859d2dde47f307aa807e9646360db7b9",
+   "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
+   "link": "https://www.yahoo.com/news/politics/articles/trump-scores-major-bipartisan-win-025512825.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Tue, 01 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.VJAiDig-vTcBx55BuubqZQ&pid=News",
+   "summary_short": "Congress passed a sweeping bipartisan energy and jobs bill, marking a legislative win for President Trump.",
+   "why": "Major bipartisan legislation impacts national energy policy, infrastructure permits, and consumer costs.",
+   "effect": "Consumers and energy companies experience regulatory changes and economic shifts.",
+   "impact": "🔴 High",
+   "category": "Legislation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "bipartisan",
+    "energy",
+    "major",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.385,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "2c98ebc483dffad47a403d0a5f9f1329",
+   "title": "Exclusive: Trump administration rushed ICE training and stifled dissent, former acting agency leader tells CNN",
+   "link": "https://www.cnn.com/2026/12/01/politics/caleb-vitello-ice-training-trump",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN",
+   "published": "Tue, 01 Dec 2026 15:10:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.iL_-lOqOnfjbpHi8xqe01w&pid=News",
+   "summary_short": "A former ICE leader stated the Trump administration rushed training and suppressed internal dissent.",
+   "why": "Whistleblower claims reveal internal turmoil and pressure within federal immigration enforcement agencies.",
+   "effect": "ICE operations and internal workplace culture are scrutinized following leadership departures.",
+   "impact": "🟡 Medium",
+   "category": "Government Oversight",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "acting",
+    "administration",
+    "agency",
+    "dissent",
+    "former"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "1544afffe4f35eacc7856aa7f0bdbe71",
+   "title": "Trump says Turkey has agreed to remove Russian defense systems so it can buy F-35 jets",
+   "link": "https://www.baltimoresun.com/2026/12/01/trump-turkey-f35/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Baltimore Sun",
+   "published": "Tue, 01 Dec 2026 14:21:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FytA5dXgDuiVXUFK4qwy3g&pid=News",
+   "summary_short": "President Trump announced Turkey agreed to remove Russian missile systems to purchase F-35 jets.",
+   "why": "A NATO ally altering missile systems to acquire advanced fighter jets impacts international security dynamics.",
+   "effect": "US-Turkey relations and regional defense postures shift as F-35 sales progress.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agreed",
+    "defense",
+    "jets",
+    "remove",
+    "systems"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "d30269e6e4bead6b80fa707c940a8792",
+   "title": "New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Security Services",
+   "link": "https://www.huffpost.com/entry/new-evidence-shows-donald-trump-jrs-wedding-benefactor-works-closely-with-russias-security-services_n_6b0f4449e4b06e99eba30463",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost",
+   "published": "Tue, 01 Dec 2026 14:18:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.1gZadnynl6U0yOW7bK8ljQ&pid=News",
+   "summary_short": "New evidence links Donald Trump Jr.’s wedding benefactor, Umar Kremlev, to Russian security services.",
+   "why": "Ties between a wedding benefactor of Donald Trump Jr. and Russian security services raise national security concerns.",
+   "effect": "Political scrutiny intensifies around associates of the Trump family and Russian influence.",
+   "impact": "🟡 Medium",
+   "category": "Political Investigation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "security",
+    "wedding",
+    "benefactor",
+    "closely",
+    "donald"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.034,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "367da9f2ecfe6a58c4b89617877f35a4",
+   "title": "Why the end of Pedro Sánchez’s tenure in Spain has thrilled Trump and Europe’s far right",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXRoWXoyeUxodnhaOWprZVJFYjI2aVAwS3BSWjRPUHQxbzFraUFKU2x3MGE3T2dxVDdYc0dRZlQtZXZWeU1ES21XNVpxTDJMUDBsLUc4US1WXzNSV3lhU1g5aGhwTmx2NmZoc1ZldjFzXzE4dXR0TmoxaGMzZEk1czdHWXhGRU9BLXJvbkZkdDUwc3l6R0V1UjMyOS1ZY2VNeHBoQXVpNzUtSmg0N25IMThjV2xLZGM?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "AP News",
+   "published": "Tue, 01 Dec 2026 13:55:00 GMT",
+   "image": "",
+   "summary_short": "The end of Pedro Sánchez's tenure in Spain has generated excitement among Donald Trump and Europe's far right.",
+   "why": "Shifts European political dynamics, delighting conservative and right-wing populist movements.",
+   "effect": "European politics and U.S. conservative figures react to the leadership change in Spain.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Shift",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "europe",
+    "pedro",
+    "right",
+    "spain",
+    "tenure"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.329,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "644d75fc6452dfdea4e3ec6527477682",
+   "title": "Trump eyes Nvidia stake amid concerns about conflict of interest",
+   "link": "https://www.msn.com/en-us/news/other/trump-eyes-nvidia-stake-amid-concerns-about-conflict-of-interest/ar-AA2iEFBO",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Tue, 01 Dec 2026 13:49:49 GMT",
+   "image": "",
+   "summary_short": "The Trump administration is reportedly considering taking a stake in Nvidia amid conflict of interest concerns.",
+   "why": "Government equity stakes in major technology corporations raise conflict of interest concerns.",
+   "effect": "Nvidia and corporate governance face scrutiny over potential federal market interventions.",
+   "impact": "🟡 Medium",
+   "category": "Government Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "interest",
+    "trump",
+    "concerns",
+    "conflict",
+    "eyes"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "51d90100e28ceddbe66073bd7b947f7a",
+   "title": "Trump says administration will clean up illegal immigrants in Fairfax County, Virginia",
+   "link": "https://www.msn.com/en-us/news/other/trump-says-administration-will-clean-up-illegal-immigrants-in-fairfax-county-virginia/ar-AA2iEy3M",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Washington Examiner on MSN",
+   "published": "Tue, 01 Dec 2026 13:31:51 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.GrA5TBSvmoZxYUyb5p0vvg&pid=News",
+   "summary_short": "President Trump announced plans to aggressively target and remove illegal immigrants in Fairfax County, Virginia.",
+   "why": "Federal immigration policies target local jurisdictions for enforcement actions.",
+   "effect": "Immigrant communities and local governance in Fairfax County face increased federal intervention.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "clean",
+    "county",
+    "fairfax",
+    "illegal",
+    "immigrants"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.049,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "510b98b3333291e9775fb177f1d60ff2",
+   "title": "Senate Democrats demand investigation into Trump administration’s handling of campus sexual assault complaints",
+   "link": "https://www.msn.com/en-us/news/other/senate-democrats-demand-investigation-into-trump-administration-s-handling-of-campus-sexual-assault-complaints/ar-AA2iEj66",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News on MSN",
+   "published": "Tue, 01 Dec 2026 13:30:39 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.oj-D568oZc2MDEtRhjZiWw&pid=News",
+   "summary_short": "Democratic senators demanded an investigation into the Trump administration's enforcement of Title IX protections.",
+   "why": "Congressional Democrats challenge the administration's civil rights enforcement mechanisms.",
+   "effect": "Federal handling of campus sexual assault complaints faces heightened legislative oversight.",
+   "impact": "🟡 Medium",
+   "category": "Civil Rights",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "investigation",
+    "trump",
+    "assault",
+    "campus"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "9042aa618bd1a943833fcf2e88488341",
+   "title": "‘I Did Hear Him Say That’: Trump Pressed for Answers After Huang Throws His Administration Under the Bus Before Congress",
+   "link": "https://atlantablackstar.com/2026/12/01/trump-pressed-for-answers-after-huang-throws-his-administration-under-the-bus-before-congress/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Atlanta Black Star",
+   "published": "Tue, 01 Dec 2026 13:29:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.J17DJMVFRZg7O_Pd-xCTVQ&pid=News",
+   "summary_short": "President Trump faced questions after Jensen Huang made statements before Congress concerning the administration.",
+   "why": "Testimony from corporate leaders creates political complications for the administration.",
+   "effect": "The Trump administration faces increased pressure to clarify its knowledge of security lapses.",
+   "impact": "🟡 Medium",
+   "category": "Congressional Inquiry",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "huang",
+    "administration",
+    "answers",
+    "congress",
+    "hear"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "71e0f43e6880eac977c4c72cca0c29d1",
+   "title": "Gov. Katie Hobbs passes on President Donald Trump's TSMC visit",
+   "link": "https://www.detroitnews.com/story/news/politics/2026/12/01/gov-katie-hobbs-president-donald-trump-semiconductor-groundbreaking/93034586007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Detroit News",
+   "published": "Tue, 01 Dec 2026 12:50:00 GMT",
+   "image": "",
+   "summary_short": "Arizona Governor Katie Hobbs passed on attending Donald Trump's visit to TSMC, sending a deputy instead.",
+   "why": "Arizona's governor skips a high-profile presidential visit to a major semiconductor plant.",
+   "effect": "State-federal political dynamics are highlighted by the substitution at the TSMC event.",
+   "impact": "🟢 Low",
+   "category": "Political Visit",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "visit",
+    "donald",
+    "hobbs",
+    "katie",
+    "passes"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "c92a8755ca3fb6e9d9559a4b744e2e3b",
+   "title": "Trump administration names RFK Jr. ally to lead FDA on temporary basis",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-names-rfk-jr-ally-to-lead-fda-on-temporary-basis/ar-AA2iDqAR",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Tue, 01 Dec 2026 08:48:49 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.PsFJW-9whASFPaq3pxAQ2A&pid=News",
+   "summary_short": "The Trump administration appointed an RFK Jr. ally to lead the FDA on a temporary basis.",
+   "why": "Leadership changes at the FDA influence national public health regulation and pharmaceutical policy.",
+   "effect": "Public health stakeholders adapt to temporary agency leadership aligned with RFK Jr.",
+   "impact": "🟡 Medium",
+   "category": "Public Health",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "ally",
+    "basis",
+    "lead"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
    "id": "3558ef61d9264e9268c9bb017e15f8da",
    "title": "Kim Jong Un's first state visit to China: What's at stake for Beijing and Pyongyang?",
    "link": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-first-state-visit-stakes-6595041",
@@ -338,6 +954,34 @@
    "first_seen": "2026-12-01T04:48:36+00:00"
   },
   {
+   "id": "f868c615483192055e80ac9ea88c3605",
+   "title": "Trump administration warns US companies that China has gotten riskier",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-warns-us-companies-that-china-has-gotten-riskier/ar-AA2izbDw",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "POLITICO on MSN",
+   "published": "Mon, 30 Nov 2026 14:59:08 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wh1K_kpQN-gOquWvDTRKow&pid=News",
+   "summary_short": "The Trump administration warned US companies about increasing operational risks in China.",
+   "why": "Escalating warnings to corporations increase economic friction between the US and China.",
+   "effect": "American companies operating in China must navigate rising geopolitical and regulatory risks.",
+   "impact": "🟡 Medium",
+   "category": "Trade Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "trump",
+    "china",
+    "companies",
+    "gotten"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
    "id": "99dcf8ab253cd9e5c4edd6bb17b763b9",
    "title": "‘The View’ Drags Donald Trump Into His Son’s Netflix Controversy",
    "link": "https://www.aol.com/articles/view-drags-donald-trump-son-212310000.html",
@@ -648,6 +1292,35 @@
    "first_seen": "2026-11-30T11:24:27+00:00"
   },
   {
+   "id": "da056f5d8141ea0fa8d6c0bcd0e71241",
+   "title": "Trump Calls Zelensky’s Front-Line Ceasefire Offer Positive as Kremlin Blames Europe",
+   "link": "https://thedefensepost.com/2026/11/30/trump-zelensky-ceasefire-offer/",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Defense Post",
+   "published": "Mon, 30 Nov 2026 06:09:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Sd3bWcZrf1okKJ0jCYQW8g&pid=News",
+   "summary_short": "Donald Trump said Ukraine's offer of a front-line ceasefire was positive, while Kremlin spokesman Dmitry Peskov accused Europe of hindering peace talks.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "europe",
+    "front-line",
+    "kremlin",
+    "offer"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.227,
+   "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
    "id": "48b9a7f2aae54553241cd3f18913ed4e",
    "title": "Donald Trump Laughs Off Questions About Supporting JD Vance's 2028 Bid After Golf Day with Veep",
    "link": "https://radaronline.com/p/donald-trump-laughs-off-questions-about-supporting-jd-vance-2028-bid/",
@@ -871,6 +1544,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.043,
    "first_seen": "2026-11-30T11:24:27+00:00"
+  },
+  {
+   "id": "2baaa7111d6d8c6f534e8904081e4273",
+   "title": "The Latest: Trump Administration Issues New Warning to US Companies About Risks in China",
+   "link": "https://www.usnews.com/news/us/articles/2026-11-30/the-latest-white-house-downplays-jensen-huang-security-risk-as-he-heads-to-capitol-hill",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "U.S. News & World Report",
+   "published": "Mon, 30 Nov 2026 00:29:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.1tXGAdgwB7OD8jOVH0VuAA&pid=News",
+   "summary_short": "Top economic advisors downplayed risks regarding advanced computing chips reaching foreign actors.",
+   "why": "Economic advisors address concerns regarding advanced US technology transfers to foreign adversaries.",
+   "effect": "Markets and tech firms monitor official stances on semiconductor export security.",
+   "impact": "🟡 Medium",
+   "category": "Economic Security",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "china",
+    "companies",
+    "issues"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.182,
+   "first_seen": "2026-12-02T05:55:20+00:00"
   },
   {
    "id": "cfde89be42dae661465f9302a8081649",
