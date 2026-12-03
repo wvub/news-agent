@@ -2,6 +2,511 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "d453982d5924fe7fa850b7c0f9a87832",
+   "title": "Germany news: Merkel issues warning about likely AfD state premier",
+   "link": "https://www.dw.com/en/germany-news-merkel-issues-warning-about-likely-afd-state-premier/live-80126284?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-03T10:03:00Z",
+   "image": "",
+   "summary_short": "Ex-chancellor Merkel warned against supporting the far-right AfD while Berlin summoned the Russian ambassador.",
+   "why": "Political stability in Europe threatened by the rise of far-right parties.",
+   "effect": "German political parties and diplomatic ties with Russia impacted by recent events.",
+   "impact": "🟡 Medium",
+   "category": "European Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "germany",
+    "issues",
+    "likely",
+    "merkel",
+    "premier"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.148,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "a7f91df32dab51794d0cb9ec44d28e7a",
+   "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Thu, 03 Dec 2026 05:00:00 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2Fde%2F2f8f327a49f48646c36fe10ebafb%2Fgettyimages-2259264060.jpg",
+   "summary_short": "Advocates are utilizing a 1940s law to sue the Trump administration over immigration crackdowns.",
+   "why": "It tests novel legal strategies to challenge federal immigration enforcement policies.",
+   "effect": "Immigration advocates attempt to hold the federal government accountable using vintage legislation.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Law",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "immigration",
+    "obscure",
+    "trump",
+    "turning",
+    "administration"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "c1d775fcbb2a04d1d35372250d2e14f3",
+   "title": "STAT+: Fiji, measles, and vaccines: The investigations Democrats are launching into RFK Jr.",
+   "link": "https://www.statnews.com/2026/12/03/democrats-probe-rfk-jr-ethics-vaccines-measles/?utm_campaign=rss",
+   "sector": "Health",
+   "source": "rss",
+   "source_name": "STAT",
+   "published": "Thu, 03 Dec 2026 09:30:00 +0000",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/11/GettyImages-2295311322-1024x576.jpg",
+   "summary_short": "Democrats are preparing tough congressional probes into RFK Jr. regarding Fiji, measles, and vaccines.",
+   "why": "Congressional oversight into health leadership could shape national policy and public trust.",
+   "effect": "RFK Jr. and health agencies face heightened congressional scrutiny.",
+   "impact": "🟡 Medium",
+   "category": "Political Oversight",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "fiji",
+    "investigations",
+    "launching",
+    "measles"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.389,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "942ce2de67828a40ec79ade66b13b8f3",
+   "title": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+   "link": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
+   "sector": "Health",
+   "source": "rss",
+   "source_name": "STAT",
+   "published": "Thu, 03 Dec 2026 09:30:00 +0000",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2182610844-1024x576.jpg",
+   "summary_short": "Researchers argue it is too early to declare victory against the Trump administration's policies on science.",
+   "why": "Addresses ongoing political and ideological battles affecting U.S. scientific research.",
+   "effect": "US biomedical research institutions and scientists navigating political pressures.",
+   "impact": "🟡 Medium",
+   "category": "Science Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "declare",
+    "early",
+    "opinion",
+    "science"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.062,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "941e0cbf631a943acccd6deee67bef77",
+   "title": "Meredith O’Rourke, a top Trump fundraiser, solicited Nvidia’s $25 million White House ballroom donation",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUG96TjNlVEV3cmpKVFJmclU0aDFfMUhYOHFhemZqdC1ORWNVZU1SNDVya2ZWRFNiay1JMERLVXJjdlZfOEFVMElhTVA5cnZrVWN5cW54TV9YUl9Xb0pCcEhXQklhblJOMjZDV0RLVEk4OElhTDVGaTQ0R3RjRVEwMUZzU056ZHFaa2RodDJWb3JSbFhNT2xDQ1Z3MV9jV0NPYmtneGMwOC1BNEQ4VnRpdFFnbC1mdkFmLWc?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "NBC News",
+   "published": "Thu, 03 Dec 2026 03:16:00 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ballroom",
+    "donation",
+    "fundraiser",
+    "house",
+    "meredith"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "8cf77fa6ad6d5ea85047833460190a5e",
+   "title": "Donald Trump’s Approval Rating Plunges Among Right-Wing Voters",
+   "link": "https://www.newsweek.com/donald-trumps-approval-rating-plunges-among-right-wing-voters-12787217",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Thu, 03 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.SZkP0Otjh20Pqt0gVvqv_g&pid=News",
+   "summary_short": "A recent poll shows Donald Trump experiencing a slight drop in approval among right-wing voters.",
+   "why": "Reflects shifts in political support among key conservative voting blocs.",
+   "effect": "Donald Trump and his political campaign, facing slight fluctuations in voter backing.",
+   "impact": "🟡 Medium",
+   "category": "Political Polling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "approval",
+    "among",
+    "right-wing",
+    "trump",
+    "voters"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "9a9b8faa020f8ac88c2cc0a00d179e47",
+   "title": "Trump brokered a Gaza ceasefire – then Hamas turned its weapons against rival Palestinian clans",
+   "link": "https://www.msn.com/en-us/news/other/trump-brokered-a-gaza-ceasefire-then-hamas-turned-its-weapons-against-rival-palestinian-clans/vi-AA2iLYdK",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "America Uncovered on MSN",
+   "published": "Thu, 03 Dec 2026 01:20:43 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.a-f6eV8NVOfrZlrZIeRQXw&pid=News",
+   "summary_short": "Chris Chappell examines the aftermath of the October 2025 Gaza ceasefire brokered by Donald Trump, as Hamas confronted rival armed Palestinian clans within the ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "brokered",
+    "ceasefire",
+    "clans",
+    "gaza",
+    "hamas"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "2a3df749c300ea25c2e4b57928f7c3ba",
+   "title": "Donald Trump Goes on a Tariff Rant, Claims US Is Finally ‘Respected Again’",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-goes-tariff-rant-082301241.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Thu, 03 Dec 2026 00:23:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.4OC1-Z3ZEN2ujKK1n4sfew&pid=News",
+   "summary_short": "Donald Trump defended his tariff policies on social media, claiming they successfully bring jobs back to the US.",
+   "why": "Emphasizes ongoing trade protectionism and economic policy arguments.",
+   "effect": "US businesses and foreign trade partners impacted by proposed tariff measures.",
+   "impact": "🟡 Medium",
+   "category": "Economic Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "claims",
+    "finally",
+    "goes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.017,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "ef879e6d1ab8f7716285192d134f6ea0",
+   "title": "Donald Trump’s Maine Trans Athlete Lawsuit Faces Pushback From Biden-Era Judge",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-maine-trans-athlete-081957029.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Thu, 03 Dec 2026 00:19:00 GMT",
+   "image": "",
+   "summary_short": "A federal judge blocked the Trump administration's lawsuit aiming to enforce transgender athlete bans in Maine.",
+   "why": "Involves federal executive orders and legal battles over transgender rights in sports.",
+   "effect": "Transgender student-athletes in Maine and state enforcement bodies.",
+   "impact": "🟡 Medium",
+   "category": "Legal Battle",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "judge",
+    "lawsuit",
+    "maine",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "da450fbba8b24634c7617063f8d06f30",
+   "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHdUQk93T0NFU25iUEVUbFg0ZGZPLXE3YnJwWkxUWFNqLWJtYzJ2TEVETTJlNzFvY1h3OGliTDJTdkRPeW92TnJKbFJDcUM1azJrUjlmNDJWZjJha2JCYnVyZ0pVWWlmYzZXSGNNWkJoc2lRdEhVYUVYS2lKUWJMOXJWZG5BWWtlR2dUQndrMkd5cWx0QTZFV0JHWEd2M21VQVdWOW1KTkw3TVVNb2lNRHJkdWRJRHo4WWVTaQ?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "AP News",
+   "published": "Wed, 02 Dec 2026 23:27:53 GMT",
+   "image": "",
+   "summary_short": "A watchdog found that the Trump administration's ICE hiring surge resulted in steep training cuts.",
+   "why": "It reveals potential safety and operational compromises within federal law enforcement agencies.",
+   "effect": "ICE officers operate with reduced training following rapid workforce expansion under the administration.",
+   "impact": "🟡 Medium",
+   "category": "Government Oversight",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "came",
+    "cuts",
+    "finds",
+    "hiring",
+    "officer"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "371a20d1f9b097b1efab87e63d84e914",
+   "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 02 Dec 2026 20:31:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.vxjTIoT8LVAeJ5puRDoVfA&pid=News",
+   "summary_short": "WASHINGTON — Top officials for the Trump administration are seeking big changes to school lunches and have unveiled their first proposed definition of ultraproc",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "definition",
+    "food",
+    "school",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.222,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "601523f6184a4e73bcd287f595db2b84",
+   "title": "Trump administration's proposed school lunch rules would cut sugar, boost protein",
+   "link": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News",
+   "published": "Wed, 02 Dec 2026 19:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT._l13oD6FsyAepHAwzoXOjg&pid=News",
+   "summary_short": "Proposed federal school lunch rules from the Trump administration would cut sugar and boost protein.",
+   "why": "Aims to combat chronic health conditions by reforming youth dietary intake.",
+   "effect": "K-12 students eating school meals with reduced sugar and increased protein.",
+   "impact": "🟡 Medium",
+   "category": "Public Health",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "proposed",
+    "school",
+    "administration",
+    "boost",
+    "lunch"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.087,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "1a9a22a3c29e4f5eb1750de2a9adcd1f",
+   "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbFJMZUR6aU9LcjJVT0p2T1FGU09oVzN1aWFrWVA3YkpfbVB4S0RtbDVHUzJIRnIybXNXY0llQ3ljc0NrWWg1d1NVMzkxTk5PdmxRRzhJVTBNOXl0WlBicmVGRWpDeWZfc0MwRDRCelgwTmR3aUdyS3pHM3EwQ05sdE5n0gGHAUFVX3lxTE15NFdoWEQ3RjFzSFRYbHpFeTV0TTlqOGJzY3dEeTBmdGlMWXFFRDluQkRkQmpoaG9aOWEzYVVVZ1p5bXBMYVBNSkx5NUZkWHdRME9Rel93QXdzX25NMi1wbEptVlY0U3l6X1YzaUdKYWpYazVlRXNVNUZGYmVCbUlRVjlUTGJFNA?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "CNBC",
+   "published": "Wed, 02 Dec 2026 18:46:30 GMT",
+   "image": "",
+   "summary_short": "The Trump administration signalled it will stop blocking renewable energy following permitting reform.",
+   "why": "It removes regulatory hurdles for green energy projects nationwide.",
+   "effect": "Renewable energy developers experience fewer federal roadblocks after congressional reform.",
+   "impact": "🔴 High",
+   "category": "Clean Energy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "blocking",
+    "congress",
+    "energy",
+    "passes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "b3ccadd0d6e92f66f141fea9eb3f9f6a",
+   "title": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-turns-up-heat-on-contractor-behind-nationwide-ground-stop/ar-AA2iKnJI",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Wall Street Journal on MSN",
+   "published": "Wed, 02 Dec 2026 18:25:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.j-5isRPcXR0ugGVV2vNEiA&pid=News",
+   "summary_short": "The Trump administration escalated pressure on the contractor responsible for operating the US air-traffic network.",
+   "why": "Affects critical national aviation infrastructure and government contractor accountability.",
+   "effect": "L3Harris, the FAA, and commercial air travelers relying on the air-traffic network.",
+   "impact": "🟡 Medium",
+   "category": "Aviation Infrastructure",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "behind",
+    "contractor",
+    "ground",
+    "heat"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.308,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "de7b95580d36e2eddd326275b9d84f9a",
+   "title": "Trump administration invokes executive privilege to avoid turning over Qatari Air Force One memo",
+   "link": "https://www.ocregister.com/2026/12/02/trump-qatari-air-force-one/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Orange County Register",
+   "published": "Wed, 02 Dec 2026 16:35:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.iWsx7WIq3A22GpQlEuxDGA&pid=News",
+   "summary_short": "The Trump administration invoked executive privilege to block the release of a memo regarding a jet from Qatar.",
+   "why": "Tests executive power and government transparency regarding executive branch gifts.",
+   "effect": "Federal investigators and the Trump administration withholding internal legal documents.",
+   "impact": "🟡 Medium",
+   "category": "Executive Power",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "force",
+    "memo",
+    "trump",
+    "avoid"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.129,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "fe5fe973622c683fa3f3c9a761d7ce57",
+   "title": "Trump administration echoes California with new school lunch and ultraprocessed food rules",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-echoes-california-with-new-school-lunch-and-ultraprocessed-food-rules/ar-AA2iKhXU",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Wed, 02 Dec 2026 16:22:58 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.n6U_3k7DU2yS3ZVn_aK8tQ&pid=News",
+   "summary_short": "The Trump administration proposed new school lunch rules targeting ultraprocessed foods.",
+   "why": "Changes federal nutritional standards affecting millions of students nationwide.",
+   "effect": "US school children and food service providers altering lunch menus.",
+   "impact": "🟡 Medium",
+   "category": "Public Health",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "food",
+    "school",
+    "california",
+    "lunch",
+    "ultraprocessed"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "5a39be913846186ebd5a89323103a042",
+   "title": "Trump administration unveils plan to overhaul school meals, first proposed US definition of ultraprocessed foods",
+   "link": "https://www.msn.com/en-us/food-and-drink/general/trump-administration-unveils-plan-to-overhaul-school-meals-first-proposed-us-definition-of-ultraprocessed-foods/ar-AA2iJe96",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Wed, 02 Dec 2026 14:16:08 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.p2gV6hYBsNjrAmeOJlqt3g&pid=News",
+   "summary_short": "The Trump administration unveiled a plan to overhaul school meals and define ultraprocessed foods.",
+   "why": "Establishes a foundational federal framework for categorizing ultraprocessed foods.",
+   "effect": "Food manufacturers, schools, and consumers navigating new nutritional guidelines.",
+   "impact": "🟡 Medium",
+   "category": "Food Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "foods",
+    "administration",
+    "definition",
+    "proposed",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "882168b4f990eae4ffdcdc8af1f3e477",
+   "title": "Donald Trump vows federal response to John Wayne airport name change",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-vows-federal-response-to-john-wayne-airport-name-change/ar-AA2iJMgP",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Wed, 02 Dec 2026 12:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.22195d21feb0e0e4dad58c48dd14a6f3&pid=News",
+   "summary_short": "Donald Trump vowed a federal response after a local board voted to change John Wayne Airport's name.",
+   "why": "Highlights a local municipal naming dispute drawing federal attention.",
+   "effect": "Orange County officials and local residents embroiled in the airport naming debate.",
+   "impact": "🟢 Low",
+   "category": "Local Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "airport",
+    "change",
+    "donald",
+    "federal",
+    "john"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
    "id": "05edbd57450be245f61d9db5a8d01764",
    "title": "Watch: Trump says he and Eisenkot on 'same wavelength' on Iran",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-trump-says-he-and-eisenkot-same-wavelength-iran",
@@ -28,6 +533,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.193,
    "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "9d6f42758e949a542645c6334b991b07",
+   "title": "I saw Donald Trump's White House changes up close. Here's what the ballroom looks like so far.",
+   "link": "https://www.msn.com/en-us/news/other/i-saw-donald-trump-s-white-house-changes-up-close-here-s-what-the-ballroom-looks-like-so-far/ar-AA2iIc6D",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Insider on MSN",
+   "published": "Wed, 02 Dec 2026 05:32:01 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.vFL1R1JfMnojYopLlSnPpQ&pid=News",
+   "summary_short": "President Donald Trump's new White House ballroom is currently taking shape.",
+   "why": "Details aesthetic architectural changes to a major federal landmark.",
+   "effect": "The White House and visitors, by altering the interior ballroom appearance.",
+   "impact": "🟢 Low",
+   "category": "White House",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ballroom",
+    "donald",
+    "house",
+    "trump",
+    "white"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.025,
+   "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
    "id": "88e193e1d949c41d9bdc913cc657f44f",
@@ -114,6 +647,34 @@
    "first_seen": "2026-12-02T05:55:20+00:00"
   },
   {
+   "id": "9dd1e985fd860b4415a527f458468661",
+   "title": "New York Icon’s Withering 1-Liner About Donald Trump Brings The House Down",
+   "link": "https://www.huffpost.com/entry/fran-lebowitz-donald-trump-jimmy-fallon_n_6b0fc304e4b0d2eeb4349079",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost",
+   "published": "Wed, 02 Dec 2026 02:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.6MJXaXGeFdVyWQe7V2nnSA&pid=News",
+   "summary_short": "Cultural icon Fran Lebowitz delivered a scathing critique of Donald Trump on a late-night talk show.",
+   "why": "Represents cultural commentary and media discourse surrounding political figures.",
+   "effect": "Public audiences entertained by late-night television political humor.",
+   "impact": "🟢 Low",
+   "category": "Pop Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "icon",
+    "trump",
+    "york",
+    "brings"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.02,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
    "id": "397bbe077cff47689d72a7d9983d0a8d",
    "title": "Mamdani says Trump is “wrong” about London's safety. #BBCNews",
    "link": "https://www.youtube.com/shorts/NWoGRSuB55Q",
@@ -140,6 +701,34 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.5,
    "first_seen": "2026-12-02T05:55:20+00:00"
+  },
+  {
+   "id": "ebb140078f7d4a462b9b37bb86aa5446",
+   "title": "Donald Trump Warns Orange County After Vote To Strip John Wayne’s Name From Airport: “The Federal Government Is 100% Against This Move”",
+   "link": "https://deadline.com/2026/12/trump-john-wayne-airport-orange-county-1237238570/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Deadline",
+   "published": "Wed, 02 Dec 2026 01:24:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.42BUYcfnKWrowUmFayTnjQ&pid=News",
+   "summary_short": "Donald Trump criticized Orange County's decision to strip John Wayne's name from its local airport.",
+   "why": "Involves executive commentary on local government naming conventions.",
+   "effect": "Orange County authorities facing federal pushback over their airport renaming decision.",
+   "impact": "🟢 Low",
+   "category": "Local Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "airport",
+    "county",
+    "donald",
+    "john",
+    "name"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.6,
+   "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
    "id": "1e8e35684e8573d5952a2a7cddd0cabb",
@@ -618,6 +1207,34 @@
    "first_seen": "2026-12-02T05:55:20+00:00"
   },
   {
+   "id": "db0caa791175656db6cccc2175805349",
+   "title": "Donald Trump Jr. reveals gash that forced him to be ‘sewed up’ night before Thanksgiving",
+   "link": "https://nypost.com/2026/12/01/us-news/donald-trump-jr-reveals-gash-that-forced-him-to-be-sewed-up-night-before-thanksgiving/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "New York Post",
+   "published": "Tue, 01 Dec 2026 07:24:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.aDNCo5qfQC6kQHj9w-a46g&pid=News",
+   "summary_short": "Donald Trump Jr. showed off stitches on his forehead following a holiday accident.",
+   "why": "Focuses on minor personal news concerning a political figure's family member.",
+   "effect": "Donald Trump Jr., who received medical stitches prior to a holiday.",
+   "impact": "🟢 Low",
+   "category": "Celebrity News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "gash",
+    "night",
+    "thanksgiving",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.025,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
    "id": "3558ef61d9264e9268c9bb017e15f8da",
    "title": "Kim Jong Un's first state visit to China: What's at stake for Beijing and Pyongyang?",
    "link": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-first-state-visit-stakes-6595041",
@@ -700,6 +1317,62 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.167,
    "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "2b3204c77878655eb8ee44a8ba7f2b3d",
+   "title": "Nobody’s buying Donald Trump Jr.’s explanation for gash on his forehead",
+   "link": "https://www.nj.com/politics/2026/12/nobodys-buying-donald-trump-jrs-explanation-for-gash-on-his-forehead.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NJ.com",
+   "published": "Tue, 01 Dec 2026 03:59:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.qrkKzn6PKH9kBqpUpGpHdQ&pid=News",
+   "summary_short": "Online commentators expressed skepticism regarding Donald Trump Jr.'s explanation for a forehead injury.",
+   "why": "Serves as tabloid-style gossip involving the family of a prominent politician.",
+   "effect": "Donald Trump Jr. and his social media followers discussing his minor injury.",
+   "impact": "🟢 Low",
+   "category": "Celebrity News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "gash",
+    "donald",
+    "forehead",
+    "trump",
+    "buying"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "427fd18f16f3de4a6dadf10b4546aa2e",
+   "title": "Did Donald Trump claim New York Knicks were “uninvited” to White House? Alleged Truth Social post goes viral as NBA champs reportedly decline visit",
+   "link": "https://www.primetimer.com/news/did-donald-trump-claim-new-york-knicks-were-uninvited-to-white-house-truth-social-post-goes-viral-as-nba-champs-reportedly-decline-visit",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Tue, 01 Dec 2026 03:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.4qxMvbChSSlkn_OkqtcUCw&pid=News",
+   "summary_short": "A viral social media post claiming Donald Trump uninvited the New York Knicks to the White House is fake.",
+   "why": "Exposes the circulation of fabricated political statements online.",
+   "effect": "Social media users misled by fake news regarding a sports team's White House invitation.",
+   "impact": "🟢 Low",
+   "category": "Misinformation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "house",
+    "knicks",
+    "post",
+    "social"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.057,
+   "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
    "id": "5e32b44992d8ec68e94c45c20c6b65d6",
@@ -924,6 +1597,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.15,
    "first_seen": "2026-12-01T04:48:36+00:00"
+  },
+  {
+   "id": "283c0de8e6338732bca5d4bad53179f1",
+   "title": "Trump administration issues warning about dangers of doing business in China",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-issues-warning-about-dangers-of-doing-business-in-china/ar-AA2iA3rf",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post on MSN",
+   "published": "Mon, 30 Nov 2026 15:54:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FHc43ps3EPbTsdKUdTyMKg&pid=News",
+   "summary_short": "The Trump administration issued a formal warning regarding the risks of doing business in China.",
+   "why": "Shapes international corporate strategy and bilateral economic relations with China.",
+   "effect": "Multi-national corporations and investors operating or trading within China.",
+   "impact": "🔴 High",
+   "category": "Foreign Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "trump",
+    "administration",
+    "business",
+    "dangers"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
    "id": "1b99c5ff42cc35ea08e125ba1a8eef3a",
@@ -1292,6 +1993,34 @@
    "first_seen": "2026-11-30T11:24:27+00:00"
   },
   {
+   "id": "33a6ef976d41cff367dd639f6c91b14c",
+   "title": "Melania Trump Stops Short While Walking With Husband Donald In Viral Clip As Viewers Debate Their ‘Awkward’ Interaction",
+   "link": "https://www.msn.com/en-us/news/other/melania-trump-stops-short-while-walking-with-husband-donald-in-viral-clip-as-viewers-debate-their-awkward-interaction/ar-AA2iyKw6",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Mon, 30 Nov 2026 07:15:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.WRJ3nwJOJubha1V6umLbZQ&pid=News",
+   "summary_short": "A brief clip of Melania and Donald Trump walking together sparked viral social media speculation.",
+   "why": "Fuels public speculation and media gossip regarding a high-profile marriage.",
+   "effect": "Donald and Melania Trump, who are subjects of viral internet speculation.",
+   "impact": "🟢 Low",
+   "category": "Celebrity News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "melania",
+    "awkward",
+    "clip"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.15,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
    "id": "da056f5d8141ea0fa8d6c0bcd0e71241",
    "title": "Trump Calls Zelensky’s Front-Line Ceasefire Offer Positive as Kremlin Blames Europe",
    "link": "https://thedefensepost.com/2026/11/30/trump-zelensky-ceasefire-offer/",
@@ -1329,11 +2058,11 @@
    "source_name": "Radar Online",
    "published": "Mon, 30 Nov 2026 05:04:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.To7kPaXIPvebFknZJ8P8WA&pid=News",
-   "summary_short": "Donald Trump laughed off questions about supporting J.D. Vance's potential 2028 presidential bid.",
-   "why": "It touches on future presidential succession speculation within the administration.",
-   "effect": "Political observers gain insight into Donald Trump's stance on potential 2028 candidates.",
+   "summary_short": "Donald Trump laughed off questions about endorsing JD Vance's potential 2028 presidential run.",
+   "why": "Provides insight into political speculation regarding future presidential bids.",
+   "effect": "Donald Trump and JD Vance, whose future political trajectories are discussed publicly.",
    "impact": "🟢 Low",
-   "category": "2028 Election",
+   "category": "Political Future",
    "topics": [
     "Donald Trump"
    ],

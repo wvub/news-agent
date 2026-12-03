@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Long-expected MLB lockout is coming tonight\"?",
-      "answer": "Sports",
-      "options": [
-        "Sports",
-        "Entertainment",
-        "Africa",
-        "World"
-      ],
-      "explanation": "A lockout disrupts the entire baseball season and impacts millions of fans.",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaXJrcHRMVm1ZUllCbzE2MXUzOUlwV3BQNUx2bkxFUHJXWGVMU3laem9rdVdoWm1uUEF0RGE2QVFXbk1CSG1PbXJsMDc1c3I5UmhvZjczRk4tLVcyR2pzdFM2VTdieDdKeGtrWnBVQmVCZXowQXdBWmpxbDVCNElzUzNjSUFQR092OENhck9vY2tIR0ZMdlB4MFAzZ0I1TWZ3T05sZG1sTzc?oc=5",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Markets headline today?",
-      "answer": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-      "options": [
-        "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-        "China’s J-15T carrier fighter switches from Russian engines to home-grown WS-10",
-        "Analysis:Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
-        "OpenAI models beat UK’s toughest-ever cybersecurity test"
-      ],
-      "explanation": "Raises critical questions about tech industry compliance with export laws and federal oversight.",
-      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Nvidia CEO Jensen Huang grilled by US lawmakers over China links\"?",
-      "answer": "Europe",
-      "options": [
-        "Africa",
-        "Tech/AI",
-        "Europe",
-        "Sports"
-      ],
-      "explanation": "Scrutiny of major semiconductor firms impacts global AI development and US-China tech trade.",
-      "link": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Europe headline today?",
-      "answer": "Warren Buffett: Oracle of Omaha dies",
-      "options": [
-        "Warren Buffett: Oracle of Omaha dies",
-        "Mass trial of more than 560 alleged gang members begins in El Salvador",
-        "MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows",
-        "Newborn dies of congenital measles for first time in the U.S. as cases surge in Wisconsin"
-      ],
-      "explanation": "The death of a legendary billionaire investor marks a historic loss for global finance.",
-      "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans\"?",
-      "answer": "Crypto",
+      "question": "Which sector does this story belong to: \"'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity war\"?",
+      "answer": "Markets",
       "options": [
         "India",
+        "Asia",
+        "Markets",
+        "Entertainment"
+      ],
+      "explanation": "Crucial for safeguarding global digital infrastructure against future threats.",
+      "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a World headline today?",
+      "answer": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+      "options": [
+        "'They Didn't Even Read It': AAP MP Suspended For Voting For Delimitation Bill",
+        "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+        "Ref Watch: Send us your questions for Dermot ahead of today's show at 11am on SSN",
+        "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home"
+      ],
+      "explanation": "Crucial intersection of national security, international trade restrictions, and tech industry dominance.",
+      "link": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Here's what we know about China's recent test of a space weapon\"?",
+      "answer": "Tech/AI",
+      "options": [
+        "Entertainment",
+        "Crypto",
+        "India",
+        "Tech/AI"
+      ],
+      "explanation": "Escalates geopolitical and military space competition between superpowers.",
+      "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a America headline today?",
+      "answer": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+      "options": [
+        "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+        "Record-breaking El Niño pushes global temperatures to new heights",
+        "F1 2027: Calendar, line-ups, regulation changes, how to watch on Sky Sports",
+        "Taylor Swift and Mindy Kaling Reveal Their Leadership Lessons at THR’s Women in Entertainment Event"
+      ],
+      "explanation": "It addresses national security concerns regarding advanced technology exports to adversaries.",
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Bitcoin breaks below $56K after NSA urges quantum security upgrade\"?",
+      "answer": "Crypto",
+      "options": [
         "Science",
-        "Middle East",
+        "Sports",
+        "Markets",
         "Crypto"
       ],
-      "explanation": "Addresses existential safety risks surrounding artificial general intelligence.",
-      "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
+      "explanation": "An NSA security warning triggered hundreds of millions in liquidations across the broader cryptocurrency market.",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "difficulty": "easy"
     }
   ],

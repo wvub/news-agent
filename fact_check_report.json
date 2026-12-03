@@ -1,21 +1,35 @@
 {
-  "generated_at": "2026-12-02T05:55:21+00:00",
-  "total_articles": 216,
-  "disputed_articles": 2,
+  "generated_at": "2026-12-03T10:26:16+00:00",
+  "total_articles": 229,
+  "disputed_articles": 4,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "Climate change could make your cup of coffee taste less good",
-      "topic": "climate change",
+      "title": "Congo-Kinshasa: Trial of Experimental Vaccine Against Deadly Bundibugyo Strain Begins",
+      "topic": "vaccine",
       "source": "rss",
-      "link": "https://phys.org/news/2026-12-climate-cup-coffee-good.html",
+      "link": "https://allafrica.com/stories/202612020190.html",
       "fact_checks": []
     },
     {
-      "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola",
-      "topic": "vaccine",
-      "source": "google_news",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzhQOTlZOXl6WFVfSU1ZbVhyUXM0X2JyWVpTSXZ5OVYyNHdkWFFxRTZzRlZiUVNhLXgwU2JHUG1SOEJub1dOZ3JZSmplaWNEbWlEcW1uRFVWbDE2Q2dGTl9JVkt3M0ZVcmM2VXBtY3NuQUVJVmw2Y0lnVDBYNFNCZG5IT0hmUlFzeEJ0N3N3?oc=5",
+      "title": "STAT+: Fiji, measles, and vaccines: The investigations Democrats are launching into RFK Jr.",
+      "topic": "vaccines",
+      "source": "rss",
+      "link": "https://www.statnews.com/2026/12/03/democrats-probe-rfk-jr-ethics-vaccines-measles/?utm_campaign=rss",
+      "fact_checks": []
+    },
+    {
+      "title": "Opinion: Medical schools must build climate change into the curriculum",
+      "topic": "climate change",
+      "source": "rss",
+      "link": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
+      "fact_checks": []
+    },
+    {
+      "title": "Fact check: Gaza wedding videos used to deny starvation accusations | DW News",
+      "topic": "fact check",
+      "source": "youtube",
+      "link": "https://www.youtube.com/shorts/_zJZproe76M",
       "fact_checks": []
     }
   ]
