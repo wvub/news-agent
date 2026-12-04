@@ -2,6 +2,625 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "5f4cee7d09f7a43d1b2d1154dec89b47",
+   "title": "Trump posthumously pardons jazz legend Billie Holiday",
+   "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+   "sector": "Entertainment",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Fri, 04 Dec 2026 21:55:57 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg",
+   "summary_short": "President Trump posthumously pardoned jazz legend Billie Holiday for her decades-old narcotics conviction.",
+   "why": "It is a symbolic historical gesture recognizing a legendary jazz musician.",
+   "effect": "Billie Holiday receives a posthumous pardon nearly eighty years after her narcotics conviction.",
+   "impact": "🟢 Low",
+   "category": "Historical Pardon",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "jazz",
+    "trump",
+    "billie",
+    "holiday",
+    "legend"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "69e0195bfd3c4a061c3867926f2667fa",
+   "title": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Fri, 04 Dec 2026 21:55:52 +0000",
+   "image": "",
+   "summary_short": "Qatar's emir and Donald Trump discussed regional diplomacy, maritime security, and the situation in Gaza.",
+   "why": "Geopolitical talks influence Middle East stability and maritime safety.",
+   "effect": "Qatar and US leadership coordinate on regional diplomacy and Gaza.",
+   "impact": "🟡 Medium",
+   "category": "International Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "qatar",
+    "emir",
+    "maritime",
+    "regional",
+    "security"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "e7258f03afad72b9bb44fb868b9c9351",
+   "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Fri, 04 Dec 2026 21:35:44 +0000",
+   "image": "",
+   "summary_short": "Former National Security Adviser John Bolton was sentenced to six months in prison after pleading guilty.",
+   "why": "High-profile legal action against a former national security official.",
+   "effect": "Affects John Bolton personally with a prison sentence following his guilty plea.",
+   "impact": "🟡 Medium",
+   "category": "Legal Proceedings",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "adviser",
+    "bolton",
+    "john",
+    "prison",
+    "sentenced"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "6d637fbbd68abab7f1377c2b2ab99450",
+   "title": "Ex-Trump adviser John Bolton sentenced to six months in prison | AJ #shorts",
+   "link": "https://www.youtube.com/shorts/TztHiJp9PmU",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-04T21:31:29+00:00",
+   "image": "https://i1.ytimg.com/vi/TztHiJp9PmU/hqdefault.jpg",
+   "summary_short": "Former National Security Adviser John Bolton was sentenced to six months in prison for mishandling classified information.",
+   "why": "A high-profile former US national security official received a prison sentence.",
+   "effect": "John Bolton serves prison time, impacting political discourse on classified information handling.",
+   "impact": "🟡 Medium",
+   "category": "Legal Action",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "adviser",
+    "bolton",
+    "john",
+    "prison",
+    "sentenced"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.181,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "ebb24b777fa595c4a0526a16354b3abb",
+   "title": "Donald Trump warns UK not to come for the streamers | BBC News",
+   "link": "https://www.youtube.com/watch?v=yCMKO8bgfWQ",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-04T21:30:28+00:00",
+   "image": "https://i2.ytimg.com/vi/yCMKO8bgfWQ/hqdefault.jpg",
+   "summary_short": "Donald Trump's team criticized UK proposals to tax streaming services to help fund the BBC.",
+   "why": "US political figures intervene in British public broadcasting and media funding debates.",
+   "effect": "The UK media sector and BBC funding plans draw international political scrutiny from Washington.",
+   "impact": "🟡 Medium",
+   "category": "Media Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "come",
+    "donald",
+    "streamers",
+    "warns"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.067,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "6ad33e06cd7c09a30bd9ecbc7ca35a82",
+   "title": "John Bolton sentenced: Prosecutors had sought five-year prison term for former Trump official",
+   "link": "https://www.youtube.com/watch?v=dYzdQ8fyrfo",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-04T21:17:48+00:00",
+   "image": "https://i1.ytimg.com/vi/dYzdQ8fyrfo/hqdefault.jpg",
+   "summary_short": "John Bolton received a six-month prison sentence for mishandling classified documents, avoiding a longer five-year term.",
+   "why": "It concerns the sentencing of a prominent former US political official.",
+   "effect": "John Bolton is imprisoned for keeping top-secret documents, despite prosecutors seeking a longer term.",
+   "impact": "🟡 Medium",
+   "category": "Legal Action",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bolton",
+    "trump",
+    "former",
+    "john",
+    "prison"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.093,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "b6ecd3903d1fa0ee30c563164c25c49b",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Fri, 04 Dec 2026 21:13:36 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+   "summary_short": "US President Donald Trump defended Nvidia CEO Jensen Huang following a congressional grilling, calling chips powerful weapons.",
+   "why": "Involves US-China tech competition and national security regarding advanced semiconductors.",
+   "effect": "Affects Nvidia, CEO Jensen Huang, and US technology policy.",
+   "impact": "🟡 Medium",
+   "category": "Tech Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "huang",
+    "congress",
+    "defends",
+    "grilling",
+    "jensen"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.4,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "b7993b8fb71307dacdf3634e27350549",
+   "title": "Putin Set To Skip Trump-Hosted G20 Summit In US, Lavrov To Lead Delegation",
+   "link": "https://www.ndtv.com/world-news/putin-set-to-skip-trump-hosted-g20-summit-in-us-sergei-lavrov-to-lead-delegation-12419687#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Sat, 05 Dec 2026 01:51:32 +0530",
+   "image": "https://c.ndtvimg.com/2025-05/r58b3jdg_russian-president-vladimir-putin-afp_625x300_22_May_25.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+   "summary_short": "Russian President Vladimir Putin will skip the US-hosted G20 summit, sending Foreign Minister Sergei Lavrov to lead the delegation instead.",
+   "why": "Reflects ongoing geopolitical divides between Russia and Western-hosted international summits.",
+   "effect": "Affects diplomatic representation at the upcoming G20 summit hosted by the US.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Summit",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "putin",
+    "delegation",
+    "lavrov",
+    "lead",
+    "skip"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "808d64f513bdc61a70f7f4f8120b39d7",
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Fri, 04 Dec 2026 20:13:49 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
+   "summary_short": "Trump's former national security adviser received a six-month sentence for mishandling classified material in his diary.",
+   "why": "Involves the legal consequences of mishandling classified national security information.",
+   "effect": "Affects John Bolton through imprisonment for disclosing classified materials.",
+   "impact": "🟡 Medium",
+   "category": "Legal Proceedings",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "adviser",
+    "bolton",
+    "classified",
+    "ex-trump",
+    "jailed"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "369e996c9ef364e399b53b85f33b54c7",
+   "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Fri, 04 Dec 2026 14:33:51 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2F18%2Fca75d01f4dbd92a24b149197226a%2Fgettyimages-2308240548.jpg",
+   "summary_short": "Former national security adviser John Bolton received a prison sentence for mishandling classified information.",
+   "why": "A former top White House national security official faces prison time for mishandling classified documents.",
+   "effect": "John Bolton was sentenced to six months in prison for sharing classified materials.",
+   "impact": "🟡 Medium",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bolton",
+    "classified",
+    "john",
+    "materials",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "6086193ecb743db7e38bf904d8b323c6",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "The Verge",
+   "published": "2026-12-04T13:45:03-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary_short": "President Donald Trump defended Nvidia CEO Jensen Huang following his Senate testimony, dismissing allegations of criminal conduct.",
+   "why": "Presidential commentary on prominent tech leaders influences regulatory attitudes toward the artificial intelligence industry.",
+   "effect": "Jensen Huang and Nvidia receive temporary political backing from the White House amid legislative probes.",
+   "impact": "🟡 Medium",
+   "category": "Politics & Tech",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "huang",
+    "jensen",
+    "flip-flopping",
+    "away"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.012,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "e6095e1a567c0fa16f5a7768bb961802",
+   "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
+   "link": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-04T18:42:00Z",
+   "image": "",
+   "summary_short": "Former Trump national security adviser John Bolton was sentenced to six months in prison.",
+   "why": "A high-profile former US national security official received a prison sentence for classified material issues.",
+   "effect": "John Bolton faces six months in prison following legal action regarding classified materials.",
+   "impact": "🟡 Medium",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bolton",
+    "john",
+    "prison",
+    "adviser",
+    "ex-trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "88cb7ada9bda65e7858da4d69ff992ea",
+   "title": "Trump holds off improved O’Sullivan to reach UK semi-finals",
+   "link": "https://www.skysports.com/snooker/news/12040/13619903/uk-championship-judd-trump-edges-much-improved-ronnie-osullivan-to-book-semi-final-clash-with-chang-bingyu",
+   "sector": "Sports",
+   "source": "rss",
+   "source_name": "Sky Sports",
+   "published": "Fri, 04 Dec 2026 17:38:00 GMT",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-trump-ronnie-osullivan_7424377.jpg?20261204164953",
+   "summary_short": "Judd Trump defeated Ronnie O'Sullivan to advance to the semi-finals of the UK Championship.",
+   "why": "Reports tournament advancement in professional snooker.",
+   "effect": "Affects Judd Trump and Ronnie O'Sullivan's tournament standings at the UK Championship.",
+   "impact": "🟢 Low",
+   "category": "Snooker",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "semi-finals",
+    "sullivan",
+    "trump",
+    "holds",
+    "improved"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "1677e57af638398ba0b3775cccd256e7",
+   "title": "Donald Trump says he’s prepared to ‘be involved’ in MLB lockout",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYWdvRkJDR2NiVWZYR0xEam1ncUNlUGxOaG1FcFUxZmpGOVhKR013dmZndFpKNGd5M0ZETXJaSmRna3FBV2xDOUpTbEZ6djNnVTBYUGswWjlYSUlRcmZDTXhPVTNkOG1CVEx0Z240UjF3QmMzX0FHMzBlMEl0d0hGdEdHWHlXS0JKTmlIR215SU9uS0plSU1pRW9lVjRrYmw3QS0xSE16RjJxQkM5a1lzT2xFOTdqcG1Dd09Mdw?oc=5",
+   "sector": "Sports",
+   "source": "google_news",
+   "source_name": "The Guardian",
+   "published": "Fri, 04 Dec 2026 17:13:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump stated he is prepared to get involved in potential Major League Baseball labor disputes.",
+   "why": "Connects political figures with major professional sports labor discussions.",
+   "effect": "Affects public discussions surrounding Major League Baseball labor negotiations.",
+   "impact": "🟢 Low",
+   "category": "Sports Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "involved",
+    "lockout",
+    "prepared",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "ebb73fce7061fe0e391b0c9f25ab8d46",
+   "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+   "link": "https://www.mercurynews.com/2026/12/04/trump-pardons-billie-holiday/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Mercury News",
+   "published": "Fri, 04 Dec 2026 13:49:00 GMT",
+   "image": "",
+   "summary_short": "President Trump awarded a posthumous pardon to jazz icon Billie Holiday for a historic drug conviction.",
+   "why": "It rights a historical judicial wrong for a legendary cultural figure.",
+   "effect": "Billie Holiday's historical criminal record is posthumously cleared by executive action.",
+   "impact": "🟢 Low",
+   "category": "Historical Pardon",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "drug",
+    "holiday",
+    "billie",
+    "celebrated",
+    "conviction"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.352,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "b0a75efa280e0a741e7f6af8fa79da0b",
+   "title": "What foods could Trump Administration changes ban from school lunches?",
+   "link": "https://www.detroitnews.com/story/news/2026/12/04/trump-rfk-jr-school-lunch-changes-foods-banned/93082291007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Detroit News",
+   "published": "Fri, 04 Dec 2026 11:08:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.mwvoyo6Y5eVyJwevDyenkg&pid=News",
+   "summary_short": "New rules proposed by the Trump administration could soon change what foods are served in school lunches across the United States. Changes aim to alter meal standards.",
+   "why": "Affects the daily dietary options of millions of students in public schools.",
+   "effect": "School districts and food providers must prepare to alter their lunch menus.",
+   "impact": "🟢 Low",
+   "category": "Education Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "school",
+    "trump",
+    "changes",
+    "foods"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "619fe70a3de61f36c7b167c35391b395",
+   "title": "Penn says investigation is ‘unfounded’ after Trump administration targets colleges for possible housing discrimination",
+   "link": "https://www.inquirer.com/education/trump-university-housing-discrimination-investigation-20261204.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Philadelphia Inquirer",
+   "published": "Fri, 04 Dec 2026 10:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Yt3Yuin2cRCzmKLiydpk1g&pid=News",
+   "summary_short": "Penn and other colleges dismissed federal housing discrimination probes as unfounded. The institutions received target letters regarding affinity housing.",
+   "why": "Reflects pushback from prominent academic institutions against federal civil rights inquiries.",
+   "effect": "Targeted universities are defending their housing practices against federal allegations.",
+   "impact": "🟢 Low",
+   "category": "Higher Education",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "college",
+    "colleges",
+    "discrimination",
+    "housing"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "883f928f14d7fcf1aa51591f3ffd001a",
+   "title": "Melania Trump’s Ceasefire Evacuated Hundreds. Then Russia Exploited It, Critics Say.",
+   "link": "https://www.msn.com/en-us/news/other/melania-trump-s-ceasefire-evacuated-hundreds-then-russia-exploited-it-critics-say/ar-AA2iSLKv",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Idaho Public Press on MSN",
+   "published": "Fri, 04 Dec 2026 10:04:36 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.roUuqtkjhgcjb5NQPJp3zg&pid=News",
+   "summary_short": "While the first lady's ceasefire evacuated hundreds of people and reunited families, critics note that Russia ultimately exploited the temporary pause in fighting.",
+   "why": "Examines the humanitarian benefits and tactical military pitfalls of an isolated ceasefire agreement.",
+   "effect": "Displaced civilians gained brief relief, but critics argue Russian forces capitalized on the tactical pause.",
+   "impact": "🟡 Medium",
+   "category": "Humanitarian Truce",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "russia",
+    "critics",
+    "evacuated",
+    "exploited"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.175,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "9bbb0e46890282560cf66967ff2dd813",
+   "title": "Judge allows Trump administration to close Kennedy Center for repairs",
+   "link": "https://www.msn.com/en-us/news/other/judge-allows-trump-administration-to-close-kennedy-center-for-repairs/ar-AA2iSO59",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Fri, 04 Dec 2026 09:43:27 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.acbb852bcfcd0a300f40d7055d011c56&pid=News",
+   "summary_short": "A federal judge cleared the Trump administration to close the Kennedy Center for two years of renovations.",
+   "why": "It affects public arts access and cultural infrastructure in Washington, D.C.",
+   "effect": "Patrons and artists experience a multi-year closure of the Kennedy Center for renovations.",
+   "impact": "🟢 Low",
+   "category": "Arts & Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "center",
+    "close",
+    "judge",
+    "kennedy"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.035,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "9e0122e454d79b20bc3ed737583780e3",
+   "title": "FAA will still use John Wayne's name for Orange County Airport after renaming vote, Trump administration says",
+   "link": "https://www.msn.com/en-us/news/other/faa-will-still-use-john-waynes-name-for-orange-county-airport-after-renaming-vote-trump-administration-says/ar-AA2iST2C",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Fri, 04 Dec 2026 09:31:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.CW8JkK6z0V5OlArSZJ6yRQ&pid=News",
+   "summary_short": "The FAA announced it will continue using John Wayne's name on federal aviation charts despite local renaming efforts. The decision ensures navigational clarity.",
+   "why": "Settles a localized naming dispute involving federal aviation charts.",
+   "effect": "Pilots and navigators will see continued use of the legacy airport name on maps.",
+   "impact": "🟢 Low",
+   "category": "Aviation Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "john",
+    "name",
+    "wayne",
+    "airport"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "1a730caa031a2daeb239e8e7c7ee1c3f",
+   "title": "Melania Trump brokered a Ukraine ceasefire on her own — and the White House disputes who gets the credit",
+   "link": "https://www.msn.com/en-us/news/other/melania-trump-brokered-a-ukraine-ceasefire-on-her-own-and-the-white-house-disputes-who-gets-the-credit/ar-AA2iSgK1",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Idaho Learning News on MSN",
+   "published": "Fri, 04 Dec 2026 08:34:39 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.NB3VdtCbvfnjlnhAVg-SoQ&pid=News",
+   "summary_short": "First Lady Melania Trump successfully negotiated a localized Ukraine ceasefire through private channels, sparking an internal White House dispute over credit.",
+   "why": "Uncovers backchannel diplomacy by the first lady that bypassed official diplomatic channels.",
+   "effect": "Internal White House frictions intensify over credit and authority in foreign policy negotiations.",
+   "impact": "🟡 Medium",
+   "category": "Backchannel Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "melania",
+    "trump",
+    "brokered",
+    "credit"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.362,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "25c2aea58fc7c90fac73fc21233fab4b",
+   "title": "Hunter Biden accuses Trump administration of genocide over dismantling of USAID programs",
+   "link": "https://www.msn.com/en-us/news/other/hunter-biden-accuses-trump-administration-of-genocide-over-dismantling-of-usaid-programs/ar-AA2iSAVf",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Fri, 04 Dec 2026 07:46:45 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.K5ErjbN4oVDmKjNrFdfjDg&pid=News",
+   "summary_short": "Hunter Biden claimed that the Trump administration's dismantling of USAID funding amounts to genocide. The remarks sparked intense political debate.",
+   "why": "Highlights fierce partisan rhetoric surrounding foreign aid cuts and humanitarian programs.",
+   "effect": "Public discourse is polarized over the ethics of federal funding cuts.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Aid",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "biden",
+    "administration",
+    "dismantling",
+    "genocide",
+    "hunter"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
    "id": "847812c3d7f4c59a00ea986ca8f4a0c7",
    "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
@@ -28,6 +647,118 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.125,
    "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "977986a68766e3afc31811b9cdfc6fbf",
+   "title": "Trump administration criticizes UK plan to charge US streaming services to help fund BBC",
+   "link": "https://www.bostonherald.com/2026/12/04/britain-bbc-what-to-know/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Boston Herald",
+   "published": "Fri, 04 Dec 2026 04:54:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.X7h3RFGML_NAUVDZkxZ13A&pid=News",
+   "summary_short": "The Trump administration criticized British plans to levy US streaming services to help finance the BBC.",
+   "why": "Transatlantic trade and media policy friction between the US and UK.",
+   "effect": "US streaming giants and American officials push back against potential British broadcasting fees.",
+   "impact": "🟡 Medium",
+   "category": "International Trade",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "charge",
+    "fund",
+    "help",
+    "plan"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "7a932fd974b69f800780c62fb1cfdd76",
+   "title": "Live updates: John Bolton sentenced to 6 months in prison; Trump will speak in California",
+   "link": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-john-bolton-sentence-congress-huang-nvidia-2026-live-updates-rcna612732",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Fri, 04 Dec 2026 04:40:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.TN_52-2ip91lLlvQCIAx9w&pid=News",
+   "summary_short": "Live updates cover John Bolton's prison sentence and Donald Trump's upcoming speeches in California and Arizona.",
+   "why": "High-level political events and legal outcomes involve prominent US figures.",
+   "effect": "Public audiences track John Bolton's sentencing and Donald Trump's political tour stops.",
+   "impact": "🟡 Medium",
+   "category": "Political News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bolton",
+    "california",
+    "john",
+    "live",
+    "sentenced"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.258,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "888df3bf5c619b4b5fa1f31ee2a2741f",
+   "title": "Democrats warn the Trump administration is trying to intimidate witnesses",
+   "link": "https://www.ms.now/news/democrats-trump-administration-trying-to-intimidate-witnesses",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ms",
+   "published": "Fri, 04 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.pGJ9nwUgrkONPJUA69UF_w&pid=News",
+   "summary_short": "Lawmakers expressed concern that a new executive order amounts to criminal witness intimidation. They claim it threatens retaliation against contractors.",
+   "why": "Raises constitutional concerns regarding the separation of powers and executive intimidation.",
+   "effect": "Federal contractors may hesitate to cooperate with congressional investigations.",
+   "impact": "🟡 Medium",
+   "category": "Executive Overreach",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "democrats",
+    "intimidate",
+    "trump",
+    "trying"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.132,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "cf579dd9cb0ecab8344a43e281841896",
+   "title": "Democrats Warn Trump Administration Against ‘Criminal Witness Tampering’",
+   "link": "https://www.msn.com/en-us/news/other/democrats-warn-trump-administration-against-criminal-witness-tampering/ar-AA2iRaeL",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Fri, 04 Dec 2026 01:45:17 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.d4e3p3dq-9eZIGXkW1BZCA&pid=News",
+   "summary_short": "Democrats accused the administration of using mob-boss tactics to stop federal contractors from speaking to lawmakers. They warned against criminal witness tampering.",
+   "why": "Involves allegations of severe executive branch overreach and potential illegal intimidation tactics.",
+   "effect": "Congressional oversight efforts face potential obstruction from executive branch actions.",
+   "impact": "🟡 Medium",
+   "category": "Congressional Oversight",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "democrats",
+    "criminal",
+    "tampering",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.4,
+   "first_seen": "2026-12-04T22:06:05+00:00"
   },
   {
    "id": "c00202125fca04a36519ab55be6c9d7c",
@@ -254,6 +985,35 @@
    "first_seen": "2026-12-04T08:45:55+00:00"
   },
   {
+   "id": "ad0a1ba9be905b0dd546028eb63f726f",
+   "title": "We must stop funding Trump’s war in Iran",
+   "link": "https://www.msn.com/en-us/news/other/we-must-stop-funding-trump-s-war-in-iran/ar-AA2iSn51",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "TIME on MSN",
+   "published": "Thu, 03 Dec 2026 15:16:05 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.UPTIcK4tRa8NJrv3hYleFg&pid=News",
+   "summary_short": "Senator Tammy Duckworth urged lawmakers to defund what she termed the president's unconstitutional and unjustified conflict with Iran. The call highlights deep legislative divisions over war powers.",
+   "why": "Questions the constitutional authority and funding of an active international military conflict.",
+   "effect": "Congress faces political pressure to cut off financial support for military operations against Iran.",
+   "impact": "🔴 High",
+   "category": "War Funding",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "funding",
+    "iran",
+    "must",
+    "stop",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
    "id": "6c6bfcee4a0804b96e10c6b4f11b59ad",
    "title": "Trump Administration Targets Immigrant Truckers. What Crash Data Shows",
    "link": "https://www.newsweek.com/trump-administration-targets-immigrant-truckers-what-crash-data-shows-12790862",
@@ -262,11 +1022,11 @@
    "source_name": "Newsweek",
    "published": "Thu, 03 Dec 2026 14:05:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.ErWAN4ONTdKWtgY542D37A&pid=News",
-   "summary_short": "Immigrant truck drivers have become one of the focuses of the current White House, but industry experts say more needs to be done.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "The White House has focused heavily on immigrant truck drivers, prompting industry experts to analyze crash data. Opinions remain divided on necessary reforms.",
+   "why": "Impacts national supply chains, labor forces, and transportation safety regulations.",
+   "effect": "Immigrant commercial drivers face increased federal scrutiny while industry experts debate safety data.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Transportation Policy",
    "topics": [
     "Donald Trump"
    ],
@@ -280,6 +1040,35 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.167,
    "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "5ddaf67db2d25177191526dc11967560",
+   "title": "Kushner and Witkoff Don’t Understand the Ukraine War—But Putin Does",
+   "link": "https://www.theatlantic.com/ideas/2026/12/kushner-witkoff-ukraine-negotiations/689662/",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Atlantic",
+   "published": "Thu, 03 Dec 2026 13:54:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.QwUaeKp_YtJZ2sjXeLoojA&pid=News",
+   "summary_short": "Opinion commentary argues that US envoys Jared Kushner and Steve Witkoff misunderstand the strategic realities of the Ukraine war. The piece suggests Russian leadership holds the upper hand.",
+   "why": "Critiques US diplomatic strategy and negotiation competency regarding the Russia-Ukraine war.",
+   "effect": "Informs public skepticism regarding the administration's informal diplomatic envoys and foreign policy outcomes.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Strategy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "kushner",
+    "witkoff",
+    "putin",
+    "ukraine",
+    "understand"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.233,
+   "first_seen": "2026-12-04T22:06:05+00:00"
   },
   {
    "id": "e65e484ca6c11ce71a74663d892ac388",
@@ -430,11 +1219,11 @@
    "source_name": "The Seattle Times",
    "published": "Thu, 03 Dec 2026 09:31:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.UM8oRbC-pOoSEcW3mJvLHg&pid=News",
-   "summary_short": "The nation’s housing agency has announced that it is investigating 28 colleges and universities over campus housing that allows students to choose to live toget",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "The federal housing agency is investigating 28 universities over campus housing policies allowing race-based affinity grouping. The move challenges diversity initiatives.",
+   "why": "Targets higher education diversity practices and federal housing discrimination guidelines nationwide.",
+   "effect": "Universities face federal scrutiny and potential legal battles over student housing policies.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Civil Rights",
    "topics": [
     "Donald Trump"
    ],
@@ -598,11 +1387,11 @@
    "source_name": "U.S. News & World Report",
    "published": "Thu, 03 Dec 2026 05:10:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.Ov7Utb7Y0N4HX1LGmqb10Q&pid=News",
-   "summary_short": "President Donald Trump's administration has joined the fight against New York City’s tax on luxury second homes ...",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "The White House has joined a lawsuit challenging New York City's tax on luxury second homes. The move impacts local municipal revenue strategies.",
+   "why": "Intervenes in local municipal tax policy affecting luxury real estate owners.",
+   "effect": "New York City's ability to levy taxes on secondary luxury homes faces federal legal challenges.",
+   "impact": "🟢 Low",
+   "category": "Tax Policy",
    "topics": [
     "Donald Trump"
    ],
@@ -1075,11 +1864,11 @@
    "source_name": "Politico",
    "published": "Wed, 02 Dec 2026 14:19:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.uqWgt-O-_Ntop7xLxg0OlA&pid=News",
-   "summary_short": "The Trump administration announced a long-awaited and embattled policy to define ultraprocessed food on Wednesday, netting a major victory for Health Secretary ",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "The administration announced a policy to officially define ultraprocessed foods. This marks a major regulatory victory for Health Secretary Robert F. Kennedy Jr.",
+   "why": "Could radically alter food manufacturing, labeling, and public health guidelines nationwide.",
+   "effect": "Food and beverage companies face impending regulatory shifts regarding processed ingredients.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Public Health",
    "topics": [
     "Donald Trump"
    ],
@@ -1215,11 +2004,11 @@
    "source_name": "The Hill on MSN",
    "published": "Wed, 02 Dec 2026 07:30:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.9qXtXqhY1JnECVS1sJJnsA&pid=News",
-   "summary_short": "A humanitarian agreement can stop fighting temporarily without changing the strategic calculations of either military.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "An analytical opinion piece outlines how humanitarian agreements can temporarily halt fighting without changing the long-term strategic calculations of warring militaries.",
+   "why": "Analyzes the strategic limitations of humanitarian pauses in broader military conflicts.",
+   "effect": "Provides perspective on how localized truces fail to alter underlying military strategies.",
+   "impact": "🟢 Low",
+   "category": "Conflict Analysis",
    "topics": [
     "War",
     "Donald Trump"
