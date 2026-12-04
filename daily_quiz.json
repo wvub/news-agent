@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity war\"?",
-      "answer": "Markets",
+      "question": "Which sector does this story belong to: \"Morning update\"?",
+      "answer": "Middle East",
       "options": [
-        "India",
+        "Markets",
+        "Tech/AI",
+        "Middle East",
+        "Health"
+      ],
+      "explanation": "Continued cross-border attacks and military casualties across multiple Middle East flashpoints.",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-688",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Markets headline today?",
+      "answer": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+      "options": [
+        "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+        "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+        "House Committee to Hold Hearing Next Thursday on Hollywood Tax Credit",
+        "New hope in DRC after introduction of trial Ebola vaccine"
+      ],
+      "explanation": "High-stakes Senate oversight regarding technology exports and executive accountability.",
+      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"India news: Modi says women's quota development 'milestone'\"?",
+      "answer": "Europe",
+      "options": [
+        "Health",
         "Asia",
-        "Markets",
-        "Entertainment"
+        "Europe",
+        "World"
       ],
-      "explanation": "Crucial for safeguarding global digital infrastructure against future threats.",
-      "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "explanation": "Expands female legislative representation in the world's most populous nation.",
+      "link": "https://www.dw.com/en/india-news-modi-says-women-s-quota-development-milestone/live-80137562?maca=en-rss-en-all-1573-rdf",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a World headline today?",
-      "answer": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+      "question": "Which of these was a Health headline today?",
+      "answer": "Popular artificial sweetener contains a chemical that can break apart human DNA",
       "options": [
-        "'They Didn't Even Read It': AAP MP Suspended For Voting For Delimitation Bill",
-        "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
-        "Ref Watch: Send us your questions for Dermot ahead of today's show at 11am on SSN",
-        "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home"
+        "PHOTOS: Nigeria, S'African ministers hold talks, reaffirm commitment to stronger diplomatic ties",
+        "Norway's ruling party declines to renominate Nobel Peace Prize committee chair days before award ceremony",
+        "Popular artificial sweetener contains a chemical that can break apart human DNA",
+        "Exiled opposition leader Edmundo González returns to Venezuela"
       ],
-      "explanation": "Crucial intersection of national security, international trade restrictions, and tech industry dominance.",
-      "link": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
+      "explanation": "Raises safety concerns about a widely consumed food additive used globally.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Here's what we know about China's recent test of a space weapon\"?",
-      "answer": "Tech/AI",
+      "question": "Which sector does this story belong to: \"Rubio warns Ukraine war risks spreading into other countries\"?",
+      "answer": "Europe",
       "options": [
-        "Entertainment",
-        "Crypto",
+        "Europe",
+        "Markets",
         "India",
-        "Tech/AI"
+        "America"
       ],
-      "explanation": "Escalates geopolitical and military space competition between superpowers.",
-      "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a America headline today?",
-      "answer": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
-      "options": [
-        "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
-        "Record-breaking El Niño pushes global temperatures to new heights",
-        "F1 2027: Calendar, line-ups, regulation changes, how to watch on Sky Sports",
-        "Taylor Swift and Mindy Kaling Reveal Their Leadership Lessons at THR’s Women in Entertainment Event"
-      ],
-      "explanation": "It addresses national security concerns regarding advanced technology exports to adversaries.",
-      "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Bitcoin breaks below $56K after NSA urges quantum security upgrade\"?",
-      "answer": "Crypto",
-      "options": [
-        "Science",
-        "Sports",
-        "Markets",
-        "Crypto"
-      ],
-      "explanation": "An NSA security warning triggered hundreds of millions in liquidations across the broader cryptocurrency market.",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "explanation": "It highlights growing fears of the Ukraine conflict escalating onto NATO territory.",
+      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "difficulty": "easy"
     }
   ],

@@ -1,35 +1,28 @@
 {
-  "generated_at": "2026-12-03T10:26:16+00:00",
-  "total_articles": 229,
-  "disputed_articles": 4,
+  "generated_at": "2026-12-04T08:46:04+00:00",
+  "total_articles": 217,
+  "disputed_articles": 3,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "Congo-Kinshasa: Trial of Experimental Vaccine Against Deadly Bundibugyo Strain Begins",
+      "title": "New hope in DRC after introduction of trial Ebola vaccine",
       "topic": "vaccine",
       "source": "rss",
-      "link": "https://allafrica.com/stories/202612020190.html",
+      "link": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-all-1573-rdf",
       "fact_checks": []
     },
     {
-      "title": "STAT+: Fiji, measles, and vaccines: The investigations Democrats are launching into RFK Jr.",
-      "topic": "vaccines",
+      "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+      "topic": "vaccine",
       "source": "rss",
-      "link": "https://www.statnews.com/2026/12/03/democrats-probe-rfk-jr-ethics-vaccines-measles/?utm_campaign=rss",
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
       "fact_checks": []
     },
     {
-      "title": "Opinion: Medical schools must build climate change into the curriculum",
-      "topic": "climate change",
-      "source": "rss",
-      "link": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
-      "fact_checks": []
-    },
-    {
-      "title": "Fact check: Gaza wedding videos used to deny starvation accusations | DW News",
-      "topic": "fact check",
-      "source": "youtube",
-      "link": "https://www.youtube.com/shorts/_zJZproe76M",
+      "title": "New COVID-19 variant found in Utah; officials urge vaccination",
+      "topic": "vaccination",
+      "source": "google_news",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbENoNk5URjNTUHJqRVBlTzA5cDJCUi1KYVRYc25ISjBBWmdjbWFjcU1CY3l4bHV3LTVxSjRNQk0yTi02M0YyWi1IbXhwOGdXLW1ZdUpXV3RobzdSeEFvYXU3UzNSMlpUVm5SR2wzT3JRb3BWWnF4aVlaOGVDWUlkb3F0S01CN0dodTJyajNzVEdaNllCQzB3UHRidkRzQkE?oc=5",
       "fact_checks": []
     }
   ]

@@ -2,6 +2,370 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "847812c3d7f4c59a00ea986ca8f4a0c7",
+   "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Fri, 04 Dec 2026 02:12:34 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F2f%2Fcd7b878d4c21819d443b9e39c35c%2Fap26337405894437.jpg",
+   "summary_short": "The chair of the Nobel Peace Prize committee will not serve a second term following political controversies surrounding the award. Donald Trump had previously criticized the prize as politically biased.",
+   "why": "Rejection of the chair's second term breaks rare precedent amid political debates surrounding the peace prize.",
+   "effect": "Affects the Nobel Peace Prize committee, international diplomatic perception, and Norwegian politics.",
+   "impact": "🟡 Medium",
+   "category": "International Diplomacy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "move",
+    "peace",
+    "prize",
+    "committee",
+    "head"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "c00202125fca04a36519ab55be6c9d7c",
+   "title": "Why Trump Is Going After Cuba's Doctors | The Global Story",
+   "link": "https://www.youtube.com/watch?v=_GTVltG6K4U",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-04T00:50:46+00:00",
+   "image": "https://i4.ytimg.com/vi/_GTVltG6K4U/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News] Subscribe to our channel here: https://bbc.in/bbcnews For the latest news download the BBC News app or visit BBC.com/news #BBCNews",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bbcnews",
+    "cuba",
+    "doctors",
+    "global",
+    "going"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "1b420c8d7bbfe18fdf5658faa1fabcdb",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "TechCrunch",
+   "published": "Fri, 04 Dec 2026 00:35:52 +0000",
+   "image": "",
+   "summary_short": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affai",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "credibility",
+    "huang",
+    "jensen",
+    "nvidia",
+    "beating"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "770bff586fcf9fa56d44994b35c0fb3e",
+   "title": "Second federal judge blocks Trump’s proposed arch, adding another barrier to the contentious project",
+   "link": "https://www.nbcnews.com/politics/politics-news/second-federal-judge-blocks-trumps-proposed-arch-rcna612764",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Thu, 03 Dec 2026 23:13:00 GMT",
+   "image": "",
+   "summary_short": "The preliminary injunctions by U.S. District Judge Tanya Chutkan could serve as a bulwark against the construction if the earlier ruling in a Virginia case is p",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "judge",
+    "adding",
+    "arch",
+    "barrier",
+    "blocks"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "735eea5a8ac94076f86a29f1e22442ef",
+   "title": "Donald Trump’s White House Ballroom Has a New Addition Nobody Expected",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-white-house-ballroom-071327483.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Thu, 03 Dec 2026 23:13:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.bVmuLDRy4wyp4sydzZG0qg&pid=News",
+   "summary_short": "Donald Trump just dropped a surprising new detail about his White House ballroom project that has nothing to do with military facilities or security systems. Th",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ballroom",
+    "donald",
+    "house",
+    "trump",
+    "white"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.109,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "89beab6a1b5e67aa814376a88d8ce679",
+   "title": "Nvidia CEO Jensen Huang routinely deleted messages with Donald Trump amid $25M White House ballroom scrutiny, lawmaker says",
+   "link": "https://www.primetimer.com/features/nvidia-ceo-jensen-huang-routinely-deleted-messages-with-donald-trump-amid-25m-white-house-ballroom-scrutiny-lawmaker-says",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Thu, 03 Dec 2026 22:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.AgJ-WpeHmBTdi8VYQiiomg&pid=News",
+   "summary_short": "NVIDIA CEO Jensen Huang reportedly deleted messages with Donald Trump, raising questions during the investigation into the company’s $25 million White House bal",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ballroom",
+    "deleted",
+    "donald",
+    "house",
+    "huang"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "aa62fe545cd421cee093f33bfcd9d781",
+   "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Thu, 03 Dec 2026 22:08:09 GMT",
+   "image": "",
+   "summary_short": "Nvidia CEO Jensen Huang faced intense Senate questioning over foreign dealings while Donald Trump publicly defended him.",
+   "why": "High-stakes Senate oversight regarding technology exports and executive accountability.",
+   "effect": "Affects Nvidia leadership, US regulatory policy, and international semiconductor trade.",
+   "impact": "🔴 High",
+   "category": "Tech Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "nvidia",
+    "country",
+    "hearing",
+    "senate",
+    "sold"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.056,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "8ed2a885f888539fc43b3d18b5fbc4c3",
+   "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SdFJ4OEZnZ0x3eTFoNGx5endnNXJvN2l0Vjk0QkVDal9XZmJtdXl1dXpuTU5wVktkUUc0U1F0WFF3VWhuYXZiS2FkeHRyX1JzUnR2WkxEQTNCU1hPd05rUElJT256V0RsX3pTM19zM2I1ZGRCWXpSVA?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The Guardian",
+   "published": "Thu, 03 Dec 2026 21:53:00 GMT",
+   "image": "",
+   "summary_short": "President Donald Trump signed energy permitting legislation into law despite strong concerns raised by environmental groups.",
+   "why": "Major legislative change accelerating energy project approvals despite environmental opposition.",
+   "effect": "Affects energy project developers, federal regulatory agencies, and environmental groups.",
+   "impact": "🔴 High",
+   "category": "Energy Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "baaja",
+    "bill",
+    "concerns",
+    "despite",
+    "energy"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "744aea75ef36d965b115d85f77231fd6",
+   "title": "Will Donald Trump at last jail an enemy?",
+   "link": "https://www.economist.com/the-world-in-brief/2026/12/04/97dba8e1-ebcb-4b92-9ab3-154a3363fcd8",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Economist",
+   "published": "Thu, 03 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.h-eP-ImPZGBL7mMr5yP_rQ&pid=News",
+   "summary_short": "Donald Trump has threatened to put many of his enemies behind bars. So far he has failed. But that could change on Friday, when a judge sentences John Bolton, h",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "enemy",
+    "jail",
+    "adviser"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.057,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "6c6bfcee4a0804b96e10c6b4f11b59ad",
+   "title": "Trump Administration Targets Immigrant Truckers. What Crash Data Shows",
+   "link": "https://www.newsweek.com/trump-administration-targets-immigrant-truckers-what-crash-data-shows-12790862",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Thu, 03 Dec 2026 14:05:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ErWAN4ONTdKWtgY542D37A&pid=News",
+   "summary_short": "Immigrant truck drivers have become one of the focuses of the current White House, but industry experts say more needs to be done.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "immigrant",
+    "administration",
+    "crash",
+    "data",
+    "targets"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.167,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "e65e484ca6c11ce71a74663d892ac388",
+   "title": "Tom Cotton vows to take Nvidia China probe straight into Trump administration if necessary",
+   "link": "https://www.msn.com/en-us/news/other/tom-cotton-vows-to-take-nvidia-china-probe-straight-into-trump-administration-if-necessary/ar-AA2iOaAX",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Thu, 03 Dec 2026 12:47:50 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Bdp8BS6XhZ7Tzc5IEtS3gA&pid=News",
+   "summary_short": "Sen. Tom Cotton said Thursday he would take the Nvidia CEO probe over alleged Chinese spy ties as far as needed, including into the Trump administration.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cotton",
+    "nvidia",
+    "probe",
+    "take"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.04,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "d86411bd0ae79ba57029e444bb82e58d",
+   "title": "Thomas Massie and Donald Trump find common ground on Jensen Huang scandal",
+   "link": "https://www.msn.com/en-us/news/other/thomas-massie-and-donald-trump-find-common-ground-on-jensen-huang-scandal/ar-AA2iOmrH",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Thu, 03 Dec 2026 11:59:14 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.WzJINVmM2xGLeTRRViXvbg&pid=News",
+   "summary_short": "The pair appeared to agree that the situation involving Nvidia's CEO had been overblown by lawmakers on Capitol Hill.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "common",
+    "donald",
+    "find",
+    "ground",
+    "huang"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.3,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "f9309f697d1354a2ce741ef86b0b34c7",
+   "title": "Donald Trump says Nobel Peace Prize committee shakeup why he didn't win",
+   "link": "https://www.usatoday.com/videos/news/trump/2026/12/03/donald-trump-nobel-peace-prize/93071189007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "USA TODAY",
+   "published": "Thu, 03 Dec 2026 10:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.-Itgcbs59QIs-q1zDhpcQg&pid=News",
+   "summary_short": "President Donald Trump has long wanted the Nobel Peace Prize. After the chair of the committee was ousted, he says it is proof the decisions were political.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "committee",
+    "donald",
+    "nobel",
+    "peace",
+    "prize"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
    "id": "d453982d5924fe7fa850b7c0f9a87832",
    "title": "Germany news: Merkel issues warning about likely AfD state premier",
    "link": "https://www.dw.com/en/germany-news-merkel-issues-warning-about-likely-afd-state-premier/live-80126284?maca=en-rss-en-all-1573-rdf",
@@ -30,32 +394,60 @@
    "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
-   "id": "a7f91df32dab51794d0cb9ec44d28e7a",
-   "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+   "id": "5e4bc58488b55ee522808520228b50be",
+   "title": "‘Maximum transparency’: The Trump administration plan to upend medical research",
+   "link": "https://www.politico.com/news/2026/12/03/nih-bhattacharya-research-preprint-journals-peer-review-01191541",
    "sector": "America",
    "source": "rss",
-   "source_name": "NPR",
-   "published": "Thu, 03 Dec 2026 05:00:00 -0500",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2Fde%2F2f8f327a49f48646c36fe10ebafb%2Fgettyimages-2259264060.jpg",
-   "summary_short": "Advocates are utilizing a 1940s law to sue the Trump administration over immigration crackdowns.",
-   "why": "It tests novel legal strategies to challenge federal immigration enforcement policies.",
-   "effect": "Immigration advocates attempt to hold the federal government accountable using vintage legislation.",
+   "source_name": "Politico",
+   "published": "Thu, 03 Dec 2026 10:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ehRaVEsyKBfSLDlRgmQyJQ&pid=News",
+   "summary_short": "The Trump administration is preparing new rules to require government-funded medical researchers to release their findings before they’ve undergone the rigorous",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
    "impact": "🟡 Medium",
-   "category": "Immigration Law",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],
    "keywords": [
-    "immigration",
-    "obscure",
+    "administration",
+    "medical",
     "trump",
-    "turning",
-    "administration"
+    "maximum",
+    "plan"
    ],
    "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-03T10:26:03+00:00"
+   "sentiment_score": -0.008,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "91167ceeb4a8dbd8356ae1d59dcff1ff",
+   "title": "Trump administration investigating 28 colleges over ‘affinity’ housing based on race",
+   "link": "https://www.seattletimes.com/nation-world/nation/trump-administration-is-investigating-28-us-colleges-over-affinity-housing-based-on-race/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Seattle Times",
+   "published": "Thu, 03 Dec 2026 09:31:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.UM8oRbC-pOoSEcW3mJvLHg&pid=News",
+   "summary_short": "The nation’s housing agency has announced that it is investigating 28 colleges and universities over campus housing that allows students to choose to live toget",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "housing",
+    "based",
+    "colleges",
+    "investigating",
+    "race"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-04T08:45:55+00:00"
   },
   {
    "id": "c1d775fcbb2a04d1d35372250d2e14f3",
@@ -114,6 +506,118 @@
    "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
+   "id": "03a961e8d48d3fb1f636c91e2e02140b",
+   "title": "Trump administration announces 1st draft research definition of ultra-processed foods",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-announces-1st-draft-research-definition-of-ultra-processed-foods/ar-AA2iJ5F1",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News on MSN",
+   "published": "Thu, 03 Dec 2026 09:16:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.EUZwyzfo4XEgEnSE7ym2uw&pid=News",
+   "summary_short": "The guidelines would encourage schools to serve more protein.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "announces",
+    "definition",
+    "draft",
+    "foods"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "9409d93e38c82285cbf6fe821f2786c0",
+   "title": "Trump Administration Urges California Not to Ban Quartz Countertops",
+   "link": "https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Thu, 03 Dec 2026 07:03:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.5BScYR62dXo1JPfRmQrQfA&pid=News",
+   "summary_short": "OSHA wrote to suggest that the state improve education and inspections instead of outlawing a product linked to a deadly lung disease.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "california",
+    "countertops",
+    "quartz",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "601523f6184a4e73bcd287f595db2b84",
+   "title": "Trump administration's proposed school lunch rules would cut sugar, boost protein",
+   "link": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News",
+   "published": "Thu, 03 Dec 2026 06:13:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT._l13oD6FsyAepHAwzoXOjg&pid=News",
+   "summary_short": "Proposed federal school lunch rules from the Trump administration would cut sugar and boost protein.",
+   "why": "Aims to combat chronic health conditions by reforming youth dietary intake.",
+   "effect": "K-12 students eating school meals with reduced sugar and increased protein.",
+   "impact": "🟡 Medium",
+   "category": "Public Health",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "proposed",
+    "school",
+    "administration",
+    "boost",
+    "lunch"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.087,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "ba6ff6b3b9cc30cc015c6c2ae7a57f46",
+   "title": "Trump Administration Wades Into Legal Fight Over NYC's Pied-À-Terre Tax",
+   "link": "https://www.usnews.com/news/politics/articles/2026-12-03/trump-administration-wades-into-legal-fight-over-nycs-pied-a-terre-tax",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "U.S. News & World Report",
+   "published": "Thu, 03 Dec 2026 05:10:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Ov7Utb7Y0N4HX1LGmqb10Q&pid=News",
+   "summary_short": "President Donald Trump's administration has joined the fight against New York City’s tax on luxury second homes ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "fight",
+    "trump",
+    "legal",
+    "pied"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.112,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
    "id": "941e0cbf631a943acccd6deee67bef77",
    "title": "Meredith O’Rourke, a top Trump fundraiser, solicited Nvidia’s $25 million White House ballroom donation",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUG96TjNlVEV3cmpKVFJmclU0aDFfMUhYOHFhemZqdC1ORWNVZU1SNDVya2ZWRFNiay1JMERLVXJjdlZfOEFVMElhTVA5cnZrVWN5cW54TV9YUl9Xb0pCcEhXQklhblJOMjZDV0RLVEk4OElhTDVGaTQ0R3RjRVEwMUZzU056ZHFaa2RodDJWb3JSbFhNT2xDQ1Z3MV9jV0NPYmtneGMwOC1BNEQ4VnRpdFFnbC1mdkFmLWc?oc=5",
@@ -142,6 +646,34 @@
    "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
+   "id": "a7f91df32dab51794d0cb9ec44d28e7a",
+   "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Thu, 03 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT._8D6PgILAplTO_NJv4GceQ&pid=News",
+   "summary_short": "Advocates are utilizing a 1940s law to sue the Trump administration over immigration crackdowns.",
+   "why": "It tests novel legal strategies to challenge federal immigration enforcement policies.",
+   "effect": "Immigration advocates attempt to hold the federal government accountable using vintage legislation.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Law",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "immigration",
+    "obscure",
+    "trump",
+    "turning",
+    "administration"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
    "id": "8cf77fa6ad6d5ea85047833460190a5e",
    "title": "Donald Trump’s Approval Rating Plunges Among Right-Wing Voters",
    "link": "https://www.newsweek.com/donald-trumps-approval-rating-plunges-among-right-wing-voters-12787217",
@@ -149,7 +681,7 @@
    "source": "rss",
    "source_name": "Newsweek",
    "published": "Thu, 03 Dec 2026 02:00:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.SZkP0Otjh20Pqt0gVvqv_g&pid=News",
+   "image": "http://www.bing.com/th?id=ONUT.-b_BTKgd-CM2_6STQasM8Q&pid=News",
    "summary_short": "A recent poll shows Donald Trump experiencing a slight drop in approval among right-wing voters.",
    "why": "Reflects shifts in political support among key conservative voting blocs.",
    "effect": "Donald Trump and his political campaign, facing slight fluctuations in voter backing.",
@@ -168,6 +700,62 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.125,
    "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "103afdc27c1ddb2590ca84fb92b830ec",
+   "title": "Former Canadian PM Finds A Wickedly Cutting Way To Thank Donald Trump",
+   "link": "https://www.huffpost.com/entry/jean-chretien-donald-trump-punch-line_n_6b1111cbe4b06e99eba57d4f",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost",
+   "published": "Thu, 03 Dec 2026 01:51:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.JX449qJwCg_1Y_8qnWlI5A&pid=News",
+   "summary_short": "Former Canadian Prime Minister Jean Chrétien took mocking swipes at Donald Trump while crediting him with bringing Canadians together. Chrétien, speaking alongs",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "former",
+    "canadian",
+    "donald",
+    "trump",
+    "cutting"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.15,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "f30018c49826d6d2d9eaf1f13904311e",
+   "title": "Is Donald Trump looking to replace Hegseth next? Here’s what he said.",
+   "link": "https://www.nj.com/politics/2026/12/is-donald-trump-looking-to-replace-hegseth-next-heres-what-he-said.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NJ.com",
+   "published": "Thu, 03 Dec 2026 01:24:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.QnWARQOWS0AVkwn5I0yeQw&pid=News",
+   "summary_short": "President Donald Trump denied a report that said he was discussing whether he should replace Defense Secretary Pete Hegseth.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "hegseth",
+    "replace",
+    "trump",
+    "looking"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-04T08:45:55+00:00"
   },
   {
    "id": "9a9b8faa020f8ac88c2cc0a00d179e47",
@@ -197,6 +785,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "6feaad9b50a1a006209bb087ab29b8a2",
+   "title": "Donald Trump’s Gold-Filled Oval Office Makeover Comes With an 8-Figure Price Tag",
+   "link": "https://www.realitytea.com/2026/12/03/donald-trump-oval-office-gold-makeover-cost-10-million/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Reality Tea",
+   "published": "Thu, 03 Dec 2026 00:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.A8LUMbURnUXKB7SwP8_vtg&pid=News",
+   "summary_short": "Donald Trump says his gold Oval Office makeover cost more than $10 million, with real gold accents throughout the room.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "makeover",
+    "office",
+    "oval",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.35,
+   "first_seen": "2026-12-04T08:45:55+00:00"
   },
   {
    "id": "2a3df749c300ea25c2e4b57928f7c3ba",
@@ -283,6 +899,34 @@
    "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
+   "id": "78e13a443c2cc3b8be1a0408866eb648",
+   "title": "Trump's triumphal arch faces new legal hurdle as judge blocks construction",
+   "link": "https://www.foxnews.com/video/6409254340112",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Wed, 02 Dec 2026 20:55:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.1bvC65S0ORJ58J-4-Rg0KQ&pid=News",
+   "summary_short": "A federal judge blocked construction of President Donald Trump's proposed 250-foot triumphal arch near Arlington National Cemetery, finding the project likely v",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arch",
+    "construction",
+    "judge",
+    "triumphal",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.109,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
    "id": "371a20d1f9b097b1efab87e63d84e914",
    "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
    "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
@@ -308,34 +952,6 @@
    ],
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.222,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "601523f6184a4e73bcd287f595db2b84",
-   "title": "Trump administration's proposed school lunch rules would cut sugar, boost protein",
-   "link": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "CBS News",
-   "published": "Wed, 02 Dec 2026 19:30:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT._l13oD6FsyAepHAwzoXOjg&pid=News",
-   "summary_short": "Proposed federal school lunch rules from the Trump administration would cut sugar and boost protein.",
-   "why": "Aims to combat chronic health conditions by reforming youth dietary intake.",
-   "effect": "K-12 students eating school meals with reduced sugar and increased protein.",
-   "impact": "🟡 Medium",
-   "category": "Public Health",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "proposed",
-    "school",
-    "administration",
-    "boost",
-    "lunch"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.087,
    "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
@@ -451,6 +1067,34 @@
    "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
+   "id": "92594dedd909c269218efbc646e41932",
+   "title": "Trump administration moves to define ultraprocessed foods, a win for RFK Jr.",
+   "link": "https://www.politico.com/news/2026/12/02/rfk-ultraprocessed-food-school-lunches-calley-means-maha-rollins-01190501",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico",
+   "published": "Wed, 02 Dec 2026 14:19:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.uqWgt-O-_Ntop7xLxg0OlA&pid=News",
+   "summary_short": "The Trump administration announced a long-awaited and embattled policy to define ultraprocessed food on Wednesday, netting a major victory for Health Secretary ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "define",
+    "trump",
+    "ultraprocessed",
+    "foods"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.431,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
    "id": "5a39be913846186ebd5a89323103a042",
    "title": "Trump administration unveils plan to overhaul school meals, first proposed US definition of ultraprocessed foods",
    "link": "https://www.msn.com/en-us/food-and-drink/general/trump-administration-unveils-plan-to-overhaul-school-meals-first-proposed-us-definition-of-ultraprocessed-foods/ar-AA2iJe96",
@@ -479,6 +1123,62 @@
    "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
+   "id": "f5a9e904af2e20a5364ceefbab95ac14",
+   "title": "Administration unveils plan to overhaul school meals, first proposed US definition of ultraprocessed foods",
+   "link": "https://www.msn.com/en-us/news/other/administration-unveils-plan-to-overhaul-school-meals-first-proposed-us-definition-of-ultraprocessed-foods/ar-AA2iJe96",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Wed, 02 Dec 2026 13:39:47 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.bkMKyX3d62YnuORVY_oA_Q&pid=News",
+   "summary_short": "The Trump administration released a long-anticipated proposed federal definition of ultraprocessed food on Wednesday, but it is not likely to have an immediate ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "definition",
+    "foods",
+    "proposed",
+    "ultraprocessed"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "16d8e7364d8129c6a54d1f0ed310869e",
+   "title": "Trump Administration Proposals Could Lead to Broad Changes to American Diets",
+   "link": "https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Wed, 02 Dec 2026 13:36:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.DaBmiVC3aGqTcqOj92-XKQ&pid=News",
+   "summary_short": "Federal officials released a new definition of ultraprocessed foods that could be used to regulate them, along with a plan to reform school lunches.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "american",
+    "broad",
+    "changes",
+    "diets"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.066,
+   "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
    "id": "882168b4f990eae4ffdcdc8af1f3e477",
    "title": "Donald Trump vows federal response to John Wayne airport name change",
    "link": "https://www.msn.com/en-us/news/other/donald-trump-vows-federal-response-to-john-wayne-airport-name-change/ar-AA2iJMgP",
@@ -505,6 +1205,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "9672e739f13c972d344f213c83ce9d72",
+   "title": "Opinion: The benefits and limits of Melania Trump’s ceasefire in Ukraine",
+   "link": "https://www.msn.com/en-us/news/politics/opinion-the-benefits-and-limits-of-melania-trump-s-ceasefire-in-ukraine/ar-AA2iIKas",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Hill on MSN",
+   "published": "Wed, 02 Dec 2026 07:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.9qXtXqhY1JnECVS1sJJnsA&pid=News",
+   "summary_short": "A humanitarian agreement can stop fighting temporarily without changing the strategic calculations of either military.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "benefits",
+    "ceasefire",
+    "limits",
+    "melania",
+    "opinion"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-04T08:45:55+00:00"
   },
   {
    "id": "05edbd57450be245f61d9db5a8d01764",
@@ -561,6 +1290,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.025,
    "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "851d98c7bbea099bce488ebf71fd967b",
+   "title": "I saw Donald Trump's White House changes up close. Here's what the ballroom looks like so far.",
+   "link": "https://www.msn.com/en-us/news/other/i-saw-donald-trumps-white-house-changes-up-close-heres-what-the-ballroom-looks-like-so-far/ar-AA2iIc6D",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Insider on MSN",
+   "published": "Wed, 02 Dec 2026 05:32:01 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.kc8BF7qwVDrra0TCVeqRlg&pid=News",
+   "summary_short": "President Donald Trump's massive White House ballroom is beginning to take shape. Take a closer look.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ballroom",
+    "donald",
+    "house",
+    "trump",
+    "white"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.025,
+   "first_seen": "2026-12-04T08:45:55+00:00"
   },
   {
    "id": "88e193e1d949c41d9bdc913cc657f44f",
