@@ -2,6 +2,513 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "de6b369eb2ee9f8258e1c5af4358e085",
+   "title": "Stopping war in Trump’s age of hard power | Episode 3",
+   "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Sat, 05 Dec 2026 10:39:19 +0000",
+   "image": "",
+   "summary_short": "An analytical piece explores how conflict resolution and international negotiations operate amid modern geopolitical shifts and hard power strategies.",
+   "why": "Examines shifting global geopolitics and foreign policy frameworks under current US leadership.",
+   "effect": "Informs policymakers and analysts about evolving international conflict resolution and hard power dynamics.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Analysis",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "episode",
+    "hard",
+    "power",
+    "stopping",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.246,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "13309eb63a90f7a378981d16707823af",
+   "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+   "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Sat, 05 Dec 2026 05:00:00 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb3%2Ffb%2Fa417cafc4df09c52863cd847638b%2Fap26241829259454.jpg",
+   "summary_short": "A deported Nicaraguan migrant mistakenly ended up in Africa due to administrative deportation errors.",
+   "why": "Exposes significant errors in federal immigration deportation processes.",
+   "effect": "Deported migrants and immigration advocacy groups.",
+   "impact": "🟡 Medium",
+   "category": "Immigration",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "actually",
+    "africa",
+    "deported",
+    "ended",
+    "mexico"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "06666ae280534e1b2b3cd6a4fcbc2907",
+   "title": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews",
+   "link": "https://www.youtube.com/shorts/uIdD7TL9jmc",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-05T09:30:17+00:00",
+   "image": "https://i2.ytimg.com/vi/uIdD7TL9jmc/hqdefault.jpg",
+   "summary_short": "Donald Trump reported that the pilot of a downed F-16 fighter jet survived and is in good condition.",
+   "why": "Confirms the survival of a military pilot following an F-16 aircraft crash.",
+   "effect": "Informs the US military community and pilot's family regarding safety and operational readiness.",
+   "impact": "🟢 Low",
+   "category": "Military Incident",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bbcnews",
+    "donald",
+    "great",
+    "pilot",
+    "shape"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.322,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "586c6bdc950583538ea6e8c84c7806ed",
+   "title": "Trump picks his third White House press secretary this term",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdkE3N0w5MXlVZ0Q5ZTBxQjYyeHJHYmNrLUFMdnQxZkIxcUJtRmt4QUdWTVdncEg5LUVqcUxRcDJBcktfX3A0MFNqdFE3dnN6TTVabU1kaDNySU9oc25uVWtyZ29aS0ltMzhhZThnT0Q4czRsTFY0UTZ4aEtiQTYxeW5SMA?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "Axios",
+   "published": "Sat, 05 Dec 2026 08:03:45 GMT",
+   "image": "",
+   "summary_short": "Trump selects his third White House press secretary for the current term.",
+   "why": "Reflects administration turnover and communications strategy.",
+   "effect": "The White House press team and media relations.",
+   "impact": "🟢 Low",
+   "category": "White House",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "house",
+    "picks",
+    "press",
+    "secretary",
+    "term"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "ab2b3fff0ef3c86b3fe56df8103195bc",
+   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+   "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "sector": "Crypto",
+   "source": "rss",
+   "source_name": "Cointelegraph",
+   "published": "Sat, 05 Dec 2026 07:46:00 +0000",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg",
+   "summary_short": "Trump Media transferred $25 million in cash to satisfy a margin call on its Bitcoin-backed loans.",
+   "why": "It illustrates the direct balance-sheet pressures of holding leveraged digital assets.",
+   "effect": "Trump Media, its creditors, and financial markets assessing corporate crypto strategies.",
+   "impact": "🟡 Medium",
+   "category": "Corporate Finance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "call",
+    "margin",
+    "bitcoin-backed",
+    "cover",
+    "loan"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "31b04cf69ef7843a03deca4b4febb61a",
+   "title": "Trump names Michael Waltz as White House press secretary",
+   "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Sat, 05 Dec 2026 06:23:33 GMT",
+   "image": "",
+   "summary_short": "President Trump appointed U.S. UN Ambassador Michael Waltz as the new White House press secretary.",
+   "why": "Involves a personnel change within the White House communications team.",
+   "effect": "Michael Waltz shifts from UN ambassador to leading White House public communications.",
+   "impact": "🟢 Low",
+   "category": "Political Appointment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "house",
+    "michael",
+    "press",
+    "secretary",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "293282c98f85beb5baa365a2041e2e2e",
+   "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVRDWlJFOXRxR3lFT2JPNXRTeDkwMHJfWFJKS3YwQnY1SVFDeFFKZkllUXllbmVDeUF0LWNHRUNoalZJOTdfN0Z4OXdNNHdMZS1lTTNSZ1NPRXlyeUJTemNjWEhqQWlMMEdacjBUNHFtME1IRndGUVRYYVFxRFR6cHNvcUdKOWRXRnAxRUFlZTc2d1pZbElVeE1zSFRzM0Ut?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Sat, 05 Dec 2026 05:45:09 GMT",
+   "image": "",
+   "summary_short": "Trump selects Michael Waltz to serve as White House press secretary.",
+   "why": "Shapes the communications team of the incoming administration.",
+   "effect": "White House communications and media strategy.",
+   "impact": "🟢 Low",
+   "category": "White House",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chooses",
+    "house",
+    "michael",
+    "press",
+    "secretary"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "9016288853d9ccabd18a0f42cb539815",
+   "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+   "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Sat, 05 Dec 2026 05:25:10 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
+   "summary_short": "US Ambassador to the UN Mike Waltz was appointed as the new White House press secretary after previously serving as National Security Advisor.",
+   "why": "Shifts high-level diplomatic and administration personnel within the United States government.",
+   "effect": "Mike Waltz transitions from UN Ambassador to White House press secretary following a prior security mishap.",
+   "impact": "🟡 Medium",
+   "category": "Political Appointment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "waltz",
+    "ambassador",
+    "house",
+    "mike",
+    "named"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.014,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "1e3f60a2b64b01e28acfb723763d5b82",
+   "title": "Trump Names UN Ambassador Michael Waltz, a Former Fox News Contributor, as Next White House Press Secretary",
+   "link": "https://variety.com/2026/politics/news/trump-names-michael-waltz-white-house-press-secretary-1236966463/",
+   "sector": "Entertainment",
+   "source": "rss",
+   "source_name": "Variety",
+   "published": "Sat, 05 Dec 2026 05:05:23 +0000",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Michael-Waltz.jpg",
+   "summary_short": "Donald Trump announced Michael Waltz as his selection for the role of White House press secretary.",
+   "why": "Designates the primary public communicator and media liaison for the executive branch of government.",
+   "effect": "Affects the incoming presidential administration, White House press corps, and the public receiving official statements.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "house",
+    "press",
+    "secretary",
+    "trump",
+    "waltz"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.037,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "23539dc7f7e55ae1c5d6f91927c092f5",
+   "title": "Trump Issues Order Renaming San Bernadino National Forest After John Wayne on Heels of Orange County Airport Controversy",
+   "link": "https://variety.com/2026/politics/news/trump-order-san-bernadino-national-forest-renamed-john-wayne-1236966451/",
+   "sector": "Entertainment",
+   "source": "rss",
+   "source_name": "Variety",
+   "published": "Sat, 05 Dec 2026 04:22:47 +0000",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Donald-Trump-John-Wayne.jpg",
+   "summary_short": "President Donald Trump issued an executive order renaming San Bernardino National Forest after John Wayne following local moves to remove the actor's name from an airport.",
+   "why": "Represents federal intervention in cultural controversies through executive authority over public lands.",
+   "effect": "Affects federal land administration, California state-federal relations, and the public.",
+   "impact": "🟡 Medium",
+   "category": "Public Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "county",
+    "forest",
+    "national",
+    "trump",
+    "wayne"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "0e405a20ab1e6ab413f3e6c1ca94296b",
+   "title": "President Trump renames San Bernardino National Forest after John Wayne",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVZES3VwRlUyeTk5dG80cUFyVGdJMWtBdkVfVHZSUVpzTzNsWEhuWWVjZk1PZ2RFbkcxYWxZaWpjd2ZBYUt5cFFWR0RKUTBnYlg2SlEzWUI3bWdoYzRnTWpZeTRVRmRMLXJEaUNORFJlbmV2TUF2czVCUWpfQVlBdGM5eFVxUFRFY182TEFkTDJVUWtmME1pVXJLSWxWNzB5Y1NEczRVbUJma1NkM3QyLS1LMnJsS09BZHZaanZVLVk?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Los Angeles Times",
+   "published": "Sat, 05 Dec 2026 03:33:00 GMT",
+   "image": "",
+   "summary_short": "President Trump renamed the San Bernardino National Forest after actor John Wayne.",
+   "why": "Represents a symbolic executive action regarding public lands naming.",
+   "effect": "Changes the official designation of a California national forest to honor an actor.",
+   "impact": "🟢 Low",
+   "category": "Executive Action",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bernardino",
+    "forest",
+    "john",
+    "national",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "2324f01851a9804810f4ff2c737a104c",
+   "title": "Donald Trump names Michael Waltz as new press secretary",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-names-michael-waltz-as-new-press-secretary/ar-AA2iUjg7",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Sat, 05 Dec 2026 02:41:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wsJIRYg63fJqbiAS_7hoNQ&pid=News",
+   "summary_short": "Donald Trump announced his selection of Michael Waltz to serve as White House press secretary.",
+   "why": "Changes the primary communications spokesperson for the presidential administration.",
+   "effect": "Affects White House press corps and public messaging strategy for the Trump administration.",
+   "impact": "🟡 Medium",
+   "category": "Political Appointment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "waltz",
+    "donald",
+    "michael",
+    "names"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.468,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "1b39962146f42a940ec4208c7749e398",
+   "title": "Donald Trump’s approval rating shifts with youngest Americans",
+   "link": "https://www.msn.com/en-us/politics/elections/donald-trump-s-approval-rating-shifts-with-youngest-americans/ar-AA2iUykh",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Sat, 05 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.-X6zZGH0Z6BHKrZQrF55ZQ&pid=News",
+   "summary_short": "Strategists noted changes in Donald Trump's approval ratings among younger Americans, pointing to fluid partisan allegiances among Gen Z.",
+   "why": "Signals shifting voter demographics and changing youth support dynamics in American electoral politics.",
+   "effect": "Affects political campaign strategies and electoral prospects for both Republicans and Democrats.",
+   "impact": "🟡 Medium",
+   "category": "Electoral Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "americans",
+    "approval",
+    "donald",
+    "rating",
+    "shifts"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "6509516bceb02732ef77cbf99d73d093",
+   "title": "Trump names Mike Waltz as White House press secretary",
+   "link": "https://www.msn.com/en-gb/news/other/trump-names-mike-waltz-as-white-house-press-secretary/ar-AA2iU8yD",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Sky News on MSN",
+   "published": "Sat, 05 Dec 2026 00:40:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.fe5d0e3f6cae6521087fe8d613c3e3cc&pid=News",
+   "summary_short": "Donald Trump selected Mike Waltz to serve as White House press secretary.",
+   "why": "Establishes the new presidential spokesperson responsible for daily administration briefings.",
+   "effect": "Impacts media relations, the White House press corps, and official communications.",
+   "impact": "🟡 Medium",
+   "category": "Political Appointment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "house",
+    "mike",
+    "press",
+    "secretary",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "b73d15e22612f0d8ba1472818272730b",
+   "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
+   "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
+   "sector": "Sports",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Sat, 05 Dec 2026 00:05:29 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0c27/live/732a6220-f00b-11f1-99b6-a35a62fa4264.jpg",
+   "summary_short": "Judd Trump defeated Ronnie O'Sullivan 6-4 to advance to the semi-finals of the UK Championship.",
+   "why": "Determines which player advances to the semi-finals of a major snooker championship.",
+   "effect": "Affects snooker competitors Judd Trump and Ronnie O'Sullivan, along with snooker tournament spectators.",
+   "impact": "🟢 Low",
+   "category": "Snooker",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "semi-finals",
+    "sullivan",
+    "trump",
+    "overcomes",
+    "reach"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.8,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "116852b1192aeab3a844ed36cda84653",
+   "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMHZFcS1OMU9WM2VGTlJVcnhua1huclhaR1M2VEtuUFc2akYwUklOWDhzVTJGLS1ONDNWQWhwcXZOM0JjdzFZQmNtY0g2aUN1UFpkR0F5aUFNZHlPWjBiRE1fQWRFdWNlS1VadTZ5SXhPQUtnVnE0cDh1ZTlvY0pmT3A1X1VyVENiZkotQldIQ1ZDdHZ4Q0kxMEhhYmQwcnVwc0Fzd211Z0E4SllCZVlBNWxRdXA0UDR2enNROUpFVnYxUEtPT1HSAcwBQVVfeXFMTWNNcU4yS1BaRXpJUHdfdVdCanhzVlQxQ3F4ZU9vTWMwQzlhc3dNRXQydGZKSjZFZzJFQVpYRHdyOFgtTnh1eHVEMkE3b3Y1cXk1cExrdUJUa2xiWEhJY0YtMDIxalNtNkhwMUJXcm80bG8xNjNHRGNJaHMxbG5yemFadUpjS092MjNLZDFVaWc5MEtDcWg1S0NGTlZGcG5NVnBXTk9wOEJYbXlkVkt3Ul9CcV90QWFuN3JTbm5ZWDdqR2x5eTNXaFJ1MWxW?oc=5",
+   "sector": "India",
+   "source": "google_news",
+   "source_name": "The Hindu",
+   "published": "Sat, 05 Dec 2026 00:03:29 GMT",
+   "image": "",
+   "summary_short": "An F-16 crashed over the Strait of Hormuz, with the pilot safe according to Donald Trump.",
+   "why": "Involves military aircraft crash and geopolitical tensions in the Strait of Hormuz.",
+   "effect": "Affects US-Iran relations and military readiness.",
+   "impact": "🔴 High",
+   "category": "Military Incident",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "goes",
+    "great",
+    "hormuz",
+    "pilot",
+    "shape"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.322,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "07dab3900b7c9c5548d8b01feff7391e",
+   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+   "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "The Verge",
+   "published": "2026-12-04T17:57:28-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary_short": "TSMC broke ground on its fifth Arizona fabrication facility in an event attended by Donald Trump and industry leaders.",
+   "why": "It significantly expands advanced semiconductor production capacity within the United States.",
+   "effect": "Global chip supply chains, US industrial tech workers, and major hardware manufacturers.",
+   "impact": "🔴 High",
+   "category": "Semiconductor Manufacturing",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arizona",
+    "chipmaking",
+    "fifth",
+    "ground",
+    "tsmc"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.031,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "4be8f5c913f4553c78e0382a2d547026",
+   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+   "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+   "sector": "Crypto",
+   "source": "rss",
+   "source_name": "Decrypt",
+   "published": "Fri, 04 Dec 2026 22:06:02 +0000",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/trump-decrypt-style-01-gID_7.png",
+   "summary_short": "Trump Media faces severe loan liquidation risks after Bitcoin prices fell below critical thresholds outlined in its debt agreements.",
+   "why": "Bitcoin price drops threaten corporate debt structures and solvency for a prominent media firm.",
+   "effect": "Trump Media shareholders, institutional lenders, and crypto-backed corporate credit markets.",
+   "impact": "🟡 Medium",
+   "category": "Corporate Finance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bitcoin",
+    "estimated",
+    "liquidation",
+    "loan",
+    "media"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
    "id": "5f4cee7d09f7a43d1b2d1154dec89b47",
    "title": "Trump posthumously pardons jazz legend Billie Holiday",
    "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
@@ -85,6 +592,34 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.25,
    "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "b6b87db623ce624e1cfdf3d238efa03c",
+   "title": "President Trump to Rename California National Forest After John Wayne",
+   "link": "https://www.msn.com/en-us/news/other/president-trump-to-rename-california-national-forest-after-john-wayne/ar-AA2iU2Ih",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Rolling Stone on MSN",
+   "published": "Fri, 04 Dec 2026 21:32:11 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.zjAVbPn2BmMXnO-bKP8Kqg&pid=News",
+   "summary_short": "President Trump signed an executive order to rename a national forest in California after actor John Wayne.",
+   "why": "Represents symbolic federal cultural policy and administrative naming authority over public lands.",
+   "effect": "Impacts California public land designation and cultural debates over historic figures.",
+   "impact": "🟢 Low",
+   "category": "Executive Order",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "forest",
+    "national",
+    "rename",
+    "trump",
+    "california"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T10:56:23+00:00"
   },
   {
    "id": "6d637fbbd68abab7f1377c2b2ab99450",
@@ -171,6 +706,35 @@
    "first_seen": "2026-12-04T22:06:05+00:00"
   },
   {
+   "id": "26025d2dea1524e1f426ebfa71912838",
+   "title": "Melania’s bold move to completely snub husband Trump’s envoys over ceasefire credit revealed: ‘Not working together’",
+   "link": "https://www.msn.com/en-us/news/other/melania-s-bold-move-to-completely-snub-husband-trump-s-envoys-over-ceasefire-credit-revealed-not-working-together/ar-AA2iTlju",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Fri, 04 Dec 2026 21:15:13 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.oyIrRb9zdVxmp5d5hw2OWg&pid=News",
+   "summary_short": "Reports emerged describing friction within the Trump administration involving Melania Trump and diplomatic envoys regarding credit for ceasefire negotiations. The tensions highlight internal disagreements among administration figures.",
+   "why": "It reflects internal White House interpersonal dynamics rather than formal policy shifts or operational changes.",
+   "effect": "Affects members of the administration's diplomatic team and personal dynamics within the White House.",
+   "impact": "🟢 Low",
+   "category": "Administration Politics",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "melania",
+    "bold",
+    "ceasefire",
+    "completely"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.217,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
    "id": "b6ecd3903d1fa0ee30c563164c25c49b",
    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
@@ -253,6 +817,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "7ca22fc2bfa2c06db648e29b516209dc",
+   "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+   "link": "https://www.chicagotribune.com/2026/12/04/immigration-refugees-lawsuit/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Chicago Tribune",
+   "published": "Fri, 04 Dec 2026 19:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.B9o9aOkdVW9HnJFHrv0Wmg&pid=News",
+   "summary_short": "A federal judge struck down a Trump administration policy that would have allowed the detention of legally present refugees. The ruling prevents the potential detention of tens of thousands of individuals.",
+   "why": "It halts a policy threatening the legal protections and liberty of tens of thousands of resettled refugees.",
+   "effect": "Protects legally residing refugees in the U.S. from arbitrary or unlawful detention by federal authorities.",
+   "impact": "🔴 High",
+   "category": "Immigration Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "detention",
+    "judge",
+    "policy",
+    "refugees"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.028,
+   "first_seen": "2026-12-05T10:56:23+00:00"
   },
   {
    "id": "369e996c9ef364e399b53b85f33b54c7",
@@ -339,6 +931,34 @@
    "first_seen": "2026-12-04T22:06:05+00:00"
   },
   {
+   "id": "879cb2c109a82ac16301f40d3ab5f80a",
+   "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+   "link": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Guardian",
+   "published": "Fri, 04 Dec 2026 18:05:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump granted a posthumous pardon to legendary jazz vocalist Billie Holiday for a 1947 conviction.",
+   "why": "Addresses historical legal injustices and utilizes presidential clemency powers symbolically.",
+   "effect": "Affects the legacy of Billie Holiday and the cultural history of jazz music.",
+   "impact": "🟢 Low",
+   "category": "Presidential Pardon",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "billie",
+    "donald",
+    "great",
+    "holiday",
+    "jazz"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
    "id": "88cb7ada9bda65e7858da4d69ff992ea",
    "title": "Trump holds off improved O’Sullivan to reach UK semi-finals",
    "link": "https://www.skysports.com/snooker/news/12040/13619903/uk-championship-judd-trump-edges-much-improved-ronnie-osullivan-to-book-semi-final-clash-with-chang-bingyu",
@@ -395,6 +1015,62 @@
    "first_seen": "2026-12-04T22:06:05+00:00"
   },
   {
+   "id": "1a05f23351a6a61631b3d6c0c37b581d",
+   "title": "Trump says he's naming Mike Waltz as new White House press secretary",
+   "link": "https://abc7chicago.com/post/president-donald-trump-says-hes-naming-ambassador-mike-waltz-new-white-house-press-secretary/20120264/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC7 Chicago",
+   "published": "Fri, 04 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.IAjqqd1M2xvGYlCtUOKCCg&pid=News",
+   "summary_short": "Donald Trump confirmed he is naming U.N. Ambassador Mike Waltz as his administration's White House press secretary.",
+   "why": "Determines the public face and messaging leadership of the executive branch.",
+   "effect": "Directly affects journalists, administration communications staff, and executive branch messaging.",
+   "impact": "🟡 Medium",
+   "category": "Political Appointment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "waltz",
+    "house",
+    "mike",
+    "naming",
+    "press"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.082,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "1bc7c3b85edf841c4d1244fcd931e4a7",
+   "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Fri, 04 Dec 2026 14:40:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.3Jhxiamux7ruAzl2q-W2zw&pid=News",
+   "summary_short": "The Trump administration intervened against an Orange County vote to remove actor John Wayne's name from a local airport. President Trump characterized the effort to rename the airport as cancel culture.",
+   "why": "It is a localized symbolic dispute over airport naming and cultural representation without major policy impact.",
+   "effect": "Affects Orange County officials, local airport authorities, and cultural debates surrounding public naming conventions.",
+   "impact": "🟢 Low",
+   "category": "Cultural Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "airport",
+    "name",
+    "trump",
+    "administration",
+    "john"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.6,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
    "id": "ebb73fce7061fe0e391b0c9f25ab8d46",
    "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
    "link": "https://www.mercurynews.com/2026/12/04/trump-pardons-billie-holiday/",
@@ -421,6 +1097,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.352,
    "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "740bb782fef6a11a8bbe9ac11cc421fa",
+   "title": "Melania Trump Stands Silently As Donald Turns Christmas Countdown Into Cringeworthy Moment Amid Marriage Rumors",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/melania-trump-stands-silently-donald-204500288.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Fri, 04 Dec 2026 12:45:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.fj8ixOcKkxCpAFaeDV935w&pid=News",
+   "summary_short": "Media reports highlighted Melania Trump's silent demeanor alongside Donald Trump at a White House Christmas tree event.",
+   "why": "Details public appearances and ongoing media speculation surrounding the presidential couple's dynamic.",
+   "effect": "Entertains tabloid audiences and fuels commentary regarding presidential family life.",
+   "impact": "🟢 Low",
+   "category": "Media Speculation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "christmas",
+    "donald",
+    "melania",
+    "countdown"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.083,
+   "first_seen": "2026-12-05T10:56:23+00:00"
   },
   {
    "id": "b0a75efa280e0a741e7f6af8fa79da0b",
@@ -536,6 +1240,34 @@
    "first_seen": "2026-12-04T22:06:05+00:00"
   },
   {
+   "id": "49d31abaa8767716485edb52d7700d50",
+   "title": "Trump administration criticizes UK plan to charge US streaming services to help fund BBC",
+   "link": "https://www.baltimoresun.com/2026/12/04/britain-bbc-what-to-know/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Baltimore Sun",
+   "published": "Fri, 04 Dec 2026 09:40:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.POpsFIloiwVjGRbZPS1Vhg&pid=News",
+   "summary_short": "The Trump administration voiced opposition to a reported proposal in the United Kingdom to tax U.S. streaming services to support BBC funding. The criticism highlights ongoing international disputes over digital media taxation.",
+   "why": "It touches on international trade, media regulation, and potential tariffs or friction between key allies.",
+   "effect": "Affects U.S. streaming providers like Netflix and British broadcast media funding mechanisms.",
+   "impact": "🟡 Medium",
+   "category": "Trade Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "charge",
+    "fund",
+    "help",
+    "plan"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
    "id": "9e0122e454d79b20bc3ed737583780e3",
    "title": "FAA will still use John Wayne's name for Orange County Airport after renaming vote, Trump administration says",
    "link": "https://www.msn.com/en-us/news/other/faa-will-still-use-john-waynes-name-for-orange-county-airport-after-renaming-vote-trump-administration-says/ar-AA2iST2C",
@@ -619,6 +1351,62 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "2737345bbba959c8defbc9e859adc870",
+   "title": "Trump administration scrutinizes 28 colleges over race-based ‘affinity housing’ policies",
+   "link": "https://www.deseret.com/education/2026/12/04/hud-colleges-invesigation-trump-housing/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Deseret News",
+   "published": "Fri, 04 Dec 2026 07:38:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.1xpKMc4ClZo-VARop4djGQ&pid=News",
+   "summary_short": "The Trump administration launched inquiries into 28 universities, including Stanford and UCLA, over their race-based affinity housing practices. The probe scrutinizes whether such programs comply with federal non-discrimination laws.",
+   "why": "It challenges widespread university diversity initiatives and tests federal civil rights enforcement at elite institutions.",
+   "effect": "Affects 28 universities, their student bodies, and campus policies regarding race-based affinity housing programs.",
+   "impact": "🟡 Medium",
+   "category": "Higher Education",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "affinity",
+    "colleges",
+    "housing",
+    "policies"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "539b5360fe8f3e35587b74a98b1d30c5",
+   "title": "Donald Trump’s Support For Nvidia CEO Jensen Huang Wavers After Explosive Hearing",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-s-support-for-nvidia-ceo-jensen-huang-wavers-after-explosive-hearing/ar-AA2iRWt9",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Fri, 04 Dec 2026 07:15:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.e1140dbd0e3a38230245ef45e2038de4&pid=News",
+   "summary_short": "Reports indicate Donald Trump's public defense of Nvidia CEO Jensen Huang has wavered following congressional hearings.",
+   "why": "Affects political support for major tech leadership amid heightened scrutiny on semiconductors.",
+   "effect": "Influences corporate standing of Nvidia and congressional pressure on tech executives.",
+   "impact": "🟡 Medium",
+   "category": "Tech Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "huang",
+    "jensen",
+    "nvidia",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.175,
+   "first_seen": "2026-12-05T10:56:23+00:00"
   },
   {
    "id": "847812c3d7f4c59a00ea986ca8f4a0c7",
@@ -815,6 +1603,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-04T08:45:55+00:00"
+  },
+  {
+   "id": "6ab2c8139c572f9ca48e38624c9139c1",
+   "title": "Donald Trump's Holiday Helping Of 'SLOPAGANDA' Has Critics Cringing Hard",
+   "link": "https://www.msn.com/en-us/news/other/donald-trumps-holiday-helping-of-slopaganda-has-critics-cringing-hard/ar-AA2iQsR2",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Fri, 04 Dec 2026 00:11:02 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.R-QUI-OZwilMDQuETvPFgA&pid=News",
+   "summary_short": "Critics and social media users reacted strongly to an AI-generated holiday video posted by Donald Trump.",
+   "why": "Reflects polarization and the controversial use of generative AI in political messaging.",
+   "effect": "Sparks online discourse among critics, political commentators, and social media followers.",
+   "impact": "🟢 Low",
+   "category": "Political Commentary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cringing",
+    "critics",
+    "donald",
+    "hard",
+    "helping"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.073,
+   "first_seen": "2026-12-05T10:56:23+00:00"
   },
   {
    "id": "770bff586fcf9fa56d44994b35c0fb3e",
@@ -1191,11 +2007,11 @@
    "source_name": "Politico",
    "published": "Thu, 03 Dec 2026 10:00:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.ehRaVEsyKBfSLDlRgmQyJQ&pid=News",
-   "summary_short": "The Trump administration is preparing new rules to require government-funded medical researchers to release their findings before they’ve undergone the rigorous",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "The Trump administration is preparing rules requiring government-funded medical researchers to release findings prior to standard peer review. Proponents argue for transparency while critics worry about the dissemination of unvetted scientific data.",
+   "why": "It fundamentally alters scientific review standards and could affect public health and trust in medical data.",
+   "effect": "Impacts federally funded researchers, scientific journals, the medical community, and the broader public receiving treatments.",
+   "impact": "🔴 High",
+   "category": "Science Policy",
    "topics": [
     "Donald Trump"
    ],
@@ -1491,6 +2307,34 @@
    "first_seen": "2026-12-03T10:26:03+00:00"
   },
   {
+   "id": "5bca3b7500a49050faf0d42a5a790072",
+   "title": "Former Canadian PM Finds A Wickedly Cutting Way To Thank Donald Trump",
+   "link": "https://www.msn.com/en-us/news/other/former-canadian-pm-finds-a-wickedly-cutting-way-to-thank-donald-trump/ar-AA2iLuyq",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Thu, 03 Dec 2026 01:51:45 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wDijYYb1zBFPT-IPPS36zw&pid=News",
+   "summary_short": "Former Canadian Prime Minister Jean Chrétien remarked that Donald Trump helped unite Canadians.",
+   "why": "Illustrates Canadian political reactions and public sentiment toward Trump's international posture.",
+   "effect": "Highlights cross-border political rhetoric and national sentiment within Canada.",
+   "impact": "🟢 Low",
+   "category": "International Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "canadian",
+    "cutting",
+    "donald",
+    "finds",
+    "former"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.3,
+   "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
    "id": "103afdc27c1ddb2590ca84fb92b830ec",
    "title": "Former Canadian PM Finds A Wickedly Cutting Way To Thank Donald Trump",
    "link": "https://www.huffpost.com/entry/jean-chretien-donald-trump-punch-line_n_6b1111cbe4b06e99eba57d4f",
@@ -1527,11 +2371,11 @@
    "source_name": "NJ.com",
    "published": "Thu, 03 Dec 2026 01:24:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.QnWARQOWS0AVkwn5I0yeQw&pid=News",
-   "summary_short": "President Donald Trump denied a report that said he was discussing whether he should replace Defense Secretary Pete Hegseth.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "Donald Trump denied circulating media reports suggesting he planned to replace Defense Secretary Pete Hegseth.",
+   "why": "Addresses leadership stability within the Department of Defense and executive cabinet.",
+   "effect": "Affects Pentagon leadership, national defense administration, and military policy oversight.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Cabinet Leadership",
    "topics": [
     "Donald Trump"
    ],
@@ -1948,11 +2792,11 @@
    "source_name": "The New York Times",
    "published": "Wed, 02 Dec 2026 13:36:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.DaBmiVC3aGqTcqOj92-XKQ&pid=News",
-   "summary_short": "Federal officials released a new definition of ultraprocessed foods that could be used to regulate them, along with a plan to reform school lunches.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Federal officials introduced a new definition for ultraprocessed foods and unveiled proposals to alter school lunch programs. The measures could significantly shift federal dietary regulations and food consumption in schools.",
+   "why": "New dietary rules could reshape national food manufacturing standards and nationwide public school nutrition programs.",
+   "effect": "Affects millions of American schoolchildren, families, food manufacturers, and public health guidelines across the nation.",
+   "impact": "🔴 High",
+   "category": "Public Health",
    "topics": [
     "Donald Trump"
    ],
@@ -1994,6 +2838,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-03T10:26:03+00:00"
+  },
+  {
+   "id": "66756b26b0052988db2bd98a391cbe28",
+   "title": "Rubio warns of unimaginable dangers of Ukraine war spreading",
+   "link": "https://www.msn.com/en-us/news/other/rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading/ar-AA2iIEqc",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Wed, 02 Dec 2026 09:33:38 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.kU-e_o-oqE3--oxXk46NmQ&pid=News",
+   "summary_short": "U.S. Secretary of State Marco Rubio warned that an expansion of the war in Ukraine to neighboring nations would carry unimaginable dangers. He underscored the urgency of pursuing diplomatic avenues to conclude the fighting.",
+   "why": "A widening Ukraine conflict risks direct confrontation between nuclear-armed powers and severe global destabilization.",
+   "effect": "Affects international security, NATO member states, Ukraine, Russia, and the broader global diplomatic landscape.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "dangers",
+    "rubio",
+    "spreading",
+    "ukraine",
+    "unimaginable"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-05T10:56:23+00:00"
   },
   {
    "id": "9672e739f13c972d344f213c83ce9d72",
@@ -2089,11 +2962,11 @@
    "source_name": "Insider on MSN",
    "published": "Wed, 02 Dec 2026 05:32:01 GMT",
    "image": "http://www.bing.com/th?id=ONUT.kc8BF7qwVDrra0TCVeqRlg&pid=News",
-   "summary_short": "President Donald Trump's massive White House ballroom is beginning to take shape. Take a closer look.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "News reporting examined the ongoing construction and design progress of Donald Trump's planned White House ballroom.",
+   "why": "Documents physical renovations and interior architectural changes within the historic executive residence.",
+   "effect": "Impacts historical White House architecture and visitors attending executive functions.",
+   "impact": "🟢 Low",
+   "category": "White House",
    "topics": [
     "Donald Trump"
    ],

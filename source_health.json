@@ -4,225 +4,225 @@
   "last_error": "419 Client Error:  for url: https://news.ycombinator.com/rss",
   "last_failure": "2026-11-28T16:53:48+00:00",
   "last_items": 5,
-  "last_success": "2026-12-04T22:03:26+00:00",
+  "last_success": "2026-12-05T10:52:13+00:00",
   "sector": "Tech/AI",
   "source": "Hacker News",
-  "success_count": 16
+  "success_count": 17
  },
  "Product Hunt": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 5,
-  "last_success": "2026-12-04T22:03:26+00:00",
+  "last_success": "2026-12-05T10:52:13+00:00",
   "sector": "Tech/AI",
   "source": "Product Hunt",
-  "success_count": 18
+  "success_count": 19
  },
  "YouTube \u00b7 Al Jazeera": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 5,
-  "last_success": "2026-12-04T22:03:26+00:00",
+  "last_success": "2026-12-05T10:52:13+00:00",
   "sector": "World",
   "source": "YouTube \u00b7 Al Jazeera",
-  "success_count": 11
+  "success_count": 12
  },
  "YouTube \u00b7 BBC News": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 5,
-  "last_success": "2026-12-04T22:03:26+00:00",
+  "last_success": "2026-12-05T10:52:13+00:00",
   "sector": "World",
   "source": "YouTube \u00b7 BBC News",
-  "success_count": 11
+  "success_count": 12
  },
  "YouTube \u00b7 DW News": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 5,
-  "last_success": "2026-12-04T22:03:26+00:00",
+  "last_success": "2026-12-05T10:52:13+00:00",
   "sector": "Europe",
   "source": "YouTube \u00b7 DW News",
-  "success_count": 11
+  "success_count": 12
  },
  "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 33,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Africa",
   "source": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
-  "success_count": 11
+  "success_count": 12
  },
  "https://cointelegraph.com/rss": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 30,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Crypto",
   "source": "https://cointelegraph.com/rss",
-  "success_count": 18
+  "success_count": 19
  },
  "https://decrypt.co/feed": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 37,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Crypto",
   "source": "https://decrypt.co/feed",
-  "success_count": 18
+  "success_count": 19
  },
  "https://feeds.arstechnica.com/arstechnica/index": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 20,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Tech/AI",
   "source": "https://feeds.arstechnica.com/arstechnica/index",
-  "success_count": 18
+  "success_count": 19
  },
  "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
-  "last_items": 17,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 18,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Entertainment",
   "source": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
-  "success_count": 11
+  "success_count": 12
  },
  "https://feeds.bbci.co.uk/news/world/africa/rss.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
-  "last_items": 33,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 31,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Africa",
   "source": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
-  "success_count": 11
+  "success_count": 12
  },
  "https://feeds.bbci.co.uk/news/world/asia/rss.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 17,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Asia",
   "source": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-  "success_count": 11
+  "success_count": 12
  },
  "https://feeds.bbci.co.uk/news/world/europe/rss.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 22,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Europe",
   "source": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
-  "success_count": 11
+  "success_count": 12
  },
  "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 17,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "America",
   "source": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
-  "success_count": 11
+  "success_count": 12
  },
  "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 32,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Middle East",
   "source": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
-  "success_count": 11
+  "success_count": 12
  },
  "https://feeds.bbci.co.uk/news/world/rss.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
-  "last_items": 37,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 28,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "World",
   "source": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "success_count": 18
+  "success_count": 19
  },
  "https://feeds.bbci.co.uk/sport/rss.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
-  "last_items": 61,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 60,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Sports",
   "source": "https://feeds.bbci.co.uk/sport/rss.xml",
-  "success_count": 11
+  "success_count": 12
  },
  "https://feeds.bloomberg.com/markets/news.rss": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 20,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Markets",
   "source": "https://feeds.bloomberg.com/markets/news.rss",
-  "success_count": 18
+  "success_count": 19
  },
  "https://feeds.feedburner.com/ndtvnews-top-stories": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 20,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "India",
   "source": "https://feeds.feedburner.com/ndtvnews-top-stories",
-  "success_count": 11
+  "success_count": 12
  },
  "https://feeds.marketwatch.com/marketwatch/topstories/": {
   "failure_count": 4,
   "last_error": "400 Client Error: Bad Request for url: https://feeds.marketwatch.com/marketwatch/topstories/",
   "last_failure": "2026-11-29T20:57:28+00:00",
   "last_items": 10,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Markets",
   "source": "https://feeds.marketwatch.com/marketwatch/topstories/",
-  "success_count": 14
+  "success_count": 15
  },
  "https://feeds.npr.org/1001/rss.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 10,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "America",
   "source": "https://feeds.npr.org/1001/rss.xml",
-  "success_count": 11
+  "success_count": 12
  },
  "https://feeds.npr.org/1004/rss.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 10,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "World",
   "source": "https://feeds.npr.org/1004/rss.xml",
-  "success_count": 18
+  "success_count": 19
  },
  "https://indianexpress.com/section/india/feed/": {
-  "failure_count": 7,
+  "failure_count": 8,
   "last_error": "403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/",
-  "last_failure": "2026-12-04T08:40:11+00:00",
+  "last_failure": "2026-12-05T10:51:52+00:00",
   "last_items": 200,
   "last_success": "2026-12-04T22:03:07+00:00",
   "sector": "India",
@@ -233,246 +233,246 @@
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
-  "last_items": 56,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 47,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Markets",
   "source": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en": {
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
-  "last_items": 66,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 70,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Entertainment",
   "source": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=en-US&gl=US&ceid=US:en": {
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/headlines/section/topic/HEALTH?hl=en-US&gl=US&ceid=US:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
   "last_items": 70,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Health",
   "source": "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=en-US&gl=US&ceid=US:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-US&gl=US&ceid=US:en": {
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/headlines/section/topic/NATION?hl=en-US&gl=US&ceid=US:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
-  "last_items": 66,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 41,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "America",
   "source": "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-US&gl=US&ceid=US:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en": {
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
   "last_items": 70,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Sports",
   "source": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en": {
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
-  "last_items": 70,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 65,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Tech/AI",
   "source": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en": {
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
-  "last_items": 51,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 64,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "World",
   "source": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://news.google.com/rss?hl=en-AE&gl=AE&ceid=AE:en": {
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=en-AE&gl=AE&ceid=AE:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
-  "last_items": 38,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 37,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Middle East",
   "source": "https://news.google.com/rss?hl=en-AE&gl=AE&ceid=AE:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en": {
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
   "last_items": 38,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Europe",
   "source": "https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en": {
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
   "last_items": 38,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "India",
   "source": "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://news.google.com/rss?hl=en-NG&gl=NG&ceid=NG:en": {
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=en-NG&gl=NG&ceid=NG:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
-  "last_items": 37,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 38,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Africa",
   "source": "https://news.google.com/rss?hl=en-NG&gl=NG&ceid=NG:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://news.google.com/rss?hl=en-SG&gl=SG&ceid=SG:en": {
   "failure_count": 2,
   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=en-SG&gl=SG&ceid=SG:en",
   "last_failure": "2026-11-29T21:50:14+00:00",
   "last_items": 38,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Asia",
   "source": "https://news.google.com/rss?hl=en-SG&gl=SG&ceid=SG:en",
-  "success_count": 9
+  "success_count": 10
  },
  "https://phys.org/rss-feed/": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 30,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Science",
   "source": "https://phys.org/rss-feed/",
-  "success_count": 16
+  "success_count": 17
  },
  "https://rss.dw.com/rdf/rss-en-all": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
-  "last_items": 149,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_items": 150,
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Europe",
   "source": "https://rss.dw.com/rdf/rss-en-all",
-  "success_count": 11
+  "success_count": 12
  },
  "https://techcrunch.com/feed/": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 20,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Tech/AI",
   "source": "https://techcrunch.com/feed/",
-  "success_count": 18
+  "success_count": 19
  },
  "https://variety.com/feed/": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 10,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Entertainment",
   "source": "https://variety.com/feed/",
-  "success_count": 11
+  "success_count": 12
  },
  "https://www.aljazeera.com/xml/rss/all.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 25,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "World",
   "source": "https://www.aljazeera.com/xml/rss/all.xml",
-  "success_count": 18
+  "success_count": 19
  },
  "https://www.bing.com/news/search?q=Donald+Trump&format=rss&setlang=en-US": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
-  "last_items": 2,
-  "last_success": "2026-12-04T22:03:26+00:00",
+  "last_items": 12,
+  "last_success": "2026-12-05T10:52:14+00:00",
   "sector": "America",
   "source": "https://www.bing.com/news/search?q=Donald+Trump&format=rss&setlang=en-US",
-  "success_count": 6
+  "success_count": 7
  },
  "https://www.bing.com/news/search?q=Trump+administration&format=rss&setlang=en-US": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 12,
-  "last_success": "2026-12-04T22:03:26+00:00",
+  "last_success": "2026-12-05T10:52:14+00:00",
   "sector": "America",
   "source": "https://www.bing.com/news/search?q=Trump+administration&format=rss&setlang=en-US",
-  "success_count": 6
+  "success_count": 7
  },
  "https://www.bing.com/news/search?q=ceasefire&format=rss&setlang=en-US": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
-  "last_items": 4,
-  "last_success": "2026-12-04T22:03:26+00:00",
+  "last_items": 3,
+  "last_success": "2026-12-05T10:52:14+00:00",
   "sector": "World",
   "source": "https://www.bing.com/news/search?q=ceasefire&format=rss&setlang=en-US",
-  "success_count": 5
+  "success_count": 6
  },
  "https://www.bing.com/news/search?q=war&format=rss&setlang=en-US": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
-  "last_items": 7,
-  "last_success": "2026-12-04T22:03:26+00:00",
+  "last_items": 9,
+  "last_success": "2026-12-05T10:52:14+00:00",
   "sector": "World",
   "source": "https://www.bing.com/news/search?q=war&format=rss&setlang=en-US",
-  "success_count": 5
+  "success_count": 6
  },
  "https://www.cbc.ca/webfeed/rss/rss-topstories": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 20,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "America",
   "source": "https://www.cbc.ca/webfeed/rss/rss-topstories",
-  "success_count": 11
+  "success_count": 12
  },
  "https://www.channelnewsasia.com/rssfeeds/8395986": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 20,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Asia",
   "source": "https://www.channelnewsasia.com/rssfeeds/8395986",
-  "success_count": 11
+  "success_count": 12
  },
  "https://www.cnbc.com/id/100003114/device/rss/rss.html": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 30,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Markets",
   "source": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
-  "success_count": 18
+  "success_count": 19
  },
  "https://www.coindesk.com/arc/outboundfeeds/rss/": {
-  "failure_count": 2,
+  "failure_count": 3,
   "last_error": "429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/",
-  "last_failure": "2026-12-04T22:03:07+00:00",
+  "last_failure": "2026-12-05T10:51:52+00:00",
   "last_items": 25,
   "last_success": "2026-12-03T10:20:45+00:00",
   "sector": "Crypto",
@@ -484,135 +484,135 @@
   "last_error": "403 Client Error: Forbidden for url: https://www.france24.com/en/europe/rss",
   "last_failure": "2026-11-29T20:57:28+00:00",
   "last_items": 30,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Europe",
   "source": "https://www.france24.com/en/europe/rss",
-  "success_count": 10
+  "success_count": 11
  },
  "https://www.middleeasteye.net/rss": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 20,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Middle East",
   "source": "https://www.middleeasteye.net/rss",
-  "success_count": 11
+  "success_count": 12
  },
  "https://www.nature.com/nature.rss": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 75,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Science",
   "source": "https://www.nature.com/nature.rss",
-  "success_count": 18
+  "success_count": 19
  },
  "https://www.premiumtimesng.com/feed": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 15,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Africa",
   "source": "https://www.premiumtimesng.com/feed",
-  "success_count": 11
+  "success_count": 12
  },
  "https://www.sciencedaily.com/rss/health_medicine.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 60,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Health",
   "source": "https://www.sciencedaily.com/rss/health_medicine.xml",
-  "success_count": 18
+  "success_count": 19
  },
  "https://www.sciencedaily.com/rss/top/science.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 60,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Science",
   "source": "https://www.sciencedaily.com/rss/top/science.xml",
-  "success_count": 18
+  "success_count": 19
  },
  "https://www.scmp.com/rss/91/feed": {
   "failure_count": 1,
   "last_error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
   "last_failure": "2026-12-04T22:03:07+00:00",
   "last_items": 50,
-  "last_success": "2026-12-04T08:40:11+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Asia",
   "source": "https://www.scmp.com/rss/91/feed",
-  "success_count": 10
+  "success_count": 11
  },
  "https://www.skysports.com/rss/12040": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 20,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Sports",
   "source": "https://www.skysports.com/rss/12040",
-  "success_count": 10
+  "success_count": 11
  },
  "https://www.space.com/feeds/all": {
   "failure_count": 1,
   "last_error": "HTTPSConnectionPool(host='www.space.com', port=443): Read timed out. (read timeout=20)",
   "last_failure": "2026-11-28T21:25:42+00:00",
   "last_items": 50,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Science",
   "source": "https://www.space.com/feeds/all",
-  "success_count": 17
+  "success_count": 18
  },
  "https://www.statnews.com/feed/": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 20,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Health",
   "source": "https://www.statnews.com/feed/",
-  "success_count": 18
+  "success_count": 19
  },
  "https://www.thehindu.com/news/national/feeder/default.rss": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 60,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "India",
   "source": "https://www.thehindu.com/news/national/feeder/default.rss",
-  "success_count": 11
+  "success_count": 12
  },
  "https://www.theverge.com/rss/index.xml": {
   "failure_count": 0,
   "last_error": null,
   "last_failure": null,
   "last_items": 10,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Tech/AI",
   "source": "https://www.theverge.com/rss/index.xml",
-  "success_count": 18
+  "success_count": 19
  },
  "https://www.who.int/rss-feeds/news-english.xml": {
   "failure_count": 1,
   "last_error": "503 Server Error: Service Unavailable for url: https://www.who.int/rss-feeds/news-english.xml",
   "last_failure": "2026-12-04T08:40:11+00:00",
   "last_items": 83,
-  "last_success": "2026-12-04T22:03:07+00:00",
+  "last_success": "2026-12-05T10:51:52+00:00",
   "sector": "Health",
   "source": "https://www.who.int/rss-feeds/news-english.xml",
-  "success_count": 17
+  "success_count": 18
  },
  "r/Bitcoin": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/Bitcoin/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=https%",
-  "last_failure": "2026-12-04T22:03:18+00:00",
+  "last_failure": "2026-12-05T10:52:06+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Crypto",
@@ -620,9 +620,9 @@
   "success_count": 0
  },
  "r/CryptoCurrency": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/CryptoCurrency/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest",
-  "last_failure": "2026-12-04T22:03:17+00:00",
+  "last_failure": "2026-12-05T10:52:04+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Crypto",
@@ -630,9 +630,9 @@
   "success_count": 0
  },
  "r/Health": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/Health/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=https%3",
-  "last_failure": "2026-12-04T22:03:22+00:00",
+  "last_failure": "2026-12-05T10:52:11+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Health",
@@ -640,9 +640,9 @@
   "success_count": 0
  },
  "r/MachineLearning": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&des",
-  "last_failure": "2026-12-04T22:03:16+00:00",
+  "last_failure": "2026-12-05T10:52:03+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Tech/AI",
@@ -650,9 +650,9 @@
   "success_count": 0
  },
  "r/Medicine": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/Medicine/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=https",
-  "last_failure": "2026-12-04T22:03:23+00:00",
+  "last_failure": "2026-12-05T10:52:12+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Health",
@@ -660,9 +660,9 @@
   "success_count": 0
  },
  "r/artificial": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/artificial/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=htt",
-  "last_failure": "2026-12-04T22:03:15+00:00",
+  "last_failure": "2026-12-05T10:52:02+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Tech/AI",
@@ -670,9 +670,9 @@
   "success_count": 0
  },
  "r/astronomy": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/astronomy/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=http",
-  "last_failure": "2026-12-04T22:03:21+00:00",
+  "last_failure": "2026-12-05T10:52:10+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Science",
@@ -680,9 +680,9 @@
   "success_count": 0
  },
  "r/geopolitics": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/geopolitics/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=ht",
-  "last_failure": "2026-12-04T22:03:08+00:00",
+  "last_failure": "2026-12-05T10:51:54+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "World",
@@ -690,9 +690,9 @@
   "success_count": 0
  },
  "r/investing": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/investing/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=http",
-  "last_failure": "2026-12-04T22:03:11+00:00",
+  "last_failure": "2026-12-05T10:51:58+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Markets",
@@ -700,9 +700,9 @@
   "success_count": 0
  },
  "r/news": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/news/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=https%3A%",
-  "last_failure": "2026-12-04T22:03:09+00:00",
+  "last_failure": "2026-12-05T10:51:55+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "World",
@@ -710,9 +710,9 @@
   "success_count": 0
  },
  "r/science": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/science/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=https%",
-  "last_failure": "2026-12-04T22:03:19+00:00",
+  "last_failure": "2026-12-05T10:52:07+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Science",
@@ -720,9 +720,9 @@
   "success_count": 0
  },
  "r/space": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/space/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=https%3A",
-  "last_failure": "2026-12-04T22:03:20+00:00",
+  "last_failure": "2026-12-05T10:52:08+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Science",
@@ -730,9 +730,9 @@
   "success_count": 0
  },
  "r/stocks": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/stocks/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=https%3",
-  "last_failure": "2026-12-04T22:03:10+00:00",
+  "last_failure": "2026-12-05T10:51:57+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Markets",
@@ -740,9 +740,9 @@
   "success_count": 0
  },
  "r/technology": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/technology/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=htt",
-  "last_failure": "2026-12-04T22:03:13+00:00",
+  "last_failure": "2026-12-05T10:52:01+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Tech/AI",
@@ -750,9 +750,9 @@
   "success_count": 0
  },
  "r/wallstreetbets": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/wallstreetbets/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest",
-  "last_failure": "2026-12-04T22:03:12+00:00",
+  "last_failure": "2026-12-05T10:51:59+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "Markets",
@@ -760,9 +760,9 @@
   "success_count": 0
  },
  "r/worldnews": {
-  "failure_count": 18,
+  "failure_count": 19,
   "last_error": "json: 403 Client Error: Blocked for url: https://www.reddit.com/r/worldnews/rising.json?limit=10&raw_json=1; rss: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=http",
-  "last_failure": "2026-12-04T22:03:07+00:00",
+  "last_failure": "2026-12-05T10:51:53+00:00",
   "last_items": 0,
   "last_success": null,
   "sector": "World",

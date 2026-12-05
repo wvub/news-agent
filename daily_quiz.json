@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Morning update\"?",
-      "answer": "Middle East",
+      "question": "Which sector does this story belong to: \"Flu is surging across the US, fueled by shopping and holiday gatherings\"?",
+      "answer": "Health",
       "options": [
         "Markets",
-        "Tech/AI",
-        "Middle East",
+        "Sports",
+        "Science",
         "Health"
       ],
-      "explanation": "Continued cross-border attacks and military casualties across multiple Middle East flashpoints.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-688",
+      "explanation": "Seasonal disease surges strain hospital capacity, increase absenteeism, and cause preventable complications across the population.",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFBTZVlhUHFCRjAyU0hDc0YzY1M5ckctX3lTQ3Z2bktXc3hiU1Fqa1hTbFhhRjFPemlfdjRhZVhfVW9FM3JiY2dxWk5RMldzQU9yMnBkWUI4S18yYm5NbG9YVm5tdzByU3l5dndsbEVyZ2NpX0NBOHl2Ni1zWTFRbE5IenZEUl9qbmlvekg1UGQ2cWVlTS1YMVpmVU7SAaIBQVVfeXFMTXB2SzItTkZ0RGVXaTRkY24wMEdQWGt6YWRNOWVOMENxZEhKTExIYlhsbHRJaFJndUJYN25KNnRQM3kwajZsblhRT216VEdQWi1YblFnOEFfVjl6N1Btd2t2X2hRRmJvXzBzanBSQkdpSjQxWllMM25HWGo0RlU0Z3ZRQmg0cWRrUXpCN2FQc3V2b0NrNWZhMU5ITFlCamtrWjNR?oc=5",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Markets headline today?",
-      "answer": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+      "question": "Which of these was a Europe headline today?",
+      "answer": "Can Saudi Arabia's sports empire survive a war? | DW News",
       "options": [
-        "Trump signs Baaja energy permitting bill into law despite environmental concerns",
-        "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-        "House Committee to Hold Hearing Next Thursday on Hollywood Tax Credit",
-        "New hope in DRC after introduction of trial Ebola vaccine"
+        "Celine Dion announces first UK concerts in eight years",
+        "What an expert in good neighboring wishes you'd do for the folks next door",
+        "College Football Playoff takeaways: Utah secures bye, Boise State all but owns the G6 spot",
+        "Can Saudi Arabia's sports empire survive a war? | DW News"
       ],
-      "explanation": "High-stakes Senate oversight regarding technology exports and executive accountability.",
-      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "explanation": "Regional armed conflicts threaten multi-billion-dollar sovereign economic diversification strategies.",
+      "link": "https://www.youtube.com/watch?v=PN3UUo26BrU",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"India news: Modi says women's quota development 'milestone'\"?",
+      "question": "Which sector does this story belong to: \"Is NATO ready for a Russian attack on Estonia? Military exercises on the border\"?",
       "answer": "Europe",
       "options": [
-        "Health",
-        "Asia",
+        "America",
         "Europe",
+        "Science",
+        "Middle East"
+      ],
+      "explanation": "NATO military drills on the Russian border highlight high regional security risks.",
+      "link": "https://www.france24.com/en/is-nato-ready-for-a-russian-attack-on-estonia-military-exercises-on-the-border",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a World headline today?",
+      "answer": "Russia’s war against Ukraine could spread across the globe, US warns",
+      "options": [
+        "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
+        "Donald Trump’s approval rating shifts with youngest Americans",
+        "Russia’s war against Ukraine could spread across the globe, US warns",
+        "Popular artificial sweetener contains a chemical that can break apart human DNA"
+      ],
+      "explanation": "Indicates direct official concern from the US over the potential expansion of the Ukrainian conflict.",
+      "link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"IRGC claims seizure of US unmanned vessel as questions mount over F-16 crash\"?",
+      "answer": "Middle East",
+      "options": [
+        "America",
+        "Middle East",
+        "Health",
         "World"
       ],
-      "explanation": "Expands female legislative representation in the world's most populous nation.",
-      "link": "https://www.dw.com/en/india-news-modi-says-women-s-quota-development-milestone/live-80137562?maca=en-rss-en-all-1573-rdf",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Health headline today?",
-      "answer": "Popular artificial sweetener contains a chemical that can break apart human DNA",
-      "options": [
-        "PHOTOS: Nigeria, S'African ministers hold talks, reaffirm commitment to stronger diplomatic ties",
-        "Norway's ruling party declines to renominate Nobel Peace Prize committee chair days before award ceremony",
-        "Popular artificial sweetener contains a chemical that can break apart human DNA",
-        "Exiled opposition leader Edmundo González returns to Venezuela"
-      ],
-      "explanation": "Raises safety concerns about a widely consumed food additive used globally.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Rubio warns Ukraine war risks spreading into other countries\"?",
-      "answer": "Europe",
-      "options": [
-        "Europe",
-        "Markets",
-        "India",
-        "America"
-      ],
-      "explanation": "It highlights growing fears of the Ukraine conflict escalating onto NATO territory.",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "explanation": "Escalates geopolitical tensions between the US and Iran in a critical shipping region.",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-seizure-us-unmanned-vessel-questions-mount-over-f-16-crash",
       "difficulty": "easy"
     }
   ],
