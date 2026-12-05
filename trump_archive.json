@@ -2,6 +2,259 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "0a3a0a7770433c276fc8044ba9f6b66b",
+   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Sat, 05 Dec 2026 13:25:34 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/2412x1809!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg",
+   "summary_short": "Donald Trump posthumously pardoned jazz singer Billie Holiday and several others.",
+   "why": "It is a symbolic posthumous pardon addressing historical drug convictions.",
+   "effect": "Affects the legacy of Billie Holiday and others by clearing their historical criminal records.",
+   "impact": "🟢 Low",
+   "category": "Executive Pardon",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "singer",
+    "billie",
+    "dozens",
+    "holiday",
+    "jazz"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
+   "id": "826fe6014afa498840e429ac571c9dba",
+   "title": "Trump beats Chang to reach third UK final in a row",
+   "link": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+   "sector": "Sports",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Sat, 05 Dec 2026 17:58:03 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8b7e/live/55c9af50-f0d4-11f1-9105-71ad8febac3b.png",
+   "summary_short": "Judd Trump defeated Chang Bingyu to reach the UK Championship final.",
+   "why": "Snooker tournament progress.",
+   "effect": "Snooker fans and player Judd Trump.",
+   "impact": "🟢 Low",
+   "category": "Snooker",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "beats",
+    "chang",
+    "final",
+    "third",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
+   "id": "54116bc69619e840c580f4d1a52363be",
+   "title": "Trump renames California national forest after John Wayne days after airport removal",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1B5RDJrMGpsdWdNRnFnZGFyRnhRWHM5ZkJkRkZ1ekhUM3A5VVE5cHpVX1EyNENUZ2Y2aEQwWEV3TWRSLUUtVnotVjRvNHNNTWdlN2FDZFFWd0lwak9id0EzODQ0ODh0VWF4c1c4YzdfNGhWVnZweTFzTktMd0FPWXRGa01CcW9RWHBITnVpOHQydlN2bzVXSngwWElEWlVWRUxoa2dvTlJiMFh5c0VldUt6bWNPLU84ZjgtcQ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "PBS",
+   "published": "Sat, 05 Dec 2026 17:13:08 GMT",
+   "image": "",
+   "summary_short": "President Trump renamed a California national forest after John Wayne.",
+   "why": "Symbolic political naming decision by the administration.",
+   "effect": "Renames a California national forest after actor John Wayne.",
+   "impact": "🟢 Low",
+   "category": "Political Symbolism",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "airport",
+    "california",
+    "days",
+    "forest",
+    "john"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
+   "id": "e448f6d5e1ff4d9708a2d79b5be153a0",
+   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Sat, 05 Dec 2026 16:58:33 GMT",
+   "image": "",
+   "summary_short": "President Trump signed a law designed to accelerate energy project permitting timelines.",
+   "why": "New federal legislation alters energy project timelines in the US.",
+   "effect": "Consumers and businesses benefit from streamlined federal permitting for energy projects.",
+   "impact": "🟡 Medium",
+   "category": "Energy Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "signed",
+    "speed",
+    "trump",
+    "businesses",
+    "consumers"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
+   "id": "15d43a2813d3e10085cec13b7831acab",
+   "title": "Will Trump's new Press Secretary last longer than 5 days? | BBC News",
+   "link": "https://www.youtube.com/watch?v=357JdUPesOg",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-05T16:42:18+00:00",
+   "image": "https://i4.ytimg.com/vi/357JdUPesOg/hqdefault.jpg",
+   "summary_short": "Mike Waltz has been appointed as the new White House press secretary.",
+   "why": "Personnel changes within the White House communications team.",
+   "effect": "US administration and media operations.",
+   "impact": "🟢 Low",
+   "category": "White House",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "press",
+    "secretary",
+    "trump",
+    "days",
+    "longer"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.045,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
+   "id": "d77c1ea2563ea8daa979cf09b04f8d87",
+   "title": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
+   "link": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "France 24",
+   "published": "Sat, 05 Dec 2026 14:55:22 GMT",
+   "image": "https://s.france24.com/media/display/e55fc942-f0bb-11f1-8c1a-bb901a9e300d/w:1024/p:16x9/6b177b7126951e6c0a6d5fc5b32c98ae0ad2df60.jpg",
+   "summary_short": "A US F-16 pilot was rescued off Oman following an incident disputed by US and Iranian officials.",
+   "why": "Involves a military aircraft incident near Iran and direct statements from the US President.",
+   "effect": "US military operations in the Middle East and US-Iran tensions.",
+   "impact": "🟡 Medium",
+   "category": "Military Incident",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "pilot",
+    "oman",
+    "fire",
+    "friendly"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.294,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
+   "id": "dbd1da74284cebb4001d08105858e781",
+   "title": "Billie Holiday pardoned by President Donald Trump nearly 80 years after notorious hotel room drug raid",
+   "link": "https://www.msn.com/en-us/news/other/billie-holiday-pardoned-by-president-donald-trump-nearly-80-years-after-notorious-hotel-room-drug-raid/ar-AA2iVJny",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Sat, 05 Dec 2026 12:26:50 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.sPW4jLH4rVkkyKtdZUlaLw&pid=News",
+   "summary_short": "President Donald Trump posthumously pardoned jazz icon Billie Holiday for her 1947 drug conviction.",
+   "why": "Corrects a historical injustice for a cultural icon.",
+   "effect": "The legacy of Billie Holiday and jazz history enthusiasts.",
+   "impact": "🟢 Low",
+   "category": "Pardon",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "billie",
+    "holiday",
+    "raid",
+    "donald",
+    "drug"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
+   "id": "0400fbf28d259bc56e9c516a6faff381",
+   "title": "Elizabeth Holmes’ Partner Billy Evans to Host Charity Auction at President Donald Trump’s Golf Club",
+   "link": "https://www.usmagazine.com/celebrity-news/news/elizabeth-holmes-partner-billy-evans-to-host-trump-club-event/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Us Weekly",
+   "published": "Sat, 05 Dec 2026 11:55:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.gFBu1L7qOnGeKV8NgFFzoA&pid=News",
+   "summary_short": "Elizabeth Holmes’ partner Billy Evans will host a charity auction at Donald Trump’s golf club.",
+   "why": "Social and philanthropic event involving public figures.",
+   "effect": "Attendees and organizers of the charity auction.",
+   "impact": "🟢 Low",
+   "category": "Charity Event",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "billy",
+    "charity",
+    "club",
+    "donald",
+    "elizabeth"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
+   "id": "d1568b519e99163c6fbc79ffebbd7cb0",
+   "title": "Donald Trump Appears Confused by Midterm Results as He Calls Democrats' Sweep 'Our Great Election'",
+   "link": "https://radaronline.com/p/donald-trump-confused-midterm-results-great-election/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Radar Online",
+   "published": "Sat, 05 Dec 2026 11:53:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.U4Y2OOvcfGjBG0tqABP_-A&pid=News",
+   "summary_short": "Donald Trump appeared confused by midterm results, mistakenly referring to a Democratic sweep as his own election victory.",
+   "why": "Reflects a verbal gaffe by a political figure.",
+   "effect": "Public perception of political leaders.",
+   "impact": "🟢 Low",
+   "category": "Political Gaffe",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "donald",
+    "election",
+    "great",
+    "midterm"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.4,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
    "id": "de6b369eb2ee9f8258e1c5af4358e085",
    "title": "Stopping war in Trump’s age of hard power | Episode 3",
    "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
@@ -29,6 +282,34 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.246,
    "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "552734928e80638523c8fe8e2578e45e",
+   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Sat, 05 Dec 2026 10:04:08 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
+   "summary_short": "Mike Waltz is named as Trump's new White House press secretary, stepping into the role following recent turnover.",
+   "why": "It provides insight into key appointments within the upcoming Trump administration.",
+   "effect": "US political administration operations and public communications strategy are influenced by the new appointment.",
+   "impact": "🟡 Medium",
+   "category": "Political Appointment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "waltz",
+    "house",
+    "mike",
+    "press",
+    "secretary"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.034,
+   "first_seen": "2026-12-05T21:58:47+00:00"
   },
   {
    "id": "13309eb63a90f7a378981d16707823af",
@@ -86,6 +367,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.322,
    "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "fe8f34e76cbc6705dbfaf7901b9bd150",
+   "title": "List of places Donald Trump wants to name after John Wayne",
+   "link": "https://www.msn.com/en-us/news/other/list-of-places-donald-trump-wants-to-name-after-john-wayne/ar-AA2iVPDa",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Sat, 05 Dec 2026 08:27:52 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.L_y3TGhuTwjnq_D5_LqDwQ&pid=News",
+   "summary_short": "President Trump signed an executive order renaming two California landmarks after John Wayne.",
+   "why": "Symbolic renaming of California landmarks.",
+   "effect": "California residents and landmarks affected by the executive order.",
+   "impact": "🟢 Low",
+   "category": "Executive Order",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "john",
+    "trump",
+    "wayne",
+    "donald",
+    "list"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-05T21:58:47+00:00"
   },
   {
    "id": "586c6bdc950583538ea6e8c84c7806ed",
@@ -366,6 +675,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "82f1c272251d985fd2465805d33f30ac",
+   "title": "Donald Trump’s approval rating shifts with youngest Americans",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-s-approval-rating-shifts-with-youngest-americans/ar-AA2iUykh",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Sat, 05 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.59cca8a722b7a0a294213dae378d07f8&pid=News",
+   "summary_short": "Political strategists warn that Donald Trump's approval ratings among Gen Z voters remain volatile.",
+   "why": "Tracks political polling trends among young voters.",
+   "effect": "The Republican party and strategists targeting Gen Z voters.",
+   "impact": "🟢 Low",
+   "category": "Political Polling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "americans",
+    "approval",
+    "donald",
+    "rating",
+    "shifts"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T21:58:47+00:00"
   },
   {
    "id": "6509516bceb02732ef77cbf99d73d093",
@@ -678,6 +1015,34 @@
    "first_seen": "2026-12-04T22:06:05+00:00"
   },
   {
+   "id": "7a1561552d51f199525e53be8b8cea76",
+   "title": "Trump: Mike Waltz, UN ambassador, will be the new White House press secretary",
+   "link": "https://www.foxla.com/news/trump-mike-waltz-un-ambassador-will-be-new-white-house-press-secretary",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "FOX 11 Los Angeles",
+   "published": "Fri, 04 Dec 2026 21:21:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.5WiPbBfS1X_Ot-muov39Fg&pid=News",
+   "summary_short": "President Trump announced that U.N. Ambassador Mike Waltz will become the new White House press secretary.",
+   "why": "Routine administration staffing announcement.",
+   "effect": "US diplomatic and press operations.",
+   "impact": "🟢 Low",
+   "category": "White House",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ambassador",
+    "house",
+    "mike",
+    "press",
+    "secretary"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
    "id": "6ad33e06cd7c09a30bd9ecbc7ca35a82",
    "title": "John Bolton sentenced: Prosecutors had sought five-year prison term for former Trump official",
    "link": "https://www.youtube.com/watch?v=dYzdQ8fyrfo",
@@ -761,6 +1126,35 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.4,
    "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "a1ac9e59f90967bf27eae1a939a2e20e",
+   "title": "Melania’s Bold Move To Completely Snub Husband Trump’s Envoys Over Ceasefire Credit Revealed: ‘Not Working Together’",
+   "link": "https://www.yahoo.com/news/politics/articles/melania-trump-makes-shock-move-050000241.html",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Fri, 04 Dec 2026 21:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.NgeymA4GeKwbbWlRf0kUNg&pid=News",
+   "summary_short": "Reports highlight internal friction as Melania Trump distances herself from ceasefire credit negotiations.",
+   "why": "Reports internal political friction within an administration.",
+   "effect": "Trump administration optics and internal relations.",
+   "impact": "🟢 Low",
+   "category": "Administration Friction",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "melania",
+    "bold",
+    "ceasefire",
+    "completely"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.217,
+   "first_seen": "2026-12-05T21:58:47+00:00"
   },
   {
    "id": "b7993b8fb71307dacdf3634e27350549",
@@ -1296,6 +1690,34 @@
    "first_seen": "2026-12-04T22:06:05+00:00"
   },
   {
+   "id": "9bd16ce7aa834426de510e3b3d0e2970",
+   "title": "FAA will still use John Wayne's name for Orange County Airport after renaming vote, Trump administration says",
+   "link": "https://www.msn.com/en-us/news/other/faa-will-still-use-john-waynes-name-for-orange-county-airport-after-renaming-vote-trump-administration-says/ar-AA2iST2C?ocid=BingNewsVerp",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Fri, 04 Dec 2026 09:31:00 GMT",
+   "image": "",
+   "summary_short": "The FAA will continue using John Wayne's name for Orange County Airport on federal aviation charts.",
+   "why": "Administrative aviation mapping decision.",
+   "effect": "Pilots and aviation authorities in Southern California.",
+   "impact": "🟢 Low",
+   "category": "Aviation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "john",
+    "name",
+    "wayne",
+    "airport"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
    "id": "1a730caa031a2daeb239e8e7c7ee1c3f",
    "title": "Melania Trump brokered a Ukraine ceasefire on her own — and the White House disputes who gets the credit",
    "link": "https://www.msn.com/en-us/news/other/melania-trump-brokered-a-ukraine-ceasefire-on-her-own-and-the-white-house-disputes-who-gets-the-credit/ar-AA2iSgK1",
@@ -1392,7 +1814,7 @@
    "summary_short": "Reports indicate Donald Trump's public defense of Nvidia CEO Jensen Huang has wavered following congressional hearings.",
    "why": "Affects political support for major tech leadership amid heightened scrutiny on semiconductors.",
    "effect": "Influences corporate standing of Nvidia and congressional pressure on tech executives.",
-   "impact": "🟡 Medium",
+   "impact": "🔴 High",
    "category": "Tech Politics",
    "topics": [
     "Donald Trump"
@@ -1669,11 +2091,11 @@
    "source_name": "Yahoo",
    "published": "Thu, 03 Dec 2026 23:13:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.bVmuLDRy4wyp4sydzZG0qg&pid=News",
-   "summary_short": "Donald Trump just dropped a surprising new detail about his White House ballroom project that has nothing to do with military facilities or security systems. Th",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Donald Trump revealed an unexpected new addition to his ongoing White House ballroom project.",
+   "why": "Minor architectural detail regarding a White House project.",
+   "effect": "White House infrastructure and public curiosity.",
+   "impact": "🟢 Low",
+   "category": "White House",
    "topics": [
     "Donald Trump"
    ],
@@ -2287,11 +2709,11 @@
    "source_name": "Newsweek",
    "published": "Thu, 03 Dec 2026 02:00:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.-b_BTKgd-CM2_6STQasM8Q&pid=News",
-   "summary_short": "A recent poll shows Donald Trump experiencing a slight drop in approval among right-wing voters.",
-   "why": "Reflects shifts in political support among key conservative voting blocs.",
-   "effect": "Donald Trump and his political campaign, facing slight fluctuations in voter backing.",
-   "impact": "🟡 Medium",
-   "category": "Political Polling",
+   "summary_short": "An ActiVote poll showed Donald Trump's approval rating shifting among right-wing voters.",
+   "why": "Measures political support among a core voter base.",
+   "effect": "Political analysts tracking right-wing voter sentiment.",
+   "impact": "🟢 Low",
+   "category": "Approval Rating",
    "topics": [
     "Donald Trump"
    ],
@@ -2877,11 +3299,11 @@
    "source_name": "The Hill on MSN",
    "published": "Wed, 02 Dec 2026 07:30:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.9qXtXqhY1JnECVS1sJJnsA&pid=News",
-   "summary_short": "An analytical opinion piece outlines how humanitarian agreements can temporarily halt fighting without changing the long-term strategic calculations of warring militaries.",
-   "why": "Analyzes the strategic limitations of humanitarian pauses in broader military conflicts.",
-   "effect": "Provides perspective on how localized truces fail to alter underlying military strategies.",
-   "impact": "🟢 Low",
-   "category": "Conflict Analysis",
+   "summary_short": "An opinion piece examines the limited strategic impact of temporary humanitarian ceasefires in Ukraine.",
+   "why": "Discusses potential humanitarian ceasefires and diplomatic limits in the ongoing Russia-Ukraine war.",
+   "effect": "Affects Ukraine and Russia by temporarily halting fighting without shifting core military strategies.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Tension",
    "topics": [
     "War",
     "Donald Trump"
