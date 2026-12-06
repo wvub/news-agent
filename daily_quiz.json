@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Flu is surging across the US, fueled by shopping and holiday gatherings\"?",
-      "answer": "Health",
-      "options": [
-        "Markets",
-        "Sports",
-        "Science",
-        "Health"
-      ],
-      "explanation": "Seasonal disease surges strain hospital capacity, increase absenteeism, and cause preventable complications across the population.",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFBTZVlhUHFCRjAyU0hDc0YzY1M5ckctX3lTQ3Z2bktXc3hiU1Fqa1hTbFhhRjFPemlfdjRhZVhfVW9FM3JiY2dxWk5RMldzQU9yMnBkWUI4S18yYm5NbG9YVm5tdzByU3l5dndsbEVyZ2NpX0NBOHl2Ni1zWTFRbE5IenZEUl9qbmlvekg1UGQ2cWVlTS1YMVpmVU7SAaIBQVVfeXFMTXB2SzItTkZ0RGVXaTRkY24wMEdQWGt6YWRNOWVOMENxZEhKTExIYlhsbHRJaFJndUJYN25KNnRQM3kwajZsblhRT216VEdQWi1YblFnOEFfVjl6N1Btd2t2X2hRRmJvXzBzanBSQkdpSjQxWllMM25HWGo0RlU0Z3ZRQmg0cWRrUXpCN2FQc3V2b0NrNWZhMU5ITFlCamtrWjNR?oc=5",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Europe headline today?",
-      "answer": "Can Saudi Arabia's sports empire survive a war? | DW News",
-      "options": [
-        "Celine Dion announces first UK concerts in eight years",
-        "What an expert in good neighboring wishes you'd do for the folks next door",
-        "College Football Playoff takeaways: Utah secures bye, Boise State all but owns the G6 spot",
-        "Can Saudi Arabia's sports empire survive a war? | DW News"
-      ],
-      "explanation": "Regional armed conflicts threaten multi-billion-dollar sovereign economic diversification strategies.",
-      "link": "https://www.youtube.com/watch?v=PN3UUo26BrU",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Is NATO ready for a Russian attack on Estonia? Military exercises on the border\"?",
-      "answer": "Europe",
+      "question": "Which sector does this story belong to: \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our saf\"?",
+      "answer": "America",
       "options": [
         "America",
-        "Europe",
+        "Markets",
         "Science",
-        "Middle East"
+        "Sports"
       ],
-      "explanation": "NATO military drills on the Russian border highlight high regional security risks.",
-      "link": "https://www.france24.com/en/is-nato-ready-for-a-russian-attack-on-estonia-military-exercises-on-the-border",
+      "explanation": "Massive satellite deployments impact global astronomy, orbital safety, and environmental standards.",
+      "link": "https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629?cmp=rss",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a World headline today?",
-      "answer": "Russia’s war against Ukraine could spread across the globe, US warns",
+      "question": "Which of these was a America headline today?",
+      "answer": "‘Maximum transparency’: The Trump administration plan to upend medical research",
       "options": [
-        "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
-        "Donald Trump’s approval rating shifts with youngest Americans",
-        "Russia’s war against Ukraine could spread across the globe, US warns",
-        "Popular artificial sweetener contains a chemical that can break apart human DNA"
+        "Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa",
+        "South Korean minister nominee apologises for Singapore remarks",
+        "British businessman released after 18 years’ imprisonment in Dubai",
+        "‘Maximum transparency’: The Trump administration plan to upend medical research"
       ],
-      "explanation": "Indicates direct official concern from the US over the potential expansion of the Ukrainian conflict.",
-      "link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
+      "explanation": "Could radically alter scientific publishing standards and public health communication channels.",
+      "link": "https://www.politico.com/news/2026/12/03/nih-bhattacharya-research-preprint-journals-peer-review-01191541",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"IRGC claims seizure of US unmanned vessel as questions mount over F-16 crash\"?",
+      "question": "Which sector does this story belong to: \"Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack\"?",
       "answer": "Middle East",
       "options": [
+        "Entertainment",
+        "World",
         "America",
-        "Middle East",
+        "Middle East"
+      ],
+      "explanation": "High-level military fatality expanding conflict between Houthis, Syria, and Saudi Arabia.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a America headline today?",
+      "answer": "Up to 35 Million Social Security Retirees Will Receive a Unique \"Bonus\" Next Year for the First Time Since 2023, Courtesy of President Donald Trump",
+      "options": [
+        "Race to form new Israeli governing coalition hit by ultimatum",
+        "Up to 35 Million Social Security Retirees Will Receive a Unique \"Bonus\" Next Year for the First Time Since 2023, Courtesy of President Donald Trump",
+        "British businessman released after 18 years’ imprisonment in Dubai",
+        "Starlink says it has cleared security requirements for India launch"
+      ],
+      "explanation": "Directly impacts the financial well-being of millions of retired citizens.",
+      "link": "https://www.msn.com/en-us/news/other/up-to-35-million-social-security-retirees-will-receive-a-unique-bonus-next-year-for-the-first-time-since-2023-courtesy-of-president-donald-trump/ar-AA2iUBbQ",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Hamas military chief killed in overnight Gaza strike, says IDF\"?",
+      "answer": "World",
+      "options": [
+        "Markets",
+        "Entertainment",
         "Health",
         "World"
       ],
-      "explanation": "Escalates geopolitical tensions between the US and Iran in a critical shipping region.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-seizure-us-unmanned-vessel-questions-mount-over-f-16-crash",
+      "explanation": "Targeting a high-ranking militant leader impacts ongoing regional military conflicts.",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
       "difficulty": "easy"
     }
   ],

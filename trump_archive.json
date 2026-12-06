@@ -2,6 +2,174 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "ee7d60c0e276d01edb7f59253b9ba7a6",
+   "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press secretary",
+   "link": "https://www.youtube.com/shorts/RyNCwoHuBoE",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-06T08:05:22+00:00",
+   "image": "https://i3.ytimg.com/vi/RyNCwoHuBoE/hqdefault.jpg",
+   "summary_short": "Mike Waltz outlined his upcoming approach as White House press secretary for Donald Trump.",
+   "why": "Involves key communication and administrative roles within the upcoming presidential administration.",
+   "effect": "Prepares Mike Waltz to take on the White House press secretary role for Donald Trump.",
+   "impact": "🟡 Medium",
+   "category": "Political Appointment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "waltz",
+    "blocker",
+    "fighter",
+    "house",
+    "mike"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.034,
+   "first_seen": "2026-12-06T10:32:43+00:00"
+  },
+  {
+   "id": "a7dc3100e3318515dd4a80b2ce9bad98",
+   "title": "Donald Trump Jr. Leads Among Young Republicans in New 2028 Poll",
+   "link": "https://www.newsweek.com/donald-trump-jr-young-republicans-2028-poll-12794046",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Sun, 06 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.QZuujHGRx7YE0tom9IJ8Yw&pid=News",
+   "summary_short": "Donald Trump Jr. leads a new poll of young Republican voters regarding the 2028 GOP presidential nomination.",
+   "why": "Gives insight into the political future and potential leadership lineup of the Republican Party.",
+   "effect": "Affects intra-party dynamics and early positioning for the 2028 presidential nomination.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "leads",
+    "poll",
+    "trump",
+    "among"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.035,
+   "first_seen": "2026-12-06T10:32:43+00:00"
+  },
+  {
+   "id": "73c3c07c007fc825f332b01066c3bc8c",
+   "title": "Trump to face world champion and new No 1 Wu in Sunday's UK final",
+   "link": "https://www.skysports.com/snooker/news/12040/13620324/uk-championship-snooker-semi-finals-judd-trump-into-sixth-final-will-play-world-champion-and-new-no-1-wu-yize",
+   "sector": "Sports",
+   "source": "rss",
+   "source_name": "Sky Sports",
+   "published": "Sun, 06 Dec 2026 00:30:00 GMT",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-judd-trump-uk-championship-snooker_7423520.jpg?20261203160216",
+   "summary_short": "Judd Trump advances to face Wu Yize in the UK Championship final.",
+   "why": "It decides the champion of a major UK snooker tournament.",
+   "effect": "Snooker players Judd Trump and Wu Yize compete for the final title.",
+   "impact": "🟢 Low",
+   "category": "Snooker Final",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "world",
+    "champion",
+    "final",
+    "sunday",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-06T10:32:43+00:00"
+  },
+  {
+   "id": "287df5e623c2df7e9ab536260119afb4",
+   "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
+   "link": "https://www.msn.com/en-us/news/other/cia-director-reveals-warning-to-cuban-regime-as-trump-administration-turns-its-attention-to-havana/ar-AA2iX6bn",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Sat, 05 Dec 2026 23:01:57 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ORZyXAgX0IwGPVy4UI9IrA&pid=News",
+   "summary_short": "The CIA director issued a direct warning to Cuba’s regime as the Trump administration shifts its foreign focus to Havana.",
+   "why": "Signals foreign policy stances and potential diplomatic escalations involving Latin America.",
+   "effect": "Affects US-Cuba diplomatic relations and regional governance posture.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "director",
+    "havana",
+    "trump",
+    "administration",
+    "attention"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-06T10:32:43+00:00"
+  },
+  {
+   "id": "df94d79ec727a74cca0c699e0869c50d",
+   "title": "What you need to know about new White House press secretary Mike Waltz",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSU41aXF5MDVqb1F2bUp6dDFjdWZYQXU4cVRvRjFZa0RfUF83M1RBbFBDUS1CcnJuSnZGNFBHc25jMkdBRUJlRnBWVktQandsa0xpdV85WEpxSTJ5Q19XNkJHTkVBT1NlYmhlTUZaWVY2cFA4a29COEt6dWJUZHQ2VDFJSnhQUTBQVUZz?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "NPR",
+   "published": "Sat, 05 Dec 2026 22:01:00 GMT",
+   "image": "",
+   "summary_short": "Profiles and details emerge regarding incoming White House press secretary Mike Waltz.",
+   "why": "Personnel announcement for a prominent government communications role.",
+   "effect": "White House administration and media outlets adjust to new communication leadership.",
+   "impact": "🟢 Low",
+   "category": "Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "house",
+    "know",
+    "mike",
+    "need",
+    "press"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-06T10:32:43+00:00"
+  },
+  {
+   "id": "e9c2b49b2724ffa74f3aebce3b95a667",
+   "title": "Donald Trump’s White House gets sinister new security upgrade",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-s-white-house-gets-sinister-new-security-upgrade/ar-AA2iVZeM",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Sat, 05 Dec 2026 19:09:55 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.NiSgaexqyt9c_aov3i96jQ&pid=News",
+   "summary_short": "The White House has installed new, taller fences and concrete barriers as part of an upgraded security perimeter.",
+   "why": "Indicates shifts in federal security measures around the executive mansion.",
+   "effect": "Affects local aesthetics and public access near the White House complex.",
+   "impact": "🟢 Low",
+   "category": "National Security",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "house",
+    "security",
+    "white",
+    "donald",
+    "gets"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.067,
+   "first_seen": "2026-12-06T10:32:43+00:00"
+  },
+  {
    "id": "0a3a0a7770433c276fc8044ba9f6b66b",
    "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
@@ -169,6 +337,62 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.294,
    "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
+   "id": "b5e04f34ce8bd99e573bc84cd893c53e",
+   "title": "Donald Trump Health Fears Come Into Focus Again As New Photos Of Discolored Right Hand Raise Questions",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-health-fears-come-223000132.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Sat, 05 Dec 2026 14:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.YksSLrSShqKosTK-3cVs7g&pid=News",
+   "summary_short": "Recent photographs showing visible bruising on Donald Trump's right hand have renewed questions about his health.",
+   "why": "Sparks public speculation and media discussion regarding the health of a major political figure.",
+   "effect": "Affects public perception and news cycles concerning political transparency.",
+   "impact": "🟢 Low",
+   "category": "Political Scandal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "hand",
+    "health",
+    "right",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.252,
+   "first_seen": "2026-12-06T10:32:43+00:00"
+  },
+  {
+   "id": "cf05b113fdca1d2212eb3d3e6276c17b",
+   "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+   "link": "https://www.msn.com/en-us/news/other/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally/ar-AA2iWecb",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Sat, 05 Dec 2026 14:13:27 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.gsV-qgGvdX8YkC7zDTp9dQ&pid=News",
+   "summary_short": "A federal judge struck down a Trump administration policy that permitted the detention of lawfully residing refugees.",
+   "why": "Blocks a major federal immigration policy affecting thousands of legally residing refugees.",
+   "effect": "Affects tens of thousands of lawful refugees by protecting them from potential detention.",
+   "impact": "🔴 High",
+   "category": "Immigration Law",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "detention",
+    "judge",
+    "policy",
+    "refugees"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.028,
+   "first_seen": "2026-12-06T10:32:43+00:00"
   },
   {
    "id": "dbd1da74284cebb4001d08105858e781",
@@ -537,6 +761,35 @@
    "first_seen": "2026-12-05T10:56:23+00:00"
   },
   {
+   "id": "f911924e764826f01e18d8b386f2b621",
+   "title": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms",
+   "link": "https://www.msn.com/en-us/news/other/democrats-see-new-leverage-to-restrict-trump-s-war-in-iran-as-a-possible-government-shutdown-looms/ar-AA2iULwv",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Associated Press News on MSN",
+   "published": "Sat, 05 Dec 2026 05:11:04 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.B20P8hF7AsgZREWOSockeg&pid=News",
+   "summary_short": "Congressional Democrats leverage government funding negotiations to attempt to restrict the ongoing war in Iran.",
+   "why": "It impacts federal funding continuity and presidential war powers during legislative budget negotiations.",
+   "effect": "US lawmakers and the executive branch must navigate funding deadlines and potential government shutdowns.",
+   "impact": "🔴 High",
+   "category": "Government Shutdown",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "government",
+    "iran",
+    "leverage",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.034,
+   "first_seen": "2026-12-06T10:32:43+00:00"
+  },
+  {
    "id": "1e3f60a2b64b01e28acfb723763d5b82",
    "title": "Trump Names UN Ambassador Michael Waltz, a Former Fox News Contributor, as Next White House Press Secretary",
    "link": "https://variety.com/2026/politics/news/trump-names-michael-waltz-white-house-press-secretary-1236966463/",
@@ -563,6 +816,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.037,
    "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "79a42db8068ffd62deb94fd88a5464fb",
+   "title": "Up to 35 Million Social Security Retirees Will Receive a Unique \"Bonus\" Next Year for the First Time Since 2023, Courtesy of President Donald Trump",
+   "link": "https://www.msn.com/en-us/news/other/up-to-35-million-social-security-retirees-will-receive-a-unique-bonus-next-year-for-the-first-time-since-2023-courtesy-of-president-donald-trump/ar-AA2iUBbQ",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Motley Fool on MSN",
+   "published": "Sat, 05 Dec 2026 04:36:02 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.SeBwbGZZgX5D4xNt9tfcug&pid=News",
+   "summary_short": "Tens of millions of Social Security retirees are set to receive a special financial bonus adjustment under Trump.",
+   "why": "Directly impacts the financial well-being of millions of retired citizens.",
+   "effect": "Affects up to 35 million Social Security retirees by providing a unique financial adjustment.",
+   "impact": "🔴 High",
+   "category": "Economy & Retirement",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "retirees",
+    "bonus",
+    "courtesy",
+    "donald",
+    "million"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.208,
+   "first_seen": "2026-12-06T10:32:43+00:00"
   },
   {
    "id": "23539dc7f7e55ae1c5d6f91927c092f5",
@@ -619,6 +900,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-05T10:56:23+00:00"
+  },
+  {
+   "id": "bbf40018f52595cab60e70892d9d7d6e",
+   "title": "Donald Trump Names Former National Security Adviser Michael Waltz as Press Secretary Despite Signalgate Scandal: 'A Truly Solid Citizen'",
+   "link": "https://radaronline.com/p/donald-trump-former-national-security-adviser-michael-waltz-press-secretary/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Radar Online",
+   "published": "Sat, 05 Dec 2026 03:32:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.kSKrVJgObumD86sNRNmDvA&pid=News",
+   "summary_short": "Donald Trump appointed Michael Waltz as White House press secretary to fill a prolonged vacancy.",
+   "why": "Involves high-level staffing decisions within the executive branch administration.",
+   "effect": "Affects White House communications operations and public relations strategy.",
+   "impact": "🟢 Low",
+   "category": "Government Appointments",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "michael",
+    "press",
+    "secretary",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.094,
+   "first_seen": "2026-12-06T10:32:43+00:00"
   },
   {
    "id": "2324f01851a9804810f4ff2c737a104c",
@@ -1577,6 +1886,34 @@
    "first_seen": "2026-12-04T22:06:05+00:00"
   },
   {
+   "id": "bdf3a408aabdc9f6756d4ff138929f81",
+   "title": "No, Donald Trump did not post about Warren Buffett death, post is fake",
+   "link": "https://www.msn.com/en-us/news/other/no-donald-trump-did-not-post-about-warren-buffett-death-post-is-fake/ar-AA2iSizL",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "USA TODAY on MSN",
+   "published": "Fri, 04 Dec 2026 10:35:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.h7i5scwbMbBWPqL-uGn84g&pid=News",
+   "summary_short": "Fact-checkers confirmed that a viral social media post claiming Donald Trump commented on Warren Buffett's death is entirely fake.",
+   "why": "Corrects misinformation circulating on social media regarding high-profile figures.",
+   "effect": "Prevents the spread of fake news regarding Warren Buffett's death and political reactions.",
+   "impact": "🟢 Low",
+   "category": "Media Misinformation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "post",
+    "buffett",
+    "death",
+    "trump",
+    "warren"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-06T10:32:43+00:00"
+  },
+  {
    "id": "883f928f14d7fcf1aa51591f3ffd001a",
    "title": "Melania Trump’s Ceasefire Evacuated Hundreds. Then Russia Exploited It, Critics Say.",
    "link": "https://www.msn.com/en-us/news/other/melania-trump-s-ceasefire-evacuated-hundreds-then-russia-exploited-it-critics-say/ar-AA2iSLKv",
@@ -1614,9 +1951,9 @@
    "source_name": "CNN on MSN",
    "published": "Fri, 04 Dec 2026 09:43:27 GMT",
    "image": "http://www.bing.com/th?id=ORMS.acbb852bcfcd0a300f40d7055d011c56&pid=News",
-   "summary_short": "A federal judge cleared the Trump administration to close the Kennedy Center for two years of renovations.",
-   "why": "It affects public arts access and cultural infrastructure in Washington, D.C.",
-   "effect": "Patrons and artists experience a multi-year closure of the Kennedy Center for renovations.",
+   "summary_short": "A federal judge permitted the Trump administration to proceed with closing the Kennedy Center for two years of renovations.",
+   "why": "Resolves a prolonged legal battle over the accessibility and management of a major national cultural center.",
+   "effect": "Affects cultural event programming and arts administration in Washington D.C.",
    "impact": "🟢 Low",
    "category": "Arts & Culture",
    "topics": [
@@ -1642,11 +1979,11 @@
    "source_name": "The Baltimore Sun",
    "published": "Fri, 04 Dec 2026 09:40:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.POpsFIloiwVjGRbZPS1Vhg&pid=News",
-   "summary_short": "The Trump administration voiced opposition to a reported proposal in the United Kingdom to tax U.S. streaming services to support BBC funding. The criticism highlights ongoing international disputes over digital media taxation.",
-   "why": "It touches on international trade, media regulation, and potential tariffs or friction between key allies.",
-   "effect": "Affects U.S. streaming providers like Netflix and British broadcast media funding mechanisms.",
-   "impact": "🟡 Medium",
-   "category": "Trade Relations",
+   "summary_short": "The Trump administration criticized a UK proposal to tax US streaming subscriptions to fund the BBC.",
+   "why": "It highlights international trade and regulatory disputes over digital streaming service taxation.",
+   "effect": "US streaming services and British subscribers face potential regulatory and pricing friction.",
+   "impact": "🟢 Low",
+   "category": "Trade Dispute",
    "topics": [
     "Donald Trump"
    ],
@@ -1773,6 +2110,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-04T22:06:05+00:00"
+  },
+  {
+   "id": "ec30dc8061c3c48f302ce336df6720ca",
+   "title": "Hunter Biden accuses Trump administration of 'genocide' over dismantling of USAID programs",
+   "link": "https://www.msn.com/en-us/news/other/hunter-biden-accuses-trump-administration-of-genocide-over-dismantling-of-usaid-programs/ar-AA2iSAVf",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Fri, 04 Dec 2026 07:46:45 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.K5ErjbN4oVDmKjNrFdfjDg&pid=News",
+   "summary_short": "Hunter Biden controversially claimed that the Trump administration's dismantling of USAID funding constitutes genocide.",
+   "why": "It reflects partisan political rhetoric regarding foreign aid cuts and humanitarian program dismantling.",
+   "effect": "Public discourse is polarized by accusations leveled against administration foreign aid policies.",
+   "impact": "🟢 Low",
+   "category": "Political Rhetoric",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "biden",
+    "administration",
+    "dismantling",
+    "genocide",
+    "hunter"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-06T10:32:43+00:00"
   },
   {
    "id": "2737345bbba959c8defbc9e859adc870",
@@ -1951,9 +2316,9 @@
    "source_name": "HuffPost on MSN",
    "published": "Fri, 04 Dec 2026 01:45:17 GMT",
    "image": "http://www.bing.com/th?id=ONUT.d4e3p3dq-9eZIGXkW1BZCA&pid=News",
-   "summary_short": "Democrats accused the administration of using mob-boss tactics to stop federal contractors from speaking to lawmakers. They warned against criminal witness tampering.",
-   "why": "Involves allegations of severe executive branch overreach and potential illegal intimidation tactics.",
-   "effect": "Congressional oversight efforts face potential obstruction from executive branch actions.",
+   "summary_short": "Democratic lawmakers accused the Trump administration of using aggressive tactics to stop federal contractors from speaking to Congress.",
+   "why": "Highlights ongoing friction and accusations of abuse of power between congressional Democrats and the executive branch.",
+   "effect": "Affects federal oversight integrity and relations between the White House and lawmakers.",
    "impact": "🟡 Medium",
    "category": "Congressional Oversight",
    "topics": [
@@ -2260,11 +2625,11 @@
    "source_name": "Newsweek",
    "published": "Thu, 03 Dec 2026 14:05:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.ErWAN4ONTdKWtgY542D37A&pid=News",
-   "summary_short": "The White House has focused heavily on immigrant truck drivers, prompting industry experts to analyze crash data. Opinions remain divided on necessary reforms.",
-   "why": "Impacts national supply chains, labor forces, and transportation safety regulations.",
-   "effect": "Immigrant commercial drivers face increased federal scrutiny while industry experts debate safety data.",
+   "summary_short": "The Trump administration has increased its regulatory focus on immigrant truck drivers amid ongoing industry safety debates.",
+   "why": "Impacts logistics, commercial transport labor forces, and supply chain regulations.",
+   "effect": "Affects immigrant truck drivers and freight transport industry operations.",
    "impact": "🟡 Medium",
-   "category": "Transportation Policy",
+   "category": "Transportation & Labor",
    "topics": [
     "Donald Trump"
    ],
@@ -2288,11 +2653,11 @@
    "source_name": "The Atlantic",
    "published": "Thu, 03 Dec 2026 13:54:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.QwUaeKp_YtJZ2sjXeLoojA&pid=News",
-   "summary_short": "Opinion commentary argues that US envoys Jared Kushner and Steve Witkoff misunderstand the strategic realities of the Ukraine war. The piece suggests Russian leadership holds the upper hand.",
-   "why": "Critiques US diplomatic strategy and negotiation competency regarding the Russia-Ukraine war.",
-   "effect": "Informs public skepticism regarding the administration's informal diplomatic envoys and foreign policy outcomes.",
+   "summary_short": "Commentators argue that key US officials lack adequate understanding of the complex dynamics surrounding the Ukraine war.",
+   "why": "It critiques foreign policy decision-making and diplomatic competence regarding the Ukraine conflict.",
+   "effect": "US diplomatic strategy and international perception of negotiations with Russia are heavily scrutinized.",
    "impact": "🟡 Medium",
-   "category": "Diplomatic Strategy",
+   "category": "Foreign Policy",
    "topics": [
     "War",
     "Donald Trump"
@@ -2429,9 +2794,9 @@
    "source_name": "Politico",
    "published": "Thu, 03 Dec 2026 10:00:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.ehRaVEsyKBfSLDlRgmQyJQ&pid=News",
-   "summary_short": "The Trump administration is preparing rules requiring government-funded medical researchers to release findings prior to standard peer review. Proponents argue for transparency while critics worry about the dissemination of unvetted scientific data.",
-   "why": "It fundamentally alters scientific review standards and could affect public health and trust in medical data.",
-   "effect": "Impacts federally funded researchers, scientific journals, the medical community, and the broader public receiving treatments.",
+   "summary_short": "The Trump administration is planning rules to force government-funded medical researchers to publish findings before peer review.",
+   "why": "Could radically alter scientific publishing standards and public health communication channels.",
+   "effect": "Affects government-funded medical researchers who will be required to fast-track the release of unreviewed findings.",
    "impact": "🔴 High",
    "category": "Science Policy",
    "topics": [
@@ -2457,11 +2822,11 @@
    "source_name": "The Seattle Times",
    "published": "Thu, 03 Dec 2026 09:31:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.UM8oRbC-pOoSEcW3mJvLHg&pid=News",
-   "summary_short": "The federal housing agency is investigating 28 universities over campus housing policies allowing race-based affinity grouping. The move challenges diversity initiatives.",
-   "why": "Targets higher education diversity practices and federal housing discrimination guidelines nationwide.",
-   "effect": "Universities face federal scrutiny and potential legal battles over student housing policies.",
+   "summary_short": "The Trump administration launched civil rights investigations into 28 universities over race-based affinity housing options.",
+   "why": "Targets higher education policies regarding race-based student housing options nationwide.",
+   "effect": "Affects 28 colleges and universities currently facing federal housing discrimination investigations.",
    "impact": "🟡 Medium",
-   "category": "Civil Rights",
+   "category": "Higher Education",
    "topics": [
     "Donald Trump"
    ],
@@ -2569,11 +2934,11 @@
    "source_name": "The New York Times",
    "published": "Thu, 03 Dec 2026 07:03:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.5BScYR62dXo1JPfRmQrQfA&pid=News",
-   "summary_short": "OSHA wrote to suggest that the state improve education and inspections instead of outlawing a product linked to a deadly lung disease.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "OSHA urged California to enhance safety education and inspections rather than ban quartz countertops.",
+   "why": "It addresses occupational safety and regulatory overreach regarding a hazardous construction material.",
+   "effect": "California regulators, manufacturers, and workers are affected by the debate over quartz countertop bans.",
+   "impact": "🟢 Low",
+   "category": "Regulation",
    "topics": [
     "Donald Trump"
    ],
@@ -2597,9 +2962,9 @@
    "source_name": "CBS News",
    "published": "Thu, 03 Dec 2026 06:13:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT._l13oD6FsyAepHAwzoXOjg&pid=News",
-   "summary_short": "Proposed federal school lunch rules from the Trump administration would cut sugar and boost protein.",
-   "why": "Aims to combat chronic health conditions by reforming youth dietary intake.",
-   "effect": "K-12 students eating school meals with reduced sugar and increased protein.",
+   "summary_short": "Federal officials proposed new school lunch rules aimed at reducing sugar and increasing protein to combat health conditions.",
+   "why": "It affects the dietary health and nutrition standards for millions of American school children.",
+   "effect": "School children and food suppliers will see changes in nutritional requirements for meals.",
    "impact": "🟡 Medium",
    "category": "Public Health",
    "topics": [
@@ -2625,10 +2990,10 @@
    "source_name": "U.S. News & World Report",
    "published": "Thu, 03 Dec 2026 05:10:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.Ov7Utb7Y0N4HX1LGmqb10Q&pid=News",
-   "summary_short": "The White House has joined a lawsuit challenging New York City's tax on luxury second homes. The move impacts local municipal revenue strategies.",
-   "why": "Intervenes in local municipal tax policy affecting luxury real estate owners.",
-   "effect": "New York City's ability to levy taxes on secondary luxury homes faces federal legal challenges.",
-   "impact": "🟢 Low",
+   "summary_short": "The Trump administration joined a legal challenge opposing New York City's controversial luxury second-home tax.",
+   "why": "Involves federal intervention in local tax policies targeting luxury real estate.",
+   "effect": "Affects New York City municipal revenue streams and luxury property owners.",
+   "impact": "🟡 Medium",
    "category": "Tax Policy",
    "topics": [
     "Donald Trump"

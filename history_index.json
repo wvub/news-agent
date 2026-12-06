@@ -1,24 +1,6 @@
 {
- "generated": "2026-12-05T21:58:48+00:00",
+ "generated": "2026-12-06T10:32:45+00:00",
  "points": [
-  {
-   "time": "2026-11-06_16-59-53",
-   "count": 53,
-   "high": 0,
-   "medium": 53,
-   "low": 0,
-   "avg_sentiment": 0.0826,
-   "positive": 18,
-   "negative": 5,
-   "sectors": {
-    "World": 8,
-    "Markets": 8,
-    "Tech/AI": 13,
-    "Crypto": 8,
-    "Science": 8,
-    "Health": 8
-   }
-  },
   {
    "time": "2026-11-06_23-50-27",
    "count": 53,
@@ -1901,6 +1883,32 @@
     "India": 12,
     "Crypto": 8,
     "Health": 10,
+    "Entertainment": 12,
+    "Sports": 12
+   }
+  },
+  {
+   "time": "2026-12-06_16-02-45",
+   "count": 219,
+   "high": 37,
+   "medium": 75,
+   "low": 107,
+   "avg_sentiment": 0.0462,
+   "positive": 66,
+   "negative": 31,
+   "sectors": {
+    "World": 32,
+    "Asia": 12,
+    "Europe": 17,
+    "America": 36,
+    "Africa": 12,
+    "Middle East": 11,
+    "Markets": 12,
+    "Tech/AI": 22,
+    "Science": 12,
+    "Health": 10,
+    "India": 11,
+    "Crypto": 8,
     "Entertainment": 12,
     "Sports": 12
    }
