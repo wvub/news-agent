@@ -2,6 +2,344 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "6f1e23b8252125ccb5546767491fa9f9",
+   "title": "Responding to G20 snub, Zelensky expresses doubt over Trump’s stance on Putin",
+   "link": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Sun, 06 Dec 2026 21:30:07 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/06df631c-1953-4389-9f45-08680aeefa66_87cc9314.jpg?itok=yQf1ZoaI&v=1796592436",
+   "summary_short": "Zelensky expressed doubt over Trump's stance on Putin after being excluded from a G20 summit.",
+   "why": "Involves international diplomacy and geopolitical tensions involving major world leaders.",
+   "effect": "Affects Ukraine-US relations and diplomatic stances on the Russia-Ukraine conflict.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "zelensky",
+    "putin",
+    "doubt",
+    "expresses"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.113,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "432ddc37896d71cc9faf40f55dc426ad",
+   "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Sun, 06 Dec 2026 21:14:16 +0000",
+   "image": "",
+   "summary_short": "Qatar’s Prime Minister publicly praised US President Donald Trump for his willingness to engage adversaries.",
+   "why": "Reflects international diplomatic perspectives on US foreign policy approaches.",
+   "effect": "US diplomatic relations and strategic posture in the Middle East are influenced by foreign endorsements.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Diplomacy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "adversaries",
+    "engage",
+    "qatar",
+    "trump",
+    "willingness"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "74f03ba5dbbb7bfba45eeda1bb5b7c66",
+   "title": "Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1dy1pTmpUVmN2S1BPLUJ0NXBzUDVMWUxYOFV3ZXdBaXFCb3E0dEthaG40dlpqbUhLRmR6MEVpOU1SbGJfYXE4c1dMd0R4S3hxejJINnJaYzduNzdSLXUtQ2R0dTQxWFhvMEs2akEwYWtyMHM?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Sun, 06 Dec 2026 20:55:04 GMT",
+   "image": "",
+   "summary_short": "Chuck Schumer vowed to resist Trump's agenda and expand the Senate majority prior to his departure.",
+   "why": "Signals ongoing partisan battles and legislative priorities in American federal politics.",
+   "effect": "US political figures and voters witness continued friction between congressional leaders and the administration.",
+   "impact": "🟡 Medium",
+   "category": "Congressional Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "expand",
+    "fight",
+    "leaving",
+    "majority",
+    "office"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "49aa768ac66e0639aafd961c6cb3aef9",
+   "title": "Israeli strike kills Hamas military chief in Gaza",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Sun, 06 Dec 2026 09:55:35 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F2e%2Fd92930f34e16bc136ee849a9e837%2Fimg-1180.JPG",
+   "summary_short": "An Israeli strike killed a top Hamas military chief in Gaza while international peace plans were underway.",
+   "why": "Removes a top militant commander, significantly impacting the ongoing Gaza conflict.",
+   "effect": "Hamas leadership and Gaza residents experience intensified military operations amidst diplomatic peace proposals.",
+   "impact": "🔴 High",
+   "category": "Military Strike",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "hamas",
+    "israeli",
+    "strike",
+    "chief",
+    "gaza"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "3b17d7f42b7abf8fb2f42b54185a8beb",
+   "title": "Republicans Oppose Trump’s Putin Invitation: ‘He Should Not Be Invited’",
+   "link": "https://www.newsweek.com/trump-relationship-putin-g20-invition-republicans-speak-out-zelensky-12798454",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Sun, 06 Dec 2026 13:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wEsLZQQOIkmaifOFj_E3SQ&pid=News",
+   "summary_short": "Several Republican lawmakers pushed back against President Trump's invitation to Vladimir Putin.",
+   "why": "Foreign policy disagreements between the president and his party affect international diplomacy.",
+   "effect": "Republican lawmakers publicly oppose foreign policy overtures made by the White House.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "coverage",
+    "invitation",
+    "invited",
+    "oppose"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "091c27faea010cb04185de3d65551b37",
+   "title": "Trump, 80, Leaves Reporters Hanging to Post Bunny Video",
+   "link": "https://www.yahoo.com/news/politics/articles/trump-80-leaves-reporters-hanging-204625025.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Sun, 06 Dec 2026 12:46:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.RI0OYrsSe2TEz-q-NuCD3Q&pid=News",
+   "summary_short": "President Donald Trump skipped a scheduled call with reporters to share a bunny video online.",
+   "why": "Reflects presidential social media habits and public relations style.",
+   "effect": "Journalists and the public experience minor disruptions in presidential communications.",
+   "impact": "🟢 Low",
+   "category": "Political Oddities",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "bunny",
+    "video",
+    "call",
+    "hanging"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "0ef23f6d645fafa3983229d9b04c2c28",
+   "title": "Trump pushes for bigger military budget amid Iran, Russia tensions",
+   "link": "https://www.msn.com/en-us/news/other/trump-pushes-for-bigger-military-budget-amid-iran-russia-tensions/vi-AA2iYFol",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Sun, 06 Dec 2026 12:10:13 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.sflx24oOpbR5_h_LspT6vg&pid=News",
+   "summary_short": "President Trump pushed for increased defense spending and appointed Mike Waltz during the Reagan National Defense Forum.",
+   "why": "Defense spending and military appointments impact national security and federal budgeting.",
+   "effect": "US military posture and budget allocations face potential expansion amid rising international tensions.",
+   "impact": "🔴 High",
+   "category": "Defense Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "bigger",
+    "budget",
+    "defense",
+    "hogan"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "65c688a445f6a38665219af44aa75207",
+   "title": "Trump’s Budget Chief Says Time Is Administration’s ‘Scarcest Resource’",
+   "link": "https://www.dailysignal.com/2026/12/06/omb-director-shares-2027-plans/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Signal",
+   "published": "Sun, 06 Dec 2026 10:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Zwl46hQ9wlCj3U8YtxP1Sg&pid=News",
+   "summary_short": "Trump's OMB director noted that time is the administration's scarcest resource in policymaking.",
+   "why": "Internal administrative management affects how quickly executive policies are enacted.",
+   "effect": "White House policy decisions are shaped by time constraints and resource management strategies.",
+   "impact": "🟢 Low",
+   "category": "Administration Management",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "resource",
+    "trump",
+    "budget",
+    "chief"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "458176bc5f6236edd7e0a95d95f9d43d",
+   "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
+   "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Sun, 06 Dec 2026 10:26:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Yp7UK8zXcwF7M3p4moqfEg&pid=News",
+   "summary_short": "A bipartisan backlash over the Nvidia scandal highlighted the political limits of presidential power.",
+   "why": "Demonstrates the political boundaries and legislative constraints faced by the administration.",
+   "effect": "The Trump administration adjusts to bipartisan pushback and political realities in Washington.",
+   "impact": "🟡 Medium",
+   "category": "Political Strategy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bipartisan",
+    "eruption",
+    "huang",
+    "painful",
+    "reality"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.282,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "67f70b365e9cd7ed1eb520a787d0c6d9",
+   "title": "El-Sayed continues Trump charm offensive, says president should make Medicare for All his legacy — with a twist",
+   "link": "https://nypost.com/2026/12/06/us-news/al-sayed-continues-trump-charm-offensive-says-president-should-make-medicare-for-all-his-legacy/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "New York Post",
+   "published": "Sun, 06 Dec 2026 09:54:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.hMxXhiQuDVubiFWAF96Bog&pid=News",
+   "summary_short": "Sen.-elect Abdul El-Sayed suggested that President Trump could embrace a MAGA-branded version of Medicare for All.",
+   "why": "Bipartisan healthcare policy proposals could influence federal legislative agendas.",
+   "effect": "Lawmakers explore unconventional alignments on major healthcare reform like Medicare for All.",
+   "impact": "🟡 Medium",
+   "category": "Healthcare Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "charm",
+    "el-sayed",
+    "legacy",
+    "medicare",
+    "offensive"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "769b46f39c2ba1e62a0bbf94f6780bba",
+   "title": "Trump administration plans to overhaul Head Start program",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-plans-to-overhaul-head-start-program/vi-AA2iYZfA",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Sun, 06 Dec 2026 09:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.yo1SugszQIo_QLyFCZRMjw&pid=News",
+   "summary_short": "The Trump administration announced plans to overhaul the long-running Head Start early childhood education program.",
+   "why": "Changes to early childhood education programs impact hundreds of thousands of low-income families.",
+   "effect": "More than 700,000 children and families nationwide face changes to educational services.",
+   "impact": "🔴 High",
+   "category": "Education Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "head",
+    "program",
+    "start",
+    "administration",
+    "overhaul"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "c517be6312847e4b253a4eb6dff3f72f",
+   "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+   "link": "https://www.tpr.org/government-politics/2026-12-06/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Texas Public Radio",
+   "published": "Sun, 06 Dec 2026 08:52:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.xPl_kpzu9bbNtIg2BxPlMQ&pid=News",
+   "summary_short": "President Trump renamed two California landmarks after John Wayne following a local airport name change controversy.",
+   "why": "It is a symbolic naming decision with minimal broader political or economic consequence.",
+   "effect": "California residents and fans of John Wayne see cultural landmarks renamed.",
+   "impact": "🟢 Low",
+   "category": "Culture Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "airport",
+    "name",
+    "trump",
+    "california",
+    "change"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -1.0,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
    "id": "ee7d60c0e276d01edb7f59253b9ba7a6",
    "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press secretary",
    "link": "https://www.youtube.com/shorts/RyNCwoHuBoE",
@@ -30,6 +368,118 @@
    "first_seen": "2026-12-06T10:32:43+00:00"
   },
   {
+   "id": "886ab568873bd2391217f0e6045eded7",
+   "title": "Trump praises Fort Hood shooter execution as an 'act of justice'",
+   "link": "https://www.kcra.com/article/trump-praises-fort-hood-shooter-execution-act-of-justice/74622728",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "KCRA Channel 3",
+   "published": "Sun, 06 Dec 2026 07:21:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ga3RY0sApst2GGP7NVESww&pid=News",
+   "summary_short": "President Trump defended the execution of Fort Hood shooter Nidal Hasan as a rightful act of justice.",
+   "why": "Reviving federal military executions sets a major legal and penal precedent.",
+   "effect": "The Trump administration advances its broader agenda to expand capital punishment.",
+   "impact": "🟡 Medium",
+   "category": "Capital Punishment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "execution",
+    "fort",
+    "hood",
+    "justice",
+    "shooter"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "ea3b7ca2040240e018c258fe29ce3228",
+   "title": "Donald Trump Seemingly Tells Barron To Push In Melania's Chair So He Doesn't Have To In Viral Clip",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-seemingly-tells-barron-to-push-in-melanias-chair-so-he-doesnt-have-to-in-viral-clip/ar-AA2iYB1s",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "SheFinds on MSN",
+   "published": "Sun, 06 Dec 2026 06:30:26 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.2rbQyiAEwMPl11aPLn2o-g&pid=News",
+   "summary_short": "A viral video clip showed Donald Trump appearing to instruct Barron to push in Melania's chair.",
+   "why": "Viral social media moments shape public perceptions of political figures' family dynamics.",
+   "effect": "Barron Trump receives praise while Donald Trump faces light social media criticism.",
+   "impact": "🟢 Low",
+   "category": "Social Media",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "barron",
+    "clip",
+    "donald",
+    "melania"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.189,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "b66fc5dd0c882a361027ddc4f56a5bc9",
+   "title": "Kaitlan Collins shows Donald Trump 'she's not backing down' as he brands her 'average'",
+   "link": "https://www.aol.com/articles/kaitlan-collins-shows-donald-trump-132605000.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AOL",
+   "published": "Sun, 06 Dec 2026 05:26:00 GMT",
+   "image": "",
+   "summary_short": "President Trump insulted CNN journalist Kaitlan Collins during a press briefing after she attempted to ask a question.",
+   "why": "Highlights ongoing friction between the executive branch and the press corps.",
+   "effect": "Journalist Kaitlan Collins and President Trump engage in public media disputes.",
+   "impact": "🟢 Low",
+   "category": "Media Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "collins",
+    "donald",
+    "kaitlan",
+    "trump",
+    "average"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.153,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "40051539912d63e2e8b6622d6b9353dc",
+   "title": "Trump Names Mountain, National Forest After John Wayne",
+   "link": "https://www.realclearpolitics.com/cultural-issues/links/trump-names-mountain-national-forest-after-john-wayne-2026-12-06",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "RealClearPolitics",
+   "published": "Sun, 06 Dec 2026 04:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.SbfzT_LtX2bWOtHlVAeDhQ&pid=News",
+   "summary_short": "President Trump delivered a keynote address and renamed a mountain and national forest after John Wayne.",
+   "why": "Symbolic naming of public lands affects regional heritage markers.",
+   "effect": "California landmarks are officially renamed after actor John Wayne following an executive order.",
+   "impact": "🟢 Low",
+   "category": "Executive Action",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "national",
+    "donald",
+    "forest",
+    "john"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.7,
+   "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
    "id": "a7dc3100e3318515dd4a80b2ce9bad98",
    "title": "Donald Trump Jr. Leads Among Young Republicans in New 2028 Poll",
    "link": "https://www.newsweek.com/donald-trump-jr-young-republicans-2028-poll-12794046",
@@ -56,6 +506,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.035,
    "first_seen": "2026-12-06T10:32:43+00:00"
+  },
+  {
+   "id": "f89d91d170a621f85b57942b5e219b0f",
+   "title": "Donald Trump Jr. leads among young Republicans in new 2028 poll",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-jr-leads-among-young-republicans-in-new-2028-poll/ar-AA2iXISd",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Sun, 06 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.PQX1yYBCXiF9UO_-Ynesig&pid=News",
+   "summary_short": "A new poll reveals that Donald Trump Jr. leads among young Republican voters for the 2028 election.",
+   "why": "Indicates early political alignments for future presidential election cycles.",
+   "effect": "Young Republican voters show strong early preference for Donald Trump Jr. in 2028 polling.",
+   "impact": "🟢 Low",
+   "category": "Political Polling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "among",
+    "behind",
+    "donald",
+    "leads"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.045,
+   "first_seen": "2026-12-06T21:58:45+00:00"
   },
   {
    "id": "73c3c07c007fc825f332b01066c3bc8c",
@@ -599,13 +1077,13 @@
    "sector": "America",
    "source": "rss",
    "source_name": "Newsweek on MSN",
-   "published": "Sat, 05 Dec 2026 08:27:52 GMT",
+   "published": "Sat, 05 Dec 2026 08:29:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.L_y3TGhuTwjnq_D5_LqDwQ&pid=News",
    "summary_short": "President Trump signed an executive order renaming two California landmarks after John Wayne.",
-   "why": "Symbolic renaming of California landmarks.",
-   "effect": "California residents and landmarks affected by the executive order.",
+   "why": "Symbolic administrative action updates geographic landmark designations.",
+   "effect": "Two California landmarks officially receive new names tied to cultural figures.",
    "impact": "🟢 Low",
-   "category": "Executive Order",
+   "category": "Executive Action",
    "topics": [
     "Donald Trump"
    ],
@@ -1445,11 +1923,11 @@
    "source_name": "Yahoo",
    "published": "Fri, 04 Dec 2026 21:00:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.NgeymA4GeKwbbWlRf0kUNg&pid=News",
-   "summary_short": "Reports highlight internal friction as Melania Trump distances herself from ceasefire credit negotiations.",
-   "why": "Reports internal political friction within an administration.",
-   "effect": "Trump administration optics and internal relations.",
+   "summary_short": "Reports reveal tension within the Trump administration as Melania Trump distances herself from presidential envoys.",
+   "why": "It reflects internal administration friction rather than a major policy shift.",
+   "effect": "Trump administration officials experience public friction regarding ceasefire credits.",
    "impact": "🟢 Low",
-   "category": "Administration Friction",
+   "category": "Political Drama",
    "topics": [
     "War",
     "Donald Trump"
@@ -2288,11 +2766,11 @@
    "source_name": "ms",
    "published": "Fri, 04 Dec 2026 02:00:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.pGJ9nwUgrkONPJUA69UF_w&pid=News",
-   "summary_short": "Lawmakers expressed concern that a new executive order amounts to criminal witness intimidation. They claim it threatens retaliation against contractors.",
-   "why": "Raises constitutional concerns regarding the separation of powers and executive intimidation.",
-   "effect": "Federal contractors may hesitate to cooperate with congressional investigations.",
+   "summary_short": "Democrats warned that a new Trump administration executive order amounts to criminal witness intimidation.",
+   "why": "Raises constitutional and legal concerns regarding executive authority and witness protection.",
+   "effect": "Democratic lawmakers challenge executive branch orders over alleged witness intimidation.",
    "impact": "🟡 Medium",
-   "category": "Executive Overreach",
+   "category": "Political Controversy",
    "topics": [
     "Donald Trump"
    ],
@@ -3664,11 +4142,11 @@
    "source_name": "The Hill on MSN",
    "published": "Wed, 02 Dec 2026 07:30:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.9qXtXqhY1JnECVS1sJJnsA&pid=News",
-   "summary_short": "An opinion piece examines the limited strategic impact of temporary humanitarian ceasefires in Ukraine.",
-   "why": "Discusses potential humanitarian ceasefires and diplomatic limits in the ongoing Russia-Ukraine war.",
-   "effect": "Affects Ukraine and Russia by temporarily halting fighting without shifting core military strategies.",
-   "impact": "🟡 Medium",
-   "category": "Geopolitical Tension",
+   "summary_short": "An opinion piece analyzes the temporary nature and strategic limits of humanitarian ceasefires in Ukraine.",
+   "why": "Opinion commentary does not alter real-world military or diplomatic outcomes.",
+   "effect": "Readers gain analytical perspectives on humanitarian agreements in the Ukraine war.",
+   "impact": "🟢 Low",
+   "category": "Political Commentary",
    "topics": [
     "War",
     "Donald Trump"
