@@ -2,6 +2,344 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "869652999b23460174ece8d6004fb436",
+   "title": "Eisenkot backs joint US-Israeli attack on Iran, his party says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-backs-joint-us-israeli-attack-iran-his-party-says",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Mon, 07 Dec 2026 11:29:03 +0000",
+   "image": "",
+   "summary_short": "Israeli politician Gadi Eisenkot reportedly backs a joint US-Israeli military attack on Iran.",
+   "why": "Involves potential military strikes against Iran, affecting regional and global stability.",
+   "effect": "US and Israeli leadership face pressure regarding potential joint military actions against Iran.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "iran",
+    "joint",
+    "party",
+    "attack"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "e56726eda50a556242c41177919ccb3b",
+   "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
+   "link": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Mon, 07 Dec 2026 11:02:46 +0000",
+   "image": "",
+   "summary_short": "European arms firms are growing faster than US peers following policy shifts under the Trump administration.",
+   "why": "Shifts defense manufacturing dynamics and European strategic autonomy following US policy changes.",
+   "effect": "European defense contractors grow faster, altering international arms markets.",
+   "impact": "🟡 Medium",
+   "category": "Defense Industry",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arms",
+    "european",
+    "faster",
+    "firms",
+    "grow"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.133,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "52b6f3dc43cd2e9ba56ed61b8a99d282",
+   "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Mon, 07 Dec 2026 05:01:00 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2Fdc%2F96871d5d4c5998f2873b1bb8f469%2Fnpr-will-dahlberg-11.jpg",
+   "summary_short": "An Alabama public radio leader reflects on changes after the state renamed a body of water following President Trump's lead.",
+   "why": "It highlights local fallout from state-level policy changes aligning with federal naming conventions.",
+   "effect": "Public radio staff and local institutions adapt to new geographic naming regulations.",
+   "impact": "🟢 Low",
+   "category": "State Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "alabama",
+    "public",
+    "radio",
+    "america",
+    "gulf"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.175,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "0739d3344b486c616481c3ddc7ab9827",
+   "title": "Donald Trump’s prediction for ‘handsome’ Mason Rudolph came true after Aaron Rodgers’ Steelers exit",
+   "link": "https://www.hitc.com/donald-trumps-prediction-for-handsome-mason-rudolph-came-true-after-aaron-rodgers-steelers-exit/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HITC",
+   "published": "Mon, 07 Dec 2026 03:10:00 GMT",
+   "image": "",
+   "summary_short": "Back in 2025, Donald Trump invited Mason Rudolph on stage at a rally near Pittsburgh and made some bold proclamations.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "mason",
+    "rudolph",
+    "trump",
+    "aaron"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.257,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "1b06ab517145d0db618d48640de6e305",
+   "title": "Torrance defense firm faces congressional inquiry over investments from firm tied to Donald Trump Jr.",
+   "link": "https://www.latimes.com/business/story/2026-12-07/congressman-probes-hadrian-defense-firm-over-investments-donald-trump-jr",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times",
+   "published": "Mon, 07 Dec 2026 03:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Bmd9BIoyjcB_QXax080rmw&pid=News",
+   "summary_short": "The ranking Democrat on the House Judiciary Committee is investigating Torrance manufacturing firm Hadrian over investments it received from a venture capital f",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "firm",
+    "donald",
+    "investments",
+    "torrance",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "686755b4389ab92b20029d441b70df66",
+   "title": "‘Huge red flag.’ Trump’s unprecedented push for state ownership could soon include Nvidia",
+   "link": "https://www.msn.com/en-us/news/other/huge-red-flag-trumps-unprecedented-push-for-state-ownership-could-soon-include-nvidia/ar-AA2j1Al0",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Mon, 07 Dec 2026 02:30:15 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.HnnJMpXfIoY6i3yD5btrBA&pid=News",
+   "summary_short": "During President Donald Trump’s second term, the US government has repeatedly done something that is common in China and state-controlled economies: deployed ta",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "flag",
+    "huge",
+    "include",
+    "nvidia"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.117,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "976231538c2d1d494f159903a4c58f75",
+   "title": "Trump Admin Purchase of Delaney Hall Sparks Oversight Concerns",
+   "link": "https://www.newsweek.com/trump-administration-purchase-delaney-hall-oversight-concerns-12799369",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Mon, 07 Dec 2026 02:13:00 GMT",
+   "image": "",
+   "summary_short": "DHS plans to buy Delaney Hall, raising concerns among New Jersey officials about oversight of the ICE detention center.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "concerns",
+    "delaney",
+    "hall",
+    "oversight",
+    "admin"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.018,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "39d4bc94078546c4ef38fc79658aeb2f",
+   "title": "Cash Source for Trump’s Vanity Arch Project Revealed as Coming From TikTok Settlement",
+   "link": "https://www.msn.com/en-us/news/other/cash-source-for-trump-s-vanity-arch-project-revealed-as-coming-from-tiktok-settlement/ar-AA2j1A53",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Mon, 07 Dec 2026 02:04:28 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Lwkw3JLX2aChfFUDvaDf4Q&pid=News",
+   "summary_short": "The Trump administration plans to tap a $300 million payment from TikTok’s children’s privacy settlement to help fund the president’s 250-foot vanity arch. The ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arch",
+    "settlement",
+    "tiktok",
+    "trump",
+    "vanity"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "5575567531bf9d86b9e855c63aa82de1",
+   "title": "Fact check: Donald Trump says economic growth data was purposely faked before the election",
+   "link": "https://www.msn.com/en-us/news/other/fact-check-donald-trump-says-economic-growth-data-was-purposely-faked-before-the-election/ar-AA2j1v5a",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Houston Chronicle on MSN",
+   "published": "Mon, 07 Dec 2026 02:00:12 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.68u8q6RU1_WfWToZBmex_Q&pid=News",
+   "summary_short": "The revision that President Donald Trump is referring to wasn't a \"correction\" - it was a routine update to incorporate late-arriving data.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "data",
+    "donald",
+    "trump",
+    "check",
+    "economic"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "91af34b863bdf33b9f896d237414cf03",
+   "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+   "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "The Verge",
+   "published": "2026-12-06T20:05:21-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary_short": "Reports indicate Donald Trump directed $300 million from a TikTok settlement to fund D.C. architectural projects.",
+   "why": "Highlights executive fund usage and regulatory settlement allocation controversies.",
+   "effect": "Affects federal financial oversight and public perception of government expenditures.",
+   "impact": "🟡 Medium",
+   "category": "Government Spending",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arch",
+    "ballroom",
+    "fund",
+    "settlement",
+    "tiktok"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.009,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "9fb1fb21f2b526a02693f1f00ba6801e",
+   "title": "Donald Trump Strikes Back After California Airport Drops John Wayne’s Name",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-strikes-back-california-081636795.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 07 Dec 2026 00:17:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.-TeZRNIcHJB-IW5NMOL-_w&pid=News",
+   "summary_short": "Donald Trump has found another way to keep John Wayne’s name on the map. After Orange County officials voted to remove the actor’s name from their airport, the ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "name",
+    "airport",
+    "donald",
+    "john",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "bbcc241c841c0e1057332a114a9e4816",
+   "title": "Donald Trump gets warning from ‘Yellow Stone’ star: ‘There will be blood’",
+   "link": "https://www.pennlive.com/entertainment/2026/12/donald-trump-gets-warning-from-yellow-stone-star-there-will-be-blood.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PennLive",
+   "published": "Sun, 06 Dec 2026 22:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.qt6mzlI8y5QKsN_JWsMfLA&pid=News",
+   "summary_short": "Forrie J. Smith, the actor who played Lloyd Pierce on the hit show “Yellowstone,” took to social media this week with a challenge and a warning for President Do",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "warning",
+    "blood",
+    "gets"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.017,
+   "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
    "id": "6f1e23b8252125ccb5546767491fa9f9",
    "title": "Responding to G20 snub, Zelensky expresses doubt over Trump’s stance on Putin",
    "link": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
@@ -515,7 +853,7 @@
    "source": "rss",
    "source_name": "Newsweek on MSN",
    "published": "Sun, 06 Dec 2026 02:00:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.PQX1yYBCXiF9UO_-Ynesig&pid=News",
+   "image": "http://www.bing.com/th?id=ORMS.531fbe03d63b3a01e05b921246efdb63&pid=News",
    "summary_short": "A new poll reveals that Donald Trump Jr. leads among young Republican voters for the 2028 election.",
    "why": "Indicates early political alignments for future presidential election cycles.",
    "effect": "Young Republican voters show strong early preference for Donald Trump Jr. in 2028 polling.",
@@ -881,11 +1219,11 @@
    "source_name": "Fox News on MSN",
    "published": "Sat, 05 Dec 2026 12:26:50 GMT",
    "image": "http://www.bing.com/th?id=ONUT.sPW4jLH4rVkkyKtdZUlaLw&pid=News",
-   "summary_short": "President Donald Trump posthumously pardoned jazz icon Billie Holiday for her 1947 drug conviction.",
-   "why": "Corrects a historical injustice for a cultural icon.",
-   "effect": "The legacy of Billie Holiday and jazz history enthusiasts.",
-   "impact": "🟢 Low",
-   "category": "Pardon",
+   "summary_short": "The posthumous pardon clears Billie Holiday's 1947 narcotics conviction from a Philadelphia raid that sent the jazz icon to prison for a year and a day.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],

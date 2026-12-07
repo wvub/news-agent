@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T21:58:46+00:00",
-  "total_articles": 220,
+  "generated_at": "2026-12-07T11:50:59+00:00",
+  "total_articles": 200,
   "disputed_articles": 1,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-      "topic": "vaccine",
+      "title": "Fact check: Donald Trump says economic growth data was purposely faked before the election",
+      "topic": "fact check",
       "source": "rss",
-      "link": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
+      "link": "https://www.msn.com/en-us/news/other/fact-check-donald-trump-says-economic-growth-data-was-purposely-faked-before-the-election/ar-AA2j1v5a",
       "fact_checks": []
     }
   ]

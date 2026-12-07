@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our saf\"?",
-      "answer": "America",
-      "options": [
-        "America",
-        "Markets",
-        "Science",
-        "Sports"
-      ],
-      "explanation": "Massive satellite deployments impact global astronomy, orbital safety, and environmental standards.",
-      "link": "https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629?cmp=rss",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a America headline today?",
-      "answer": "‘Maximum transparency’: The Trump administration plan to upend medical research",
-      "options": [
-        "Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa",
-        "South Korean minister nominee apologises for Singapore remarks",
-        "British businessman released after 18 years’ imprisonment in Dubai",
-        "‘Maximum transparency’: The Trump administration plan to upend medical research"
-      ],
-      "explanation": "Could radically alter scientific publishing standards and public health communication channels.",
-      "link": "https://www.politico.com/news/2026/12/03/nih-bhattacharya-research-preprint-journals-peer-review-01191541",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack\"?",
-      "answer": "Middle East",
+      "question": "Which sector does this story belong to: \"China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S.\"?",
+      "answer": "Markets",
       "options": [
         "Entertainment",
-        "World",
-        "America",
-        "Middle East"
+        "Asia",
+        "Europe",
+        "Markets"
       ],
-      "explanation": "High-level military fatality expanding conflict between Houthis, Syria, and Saudi Arabia.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "explanation": "Escalates military competition and technological race in space defense.",
+      "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a America headline today?",
-      "answer": "Up to 35 Million Social Security Retirees Will Receive a Unique \"Bonus\" Next Year for the First Time Since 2023, Courtesy of President Donald Trump",
+      "question": "Which of these was a Health headline today?",
+      "answer": "A hidden and potentially curable cause of high blood pressure may affect millions",
       "options": [
-        "Race to form new Israeli governing coalition hit by ultimatum",
-        "Up to 35 Million Social Security Retirees Will Receive a Unique \"Bonus\" Next Year for the First Time Since 2023, Courtesy of President Donald Trump",
-        "British businessman released after 18 years’ imprisonment in Dubai",
-        "Starlink says it has cleared security requirements for India launch"
+        "A hidden and potentially curable cause of high blood pressure may affect millions",
+        "Hong Kong police officer stabbed at 2020 protest awarded HK$664,508 in damages",
+        "Bezos consortium wins approval to buy Liverpool stake",
+        "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know"
       ],
-      "explanation": "Directly impacts the financial well-being of millions of retired citizens.",
-      "link": "https://www.msn.com/en-us/news/other/up-to-35-million-social-security-retirees-will-receive-a-unique-bonus-next-year-for-the-first-time-since-2023-courtesy-of-president-donald-trump/ar-AA2iUBbQ",
+      "explanation": "It identifies a hidden treatable cause of hypertension, potentially saving millions from strokes.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Hamas military chief killed in overnight Gaza strike, says IDF\"?",
+      "question": "Which sector does this story belong to: \"Eisenkot says he has formed a government to replace Netanyahu as Israeli PM\"?",
       "answer": "World",
       "options": [
-        "Markets",
-        "Entertainment",
-        "Health",
-        "World"
+        "World",
+        "Science",
+        "America",
+        "Health"
       ],
-      "explanation": "Targeting a high-ranking militant leader impacts ongoing regional military conflicts.",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "explanation": "Political transition in Israel affects Middle East stability and ongoing regional conflicts.",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a World headline today?",
+      "answer": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "options": [
+        "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+        "Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles",
+        "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+        "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan"
+      ],
+      "explanation": "Significantly alters Israeli national leadership and regional policy direction.",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Nigeria: Nigeria Declares End of Ebola Outbreak\"?",
+      "answer": "Africa",
+      "options": [
+        "Tech/AI",
+        "India",
+        "Africa",
+        "Entertainment"
+      ],
+      "explanation": "Containing a deadly epidemic prevents widespread loss of life and international health crises.",
+      "link": "https://allafrica.com/stories/202612070242.html",
       "difficulty": "easy"
     }
   ],
