@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S.\"?",
+      "question": "Which sector does this story belong to: \"Tesla under pressure to find new growth driver as SpaceX merger talks hit wall\"?",
       "answer": "Markets",
       "options": [
-        "Entertainment",
         "Asia",
-        "Europe",
-        "Markets"
+        "World",
+        "Markets",
+        "Middle East"
       ],
-      "explanation": "Escalates military competition and technological race in space defense.",
-      "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+      "explanation": "Stalled merger discussions force Tesla to pivot strategic growth plans amid market pressure on electric vehicles.",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Health headline today?",
-      "answer": "A hidden and potentially curable cause of high blood pressure may affect millions",
+      "question": "Which of these was a Middle East headline today?",
+      "answer": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
       "options": [
-        "A hidden and potentially curable cause of high blood pressure may affect millions",
-        "Hong Kong police officer stabbed at 2020 protest awarded HK$664,508 in damages",
-        "Bezos consortium wins approval to buy Liverpool stake",
-        "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know"
-      ],
-      "explanation": "It identifies a hidden treatable cause of hypertension, potentially saving millions from strokes.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Eisenkot says he has formed a government to replace Netanyahu as Israeli PM\"?",
-      "answer": "World",
-      "options": [
-        "World",
-        "Science",
-        "America",
-        "Health"
+        "Belgian murderer swaps clothes with daughter to escape prison",
+        "Trump Administration Cites New Permitting Law In Golf Course Case",
+        "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+        "Recovered files expose years of bar exam tampering in Arkansas"
       ],
       "explanation": "Political transition in Israel affects Middle East stability and ongoing regional conflicts.",
       "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a World headline today?",
-      "answer": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-      "options": [
-        "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-        "Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles",
-        "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-        "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan"
-      ],
-      "explanation": "Significantly alters Israeli national leadership and regional policy direction.",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Nigeria: Nigeria Declares End of Ebola Outbreak\"?",
-      "answer": "Africa",
+      "question": "Which sector does this story belong to: \"UK under-16s social media ban could apply to 150 online services\"?",
+      "answer": "Europe",
       "options": [
-        "Tech/AI",
         "India",
-        "Africa",
-        "Entertainment"
+        "Health",
+        "Markets",
+        "Europe"
       ],
-      "explanation": "Containing a deadly epidemic prevents widespread loss of life and international health crises.",
-      "link": "https://allafrica.com/stories/202612070242.html",
+      "explanation": "Represents a major regulatory effort to restrict youth access to online platforms at scale.",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT0NQUzl6c2RLUFhnVlA4Y0pDeHJ5TmZuU1V5Z3pYaFVLczBQV2xSdGp3bHZMZ3ZiNGNsaXpRQW1LSHJNaVFrSmxCUmNka2VPOVpUN0RQbUtJcUhFaDFGYVlWR0ExVWpMN3RVc0ppNGRXYXI2N3NLQU5mMF9TblR0TkFjQTBLTjBtYzRvYUNqQ0Q4RGxBU1hUTFhVRGRpZ3JzdW5kZnNYVi1EbmRJVmE2OFZR?oc=5",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Middle East headline today?",
+      "answer": "Houthis say they intercepted five Saudi drones targeting civilians",
+      "options": [
+        "Versatile antibody defangs two types of snake-venom toxins",
+        "Israel kills fifth Hamas commander, highlighting Gaza’s ceasefire trap",
+        "NBA disputes Jontay Porter's claim that league knew about his gambling before he signed with Raptors",
+        "Houthis say they intercepted five Saudi drones targeting civilians"
+      ],
+      "explanation": "Continued drone strikes and air interceptions escalate hostility in the ongoing regional armed conflict.",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-intercepted-five-saudi-drones-targeting-civilians",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Reports of up to 100 killed in southern Somalia\"?",
+      "answer": "World",
+      "options": [
+        "Middle East",
+        "India",
+        "Science",
+        "World"
+      ],
+      "explanation": "AI analysis pending — will retry next run.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
       "difficulty": "easy"
     }
   ],

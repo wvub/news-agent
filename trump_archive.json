@@ -2,6 +2,567 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "6f1e484cd08c7b10f17c2ed2aab1ee2b",
+   "title": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+   "link": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "France 24",
+   "published": "Tue, 08 Dec 2026 03:12:40 GMT",
+   "image": "https://s.france24.com/media/display/7dca912c-f2b4-11f1-8c84-bb901a9e300d/w:1024/p:16x9/4d61b912da2bea680c6b7c28e9c2ea4522362a30.jpg",
+   "summary_short": "Volodymyr Zelensky urged the US to pressure Russia while Donald Trump threatened to cut military aid to Kyiv.",
+   "why": "Trump's threat to cut aid could fundamentally shift the outcome of the Russia-Ukraine war.",
+   "effect": "Affects Ukrainian military defense, US foreign policy, Russia, and European security stability.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "zelensky",
+    "pressure",
+    "trump",
+    "ukraine",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "6492d950365236334069d23afd298a9a",
+   "title": "Hegseth says no budget deal means end of Ukraine aid, European troop withdrawals",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkdEajE1UVk0M3dXWTI0djZrMTFNSnZqekF4cGY2bjZwZFdPaFpOUUR2ZlZiY09EeFJ5X2QyTDR0V2tRdng5N2hRcFcwaGx4NFp2SG5LcUtnRGs2TUk3enJNSlN1OHczbFRSYmtCS0VSUnI1Tmh0NWlBYkRCV1poZjF6VUJIZENBOHlaNjRTSEJQamd5SEtOTEdMSkY5aC1lMmhvU29oemVfc2h2bkV3RzJkbzllcHJDcjNlUU4taWx3UUx1MEF5SQ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Politico",
+   "published": "Tue, 08 Dec 2026 01:26:00 GMT",
+   "image": "",
+   "summary_short": "Defense official Pete Hegseth warned that failing to reach a budget deal would end U.S. aid to Ukraine and prompt troop withdrawals.",
+   "why": "Cutting military aid and withdrawing troops fundamentally alters European security architecture and Ukraine's defense.",
+   "effect": "Affects Ukraine's defense against Russia and European allies relying on U.S. military commitments.",
+   "impact": "🔴 High",
+   "category": "Defense Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "budget",
+    "deal",
+    "european",
+    "hegseth",
+    "means"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "5533f961c5e00d370cfea804bdbadee0",
+   "title": "Trump will attend Kennedy Center Honors, White House confirms",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3B3SFA0NHVCZWNGakE4RmJSUlUyLU9hYkhYNWtxUllzeDBCWHhsbE1lRmJqSGhpYkIxdENTMEdyMFVzSmpCeGkyTlhKRm16N2VpTEF3OThkVk41TklHNEljdC1aN2pxVFV3cHRNNFNZUEhpckNzRTh3aEZzZnhEZ0N3SXJaSGM4TG5wZjY1aGNaRnBUV1B1ZWxVSnJoeHZHRlpQcEZLQWxtREJqWDZhckN3?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The Washington Post",
+   "published": "Tue, 08 Dec 2026 01:02:14 GMT",
+   "image": "",
+   "summary_short": "The White House confirmed Donald Trump will attend the annual Kennedy Center Honors ceremony.",
+   "why": "Presidential attendance at high-profile cultural events signals engagement with national arts institutions.",
+   "effect": "Affects event organizers, honorees, and security planning for the Kennedy Center ceremony.",
+   "impact": "🟢 Low",
+   "category": "Executive Event",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "attend",
+    "center",
+    "confirms",
+    "honors",
+    "house"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "4ea1697cfdaecb3c922765e38ca01cea",
+   "title": "Kuwait now rated as a 'closed' country in latest civic rights rankings",
+   "link": "https://www.middleeasteye.net/news/kuwait-now-rated-closed-country-latest-civic-rights",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Tue, 08 Dec 2026 00:02:52 +0000",
+   "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/U.S.%20Secretary%20of%20State%20Marco%20Rubio%20walks%20with%20Kuwait%27s%20Crown%20Prince%20Sheikh%20Sabah%20Khaled%20al-Hamad%20al-Sabah%20at%20Bayan%20Palace%20in%20Kuwait%20City%2C%2024%20June%202026%20%28Eric%20Lee%20AFP%29.jpg.jpg?itok=BS7a490z",
+   "summary_short": "Kuwait was classified as a 'closed' country in global civic rights rankings, while the US remained marked as obstructed under the Trump administration.",
+   "why": "Downgrading civic rights ratings reflects tightening government control and deteriorating democratic freedoms.",
+   "effect": "Affects civil society groups, activists, and citizens operating within Kuwait and tracked internationally.",
+   "impact": "🟡 Medium",
+   "category": "Human Rights",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "kuwait",
+    "civic",
+    "closed",
+    "country",
+    "rankings"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.16,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "d1aa3164ee0aa39cbb8fb403ddf31e65",
+   "title": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGNIcjlQWmJrU0lhb0h2QU8wZmVrUlVwcTRndGk0UnlhZ20zUG1EOFN3SEcxdGtoT2x0bjZ1TTdxZ0RGbHpZWGczQ202OXBSNXN2YjFYUllaNW9jSWtFS0NXNldhX0tDTzJPdnA4bFFJVDlwdnk5c1dVS1B3cTQ2WnFmdmpnc0dVNFNfMXNrTWpHbk53ZmI2TGN0bXFMbHpNeV9SLXp6VnM?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "NBC News",
+   "published": "Mon, 07 Dec 2026 23:23:57 GMT",
+   "image": "",
+   "summary_short": "The White House confirmed allocating $300 million from a TikTok privacy settlement to finance presidential infrastructure projects.",
+   "why": "Demonstrates controversial reallocation of corporate penalty funds toward executive infrastructure projects.",
+   "effect": "Diverts fine revenues to federal building projects, prompting legislative and public scrutiny.",
+   "impact": "🟡 Medium",
+   "category": "Government Finance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arch",
+    "fund",
+    "house",
+    "million",
+    "projects"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.062,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "712e86dea8bdd54f1444ec25fd8b9527",
+   "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+   "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Mon, 07 Dec 2026 17:59:54 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2667+0+0/resize/4000x2667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F3f%2F6e5ed88b414fb3ad886cf4db555b%2Fusaid-signage.jpg",
+   "summary_short": "A federal court blocked the Trump administration from publishing unredacted documents containing names of USAID employees.",
+   "why": "Prevents potential safety risks to federal employees and international partners from unredacted government disclosures.",
+   "effect": "Restrains the administration from publicly exposing sensitive personal details of USAID workers.",
+   "impact": "🟡 Medium",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "court",
+    "trump",
+    "unredacted",
+    "usaid"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "b52380624c29c923369f428b9e3c596a",
+   "title": "Donald Trump receives fancier Knicks championship ring than assistant coaches: Sources - The Athletic",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVzhuY0tiQVpuSjhpdnZtU1hhZGhyQkFwUFJteXliWDRVQkFXR3pfbE5ubWxqaHVySklIN3haRW1BRmZQdnlYSExMbFFZM04tWEJVeDVXLWZ3czZkSGN4eTJSTGdWU2x4enRzZ29BNDZIX2U0UXRFMndockk4WWtEeUlMc25FUnIzbDRlUzlFYmprYXg1WGlTbXRyb1J0SGhUUTdEOGl1QTNIVW01dWh1WEZEWE9fRURMSFd6WA?oc=5",
+   "sector": "Sports",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Mon, 07 Dec 2026 22:48:31 GMT",
+   "image": "",
+   "summary_short": "Reports reveal Donald Trump received a more elaborate Knicks championship ring than assistant coaches.",
+   "why": "A quirky cultural crossover between sports and politics.",
+   "effect": "Observers note the unusual luxury disparity in championship ring distribution.",
+   "impact": "🟢 Low",
+   "category": "Sports Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "assistant",
+    "athletic",
+    "championship",
+    "coaches",
+    "donald"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "7e5da962f8749f380aba15f0eddd9c2f",
+   "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Mon, 07 Dec 2026 16:38:10 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7960x5307+0+0/resize/7960x5307!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fbe%2Fda6d34584554b4b8f3778382c84f%2Fgettyimages-2300894767.jpg",
+   "summary_short": "President Trump plans to use $300 million from a TikTok settlement to fund a national arch, sparking legal debates.",
+   "why": "Raises legal questions regarding executive authority and the legal use of regulatory settlement funds.",
+   "effect": "Triggers potential legal battles and political pushback over White House expenditure plans.",
+   "impact": "🟡 Medium",
+   "category": "Legal Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arch",
+    "fund",
+    "settlement",
+    "tiktok",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.02,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "d102608cf8be48e71774b51218bb730b",
+   "title": "Audi greenlights US plant amid German auto sector woes",
+   "link": "https://www.dw.com/en/audi-greenlights-us-plant-amid-german-auto-sector-woes/a-80162698?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-07T20:07:00Z",
+   "image": "",
+   "summary_short": "Audi approved building a new plant in Georgia while attempting to maintain domestic manufacturing in Germany.",
+   "why": "Reflects shifting industrial strategy by European automakers seeking US incentives amid domestic economic struggles.",
+   "effect": "Creates manufacturing jobs in Georgia while threatening domestic auto industry employment in Germany.",
+   "impact": "🔴 High",
+   "category": "Automotive Industry",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "audi",
+    "german",
+    "plant",
+    "auto",
+    "greenlights"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "db4272a9e950cf02a696649fc34f4c52",
+   "title": "Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'",
+   "link": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Mon, 07 Dec 2026 19:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.1h-UmusCrhemRO8_xjxycg&pid=News",
+   "summary_short": "Speaking at the Kennedy Center Honors, President Trump demanded \"retribution\" after prosecutors upgraded charges to murder in the fatal NYC subway beating of ch",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chef",
+    "fatal",
+    "retribution",
+    "subway",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "2ef7cb812e58b3e08b2d8ac92ee346db",
+   "title": "Knicks owner James Dolan presents NBA championship ring to Donald Trump",
+   "link": "https://www.msn.com/en-us/news/other/knicks-owner-james-dolan-presents-nba-championship-ring-to-donald-trump/ar-AA2j3Ip0",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "USA TODAY on MSN",
+   "published": "Mon, 07 Dec 2026 17:46:05 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.fxE2uhhkMBtXP7HVL54TKg&pid=News",
+   "summary_short": "New York Knicks owner James Dolan presented a championship ring and jersey to Donald Trump. The ring was displayed on the president's desk.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ring",
+    "championship",
+    "dolan",
+    "donald",
+    "james"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "bb5271fd8caf6dd6e2fa4dcf5a23c17b",
+   "title": "Trump administration defends using TikTok settlement money to pay for president’s DC construction projects",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-defends-using-tiktok-settlement-money-to-pay-for-president-s-dc-construction-projects/ar-AA2iZZdZ",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Mon, 07 Dec 2026 17:00:57 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.8hpCCKNMyxWOCvacxvE5Iw&pid=News",
+   "summary_short": "GOP lawmakers raised questions about whether the administration was overstepping its authority in using the funds on Trump’s passion projects.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "projects",
+    "trump",
+    "using",
+    "construction"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "90571b2cfecaef4085e9be69bbf99314",
+   "title": "Zelensky: Trump is not my friend",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLWl3ZHdQMGRMOEg4SVRlaWNjSDhoRE9MMHU3UDl1VHZabDBlTi1BMU5pUVVaYkVhaUliaHFubHpwTzRmWG1CRS1LTk1qbFZlZlBmM25scUZBYjI5NThrY0tCME0yLVBxdlhUdnZUcFkzbWxWcDVuUWRPZnNCaFZKZGFibTdtN2piaVE?oc=5",
+   "sector": "Europe",
+   "source": "google_news",
+   "source_name": "The Telegraph",
+   "published": "Mon, 07 Dec 2026 17:00:00 GMT",
+   "image": "",
+   "summary_short": "Ukrainian President Volodymyr Zelensky publicly stated that Donald Trump is not his friend amidst geopolitical discussions.",
+   "why": "Highlights political tension between Ukraine leadership and potential US administration policy stances.",
+   "effect": "Shapes diplomatic relations and expectations for US foreign policy towards Ukraine.",
+   "impact": "🟡 Medium",
+   "category": "Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "friend",
+    "trump",
+    "zelensky"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "6992cd0268000f72743c4a5475774040",
+   "title": "Trump unveils vision for Kennedy Center, Lincoln Memorial and presidential Walk of Fame",
+   "link": "https://nypost.com/2026/12/07/us-news/trump-unveils-vision-for-kennedy-center-lincoln-memorial-and-presidential-walk-of-fame/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "New York Post",
+   "published": "Mon, 07 Dec 2026 15:28:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nteTu_ogVv29iZ3duYx2pA&pid=News",
+   "summary_short": "President Trump unveiled his vision for the future of the Kennedy Center, revealed a massive promenade attached to the Lincoln Memorial and had a new special ad",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "center",
+    "fame",
+    "kennedy",
+    "lincoln",
+    "memorial"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.049,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "89d0f0314d958b2fc7642c4d899649e7",
+   "title": "The Trump administration has removed 33,000 truck drivers from roads as part of a migrant crackdown. It’s jostling an already unsteady labor force",
+   "link": "https://www.msn.com/en-us/news/other/the-trump-administration-has-removed-33-000-truck-drivers-from-roads-as-part-of-a-migrant-crackdown-it-s-jostling-an-already-unsteady-labor-force/ar-AA2j4iG0",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fortune on MSN",
+   "published": "Mon, 07 Dec 2026 14:42:28 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.JufNOnGCl0eTn22fjhyuVw&pid=News",
+   "summary_short": "“When you have less people flowing to the labor force, it creates a disruption. It could generate higher prices,” one economist said.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "force",
+    "labor",
+    "administration",
+    "crackdown",
+    "drivers"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.042,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "2fc49bdc5df5656332b47f42169c7f99",
+   "title": "Zohran Mamdani keeps showing Democrats how to work with Donald Trump",
+   "link": "https://www.msn.com/en-us/news/other/zohran-mamdani-keeps-showing-democrats-how-to-work-with-donald-trump/ar-AA2j42U2",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Mon, 07 Dec 2026 14:12:01 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.OZEGv1Q4kOH-YPaxy_3t8w&pid=News",
+   "summary_short": "Trump granted visas after a call from Zohran Mamdani, the latest deal showing Democrats how to work with the president.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "mamdani",
+    "showing",
+    "trump",
+    "work"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "2fdd7c17dd15aa789c9be864401004f4",
+   "title": "James Dolan gifting President Donald Trump Knicks championship ring and jersey: report",
+   "link": "https://www.courant.com/2026/12/07/james-dolan-gifting-president-donald-trump-knicks-championship-ring-and-jersey-report/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Hartford Courant",
+   "published": "Mon, 07 Dec 2026 14:04:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.JzMLonQ-PPHSJsa0Ekd-8w&pid=News",
+   "summary_short": "The Knicks might not be going to the White House to celebrate their 2026 NBA championship, but their owner, James Dolan is — and he’s bringing gifts for the pre",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "championship",
+    "dolan",
+    "james",
+    "knicks",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "0e74b5efd7d10d969c379691dd61ddd7",
+   "title": "Trump Administration Cites New Permitting Law In Golf Course Case",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-cites-new-permitting-law-in-golf-course-case/ar-AA2j2ZCg",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Mon, 07 Dec 2026 13:26:44 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ibIqCGvzOW7Y6tK3nnkpvg&pid=News",
+   "summary_short": "The Bipartisan American Affordability and Jobs Act has its star turn in a lawsuit over a Trump vanity project.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "case",
+    "cites",
+    "course"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "46a22c4ddee2b4fca1f17cd03d1ac5b7",
+   "title": "White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington",
+   "link": "https://www.ocregister.com/2026/12/07/trump-dc-projects-funding-tiktok/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Orange County Register",
+   "published": "Mon, 07 Dec 2026 12:07:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ruihDwMmmdd3hZzK00Dz0A&pid=News",
+   "summary_short": "WASHINGTON (AP) — The Trump administration plans to tap $300 million from a TikTok legal settlement with the Justice Department to pay for President Donald Trum",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "washington",
+    "construction",
+    "projects",
+    "settlement"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "ff1f618df1c895d34941dd59dcba4927",
+   "title": "Who is Trump’s new press secretary? What to know about Michael Waltz",
+   "link": "https://www.mlive.com/politics/2026/12/who-is-trumps-new-press-secretary-what-to-know-about-michael-waltz.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive",
+   "published": "Mon, 07 Dec 2026 12:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.uxrZRRNh-RKX4-pfQ4S8-w&pid=News",
+   "summary_short": "Donald Trump tapped U.S. ambassador to the United Nations Michael Waltz to be the next White House press secretary starting next year.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "michael",
+    "press",
+    "secretary",
+    "trump",
+    "waltz"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.027,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
    "id": "869652999b23460174ece8d6004fb436",
    "title": "Eisenkot backs joint US-Israeli attack on Iran, his party says",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-backs-joint-us-israeli-attack-iran-his-party-says",
@@ -29,6 +590,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.05,
    "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "118b563f12f97061d0dccc17d721347e",
+   "title": "Trump spent almost his entire campaign war chest on midterms but could not stave off historic losses",
+   "link": "https://www.pressdemocrat.com/2026/12/07/trump-midterm-spending-total/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Press Democrat",
+   "published": "Mon, 07 Dec 2026 11:26:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.M6vV_KTZJUkLxT58UgFsWw&pid=News",
+   "summary_short": "The money, nearly all of what MAGA Inc. and its affiliated groups had at the outset of the campaign, defied early worries among some Republicans that Trump woul",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "campaign",
+    "trump",
+    "almost",
+    "chest",
+    "entire"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.02,
+   "first_seen": "2026-12-08T03:42:55+00:00"
   },
   {
    "id": "e56726eda50a556242c41177919ccb3b",
@@ -60,6 +649,34 @@
    "first_seen": "2026-12-07T11:49:58+00:00"
   },
   {
+   "id": "ea491aa5acd190fadf97170da8555817",
+   "title": "Trump administration plans to use $300 million from TikTok settlement to fund construction projects",
+   "link": "https://www.yahoo.com/news/politics/articles/trump-administration-plans-300-million-181205956.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 07 Dec 2026 10:12:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.-mNIa7dkvNty2VAgRcyWuQ&pid=News",
+   "summary_short": "The money could help finance the president’s proposed 250-foot triumphal arch amid growing political opposition and legal challenges. The Trump ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "construction",
+    "fund",
+    "million"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
    "id": "52b6f3dc43cd2e9ba56ed61b8a99d282",
    "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
    "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
@@ -86,6 +703,90 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.175,
    "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "0b293f22d00b8e5ecd8ce8606e5fc5d5",
+   "title": "Vance claims Trump administration is ‘aggressively’ enforcing export controls amid Nvidia scrutiny",
+   "link": "https://www.nbcnews.com/meet-the-press/video/vance-claims-trump-administration-is-aggressively-enforcing-export-controls-amid-nvidia-scrutiny-274803269545",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Mon, 07 Dec 2026 09:45:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.p0MrY8ZDIJfRUkhU4s8R5g&pid=News",
+   "summary_short": "Following Nvidia CEO Jensen Huang’s Senate testimony, scrutiny is now shifting to Commerce Secretary Howard Lutnick. NBC News’ Scott Wong, Monica Alba, Gordon L",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "nvidia",
+    "scrutiny",
+    "administration",
+    "aggressively",
+    "claims"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "3834ca224c161c695094d56765bbb6d4",
+   "title": "Trump administration plans to use TikTok settlement for proposed arch",
+   "link": "https://www.upi.com/Top_News/US/2026/12/07/trump-administration-tiktok-settlement-arch-project/3591796676575/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "UPI",
+   "published": "Mon, 07 Dec 2026 08:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.a2OvWQ-b9tmNF82K-VVZow&pid=News",
+   "summary_short": "The Trump administration is planning to use the $300 million TikTok paid in a settlement to pay for President Donald Trump's triumphal arch.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "arch",
+    "settlement",
+    "tiktok"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "46a89768a379c8f7e9fe1eafe4cd7717",
+   "title": "Knicks Present an NBA Championship Ring and Jersey to President Donald Trump",
+   "link": "https://www.usnews.com/news/sports/articles/2026-12-07/knicks-presenting-an-nba-championship-ring-and-jersey-to-president-donald-trump",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "U.S. News & World Report",
+   "published": "Mon, 07 Dec 2026 07:38:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.UaYlduEFgnVN6VMKHCRbig&pid=News",
+   "summary_short": "Owner James Dolan is presenting the president — a Knicks fan — with a ring and jersey Monday in celebration of the championship the team won in June. “On behalf",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "knicks",
+    "championship",
+    "jersey",
+    "president",
+    "ring"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-08T03:42:55+00:00"
   },
   {
    "id": "0739d3344b486c616481c3ddc7ab9827",
@@ -142,6 +843,63 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.2,
    "first_seen": "2026-12-07T11:49:58+00:00"
+  },
+  {
+   "id": "a78c4b25e181275d6ba64ba5b701bcf3",
+   "title": "Torrance defense firm faces congressional inquiry over investments from firm tied to Donald Trump Jr.",
+   "link": "https://www.msn.com/en-us/news/other/torrance-defense-firm-faces-congressional-inquiry-over-investments-from-firm-tied-to-donald-trump-jr/ar-AA2j1WZ7",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Mon, 07 Dec 2026 03:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.hqjeMC5v118OUXRrIqe_NQ&pid=News",
+   "summary_short": "The ranking Democrat on the House Judiciary Committee is investigating Torrance manufacturing firm Hadrian over investments it received from a venture capital f",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "firm",
+    "donald",
+    "investments",
+    "torrance",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "07086a5138a3cf52bea1804b922e8062",
+   "title": "Trump’s War on Friendly Fire Should Extend to Ukraine",
+   "link": "https://www.newsweek.com/trump-war-friendly-fire-ukraine-russia-putin-12799425",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Mon, 07 Dec 2026 02:53:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.2N11E0Z7uzamm_CeoFOVug&pid=News",
+   "summary_short": "Donald Trump and Volodymyr Zelensky risk weakening each other’s leverage over Vladimir Putin at a key moment in Russia's war.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "extend",
+    "fire",
+    "friendly",
+    "ukraine"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.083,
+   "first_seen": "2026-12-08T03:42:55+00:00"
   },
   {
    "id": "686755b4389ab92b20029d441b70df66",
@@ -423,6 +1181,90 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-06T21:58:45+00:00"
+  },
+  {
+   "id": "9a94c305c645fdef196b1eed8b02d543",
+   "title": "Trump defends administration plans to finance D.C. projects with TikTok settlement funds",
+   "link": "https://www.nbcnews.com/video/trump-defends-plans-to-finance-d-c-projects-with-tiktok-settlement-funds-274826309621",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Sun, 06 Dec 2026 16:31:00 GMT",
+   "image": "",
+   "summary_short": "President Trump defended his administration’s plan to use the $300 million TikTok settlement to D.C. projects, including the arch. Trump told the press during t",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "projects",
+    "settlement",
+    "tiktok"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "f5dd19e2ea66601f2aa633ee3eb502b3",
+   "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+   "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Sun, 06 Dec 2026 16:19:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.5WlZtOaOllcy4r0rHueRfA&pid=News",
+   "summary_short": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the ca",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "million",
+    "tiktok",
+    "administration",
+    "fund",
+    "makeover"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "abed31c2d02fa7b36fa98bb8eae8c1fc",
+   "title": "Kennedy Center Honors trades opera house for DC sports arena amid Trump renovation plans",
+   "link": "https://www.cnn.com/2026/12/07/politics/kennedy-center-honors-trump",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN",
+   "published": "Sun, 06 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.CmINhNaihNnJ-uepNSfuyA&pid=News",
+   "summary_short": "The Kennedy Center Honors has a new home this year, two miles away from the storied performing arts center President Donald Trump has shuttered.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "center",
+    "honors",
+    "kennedy",
+    "trump",
+    "arena"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.041,
+   "first_seen": "2026-12-08T03:42:55+00:00"
   },
   {
    "id": "49aa768ac66e0639aafd961c6cb3aef9",
