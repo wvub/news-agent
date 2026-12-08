@@ -2,6 +2,679 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "5afe945bec2491130630ecea33269f21",
+   "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+   "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "Ars Technica",
+   "published": "Tue, 08 Dec 2026 20:04:38 +0000",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/kalshi-baseball-1152x648-1794257974.jpg",
+   "summary_short": "A federal judge ruled that the administration cannot block Utah's gambling laws in the Kalshi case.",
+   "why": "Clarifies federal limits on state-level bans regarding prediction markets.",
+   "effect": "State gambling regulations face judicial limits when conflicting with federal frameworks.",
+   "impact": "🟡 Medium",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "gambling",
+    "kalshi",
+    "utah",
+    "admin",
+    "block"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "fd877919757fad1d5cae2c8d9dfb2fc0",
+   "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
+   "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "MarketWatch",
+   "published": "Tue, 08 Dec 2026 19:43:00 GMT",
+   "image": "https://images.mktw.net/im-788567",
+   "summary_short": "Despite aggressive tariffs, the U.S. trade deficit remains high, though economists note hidden economic benefits.",
+   "why": "Examines the complex relationship between tariffs and national trade deficits.",
+   "effect": "Economists and policymakers reassess the real-world impact of protectionist trade policies.",
+   "impact": "🟡 Medium",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trade",
+    "deficits",
+    "economy",
+    "trump",
+    "failed"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.104,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "97a83bde56679b0e479eb103a83ed86c",
+   "title": "What are Trump’s third-country deportations, and are they legal?",
+   "link": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Tue, 08 Dec 2026 19:39:18 +0000",
+   "image": "",
+   "summary_short": "The Supreme Court will hear arguments in a class action lawsuit concerning third-country deportations.",
+   "why": "Sets a legal precedent for U.S. immigration enforcement and deportation policies.",
+   "effect": "U.S. legal systems and deportees impacted by federal immigration rules.",
+   "impact": "🟡 Medium",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "deportations",
+    "third-country",
+    "legal",
+    "trump",
+    "action"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "2dca960971fd671150a0a2adabb8567c",
+   "title": "AfD forms Germany's first far-right state govt since World War II",
+   "link": "https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "France 24",
+   "published": "Tue, 08 Dec 2026 19:37:33 GMT",
+   "image": "https://s.france24.com/media/display/a510983e-f33c-11f1-9791-bb901a9e300d/w:1024/p:16x9/EN-20261208-200408-200800-CS-01.jpg",
+   "summary_short": "The AfD formed Germany's first far-right state government since WWII, electing Ulrich Siegmund as premier.",
+   "why": "Breaks a decades-long taboo against far-right governance in modern democratic Germany.",
+   "effect": "German voters and European political allies face the implications of far-right leadership.",
+   "impact": "🟡 Medium",
+   "category": "Political Shift",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "germany",
+    "since",
+    "state",
+    "world",
+    "far-right"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.084,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "cdacb6a2d432e6ef0fdc100032e2c05e",
+   "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+   "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+   "sector": "Crypto",
+   "source": "rss",
+   "source_name": "Decrypt",
+   "published": "Tue, 08 Dec 2026 19:16:03 +0000",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/federal-reserve-decrypt-style-02-gID_7.jpg",
+   "summary_short": "Markets anticipate the Federal Reserve's upcoming interest rate decision despite political pressure from Donald Trump.",
+   "why": "Interest rate changes heavily influence global financial markets, currency valuations, and crypto liquidity.",
+   "effect": "Investors and Bitcoin traders brace for imminent central bank decisions affecting monetary policy and asset prices.",
+   "impact": "🔴 High",
+   "category": "Financial Markets",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "interest",
+    "rates",
+    "decide",
+    "expect",
+    "tomorrow"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.107,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "967f808c8bc431d78d75c44320b87672",
+   "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Tue, 08 Dec 2026 14:00:00 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2024x1354+0+0/resize/2024x1354!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fed%2F71%2F5153795e48fb8dae6f35ca1120b2%2Fap17223672451922.jpg",
+   "summary_short": "Scientists independently completed the Arctic Report Card after the Trump administration cut its funding.",
+   "why": "Underscores ongoing global climate change despite political interference in scientific research.",
+   "effect": "Global climate scientists and policymakers receive critical data on rapid Arctic warming.",
+   "impact": "🟡 Medium",
+   "category": "Climate Science",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arctic",
+    "climate",
+    "funding",
+    "anyway",
+    "produced"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.6,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "2c8176f247141fee33a28c565cd7df10",
+   "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Tue, 08 Dec 2026 13:31:00 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2846x2445+0+0/resize/2846x2445!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8a%2Fe0%2F8236f59249c4bd30007ab091249a%2Fap24110463113401.jpg",
+   "summary_short": "The Trump administration's EEOC voted to overturn a 1966 rule requiring demographic reporting.",
+   "why": "Rolls back long-standing federal oversight mechanisms designed to combat workplace discrimination.",
+   "effect": "US workers and employers will no longer be tracked through mandatory demographic data collection.",
+   "impact": "🟡 Medium",
+   "category": "Civil Rights",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "commission",
+    "companies",
+    "data",
+    "eeoc",
+    "overturns"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "e477ee81069531393b75a77c795425e9",
+   "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjNWRzJXQVpFWTNJRkFHMkZnMklIa2Y5MlhKMHlYX2I5TGhPb21aUzVRZHd6dXBxdm9oYkZBRTdlYXRGUnJ6ZVNETW92ZjlEY1I3eUFnUDNvd0dYMDhPSGliNktJQ0NVWFFzUG9YTVBHT3NfTXc2dC1lRzgxTVVWLW5VaVIyX1ZMN2tadExLRHBpMWZxcE9EdElxOXBFV0paTXlmZTdBTGsyV1lydEpMOA?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The Washington Post",
+   "published": "Tue, 08 Dec 2026 17:22:58 GMT",
+   "image": "",
+   "summary_short": "President Trump threatened to halt aid to Ukraine and withdraw U.S. troops if a government shutdown occurs.",
+   "why": "Threatens critical foreign aid and geopolitical alliances.",
+   "effect": "Ukraine military and government face potential loss of crucial U.S. support.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "event",
+    "halt",
+    "shutdown",
+    "threatens",
+    "troops"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "ecec66103581c98a49807c02342dd3d6",
+   "title": "Trump’s Comms Director Steven Cheung Departs Post: Most Combative Comments",
+   "link": "https://www.newsweek.com/trumps-comms-director-steven-cheung-departs-post-most-combative-comments-12805976",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Tue, 08 Dec 2026 12:03:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.mLyHWzb6QsStHeyd5Z_Rng&pid=News",
+   "summary_short": "Media reports recap the most notable and combative statements made by Steven Cheung as he prepares to exit his position.",
+   "why": "Retrospective recap of a spokesperson's career quotes has low direct real-world policy impact.",
+   "effect": "Affects political observers and media analysts reviewing past administration public statements.",
+   "impact": "🟢 Low",
+   "category": "Media Retrospective",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cheung",
+    "trump",
+    "combative",
+    "comms",
+    "departs"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "23ed21d26d795336e4da91ba8526f5da",
+   "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+   "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Tue, 08 Dec 2026 06:57:52 -0500",
+   "image": "",
+   "summary_short": "The Supreme Court weighed an Arizona voting law case while TikTok settlement funds were allocated.",
+   "why": "Impacts U.S. voting regulations and federal funding allocation.",
+   "effect": "U.S. voters and federal administration managing election laws and project funding.",
+   "impact": "🟡 Medium",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arch",
+    "case",
+    "settlement",
+    "tiktok",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "855d75874e9eab26f3a3947b8fc38975",
+   "title": "White House communications director Steven Cheung to depart Trump administration",
+   "link": "https://www.ms.now/news/steven-cheung-white-house-communications-director-departs-trump-administration",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ms",
+   "published": "Tue, 08 Dec 2026 11:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.WVGUQCCjWcnfFW8EsmXpyQ&pid=News",
+   "summary_short": "Communications Director Steven Cheung will depart the administration following recent Republican midterm election results.",
+   "why": "Signals shifting internal leadership and media strategy following major electoral outcomes.",
+   "effect": "Affects White House staff, executive communication teams, and political reporters.",
+   "impact": "🟡 Medium",
+   "category": "Administration Turnover",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cheung",
+    "trump",
+    "administration",
+    "communications",
+    "depart"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "90387dba1bb3fd09d2c58aaa02cc8324",
+   "title": "White House communications director Steven Cheung announces he's leaving the Trump administration",
+   "link": "https://www.yahoo.com/news/politics/article/white-house-communications-director-steven-cheung-announces-hes-leaving-the-trump-administration-193457649.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Tue, 08 Dec 2026 11:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.5cw82rEqthiulkczCiL7xg&pid=News",
+   "summary_short": "White House Communications Director Steven Cheung announced he will step down from his post at the end of the term.",
+   "why": "High-level personnel turnover impacts White House messaging strategy and press operations.",
+   "effect": "Affects the White House press team and administration communications strategy following Cheung's departure.",
+   "impact": "🟡 Medium",
+   "category": "Administration Turnover",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cheung",
+    "communications",
+    "director",
+    "house"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "1cf01921671e34fb3444dfadaa05551b",
+   "title": "Trump administration says DC golf course will close for 4 years as part of redevelopment",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-says-dc-golf-course-will-close-for-4-years-as-part-of-redevelopment/ar-AA2j82Az",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Tue, 08 Dec 2026 10:57:30 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.VW-s9UdZXtIlsI10C8P1bg&pid=News",
+   "summary_short": "The White House announced a four-year closure of a D.C. golf course for redevelopment using TikTok settlement funds.",
+   "why": "Closure and redevelopment of a municipal golf course involves public land and contentious funding sources.",
+   "effect": "Affects Washington D.C. recreational golfers, local urban planners, and taxpayer oversight.",
+   "impact": "🟢 Low",
+   "category": "Infrastructure Project",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "course",
+    "golf",
+    "close",
+    "part"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "6a5857c0bbf679c44ec20900f827b795",
+   "title": "Trump administration advances NDA rule for federal workers after leaks",
+   "link": "https://www.baltimoresun.com/2026/12/08/trump-administration-advances-nda-rule-for-federal-workers-after-leaks/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Baltimore Sun",
+   "published": "Tue, 08 Dec 2026 10:29:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.supOBxM2E_vLw1GdL0vXNg&pid=News",
+   "summary_short": "The Office of Personnel Management said the form is optional, giving federal departments discretion on whether to require employees’ signatures. If the form is ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "federal",
+    "administration",
+    "advances",
+    "form",
+    "leaks"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.317,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "ef68598bea2fab8b26ea0d1e693e5ef2",
+   "title": "Rubio plans year-end news conference as the Trump administration juggles crises",
+   "link": "https://www.msn.com/en-us/news/other/rubio-plans-year-end-news-conference-as-the-trump-administration-juggles-crises/ar-AA2j807m",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News on MSN",
+   "published": "Tue, 08 Dec 2026 10:23:27 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7uXuwjFGLdM4Jw9-KgkdhA&pid=News",
+   "summary_short": "Secretary of State Marco Rubio scheduled a year-end press briefing to address foreign policy decisions and multiple international crises.",
+   "why": "Key diplomatic briefing addresses ongoing international security crises and foreign policy strategy.",
+   "effect": "Affects international diplomats, foreign policy stakeholders, and journalists monitoring U.S. foreign policy.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "conference",
+    "juggles",
+    "rubio",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "f57a600f85dd76669cca791638ed04b0",
+   "title": "Trump administration pulls Biden and Obama school guidance on diversity and LGBTQ+ rights",
+   "link": "https://www.yahoo.com/news/politics/articles/trump-administration-pulls-biden-obama-174914303.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Tue, 08 Dec 2026 09:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.NhE3IrE4m6mUHjAMWsu2-g&pid=News",
+   "summary_short": "Education Secretary Linda McMahon announced the rollback weeks after her department opened investigations into school pronoun policies in five states.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "school",
+    "administration",
+    "biden",
+    "diversity",
+    "guidance"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "1f2f16e298dba86425fd3ae2af98d30d",
+   "title": "Trump administration told Congress it does not track people it deports to third countries",
+   "link": "https://www.theguardian.com/us-news/2026/dec/08/trump-administration-congress-deportation-tracking",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Guardian",
+   "published": "Tue, 08 Dec 2026 09:28:00 GMT",
+   "image": "",
+   "summary_short": "Senate Democrats release report suggesting third country deportation policy is operating with little oversight ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "third",
+    "administration",
+    "congress",
+    "countries",
+    "deports"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.062,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "b8e98b25d1b722b57e66a308f7efac29",
+   "title": "Jimmy Kimmel says Donald Trump has made his late-night job both ‘easier’ and ‘harder’",
+   "link": "https://ew.com/jimmy-kimmel-says-donald-trump-has-made-his-late-night-job-easier-and-harder-12356976",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Entertainment Weekly",
+   "published": "Tue, 08 Dec 2026 09:23:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.YSeRKJBmsCSgndIFBvKqQA&pid=News",
+   "summary_short": "Late-night host Jimmy Kimmel discussed how Donald Trump's frequent public comments influence his daily comedic programming.",
+   "why": "Entertainment commentary on presidential politics has minor long-term national impact.",
+   "effect": "Affects late-night TV viewers and media commentators following ongoing political feuds.",
+   "impact": "🟢 Low",
+   "category": "Political Entertainment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "kimmel",
+    "jimmy",
+    "trump",
+    "donald",
+    "easier"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.325,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "cdd1649064271add4642ac7d6d6b0959",
+   "title": "Haley Stevens says she will meet with Donald Trump this week",
+   "link": "https://www.msn.com/en-us/news/other/haley-stevens-says-she-will-meet-with-donald-trump-this-week/ar-AA2j34y8",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Detroit Free Press on MSN",
+   "published": "Tue, 08 Dec 2026 09:20:38 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.KuogXFZMksoa4pyk4UBCfQ&pid=News",
+   "summary_short": "Representative Haley Stevens confirmed she has accepted an invitation to meet President Donald Trump at the White House.",
+   "why": "Routine meeting between a congressional lawmaker and the president, indicating outreach efforts.",
+   "effect": "Affects Representative Haley Stevens and her constituents regarding legislative priorities and White House engagement.",
+   "impact": "🟢 Low",
+   "category": "U.S. Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "haley",
+    "stevens",
+    "trump",
+    "meet"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "e5d01da70c719c5dcc6500e711f85df7",
+   "title": "Trump celebrates Kennedy Center Honors that was moved across town",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96QlhiN2hNOXJQLUdLMzkwOURGalZXaTlsQnZ5bGNpVm1lOG9KNTU1SzREYXFNTXFQRU50eU9HN3FQM09sN2wwN3NYZ2xNZWt0bzNaSHRJZzFuLVBDbHMwb3MxOG9manhBUFdITE03by13V1gwQm9tSEJWV28?oc=5",
+   "sector": "Entertainment",
+   "source": "google_news",
+   "source_name": "NPR",
+   "published": "Tue, 08 Dec 2026 08:04:48 GMT",
+   "image": "",
+   "summary_short": "Donald Trump celebrated the Kennedy Center Honors event after it was moved across town.",
+   "why": "It relates to a cultural event relocated due to political or logistical reasons.",
+   "effect": "Affects attendees and public perception of the Kennedy Center Honors.",
+   "impact": "🟢 Low",
+   "category": "Cultural Event",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "celebrates",
+    "center",
+    "honors",
+    "kennedy",
+    "moved"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "d228ba44db38349cfbaeb9c1aadbdde0",
+   "title": "How a 4-sentence note from Gretchen Whitmer to Donald Trump changed their relationship",
+   "link": "https://www.mlive.com/politics/2026/12/how-a-4-sentence-note-from-gretchen-whitmer-to-donald-trump-changed-their-relationship.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "MLive",
+   "published": "Tue, 08 Dec 2026 07:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.8ALIGugslbEbZWOoQqrWUw&pid=News",
+   "summary_short": "Michigan Governor Gretchen Whitmer adjusted her approach to collaborate with President Donald Trump via direct communication. The shift signals potential bipartisan engagement on key state and federal issues.",
+   "why": "Shifts in bipartisan cooperation between key state governors and the president shape national governance and legislative efforts.",
+   "effect": "Affects Michigan residents and federal-state relations between Democratic state leadership and the White House.",
+   "impact": "🟡 Medium",
+   "category": "U.S. Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "gretchen",
+    "trump",
+    "whitmer",
+    "changed"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "21c06a0bfe0fc6fd5991c52906d4899b",
+   "title": "Trump in humiliating blunder when honoring music legend, a longtime friend",
+   "link": "https://www.al.com/politics/2026/12/trump-in-humiliating-blunder-when-honoring-music-legend-a-longtime-friend.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com",
+   "published": "Tue, 08 Dec 2026 05:47:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.fmqcVnBUf73sVy6PIfKQmw&pid=News",
+   "summary_short": "President Donald Trump made a verbal mistake while presenting a Kennedy Center Honors award to musician Paul Anka.",
+   "why": "Media coverage of a verbal misstep at a cultural event has negligible policy or civic consequence.",
+   "effect": "Affects pop icon Paul Anka and spectators at the Kennedy Center Honors ceremony.",
+   "impact": "🟢 Low",
+   "category": "Cultural Event",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "music",
+    "friend",
+    "honoring",
+    "legend",
+    "longtime"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "a484151011e11beb8437e3c64530f7d5",
+   "title": "Trump’s approval rating is stuck at this number, new poll shows",
+   "link": "https://www.al.com/politics/2026/12/trumps-approval-rating-is-stuck-at-this-number-new-poll-shows.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com",
+   "published": "Tue, 08 Dec 2026 04:48:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.5JkRTrlmj2DG2nRnkonCJw&pid=News",
+   "summary_short": "A new Reuters/Ipsos survey reveals President Donald Trump's public approval rating remains stagnant at 32 percent.",
+   "why": "Low public approval ratings influence executive political capital, legislative leverage, and upcoming election dynamics.",
+   "effect": "Affects the administration's political agenda and public perception of executive leadership performance.",
+   "impact": "🟡 Medium",
+   "category": "Political Polling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "poll",
+    "trump",
+    "approval",
+    "number",
+    "rating"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "b066fcb27ae7b84ce7131fba71a0cfd8",
+   "title": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Tue, 08 Dec 2026 03:52:00 GMT",
+   "image": "",
+   "summary_short": "Courts currently block plans by the Trump administration to allocate TikTok privacy settlement funds for a D.C. triumphal arch.",
+   "why": "Legal disputes over using regulatory settlement funds for public monuments test executive spending boundaries.",
+   "effect": "Affects federal budget overseers, courts reviewing legal challenges, and D.C. urban infrastructure planning.",
+   "impact": "🟡 Medium",
+   "category": "Legal Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arch",
+    "money",
+    "settlement",
+    "tiktok",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
    "id": "6f1e484cd08c7b10f17c2ed2aab1ee2b",
    "title": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
    "link": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
@@ -29,6 +702,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "70c21bb01be24e1bbb83f29954e33efd",
+   "title": "Jimmy Kimmel Stunned As Donald Trump Seemingly Forgets Midterms Are Over",
+   "link": "https://www.huffpost.com/entry/jimmy-kimmel-donald-trump-election-comment_n_6b17a8a1e4b0c02cc4ec3420",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost",
+   "published": "Tue, 08 Dec 2026 02:28:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.5-DVtfQcLu7mfeum_4emeA&pid=News",
+   "summary_short": "TV host Jimmy Kimmel highlighted a public appearance where Donald Trump appeared to reference past midterm elections.",
+   "why": "Focuses on media commentary surrounding a public statement blunder by the president.",
+   "effect": "Affects late-night comedy audiences and political media coverage.",
+   "impact": "🟢 Low",
+   "category": "Media Commentary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "jimmy",
+    "kimmel",
+    "trump",
+    "forgets"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-08T20:36:37+00:00"
   },
   {
    "id": "6492d950365236334069d23afd298a9a",
@@ -284,6 +985,34 @@
    "first_seen": "2026-12-08T03:42:55+00:00"
   },
   {
+   "id": "58fe268b7db99fc0d7005d4dde8da074",
+   "title": "Lawmakers race to avert government shutdown as Donald Trump warns of foreign aid cuts",
+   "link": "https://www.foxnews.com/video/6409428513112",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Mon, 07 Dec 2026 18:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.BVRl0oKNNqpcMoXr5LOiTA&pid=News",
+   "summary_short": "Congress faces a tight deadline to secure federal funding while President Trump threatens to withhold foreign aid payments.",
+   "why": "Potential government shutdown and foreign aid cuts impact federal operations, public services, and international relations.",
+   "effect": "Affects federal employees, government agencies, recipient nations of foreign assistance, and the public.",
+   "impact": "🔴 High",
+   "category": "Government Budget",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "government",
+    "lawmakers",
+    "shutdown",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
    "id": "2ef7cb812e58b3e08b2d8ac92ee346db",
    "title": "Knicks owner James Dolan presents NBA championship ring to Donald Trump",
    "link": "https://www.msn.com/en-us/news/other/knicks-owner-james-dolan-presents-nba-championship-ring-to-donald-trump/ar-AA2j3Ip0",
@@ -431,11 +1160,11 @@
    "source_name": "Newsweek on MSN",
    "published": "Mon, 07 Dec 2026 14:12:01 GMT",
    "image": "http://www.bing.com/th?id=ONUT.OZEGv1Q4kOH-YPaxy_3t8w&pid=News",
-   "summary_short": "Trump granted visas after a call from Zohran Mamdani, the latest deal showing Democrats how to work with the president.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "New York official Zohran Mamdani successfully coordinated with President Donald Trump to secure visas following a phone call.",
+   "why": "Demonstrates pragmatic transactional engagements between progressive politicians and the executive office.",
+   "effect": "Affects visa applicants benefiting from the agreement and political strategists observing executive engagements.",
+   "impact": "🟢 Low",
+   "category": "U.S. Politics",
    "topics": [
     "Donald Trump"
    ],
@@ -487,11 +1216,11 @@
    "source_name": "HuffPost on MSN",
    "published": "Mon, 07 Dec 2026 13:26:44 GMT",
    "image": "http://www.bing.com/th?id=ONUT.ibIqCGvzOW7Y6tK3nnkpvg&pid=News",
-   "summary_short": "The Bipartisan American Affordability and Jobs Act has its star turn in a lawsuit over a Trump vanity project.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "Federal attorneys invoked legal provisions from recent permitting legislation to defend a controversial administration golf course project.",
+   "why": "Legal defense of administrative projects sets legal precedents for environmental permitting laws.",
+   "effect": "Affects federal regulatory agencies, environmental lawyers, and litigants challenging project authorization.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Legal Dispute",
    "topics": [
     "Donald Trump"
    ],
@@ -769,11 +1498,11 @@
    "source_name": "U.S. News & World Report",
    "published": "Mon, 07 Dec 2026 07:38:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.UaYlduEFgnVN6VMKHCRbig&pid=News",
-   "summary_short": "Owner James Dolan is presenting the president — a Knicks fan — with a ring and jersey Monday in celebration of the championship the team won in June. “On behalf",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "New York Knicks owner James Dolan presented President Donald Trump with an NBA championship ring and commemorative jersey.",
+   "why": "A ceremonial gift presentation carries no legislative or governance significance.",
+   "effect": "Affects the New York Knicks organization and executive attendees at the presentation.",
+   "impact": "🟢 Low",
+   "category": "Sports Ceremonies",
    "topics": [
     "Donald Trump"
    ],
@@ -787,6 +1516,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.068,
    "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "c47f867f24bfd7a51452680a05dbf213",
+   "title": "Trump administration to use millions from TikTok settlement for triumphal arch",
+   "link": "https://www.kansascity.com/news/nation-world/national/article318438278.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Kansas City Star",
+   "published": "Mon, 07 Dec 2026 03:36:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FUd8gjjBI4V3v78HYdyeEA&pid=News",
+   "summary_short": "The Trump administration is planning to use funds from a $400 million settlement agreement with TikTok to pay for the president's proposed 250-foot triumphal ar",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "arch",
+    "settlement",
+    "tiktok",
+    "triumphal"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-08T20:36:37+00:00"
   },
   {
    "id": "0739d3344b486c616481c3ddc7ab9827",
@@ -2257,13 +3014,13 @@
    "sector": "America",
    "source": "rss",
    "source_name": "Newsweek on MSN",
-   "published": "Sat, 05 Dec 2026 08:29:00 GMT",
+   "published": "Sat, 05 Dec 2026 08:27:52 GMT",
    "image": "http://www.bing.com/th?id=ONUT.L_y3TGhuTwjnq_D5_LqDwQ&pid=News",
-   "summary_short": "President Trump signed an executive order renaming two California landmarks after John Wayne.",
-   "why": "Symbolic administrative action updates geographic landmark designations.",
-   "effect": "Two California landmarks officially receive new names tied to cultural figures.",
+   "summary_short": "President Donald Trump issued an executive order renaming two California geographical landmarks after actor John Wayne.",
+   "why": "Symbolic landmark renamings have local symbolic interest without major economic or political consequences.",
+   "effect": "Affects California landmark administration and visitors to the newly designated sites.",
    "impact": "🟢 Low",
-   "category": "Executive Action",
+   "category": "Executive Orders",
    "topics": [
     "Donald Trump"
    ],
@@ -3103,11 +3860,11 @@
    "source_name": "Yahoo",
    "published": "Fri, 04 Dec 2026 21:00:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.NgeymA4GeKwbbWlRf0kUNg&pid=News",
-   "summary_short": "Reports reveal tension within the Trump administration as Melania Trump distances herself from presidential envoys.",
-   "why": "It reflects internal administration friction rather than a major policy shift.",
-   "effect": "Trump administration officials experience public friction regarding ceasefire credits.",
-   "impact": "🟢 Low",
-   "category": "Political Drama",
+   "summary_short": "Reports indicate there’s “Friction” within the Trump administration as Melania Trump draws a line delineating who should and shouldn’t be […] ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
    "topics": [
     "War",
     "Donald Trump"
@@ -5322,11 +6079,11 @@
    "source_name": "The Hill on MSN",
    "published": "Wed, 02 Dec 2026 07:30:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.9qXtXqhY1JnECVS1sJJnsA&pid=News",
-   "summary_short": "An opinion piece analyzes the temporary nature and strategic limits of humanitarian ceasefires in Ukraine.",
-   "why": "Opinion commentary does not alter real-world military or diplomatic outcomes.",
-   "effect": "Readers gain analytical perspectives on humanitarian agreements in the Ukraine war.",
-   "impact": "🟢 Low",
-   "category": "Political Commentary",
+   "summary_short": "A humanitarian agreement can stop fighting temporarily without changing the strategic calculations of either military.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
    "topics": [
     "War",
     "Donald Trump"
