@@ -2,6 +2,652 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "17424327e070db39938af92534bba40d",
+   "title": "STAT+: Pharmalittle: We’re reading about a Tennessee PBM law, Swedish pushback against Trump, and more",
+   "link": "https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/?utm_campaign=rss",
+   "sector": "Health",
+   "source": "rss",
+   "source_name": "STAT",
+   "published": "Wed, 09 Dec 2026 14:24:27 +0000",
+   "image": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg",
+   "summary_short": "A legal challenge to a Tennessee law that prohibits companies that ‌own PBMs and issue health insurance from operating pharmacies can continue, a judge ruled",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "tennessee",
+    "pharmalittle",
+    "pushback",
+    "reading",
+    "stat"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.35,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "899a5b6fba7f655bdcfc8a9809c8e2c7",
+   "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2FwakxvQUZweTdJeUU1Nzlyak1NbkdaWFB0MDZrRGs0VUdEZGpFcnhZV2VPTTBEV2c2aWx1RXRQemJvcUV5endYeVRrUU5ZYVlqSXdPRUotUWRXT1BWYkM5UGhWeXppVWtIdEtCNmZIVlFZTHFmcDV6amNOS0NkZWF6Ri00RXV0Q0hfMzNCSFRTc3ZEcTZibUFiVDJGc2FTN2J4TzM5Ujk5NGhFelN2Y2h4MGdROV84NTNBN292bUhkNjdlbDNR?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "NBC News",
+   "published": "Wed, 09 Dec 2026 14:03:34 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "countries",
+    "court",
+    "deporting",
+    "policy",
+    "scrutinizes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "9368b3507ec0556adfd508f3af838365",
+   "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+   "link": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Wed, 09 Dec 2026 13:53:08 GMT",
+   "image": "",
+   "summary_short": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "industry",
+    "self-policing",
+    "tremendous",
+    "attendance",
+    "dramatically"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.333,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "8255338638b2579ed7ba60656bc221e0",
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+   "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Wed, 09 Dec 2026 13:10:34 GMT",
+   "image": "",
+   "summary_short": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "harp",
+    "interest",
+    "natalie",
+    "trump",
+    "aide"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "b343bf08752708532cccced2adff8f9b",
+   "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMktwVEg5UzJZMHptY1hsQWVlZVVZOGJxX0x4VXg4ZTlYVjVybGl4VU1veVdnaEVhd2hRSy1tSl9mODZkc250WEVQTFBoNzFSOU9VbXg0a0F3dkcxaWl1YXVzTFRadTdkZWhxWk9POXU0TkxyWVo0MkgzczU5NDdHS21fVnV1U2dZd2FPNg?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "NPR",
+   "published": "Wed, 09 Dec 2026 10:00:00 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "court",
+    "deportee",
+    "outside",
+    "policy",
+    "society"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "a9fc207b11b36d52878749d14e66b7c6",
+   "title": "Vietnam unveils plan for 86-story Trump Tower in Hanoi as it negotiates deal to reduce trade tariffs",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16M3FNUXVsVkQ3WlVYWmpKZzVKUU5aQ0t1V2xyNWNldlFHWXhNY1J3MHBfMjVrN1M0aTE0ckU2MXM3di1vdkNJV2o1akg1NmVHblFvOGJNcjFseXluSlhmaDRZdldGZVFHSDZNVkR0eWxXSVUyNnBJ?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "CBS News",
+   "published": "Wed, 09 Dec 2026 06:52:16 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "deal",
+    "hanoi",
+    "negotiates",
+    "plan",
+    "reduce"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "f30497dd3c08e2196fb1ea79099be123",
+   "title": "The latest: Rubio plans year-end news conference as the Trump administration juggles crises",
+   "link": "https://www.msn.com/en-us/news/other/the-latest-rubio-plans-year-end-news-conference-as-the-trump-administration-juggles-crises/ar-AA2jcEpM",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News on MSN",
+   "published": "Wed, 09 Dec 2026 06:49:57 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.a2rBvOBVyMt4VEe8oPLkBg&pid=News",
+   "summary_short": "Questions about the future of Secretary of State Marco Rubio are swirling ahead of his year-end news conference as the Trump administration juggles multiple int",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "conference",
+    "crises",
+    "juggles",
+    "rubio"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "da2bae22ff42c0119b21038a1db24bb0",
+   "title": "White House nods to ‘The Apprentice’ in display about Trump’s successor",
+   "link": "https://www.washingtonpost.com/politics/2026/12/09/white-house-nods-apprentice-display-about-trumps-successor/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post",
+   "published": "Wed, 09 Dec 2026 06:44:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.3UOqkC7hheo22AJ7zSUEow&pid=News",
+   "summary_short": "Text inside a gold frame on a White House wall of portraits recalls President Donald Trump’s time as host of the reality TV show.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "house",
+    "trump",
+    "white",
+    "apprentice",
+    "display"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "d6b2959ccae0795dc8b83d85673ffdb0",
+   "title": "What Donald Trump's ex-wives received in divorce settlements — from massive fortunes to sprawling mansions",
+   "link": "https://www.msn.com/en-us/news/other/what-donald-trumps-ex-wives-received-in-divorce-settlements-from-massive-fortunes-to-sprawling-mansions/ar-AA2jcK4c",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Hello! US on MSN",
+   "published": "Wed, 09 Dec 2026 06:40:33 GMT",
+   "image": "",
+   "summary_short": "President Donald Trump will celebrate his 22nd wedding anniversary to wife Melania in January 2027, but the former reality TV star has been married twice before",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "divorce",
+    "ex-wives",
+    "fortunes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.083,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "04611349e67cfde3123f482fc77e09af",
+   "title": "Pence takes aim at Trump administration over Nvidia scandal and ‘air of corruption’",
+   "link": "https://www.ms.now/news/pence-takes-aim-at-trump-administration-over-nvidia-scandal-and-air-of-corruption",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ms",
+   "published": "Wed, 09 Dec 2026 06:26:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Eap0kxW_wt8gc79JHmlT4g&pid=News",
+   "summary_short": "Huang’s admission led him to resign as CEO at the multinational technology company on Nov. 12, but in a stunning reversal that drew bipartisan outrage, he was r",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "corruption",
+    "nvidia",
+    "pence",
+    "scandal"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "884990f6a61ba49b35199dd7296f9a69",
+   "title": "Sexual Assault Allegation Against Trump Is Missing in Epstein Files",
+   "link": "https://newrepublic.com/post/218797/sexual-assault-allegation-trump-missing-epstein-files",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New Republic",
+   "published": "Wed, 09 Dec 2026 06:25:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.OGrJdvh-Nxx7qbyT9DCL7g&pid=News",
+   "summary_short": "A new report reveals a long list of documents still missing in the Justice Department’s publicly released Epstein files.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "files",
+    "missing",
+    "allegation",
+    "assault"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.031,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "a2e1c736bc0c29cea49c883b2df52d8e",
+   "title": "Judge blocks more unredacted USAID file releases by Trump administration",
+   "link": "https://www.baltimoresun.com/2026/12/09/judge-blocks-more-unredacted-usaid-file-releases-by-trump-administration/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Baltimore Sun",
+   "published": "Wed, 09 Dec 2026 05:57:00 GMT",
+   "image": "",
+   "summary_short": "U.S. District Judge Amit Mehta, an Obama-era appointee, has issued a temporary restraining order preventing President Donald Trump and his administration from r",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "judge",
+    "trump",
+    "unredacted",
+    "blocks"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "b1959dc969dc583c8d47bd5049bde0e9",
+   "title": "Supreme Court to weigh Trump administration deportations to countries where immigrants have no ties",
+   "link": "https://www.courant.com/2026/12/09/third-country-deportations-supreme-court/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Hartford Courant",
+   "published": "Wed, 09 Dec 2026 05:36:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.SrqzSG8hzLdQE3ING056Qg&pid=News",
+   "summary_short": "The Trump administration practice of deporting immigrants to countries where they have no ties will come before the Supreme Court on Wednesday. Lower courts hav",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "countries",
+    "court",
+    "immigrants",
+    "supreme"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "c7307b0892622f8726a517fcc3ad61cb",
+   "title": "Jimmy Kimmel reveals what drives his nightly criticism of Donald Trump",
+   "link": "https://www.msn.com/en-us/entertainment/celebrities/jimmy-kimmel-reveals-what-drives-his-nightly-criticism-of-donald-trump/ar-AA2jcR7R",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Wed, 09 Dec 2026 05:35:03 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.MIQ4l7OxKLDO3eYryIfcEg&pid=News",
+   "summary_short": "The late-night comedian wants people to recognize one key thing.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "criticism",
+    "donald",
+    "drives",
+    "jimmy",
+    "kimmel"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "18ed462f18ada85b0fb025507bb65b1a",
+   "title": "Zelensky says Trump administration does not want Ukraine to win war",
+   "link": "https://www.msn.com/en-us/news/other/zelensky-says-trump-administration-does-not-want-ukraine-to-win-war/vi-AA2jcoHy",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Wed, 09 Dec 2026 04:55:49 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.-stqYdySwzoPF6B9YZuGTw&pid=News",
+   "summary_short": "CNN’s Chief International Security Correspondent Nick Paton Walsh reports from Kyiv on Ukrainian President Volodymyr Zelensky’s suggestion that the Trump admini",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "trump",
+    "ukraine",
+    "want",
+    "zelensky"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.533,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "50be8baa8807d9d204b621d9b23e4781",
+   "title": "Live updates: Rubio plans year-end news conference as the Trump administration juggles crises",
+   "link": "https://apnews.com/live/trump-rubio-congress-politics-news-updates-12-9-2026",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Wed, 09 Dec 2026 04:53:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.gqYiB6fy3PilFQeHJO-amg&pid=News",
+   "summary_short": "Rubio plans year-end news conference, Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case, Pelosi delivers farewel",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "conference",
+    "plans",
+    "rubio",
+    "trump",
+    "year-end"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "e5e27095ff50e5926bd7079b9159bea1",
+   "title": "Trump's shutdown ultimatum puts Ukraine aid and Europe's US troops on the line | DW News",
+   "link": "https://www.youtube.com/watch?v=lBxcgPgTDzI",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-09T04:01:03+00:00",
+   "image": "https://i1.ytimg.com/vi/lBxcgPgTDzI/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] What does a budget fight in Washington have to do with the war in Ukraine? US President Donald Trump is putting America's commitments abroad",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ukraine",
+    "trump",
+    "europe",
+    "line",
+    "shutdown"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.067,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "b465df7e1dfa09f060a4f8501a60b3fb",
+   "title": "Competing defense bills emerge—neither back Trump naming Department of War",
+   "link": "https://www.msn.com/en-us/news/other/competing-defense-bills-emerge-neither-back-trump-naming-department-of-war/ar-AA2jba3G",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Wed, 09 Dec 2026 03:52:54 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.XG3J0wJsTNyaezWVoiQCgA&pid=News",
+   "summary_short": "The provision to rename the Department of Defense is missing from legislation introduced by the Senate and the House.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "defense",
+    "department",
+    "bills",
+    "competing",
+    "emerge"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "1ee1a77481333bcc63ac0f90168f0217",
+   "title": "Supreme Court to hear arguments over Trump administration’s 3rd-country deportations",
+   "link": "https://www.msn.com/en-us/news/other/supreme-court-to-hear-arguments-over-trump-administration-s-3rd-country-deportations/ar-AA2jbTNI",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News on MSN",
+   "published": "Wed, 09 Dec 2026 02:09:56 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.uG2ntq15HLnPz_k8-SxwuA&pid=News",
+   "summary_short": "One of the plaintiffs says he’s living in limbo in the Central African Republic.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "arguments",
+    "country",
+    "court",
+    "deportations"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "0eaad55db45185b4bb62c9a6177e454f",
+   "title": "Barack Obama Includes Anti-Donald Trump Anthem On His Songs Of The Year List",
+   "link": "https://www.huffpost.com/entry/barack-obama-songs-of-year-donald-trump_n_6b18ef5ae4b0d91340aeab40",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost",
+   "published": "Wed, 09 Dec 2026 02:09:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.F103rMzNA6VAKknz_005GQ&pid=News",
+   "summary_short": "The anti-ICE protest anthem has previously been dubbed “irrelevant” by the Trump White House. Barack Obama has shared his favorite songs of 2026. And one of the",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "anthem",
+    "barack",
+    "obama",
+    "songs"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.042,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "df12a5fcdbd64f3b66ce3794b4291b34",
+   "title": "Bad Bunny uses expletive to blast Trump for turning U.S. into a ‘comedy show’",
+   "link": "https://www.nj.com/politics/2026/12/bad-bunny-uses-expletive-to-blast-trump-for-turning-us-into-a-comedy-show.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NJ.com",
+   "published": "Wed, 09 Dec 2026 01:25:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.kE_8yM7jbhKVbToTIW_uig&pid=News",
+   "summary_short": "Bad Bunny criticized President Donald Trump’s administration for using his music in a social media video promoting deportations.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bunny",
+    "trump",
+    "blast",
+    "comedy",
+    "expletive"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.456,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "5f2534a2249109cb15bf533dd2413069",
+   "title": "Trump’s record 23-day Florida stay will be his longest as president",
+   "link": "https://www.al.com/politics/2026/12/trumps-record-23-day-mar-a-lago-stay-will-be-his-longest-as-president.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com",
+   "published": "Tue, 08 Dec 2026 23:42:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.TmFporAsOSbUncahOytj6Q&pid=News",
+   "summary_short": "President Donald Trump is expected to depart the White House on Saturday for Mar-a-Lago, his private Florida club. And he isn’t scheduled to return to Washingto",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "florida",
+    "president",
+    "trump",
+    "longest",
+    "record"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "6854fb901e49768b0bf988b18582b64b",
+   "title": "Bad Bunny Rips Trump Administration With Blistering 3-Word Description",
+   "link": "https://www.msn.com/en-us/news/other/bad-bunny-rips-trump-administration-with-blistering-3-word-description/ar-AA2jaavm",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Tue, 08 Dec 2026 23:32:39 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ps5JAUEvwbQCLIuZAJw5Rw&pid=News",
+   "summary_short": "Bad Bunny’s contempt for Donald Trump and his immigration policies is well documented.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bunny",
+    "trump",
+    "administration",
+    "blistering",
+    "description"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.7,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
    "id": "5afe945bec2491130630ecea33269f21",
    "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
    "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
@@ -225,6 +871,62 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "6c3402213b272140d2532fc219029774",
+   "title": "Gulf allies are angry with Donald Trump and Democrats alike",
+   "link": "https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Economist",
+   "published": "Tue, 08 Dec 2026 13:39:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.5FS8erU7zrrV0uAx0YCQwA&pid=News",
+   "summary_short": "Gulf officials predict that the final two years of the Trump presidency will see the region stuck in a state of “no war, no peace”. They expect Iran to continue",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "gulf",
+    "trump",
+    "alike",
+    "allies",
+    "angry"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
+   "id": "1a251bb65bd2d6f585b7dd556b19d83b",
+   "title": "Trump administration lets agencies offer nondisclosure certification in effort to curb media leaks",
+   "link": "https://apnews.com/article/trump-office-of-personnel-management-nda-5655644e79d94cedb9aa301d425f8007",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Tue, 08 Dec 2026 12:36:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.fTz4QCzQUkC2CDWBo-dQnw&pid=News",
+   "summary_short": "The Trump administration is allowing federal agencies to require employees to sign a form certifying they will protect government information.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "agencies",
+    "trump",
+    "certification",
+    "curb"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-09T15:06:51+00:00"
   },
   {
    "id": "ecec66103581c98a49807c02342dd3d6",
@@ -568,7 +1270,7 @@
    "link": "https://www.mlive.com/politics/2026/12/how-a-4-sentence-note-from-gretchen-whitmer-to-donald-trump-changed-their-relationship.html",
    "sector": "America",
    "source": "rss",
-   "source_name": "MLive",
+   "source_name": "mlive",
    "published": "Tue, 08 Dec 2026 07:27:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.8ALIGugslbEbZWOoQqrWUw&pid=News",
    "summary_short": "Michigan Governor Gretchen Whitmer adjusted her approach to collaborate with President Donald Trump via direct communication. The shift signals potential bipartisan engagement on key state and federal issues.",
@@ -580,14 +1282,14 @@
     "Donald Trump"
    ],
    "keywords": [
-    "donald",
-    "gretchen",
-    "trump",
+    "note",
     "whitmer",
-    "changed"
+    "changed",
+    "donald",
+    "gretchen"
    ],
    "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.05,
+   "sentiment_score": 0.0,
    "first_seen": "2026-12-08T20:36:37+00:00"
   },
   {
@@ -929,6 +1631,34 @@
    "first_seen": "2026-12-08T03:42:55+00:00"
   },
   {
+   "id": "6762364c371910ff499e6390e4d987ed",
+   "title": "Trump declares 2009 Fort Hood shooting an ACT OF TERRORISM, updates death toll",
+   "link": "https://www.foxnews.com/video/6409468671112",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Mon, 07 Dec 2026 20:24:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT._95oOWke4Ag4h36LeESsaQ&pid=News",
+   "summary_short": "President Donald Trump has officially designated the 2009 Fort Hood shooting in Texas as an act of terrorism, reversing its initial classification as workplace ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "fort",
+    "hood",
+    "shooting",
+    "terrorism",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-09T15:06:51+00:00"
+  },
+  {
    "id": "d102608cf8be48e71774b51218bb730b",
    "title": "Audi greenlights US plant amid German auto sector woes",
    "link": "https://www.dw.com/en/audi-greenlights-us-plant-amid-german-auto-sector-woes/a-80162698?maca=en-rss-en-all-1573-rdf",
@@ -983,6 +1713,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.1,
    "first_seen": "2026-12-08T03:42:55+00:00"
+  },
+  {
+   "id": "dab52e1bdf05620259f1b641280a97a2",
+   "title": "Democrat introduces Trump impeachment articles over Iran war: Read in full",
+   "link": "https://www.msn.com/en-us/news/other/democrat-introduces-trump-impeachment-articles-over-iran-war-read-in-full/ar-AA2j4mOg",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Mon, 07 Dec 2026 19:00:47 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.a50f6abc9ce439a1429a342fdd5f0590&pid=News",
+   "summary_short": "Democrat Al Green introduces three articles of impeachment against Trump, accusing him of violating war powers over Iran.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "articles",
+    "democrat",
+    "impeachment",
+    "introduces",
+    "iran"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.075,
+   "first_seen": "2026-12-09T15:06:51+00:00"
   },
   {
    "id": "58fe268b7db99fc0d7005d4dde8da074",
@@ -1968,34 +2727,6 @@
    "first_seen": "2026-12-08T03:42:55+00:00"
   },
   {
-   "id": "f5dd19e2ea66601f2aa633ee3eb502b3",
-   "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
-   "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The New York Times",
-   "published": "Sun, 06 Dec 2026 16:19:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.5WlZtOaOllcy4r0rHueRfA&pid=News",
-   "summary_short": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the ca",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "million",
-    "tiktok",
-    "administration",
-    "fund",
-    "makeover"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-08T03:42:55+00:00"
-  },
-  {
    "id": "abed31c2d02fa7b36fa98bb8eae8c1fc",
    "title": "Kennedy Center Honors trades opera house for DC sports arena amid Trump renovation plans",
    "link": "https://www.cnn.com/2026/12/07/politics/kennedy-center-honors-trump",
@@ -2723,6 +3454,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.045,
    "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
+   "id": "f5dd19e2ea66601f2aa633ee3eb502b3",
+   "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+   "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Sat, 05 Dec 2026 16:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.5WlZtOaOllcy4r0rHueRfA&pid=News",
+   "summary_short": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the ca",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "million",
+    "tiktok",
+    "administration",
+    "fund",
+    "makeover"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-08T03:42:55+00:00"
   },
   {
    "id": "d77c1ea2563ea8daa979cf09b04f8d87",

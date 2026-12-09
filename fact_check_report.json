@@ -1,35 +1,14 @@
 {
-  "generated_at": "2026-12-08T20:36:44+00:00",
-  "total_articles": 218,
-  "disputed_articles": 4,
+  "generated_at": "2026-12-09T15:07:06+00:00",
+  "total_articles": 214,
+  "disputed_articles": 1,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-      "topic": "climate change",
-      "source": "rss",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-      "fact_checks": []
-    },
-    {
-      "title": "Environment Canada forecasts a warmer-than-average winter across the country",
-      "topic": "climate change",
-      "source": "rss",
-      "link": "https://www.cbc.ca/news/climate/eccc-2026-winter-forecast-9.7452878?cmp=rss",
-      "fact_checks": []
-    },
-    {
-      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
       "topic": "conspiracy",
       "source": "rss",
-      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "fact_checks": []
-    },
-    {
-      "title": "STAT+: New members, including some vaccine skeptics, quietly added to childhood vaccine injury panel",
-      "topic": "vaccine",
-      "source": "rss",
-      "link": "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/?utm_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
       "fact_checks": []
     }
   ]
