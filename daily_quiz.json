@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom\"?",
-      "answer": "India",
+      "question": "Which sector does this story belong to: \"New Israeli government: Destroying Hamas, expanding settlements, securing Jewish majority\"?",
+      "answer": "Middle East",
       "options": [
-        "Asia",
         "Middle East",
-        "Europe",
-        "India"
+        "Health",
+        "Markets",
+        "Europe"
       ],
-      "explanation": "Signals major employment growth and economic expansion in India through 2027.",
-      "link": "https://www.ndtv.com/india-news/india-tops-global-hiring-outlook-for-2027-these-2-sectors-lead-the-boom-12440555#publisher=newsstand",
+      "explanation": "Direct policy agenda impacting the Gaza war, settlements, and Palestinian territory.",
+      "link": "https://www.middleeasteye.net/news/new-israeli-government-destroying-hamas-expanding-settlements-securing-jewish-majority",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Asia headline today?",
-      "answer": "What led to Indonesian Papua's deadliest riots in more than a decade?",
+      "question": "Which of these was a India headline today?",
+      "answer": "Netanyahu on brink with parliament set for tight vote on new government",
       "options": [
-        "Eriksen retires months after collapsing on pitch for second time",
-        "The latest: Rubio plans year-end news conference as the Trump administration juggles crises",
-        "What led to Indonesian Papua's deadliest riots in more than a decade?",
-        "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi"
+        "ESPN's Hale: \"more likely than not\" Jake Dickert leaves for Michigan",
+        "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+        "Netanyahu on brink with parliament set for tight vote on new government",
+        "The next big weight-loss drug is already raising unexpected safety questions"
       ],
-      "explanation": "Severe civil unrest resulting in massive casualties and displacement destabilizes the region.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
+      "explanation": "Threatens to end Benjamin Netanyahu's tenure amid a critical parliamentary vote.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine\"?",
-      "answer": "Europe",
+      "question": "Which sector does this story belong to: \"Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as\"?",
+      "answer": "Middle East",
       "options": [
-        "Crypto",
-        "Europe",
-        "India",
-        "World"
+        "Tech/AI",
+        "Middle East",
+        "Entertainment",
+        "Africa"
       ],
-      "explanation": "Military attacks causing civilian casualties intensify humanitarian fallout in ongoing war.",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "explanation": "Major political shift ending Netanyahu's leadership in Israeli politics.",
+      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Asia headline today?",
-      "answer": "EU unveils tools to fight back in case of China trade war",
+      "question": "Which of these was a World headline today?",
+      "answer": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
       "options": [
-        "Another suspected Nipah-related death in Telangana’s Jagtial district, test results awaited",
-        "EU unveils tools to fight back in case of China trade war",
-        "Trump's shutdown ultimatum puts Ukraine aid and Europe's US troops on the line | DW News",
-        "hivemon"
+        "Iran in public shutdown over flu outbreak and gas shortages",
+        "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+        "‘Slow Horses’ Producer See-Saw Films and Fifth Season to Partner on TV Slate Including ‘Dangerous Liaisons’ and ‘Angus, Thongs and Full-Frontal Snogging’",
+        "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote"
       ],
-      "explanation": "Escalating trade conflicts between major economic blocs threaten global trade flows.",
-      "link": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736",
+      "explanation": "Indicates US political interest during a critical vote that could reshape Israeli leadership.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Exiled opposition leader Edmundo González returns to Venezuela\"?",
-      "answer": "America",
+      "question": "Which sector does this story belong to: \"Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end\"?",
+      "answer": "World",
       "options": [
         "World",
-        "Asia",
         "India",
-        "America"
+        "Crypto",
+        "Sports"
       ],
-      "explanation": "Rallies political opposition against Nicolás Maduro following disputed election outcomes.",
-      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "explanation": "Signals Russia's commitment to prolonged military conflict in Ukraine and geopolitical instability.",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
       "difficulty": "easy"
     }
   ],

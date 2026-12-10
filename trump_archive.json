@@ -2,6 +2,907 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "b03db42917ac654af18b6851d4251a64",
+   "title": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
+   "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Thu, 10 Dec 2026 16:52:20 +0000",
+   "image": "",
+   "summary_short": "Donald Trump endorsed Gadi Eisenkot ahead of a confidence vote in the Knesset. The vote could potentially end Benjamin Netanyahu's tenure as prime minister.",
+   "why": "Indicates US political interest during a critical vote that could reshape Israeli leadership.",
+   "effect": "Affects Israeli politics, Prime Minister Netanyahu, and international relations in the region.",
+   "impact": "🔴 High",
+   "category": "Political Change",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "vote",
+    "excellent",
+    "govt",
+    "israeli"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "9423f8d38d216594c3987f6b568dbeae",
+   "title": "Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Thu, 10 Dec 2026 16:42:26 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/2b22bd32-0a67-4b3d-b7a9-740d2f22a53a_6ac272b0.jpg?itok=Wdz3dtN4&v=1796920856",
+   "summary_short": "Nvidia CEO Jensen Huang faces a classified Congressional hearing over national security risks of AI chip exports to China.",
+   "why": "US national security concerns regarding AI chip sales to China impact global tech trade and markets.",
+   "effect": "Affects Nvidia, US lawmakers, and international AI supply chains due to potential regulatory crackdowns.",
+   "impact": "🔴 High",
+   "category": "Tech Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "huang",
+    "capitol",
+    "china",
+    "classified",
+    "hill"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.18,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "b4bd7517de7fd94ff39806555e549879",
+   "title": "Brazil may break G20 consensus in Miami and line up with China, Canada on tariffs",
+   "link": "https://www.scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Thu, 10 Dec 2026 16:40:27 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/bb3be27f-a8a7-48dd-a767-65af02c98710_8c955f4d.jpg?itok=HEqK7ucj&v=1796920824",
+   "summary_short": "Brazil may decline to support the G20 joint declaration in Miami, aligning with China and Canada regarding tariff issues.",
+   "why": "Disruption in G20 consensus affects global trade policies, multilateral agreements, and tariff disputes.",
+   "effect": "Affects G20 member nations, international trade ministers, and global economic cooperation.",
+   "impact": "🔴 High",
+   "category": "International Trade",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "brazil",
+    "canada",
+    "miami",
+    "tariffs"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "6357450da63dfe5c1cf48902338ee773",
+   "title": "Trump says US will extend trade truce with China",
+   "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Thu, 10 Dec 2026 16:39:21 +0000",
+   "image": "",
+   "summary_short": "President Trump announced that the United States will extend its trade truce with China. The existing economic agreement was set to expire on January 10.",
+   "why": "Prevents immediate tariff increases between the world's two largest economies.",
+   "effect": "Affects US and Chinese exporters, global supply chains, and international markets.",
+   "impact": "🔴 High",
+   "category": "International Trade",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trade",
+    "china",
+    "extend",
+    "truce",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "b0ff08bdfdace7b5b5399efe01b63f21",
+   "title": "Iran closes some schools to save energy as Rubio defends US pressure",
+   "link": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Thu, 10 Dec 2026 16:34:04 +0000",
+   "image": "",
+   "summary_short": "Iran closed educational institutions across multiple provinces due to severe domestic energy shortages. Meanwhile, US Secretary Marco Rubio defended ongoing economic pressure against Tehran.",
+   "why": "Demonstrates the economic impact of energy shortages and diplomatic sanctions on Iran.",
+   "effect": "Affects Iranian students, domestic power consumers, and US diplomatic strategy.",
+   "impact": "🟡 Medium",
+   "category": "Energy Crisis",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "energy",
+    "schools",
+    "closes",
+    "defends",
+    "iran"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.3,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "97f240cd006255bd8df6909e27048175",
+   "title": "Trump administration strips ABA's authority to accredit law schools",
+   "link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Thu, 10 Dec 2026 11:24:06 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4553x2446+0+0/resize/4553x2446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2F11%2F98b2ee62443094085b203e8b280a%2Fap26344092198287.jpg",
+   "summary_short": "The Trump administration stripped the American Bar Association of its legal school accreditation power. The Department of Education cited compliance failures and a lack of independence.",
+   "why": "Restructures legal education regulation and alters long-standing accreditation frameworks in the US.",
+   "effect": "Affects law schools, prospective attorneys, the American Bar Association, and legal education standards.",
+   "impact": "🔴 High",
+   "category": "Regulatory Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accredit",
+    "administration",
+    "authority",
+    "schools",
+    "strips"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "5914b338270da94b98f537c9670f8d85",
+   "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+   "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Thu, 10 Dec 2026 15:14:18 GMT",
+   "image": "",
+   "summary_short": "Trump's latest comments on the Fed's interest rate decision show him standing by chairman Kevin Warsh, even as he hints at new shades of discontent.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chairman",
+    "trump",
+    "warsh",
+    "board",
+    "take"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.318,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "00b30e4a79f23ff86ca18811aced5f20",
+   "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Thu, 10 Dec 2026 14:49:24 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "despite",
+    "efforts",
+    "higher",
+    "pushes",
+    "rates"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.625,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "f2dc14a9f0508e6802d391b31940f102",
+   "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Thu, 10 Dec 2026 11:20:41 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d538/live/f47af690-f47b-11f1-a84a-317f12e8f123.jpg",
+   "summary_short": "The US government confirmed that FBI Director Kash Patel made an unannounced trip to Moscow. The acknowledgment followed public speculation caused by a US aircraft landing in Russia.",
+   "why": "Signals unannounced high-level diplomatic or intelligence communications between Washington and Moscow.",
+   "effect": "Affects US-Russia diplomatic relations, international security policy, and intelligence communications.",
+   "impact": "🔴 High",
+   "category": "Diplomacy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "confirms",
+    "visit",
+    "director",
+    "kash",
+    "patel"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "a63ad1dac3b6c6f70c138df0164363aa",
+   "title": "Trump administration proposes rule barring certain immigrant children from Head Start preschools",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-proposes-rule-barring-certain-immigrant-children-from-head-start-preschools/ar-AA2jgSul",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News on MSN",
+   "published": "Thu, 10 Dec 2026 08:49:30 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wnyOsS66QSlhhpil1BNdWw&pid=News",
+   "summary_short": "The Trump administration is moving to ban thousands of immigrant children from Head Start preschools, proposing a rule that would create new eligibility and doc",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "children",
+    "head",
+    "immigrant",
+    "preschools"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.175,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "966fda6b31652eb41b79d40a2983715b",
+   "title": "Trump says US to extend trade truce with China",
+   "link": "https://www.msn.com/en-us/money/general/trump-says-us-to-extend-trade-truce-with-china/ar-AA2jhiEY",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "POLITICO on MSN",
+   "published": "Thu, 10 Dec 2026 08:08:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wh1K_kpQN-gOquWvDTRKow&pid=News",
+   "summary_short": "The truce, in which the two countries paused some tariffs and export restrictions, is set to expire next month.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "truce",
+    "china",
+    "extend",
+    "trade",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "c8fac71b1f284cc1124f5e24a392e7df",
+   "title": "Cape May Court House Trump store closes, but owner says it could return for 2028",
+   "link": "https://www.msn.com/en-us/news/other/cape-may-court-house-trump-store-closes-but-owner-says-it-could-return-for-2028/ar-AA2jhfWN",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NJ.com on MSN",
+   "published": "Thu, 10 Dec 2026 07:48:49 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.L_VzLCBLnV1Hb-qM6M0l7g&pid=News",
+   "summary_short": "The owner said the store could reopen once the 2028 presidential field takes shape.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "owner",
+    "store",
+    "cape",
+    "closes",
+    "court"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "47f91673b7a10ae086f7585978ef63ad",
+   "title": "Trump administration urges NYC to accept federal agents to secure subway as city beefs up security after fatal beating",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-urges-nyc-to-accept-federal-agents-to-secure-subway-as-city-beefs-up-security-after-fatal-beating/ar-AA2j03me",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Thu, 10 Dec 2026 07:28:03 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.UELD4P450n1-tqS6o_aIcQ&pid=News",
+   "summary_short": "The Trump administration on Wednesday urged New York City Mayor Zohran Mamdani to allow federal agents to patrol the city’s subway system, calling local efforts",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "city",
+    "administration",
+    "agents",
+    "federal",
+    "security"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.259,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "e00d2f9c0bfb508f25cb9cdd10ba5fa7",
+   "title": "President Donald Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+   "link": "https://www.chicagotribune.com/2026/12/10/trump-us-china/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Chicago Tribune",
+   "published": "Thu, 10 Dec 2026 07:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.uERpAnu0a6zMbQL61RjLkQ&pid=News",
+   "summary_short": "President Donald Trump said Thursday that the U.S. and China will extend a trade truce set to expire Jan. 10 as he prepares to meet with Chinese President Xi Ji",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "president",
+    "china",
+    "donald",
+    "expire",
+    "extend"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "04fb5ca552662768a02274c4ed34ee7b",
+   "title": "Trump’s new press secretary once trashed him — and there are receipts",
+   "link": "https://www.msn.com/en-us/news/other/trump-s-new-press-secretary-once-trashed-him-and-there-are-receipts/ar-AA2jhBeB",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive on MSN",
+   "published": "Thu, 10 Dec 2026 06:05:53 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.334cd05b2f2a8d59378f0e6e0d7621d3&pid=News",
+   "summary_short": "The White House said in a previous statement that the president knows he is a \"convert.\" ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "press",
+    "receipts",
+    "secretary",
+    "trashed",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.01,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "634c90bd412fc2a69f7d7008c3709502",
+   "title": "Trump administration takes landowners to court over Big Bend wall",
+   "link": "https://www.usatoday.com/story/news/texasregion/2026/12/10/trump-administration-moves-to-survey-private-land-for-big-bend-border-wall/93172593007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "USA TODAY",
+   "published": "Thu, 10 Dec 2026 05:44:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.qJOqTz24lLJFGn7Olh1oMg&pid=News",
+   "summary_short": "The federal government filed suits seeking access to seven Big Bend properties to survey for border wall construction.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bend",
+    "wall",
+    "administration",
+    "court",
+    "landowners"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "958d022dc123b98d089375b73ee4ceea",
+   "title": "Trump administration strips American Bar Association of major power",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-strips-american-bar-association-of-major-power/ar-AA2jgsJV",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive on MSN",
+   "published": "Thu, 10 Dec 2026 04:19:56 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.78b84ca0387c70370e9051154d036385&pid=News",
+   "summary_short": "The association council said the revocation has no legal basis.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "association",
+    "administration",
+    "american",
+    "major",
+    "power"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.013,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "cffa07c7bd0f1db7e7ab9729dbe9f63e",
+   "title": "Trump administration strips ABA’s authority to accredit law schools, EU rolls out economic defenses, holiday viewing traditions around the world",
+   "link": "https://apnews.com/newsletter/morning-wire/december-10-2026",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Thu, 10 Dec 2026 04:07:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.zUumLjd2cT4huLZyWP705w&pid=News",
+   "summary_short": "Enjoying Morning Wire online? Get tomorrow's edition of AP’s free flagship newsletter delivered straight to your inbox before you start the day. Subscribe here.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accredit",
+    "administration",
+    "authority",
+    "defenses",
+    "economic"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.325,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "fed11e83968397d93709294d7bd7bf19",
+   "title": "Trump on Epstein bill: Congress has ‘better things to do’",
+   "link": "https://www.mlive.com/politics/2026/12/trump-on-epstein-bill-congress-has-better-things-to-do.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive",
+   "published": "Thu, 10 Dec 2026 03:14:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.XmPflqIKPrvOPGgk7uajLg&pid=News",
+   "summary_short": "The Senate passed the bill last week, sending it to Trump’s desk for signing. The legislation would allow Epstein’s victims, lawmakers and state attorneys gener",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "epstein",
+    "trump",
+    "better",
+    "congress"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.183,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "ec31ce35fcbadcfedf495cbc08b4c723",
+   "title": "Donald Trump Trolled Over Reported New 'Participation Trophy': ‘Will He Get A Lollipop Too??'",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-trolled-over-reported-new-participation-trophy-will-he-get-a-lollipop-too/ar-AA2jg9Nz",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Thu, 10 Dec 2026 02:37:24 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.uqiCtyqXLQSWsso5zAwMbw&pid=News",
+   "summary_short": "One critic predicted exactly how the president will misuse his reported new accolade.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "reported",
+    "donald",
+    "lollipop",
+    "participation",
+    "trolled"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.174,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "03b527165ce395b4222dd5eda4c770b2",
+   "title": "A plan for a war on terror memorial is reworked to reflect Trump's tastes",
+   "link": "https://www.msn.com/en-us/news/other/a-plan-for-a-war-on-terror-memorial-is-reworked-to-reflect-trump-s-tastes/ar-AA2jfZnA",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Washington Post on MSN",
+   "published": "Thu, 10 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.n3bCdGwCG6kgvAbnK3mSTQ&pid=News",
+   "summary_short": "The memorial planned for the National Mall now has a new architect — the same one who designed Trump's White House ballroom.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "memorial",
+    "trump",
+    "plan",
+    "reflect",
+    "reworked"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.045,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "f0b981189942ae91e19933ef6bf1725f",
+   "title": "Trump administration strips American Bar Association’s authority to accredit law schools",
+   "link": "https://www.bostonherald.com/2026/12/10/trump-administration-american-bar-association/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Boston Herald",
+   "published": "Thu, 10 Dec 2026 01:32:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.4LKd-REHtgSVRTIuugBClA&pid=News",
+   "summary_short": "WASHINGTON (AP) — The U.S. Department of Education on Wednesday stripped the American Bar Association’s authority to accredit law schools, claiming the organiza",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accredit",
+    "american",
+    "association",
+    "authority",
+    "schools"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.167,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "fbf0686c94f44494d7bec758c484f651",
+   "title": "Donald Trump Aide Natalie Harp Faces Scrutiny Over Conflicting Cancer Claims As Megyn Kelly Demands Answers",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-aide-natalie-harp-090000808.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Thu, 10 Dec 2026 01:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ny27KK9dVzMab2d5E6vnag&pid=News",
+   "summary_short": "Donald Trump and his close White House aide, Natalie Harp, are facing renewed scrutiny following an investigation that uncovered apparent […] ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "aide",
+    "donald",
+    "harp",
+    "natalie",
+    "scrutiny"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.017,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "e90c6d9f3c970632206b28648125b101",
+   "title": "Barack Obama Burns Donald Trump And Stephen Miller With A Theory About Their Childhoods",
+   "link": "https://www.msn.com/en-us/news/other/barack-obama-burns-donald-trump-and-stephen-miller-with-a-theory-about-their-childhoods/ar-AA2jftUQ",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Thu, 10 Dec 2026 00:46:34 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.w5-S27HUSPhkAiupBKPeaw&pid=News",
+   "summary_short": "There’s a “weird insecurity” to them, suggested the former president.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "barack",
+    "burns",
+    "childhoods",
+    "donald",
+    "miller"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "fe8f34e76cbc6705dbfaf7901b9bd150",
+   "title": "List of places Donald Trump wants to name after John Wayne",
+   "link": "https://www.msn.com/en-us/news/other/list-of-places-donald-trump-wants-to-name-after-john-wayne/ar-AA2iVPDa",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Thu, 10 Dec 2026 00:21:34 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.L_y3TGhuTwjnq_D5_LqDwQ&pid=News",
+   "summary_short": "President Trump signed an executive order on Friday renaming two California landmarks after John Wayne.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "john",
+    "trump",
+    "wayne",
+    "donald",
+    "list"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-05T21:58:47+00:00"
+  },
+  {
+   "id": "10454b94fc8aedb920da7dc3e5ac8a28",
+   "title": "Donald Trump makes awkward Jeffrey Epstein reference to White House crowd",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-makes-awkward-jeffrey-epstein-reference-to-white-house-crowd/ar-AA2jf1MV",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Wed, 09 Dec 2026 23:10:15 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.TNz_K0pIg8n6wcXGKhRmlA&pid=News",
+   "summary_short": "Donald Trump turned a shout-out to one of his longest-serving allies into an awkward Jeffrey Epstein joke during a holiday celebration at the White House. The p",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "awkward",
+    "donald",
+    "epstein",
+    "house",
+    "jeffrey"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.3,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "c376896f0ef261c6b924a8b8d4d2d342",
+   "title": "Trump administration calls for more security in NYC subway system following Jacky Liang's beating death",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-calls-for-more-security-in-nyc-subway-system-following-jacky-liangs-beating-death/ar-AA2jdNBb",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Wed, 09 Dec 2026 20:28:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.7f159961a52034cd5a542dfc1430440f&pid=News",
+   "summary_short": "The Trump administration is calling for even more security in the New York City subway system following the death of Jacky Liang.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "death",
+    "following",
+    "jacky",
+    "liang"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.227,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "d03a94cd9bf1cd2ef32cc9be8e84d2aa",
+   "title": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-withdraws-american-bar-association-s-authority-to-accredit-law-schools/ar-AA2jer9T",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Wed, 09 Dec 2026 18:57:22 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.a5flwPeb8e2qkduHG-5xcg&pid=News",
+   "summary_short": "The Trump administration on Wednesday stripped away the American Bar Association’s long-standing ability to accredit law schools, escalating its feud with the g",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "accredit",
+    "administration",
+    "american",
+    "association"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "eb754fe7e64d87ce2b98cdefaa6f6c3e",
+   "title": "Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US",
+   "link": "https://www.theguardian.com/world/2026/dec/10/ukraine-war-briefing-rubio-zelenskyy-ungrateful-trump",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Guardian",
+   "published": "Wed, 09 Dec 2026 17:48:00 GMT",
+   "image": "",
+   "summary_short": "Kyiv must show ‘appreciation and gratitude’, says Rubio; Austria votes to extend military service amid hybrid threats. What we know on day 1,751 ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "rubio",
+    "briefing",
+    "trump",
+    "ukraine",
+    "ungrateful"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "ec69061c0a7336d4a32023f30e337e94",
+   "title": "How Trump’s GOP approval rating has changed since midterms",
+   "link": "https://www.msn.com/en-us/news/other/how-trump-s-gop-approval-rating-has-changed-since-midterms/ar-AA2jedHh",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Wed, 09 Dec 2026 15:54:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.457f0be8d95f8142d9724d37a1c29a52&pid=News",
+   "summary_short": "Trump touted a \"99%\" approval rating among Republicans on Truth Social Wednesday. Here's what polls show about his popularity.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "approval",
+    "rating",
+    "trump",
+    "changed",
+    "midterms"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.033,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "67af30f4703a76d45f04361d92b26e06",
+   "title": "US Democrats vowed to end the Iran war. Is now their time?",
+   "link": "https://www.msn.com/en-us/news/other/us-democrats-vowed-to-end-the-iran-war-is-now-their-time/ar-AA2jdEfp",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Reuters on MSN",
+   "published": "Wed, 09 Dec 2026 15:52:32 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.cXIqAfFdqp9fwp5ugffsSg&pid=News",
+   "summary_short": "By Nolan D. McCaskill WASHINGTON, Dec 9 (Reuters) - Democrats have pledged for months to end President Donald Trump's war in Iran. The question they are confron",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "iran",
+    "vowed",
+    "confronting",
+    "donald"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "0678b3b8c5299f0fd17871739ceb9cdc",
+   "title": "Trump administration terminates American Bar Association’s oversight power",
+   "link": "https://www.politico.com/news/2026/12/09/trump-education-department-aba-accredidation-01203175",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico",
+   "published": "Wed, 09 Dec 2026 14:40:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.u4mAjrOnGT0GY6fwaqqZGw&pid=News",
+   "summary_short": "The recommendation by Education Department staff was a significant development in President Donald Trump’s efforts to reshape the college oversight system, whic",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "oversight",
+    "trump",
+    "administration",
+    "american",
+    "association"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.188,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
    "id": "17424327e070db39938af92534bba40d",
    "title": "STAT+: Pharmalittle: We’re reading about a Tennessee PBM law, Swedish pushback against Trump, and more",
    "link": "https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/?utm_campaign=rss",
@@ -871,6 +1772,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-08T20:36:37+00:00"
+  },
+  {
+   "id": "2425ee4813f9b95ab05d0dac5a3e0af3",
+   "title": "Meloni heads to Trump’s home turf after months of bitter clashes between once-close allies",
+   "link": "https://www.foxnews.com/politics/meloni-heads-trumps-home-turf-after-months-bitter-clashes-between-once-close-allies",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Tue, 08 Dec 2026 16:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.driOzM58T0L8BYjKSHYnqA&pid=News",
+   "summary_short": "Italian Prime Minister Giorgia Meloni heads to the G20 summit at Trump National Doral Miami, her first face-to-face with Donald Trump since tensions rose.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "heads",
+    "meloni",
+    "allies",
+    "bitter"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.188,
+   "first_seen": "2026-12-10T17:03:16+00:00"
   },
   {
    "id": "6c3402213b272140d2532fc219029774",
@@ -3765,34 +4694,6 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.322,
    "first_seen": "2026-12-05T10:56:23+00:00"
-  },
-  {
-   "id": "fe8f34e76cbc6705dbfaf7901b9bd150",
-   "title": "List of places Donald Trump wants to name after John Wayne",
-   "link": "https://www.msn.com/en-us/news/other/list-of-places-donald-trump-wants-to-name-after-john-wayne/ar-AA2iVPDa",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Newsweek on MSN",
-   "published": "Sat, 05 Dec 2026 08:27:52 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.L_y3TGhuTwjnq_D5_LqDwQ&pid=News",
-   "summary_short": "President Donald Trump issued an executive order renaming two California geographical landmarks after actor John Wayne.",
-   "why": "Symbolic landmark renamings have local symbolic interest without major economic or political consequences.",
-   "effect": "Affects California landmark administration and visitors to the newly designated sites.",
-   "impact": "🟢 Low",
-   "category": "Executive Orders",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "john",
-    "trump",
-    "wayne",
-    "donald",
-    "list"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.2,
-   "first_seen": "2026-12-05T21:58:47+00:00"
   },
   {
    "id": "586c6bdc950583538ea6e8c84c7806ed",
