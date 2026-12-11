@@ -2,6 +2,913 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "c3eefb8e30354af747745bb11ae450cf",
+   "title": "Trump invites new Israel PM Eisenkot to White House",
+   "link": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Fri, 11 Dec 2026 18:17:55 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/6b457f4c-dffd-4c81-8dcb-8f15843d68f8_f171248f.jpg?itok=VeEseb_X&v=1797013064",
+   "summary_short": "President Trump has invited new Israeli Prime Minister Gadi Eisenkot to the White House.",
+   "why": "US-Israel diplomatic talks shape Middle Eastern geopolitical strategy.",
+   "effect": "US and Israeli governments coordinate diplomatic and security policies.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "house",
+    "white",
+    "eisenkot",
+    "israel"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.062,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "260b0522d73d79622cbb80aa7c1f89f1",
+   "title": "Trump says Putin agreed to two short ceasefires with Ukraine",
+   "link": "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-11T18:14:00Z",
+   "image": "",
+   "summary_short": "Donald Trump announced Vladimir Putin agreed to holiday ceasefires following deadly violence in Kyiv.",
+   "why": "International diplomatic efforts aim to pause active fighting in Ukraine.",
+   "effect": "Negotiators and military leaders coordinate temporary ceasefires amidst ongoing violence.",
+   "impact": "🔴 High",
+   "category": "War & Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ukraine",
+    "agreed",
+    "ceasefires",
+    "putin",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "64f73f8217a4bcf3f1eca0cc571b58c0",
+   "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+   "link": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Fri, 11 Dec 2026 17:44:48 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/068d95e8-8529-4072-8c00-f31c71963513_38351c10.jpg?itok=wx-CWL0E&v=1797011077",
+   "summary_short": "Donald Trump announced that Vladimir Putin agreed to holiday ceasefires and a prisoner exchange.",
+   "why": "Holiday ceasefires temporarily reduce armed conflict in the Russia-Ukraine war.",
+   "effect": "Military personnel and civilians in Ukraine experience temporary relief from fighting.",
+   "impact": "🔴 High",
+   "category": "War & Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "putin",
+    "trump",
+    "ceasefires",
+    "holiday",
+    "ukraine"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.087,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "dca32a34ae46a35e0561beaa3f9dfb83",
+   "title": "Trump Invites New Israeli PM Gadi Eisenkot To White House For First Meeting",
+   "link": "https://www.ndtv.com/world-news/donald-trump-invites-new-israeli-pm-gadi-eisenkot-to-white-house-for-first-meeting-12451771#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Fri, 11 Dec 2026 22:57:39 +0530",
+   "image": "https://c.ndtvimg.com/2026-12/mdfgw0yrf_trump-eisenkot_625x300_11_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+   "summary_short": "US President Trump invited newly minted Israeli PM Gadi Eisenkot to the White House for talks.",
+   "why": "Bilateral relations between the US and Israel affect broader geopolitical strategies in the Middle East.",
+   "effect": "US and Israeli leaders coordinate international policy during upcoming high-level diplomatic meetings.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "trump",
+    "gadi",
+    "house",
+    "invites"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.129,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "e29501ae439d335fc6ff468cf44d172a",
+   "title": "Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine | The Bottom Line",
+   "link": "https://www.youtube.com/watch?v=nxgZgYER-4s",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-11T17:00:15+00:00",
+   "image": "https://i3.ytimg.com/vi/nxgZgYER-4s/hqdefault.jpg",
+   "summary_short": "[YouTube · Al Jazeera] In this special episode recorded at the Doha Forum, Russia's Foreign Minister Sergey Lavrov talks to host Steve Clemons about: Why Russia",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "russia",
+    "ukraine",
+    "lavrov",
+    "absolutely",
+    "bottom"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.144,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "5b10baf52d2bec8ce78e000f500992b2",
+   "title": "Trump invites Eisenkot to White House, he tells Axios",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrVGR5Zmw0Q3dqXzBHdU4zWXl0THBwSVA0Wk5HTWljSEJ3T2hvaTZ1a3ZxZ29jMzdFcXBMT1h6RjNUdXRRVmwtY1BWTDU5RU1Vc29aSEtKSjQwb29iLWxWaXVUVDNCR3dUcmFVZFkzS2w2N09CZklOejN3?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Axios",
+   "published": "Fri, 11 Dec 2026 14:43:59 GMT",
+   "image": "",
+   "summary_short": "Donald Trump has invited newly appointed Israeli Prime Minister Gadi Eisenkot to meet at the White House.",
+   "why": "US President Trump initiating contact with Israel's new PM shapes future bilateral relations and Middle East policy.",
+   "effect": "Affects US-Israel diplomatic ties, geopolitical strategy, and Prime Minister Eisenkot's foreign agenda.",
+   "impact": "🔴 High",
+   "category": "Bilateral Diplomacy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "axios",
+    "eisenkot",
+    "house",
+    "invites",
+    "tells"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "d27fae276470f1a1304accea0a9d1382",
+   "title": "Beyond Trump: Jason Stanley on big money and the global threat to democracy | DW News",
+   "link": "https://www.youtube.com/watch?v=_-DVDMRCs14",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-11T14:00:31+00:00",
+   "image": "https://i4.ytimg.com/vi/_-DVDMRCs14/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] The Democrats’ midterm victory may have exposed the limits of Donald Trump’s power. But German-American Jewish philosopher and fascism schol",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "beyond",
+    "democracy",
+    "jason",
+    "stanley"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.02,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "02aee075087ca9561b29ea5f08176e4d",
+   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Fri, 11 Dec 2026 11:40:39 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
+   "summary_short": "US President Trump congratulated new Israeli Prime Minister Eisenkot and invited him to the White House.",
+   "why": "Shifts in Israeli leadership alter diplomatic alliances and regional stability in the Middle East.",
+   "effect": "Gadi Eisenkot takes office as Israeli PM, while Benjamin Netanyahu vows continued political opposition.",
+   "impact": "🟡 Medium",
+   "category": "Political Leadership",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "israeli",
+    "netanyahu",
+    "congratulates",
+    "fight"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.091,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "5b0b0b0ec6616a27f907cc4c8074603d",
+   "title": "Trump says Putin agrees to Ukraine ceasefire during holidays",
+   "link": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Axios",
+   "published": "Fri, 11 Dec 2026 09:59:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.fT5uVEXaqr2hbXrKttgjmA&pid=News",
+   "summary_short": "President Trump said Russian President Vladimir Putin agreed during a phone call on Friday to a temporary ceasefire in the war in Ukraine over the New Year's an",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "putin",
+    "trump",
+    "ukraine",
+    "agrees"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.021,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "f077aa2f846b1b05b41cc7b086b6457b",
+   "title": "Putin agrees to 'holiday ceasefire' over New Year and Orthodox Christmas, Trump says, despite Russia's repeated truce violations",
+   "link": "https://www.msn.com/en-ca/news/other/putin-agrees-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/ar-AA2jmiex",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Kyiv Independent on MSN",
+   "published": "Fri, 11 Dec 2026 09:49:44 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.lD60011qvY-3eLDiTML-lQ&pid=News",
+   "summary_short": "U.S. President Donald Trump said on Dec. 11 that his Russian counterpart, Vladimir Putin, agreed to a \"Holiday Ceasefire\" to pause fighting over the New Year an",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "christmas",
+    "holiday",
+    "orthodox",
+    "putin"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.025,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "9f5e7b0d17adc737c00c86b3fb0cc5a7",
+   "title": "Putin ‘agrees to five day Ukraine ceasefire' hours after ‘absolutely insane' attack",
+   "link": "https://www.aol.co.uk/articles/putin-agrees-five-day-ukraine-172200000.html",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "AOL.co.uk",
+   "published": "Fri, 11 Dec 2026 09:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.kB8LAaXRqZXg3Mf6TeTYfg&pid=News",
+   "summary_short": "Vladimir Putin has agreed to a \"holiday ceasefire\" spanning five days, according to Donald Trump.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "five",
+    "putin",
+    "absolutely",
+    "agrees"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -1.0,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "63997a9c0ea2f6c65ed9b8ccc857907f",
+   "title": "Trump Announces Holiday Ceasefire in Ukraine and Massive Prisoner Swap After ‘Very Productive’ Talk with Putin",
+   "link": "https://www.yahoo.com/news/politics/articles/trump-announces-holiday-ceasefire-ukraine-173639964.html",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Fri, 11 Dec 2026 09:36:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.6kNKpHUNanG_JLg28i64gw&pid=News",
+   "summary_short": "President Donald Trump announced two separate ceasefire deals after a \"very productive conversation\" with Russian President Vladimir Putin.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "productive",
+    "putin",
+    "trump",
+    "announces"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "35dcfef3f83b23206dea1e314ec907bc",
+   "title": "Trump claims temporary ceasefire reached in Russo-Ukraine war",
+   "link": "https://www.msn.com/en-in/news/other/trump-claims-temporary-ceasefire-reached-in-russo-ukraine-war/ar-AA2jnbog",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Raw Story on MSN",
+   "published": "Fri, 11 Dec 2026 09:35:05 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7akG6rmy9ptt5ZaSEL9Ivg&pid=News",
+   "summary_short": "President Donald Trump says he has secured a brief holiday pause in the fighting between Russia and Ukraine, echoing a past ceasefire claim that didn’t end as p",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "trump",
+    "claims",
+    "reached",
+    "russo-ukraine"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.072,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "ab4a0034945358f2660fd5f8657dcfef",
+   "title": "Ukraine-Russia ‘holiday ceasefire’ for New Year? Trump announces major prisoner swap",
+   "link": "https://www.financialexpress.com/world-news/ukraine-russia-holiday-ceasefire-for-new-year-donald-trump-announces-major-prisoner-swap/4407822/",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Financial Express",
+   "published": "Fri, 11 Dec 2026 09:32:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.CPW5eiJXpADjwAWONS8XHA&pid=News",
+   "summary_short": "US President Donald Trump says Russian President Vladimir Putin has agreed to two temporary ceasefires around the New Year and Orthodox Christmas holidays.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "announces",
+    "ceasefire",
+    "holiday",
+    "major"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.027,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "119774d70adbf43ba20aaa24d25c8679",
+   "title": "4 Republicans just delivered a major blow to Trump. Here’s how.",
+   "link": "https://www.msn.com/en-us/news/other/4-republicans-just-delivered-a-major-blow-to-trump-heres-how/ar-AA2jmMlY",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NJ.com on MSN",
+   "published": "Fri, 11 Dec 2026 09:31:28 GMT",
+   "image": "",
+   "summary_short": "Four Republicans rebuked President Donald Trump’s decision to launch a war against Iran without authorization from Congress ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "republicans",
+    "trump",
+    "blow",
+    "delivered",
+    "major"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.062,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "b140ca9c82ecd0fb61a9266da68dbe77",
+   "title": "Trump announces holiday ceasefire, prisoner exchange between Russia, Ukraine",
+   "link": "https://thehill.com/homenews/administration/6275181-new-year-orthodox-christmas-truce/",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Hill",
+   "published": "Fri, 11 Dec 2026 09:29:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.XdtYqREXv-MpJSiyZi3-YQ&pid=News",
+   "summary_short": "President Trump on Friday announced a New Year’s and Orthodox Christmas ceasefire between Urkaine and Russia as well as a prisoner exchange, saying the deal was",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "exchange",
+    "prisoner",
+    "russia",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.032,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "7ddd48c0324d3536337d89e8bbb0d3eb",
+   "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+   "link": "https://www.bostonglobe.com/2026/12/11/nation/trump-putin-call-russia-ukraine-war/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Boston Globe",
+   "published": "Fri, 11 Dec 2026 09:26:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.45xkzZCxNX2yz4kCCvp_5g&pid=News",
+   "summary_short": "WASHINGTON (AP) — President Donald Trump said Russian President Vladimir Putin agreed to a pair of holiday ceasefires in Ukraine and finalized a prisoner exchan",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agreed",
+    "ceasefires",
+    "exchange",
+    "finalized",
+    "holiday"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "9cda53f61af4658610e3edb49f824e79",
+   "title": "Trump says Putin has agreed to ceasefire for Orthodox Christmas and New Year",
+   "link": "https://www.yahoo.com/news/politics/articles/trump-says-putin-agreed-ceasefire-171500369.html",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Fri, 11 Dec 2026 09:15:00 GMT",
+   "image": "",
+   "summary_short": "US President Donald Trump says Putin has agreed to ceasefires over New Year and Orthodox Christmas and that preparations for a 1,702-for-1,702 prisoner exchange",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agreed",
+    "christmas",
+    "orthodox",
+    "putin",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.032,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "502f34f963c1ce39980912c55328b7c0",
+   "title": "Eisenkot vows to 'write a new chapter for Israel' as world leaders congratulate him",
+   "link": "https://www.msn.com/en-us/news/other/eisenkot-vows-to-write-a-new-chapter-for-israel-as-world-leaders-congratulate-him/ar-AA2jmITh",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Fri, 11 Dec 2026 08:53:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.VO9IzgdOq71D46BLjM9XPg&pid=News",
+   "summary_short": "Gadi Eisenkot said on Friday that he was ready \"to write a new chapter for Israel,\" but acknowledged the country's deep divisions and cautioned change may come ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chapter",
+    "eisenkot",
+    "israel",
+    "write",
+    "congratulate"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.055,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "01868b9c9554cd7958f6d8fe7f793c9b",
+   "title": "National Trust presses Trump administration on proposal to sell Red Cross property",
+   "link": "https://www.washingtonpost.com/politics/2026/12/11/national-trust-presses-trump-administration-proposal-sell-red-cross-property/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post",
+   "published": "Fri, 11 Dec 2026 08:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.zEsxc84EnRiYaUaSb7d0Sw&pid=News",
+   "summary_short": "The National Trust for Historic Preservation says the law requires the government to retain control of the historic four-acre property near the White House.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "national",
+    "property",
+    "trust",
+    "administration",
+    "cross"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.017,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "f37bddc7265ea7486def4eff1536b7d9",
+   "title": "Trump gets surprise praise from bitter rival. But there’s a catch",
+   "link": "https://www.msn.com/en-us/news/other/trump-gets-surprise-praise-from-bitter-rival-but-there-s-a-catch/ar-AA2jmaci",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive on MSN",
+   "published": "Fri, 11 Dec 2026 08:04:53 GMT",
+   "image": "",
+   "summary_short": "“He gets some credit.” ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "gets",
+    "bitter",
+    "catch",
+    "praise",
+    "rival"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "e33fff106c6f7b1548a3bbaab86abae3",
+   "title": "Republicans agree to delay some SNAP and Medicaid cuts in Trump’s ‘big, beautiful bill’",
+   "link": "https://www.nbcnews.com/politics/congress/republicans-agree-delay-snap-medicaid-cuts-trumps-big-beautiful-bill-rcna613960",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Fri, 11 Dec 2026 07:56:00 GMT",
+   "image": "",
+   "summary_short": "The GOP-controlled House voted to impose a two-year delay on federal SNAP spending cuts after the Trump administration pushed back a Medicaid work requirement b",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuts",
+    "delay",
+    "medicaid",
+    "snap",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.283,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "b4092b004955ad2a3eabf2dde348c546",
+   "title": "Trump Administration Removes American Bar Association as Law School Accreditor. What Does This Mean for Students?",
+   "link": "https://time.com/article/2026/12/11/american-bar-association-law-school-accreditation-students-impact/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "TIME",
+   "published": "Fri, 11 Dec 2026 07:46:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.A17-NH0r4bxO7ALZRovZJQ&pid=News",
+   "summary_short": "The Trump Administration has stripped the American Bar Association (ABA) of its official authority to accredit law schools, citing what the Education Department",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "american",
+    "association",
+    "trump",
+    "accreditor"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.157,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "76c8c7d46a8c51fac0d495c547a6542f",
+   "title": "Capitol Hill Now Has Trump Administration in Its Sights Over Nvidia",
+   "link": "https://www.wsj.com/politics/national-security/capitol-hill-now-has-trump-administration-in-its-sights-over-nvidia-97833ac0",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Wall Street Journal",
+   "published": "Fri, 11 Dec 2026 07:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.g4_CiWj6cYUePXqEzTBWzg&pid=News",
+   "summary_short": "Democrats and Republicans want to press top officials on chip-export policies and handling of sensitive intelligence.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "capitol",
+    "hill",
+    "nvidia",
+    "sights"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "c8a426ec47ba8a81cdc1f910c4129046",
+   "title": "Cubans' mental health at breaking point as US blockade bites",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Fri, 11 Dec 2026 06:03:06 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg",
+   "summary_short": "U.S. maximum pressure policies exacerbate energy shortages and harm the mental health of Cubans.",
+   "why": "Demonstrates the humanitarian toll of heavy international economic sanctions.",
+   "effect": "Affects Cuban citizens dealing with worsening mental health and energy crises.",
+   "impact": "🟡 Medium",
+   "category": "Economic Sanctions",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bites",
+    "blockade",
+    "breaking",
+    "cubans",
+    "health"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "9271ae19d92cafe8201b85d2fa9baa7c",
+   "title": "Trump administration proposes US citizenship requirement for enrolling in Head Start programs",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-proposes-us-citizenship-requirement-for-enrolling-in-head-start-programs/ar-AA2jlZ0u",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Fri, 11 Dec 2026 05:54:57 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.HVGuFCucTkgK35hg4u8F6Q&pid=News",
+   "summary_short": "A new HHS proposal would require U.S. citizenship verification for children and at least one of their parents to enroll in the federal Head Start program.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "citizenship",
+    "head",
+    "start",
+    "administration",
+    "enrolling"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.082,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "cd8db8474bfb200093abd13030b5234f",
+   "title": "Melania Trump Seems Ready To Leave During Donald Trump’s Ballroom Pitch",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/melania-trump-seems-ready-leave-110236492.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Fri, 11 Dec 2026 03:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.dXwLndpaNfPAOOcRzAG-QA&pid=News",
+   "summary_short": "Melania Trump appeared to be heading for the exit while Donald Trump was discussing the White House’s planned ballroom at the Congressional Ball. A video from t",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "ballroom",
+    "donald",
+    "melania",
+    "leave"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "b6e04839ea31bdeceed58dbe2c457f33",
+   "title": "Trump administration says it’s shutting down 14 organ procurement organizations that didn’t meet standards",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-says-it-s-shutting-down-14-organ-procurement-organizations-that-didn-t-meet-standards/ar-AA2jloe3",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Fri, 11 Dec 2026 03:00:20 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.9cS7kg1e-_p3iZtYcUtdKg&pid=News",
+   "summary_short": "The Trump administration said Thursday that it’s moving to shut down 14 organ procurement organizations that weren’t meeting minimum performance standards.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "organ",
+    "organizations",
+    "procurement",
+    "standards"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.156,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "bf800a56a767d070ceef8d246c811517",
+   "title": "‘Flaming S**tshow’? Kaitlan Collins Busts A Big Assumption About Donald Trump’s White House",
+   "link": "https://www.huffpost.com/entry/kaitlan-collins-donald-trump-white-house_n_6b1b9d96e4b0043a1fe54092",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost",
+   "published": "Fri, 11 Dec 2026 02:04:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.c_Qm0Ukbfh8gO8v2YZgVvQ&pid=News",
+   "summary_short": "CNN ’s Kaitlan Collins has pushed back on the idea that President Donald Trump ’s White House is a “flaming s**tshow all the time.” The reality, she explained o",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "collins",
+    "donald",
+    "flaming",
+    "house",
+    "kaitlan"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "e20dfca18a4b17ac6eb99d2537d3b2ca",
+   "title": "Trump administration turns to AI to screen civil rights complaints",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Fri, 11 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.CR7oBfT3wD-m8KOy3zKpmg&pid=News",
+   "summary_short": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "complaints",
+    "screen",
+    "administration",
+    "civil",
+    "rights"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.167,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "9846fb1ff22352181d211d7545abaa9e",
+   "title": "Donald Trump Shocks Guests by Branding First Lady Melania a 'Very Difficult Women' During White House Congressional Ball Speech",
+   "link": "https://radaronline.com/p/donald-trump-brands-first-lady-melania-a-very-difficult-women/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Radar Online",
+   "published": "Thu, 10 Dec 2026 23:42:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.uxloghhckbeAN_1gjs7E3A&pid=News",
+   "summary_short": "Donald Trump sparked an awkward moment at the white House Congressional Ball by branding First Lady Melania 'a very difficult woman' during a Christmas speech.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ball",
+    "branding",
+    "congressional",
+    "difficult",
+    "donald"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "0246d53857a49598aae575ff7e71742d",
+   "title": "Donald Trump's list of men he finds attractive expands at Hanukkah event",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-s-list-of-men-he-finds-attractive-expands-at-hanukkah-event/ar-AA2jjtc4",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Thu, 10 Dec 2026 20:13:14 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.LwNsqZCfdxsGWaUr9xLrRA&pid=News",
+   "summary_short": "Donald Trump's latest declaration of attraction to Sid Rosenberg adds to a long history of affectionate remarks about other men.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "attractive",
+    "event",
+    "expands"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.281,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
    "id": "b03db42917ac654af18b6851d4251a64",
    "title": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
    "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
@@ -28,6 +935,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.5,
    "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "4dafda79d673daf8c38dbf1bd45feb22",
+   "title": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
+   "link": "https://www.foxnews.com/politics/trump-administration-asks-supreme-court-block-9th-circuit-ruling-restoring-venezuelan-tps",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Thu, 10 Dec 2026 16:45:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.buU2OMhUNBq6wJUpsfRCWg&pid=News",
+   "summary_short": "The Trump administration asked the Supreme Court to pause a ruling restoring Venezuela TPS, warning DHS could be forced to release 2,000 detainees.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "court",
+    "restoring",
+    "ruling",
+    "supreme"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.3,
+   "first_seen": "2026-12-11T18:26:19+00:00"
   },
   {
    "id": "9423f8d38d216594c3987f6b568dbeae",
@@ -198,6 +1133,35 @@
    "first_seen": "2026-12-10T17:03:16+00:00"
   },
   {
+   "id": "be4135fae6bbad0b5bd629b37f2d0c5e",
+   "title": "House Passes Measure to Limit Trump’s Power to Continue War With Iran",
+   "link": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Thu, 10 Dec 2026 14:56:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.8Hq_tjEu0igJ1-pASfKqJw&pid=News",
+   "summary_short": "It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "continue",
+    "house",
+    "iran",
+    "limit",
+    "measure"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.8,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
    "id": "00b30e4a79f23ff86ca18811aced5f20",
    "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
@@ -254,6 +1218,34 @@
    "first_seen": "2026-12-10T17:03:16+00:00"
   },
   {
+   "id": "26b813ae1a238350a7359b9206ba483f",
+   "title": "Donald Trump Reveals His Thoughts on Eisenkot as Netanyahu Ousted",
+   "link": "https://www.newsweek.com/donald-trump-gadi-eisenkot-benjamin-netanyahu-israel-prime-minister-12812606",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Thu, 10 Dec 2026 09:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.cCc720idRh-T6sia2hiryg&pid=News",
+   "summary_short": "President Donald Trump has praised Gadi Eisenkot as Israel 's potential next prime minister, responding to a Newsweek question this morning: \"I think he'll do a",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "eisenkot",
+    "trump",
+    "netanyahu",
+    "ousted"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.14,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
    "id": "a63ad1dac3b6c6f70c138df0164363aa",
    "title": "Trump administration proposes rule barring certain immigrant children from Head Start preschools",
    "link": "https://www.msn.com/en-us/news/other/trump-administration-proposes-rule-barring-certain-immigrant-children-from-head-start-preschools/ar-AA2jgSul",
@@ -280,6 +1272,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.175,
    "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "cf4da47ae9fb71d97d513c2526126726",
+   "title": "Trump Administration Revokes American Bar Association’s Accreditation Authority",
+   "link": "https://www.usnews.com/news/politics/articles/2026-12-10/trump-administration-revokes-american-bar-associations-accreditation-authority-what-it-means-for-law-schools",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "U.S. News & World Report",
+   "published": "Thu, 10 Dec 2026 08:18:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.cSECSU09-3cmQnjSHvpbyQ&pid=News",
+   "summary_short": "The Department of Education’s move to end federal recognition of the American Bar Association as a law school accreditor caps years of conflict with the Trump a",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "american",
+    "association",
+    "trump",
+    "accreditation"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-11T18:26:19+00:00"
   },
   {
    "id": "966fda6b31652eb41b79d40a2983715b",
@@ -367,6 +1387,34 @@
    "first_seen": "2026-12-10T17:03:16+00:00"
   },
   {
+   "id": "a45aafef04c693258cd57085884b77fe",
+   "title": "Trump administration proposes a rule barring some immigrant kids from Head Start preschools",
+   "link": "https://apnews.com/article/head-start-preschool-trump-students-rules-249cc2fe96b3f996c324e457afe70d48",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Thu, 10 Dec 2026 07:20:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.udnfR4F_HPSHGamFWtiFMA&pid=News",
+   "summary_short": "The Trump administration is moving forward with its effort to deregulate Head Start preschools, but is backing off many of its proposals to completely scrap rul",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "head",
+    "preschools",
+    "start",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
    "id": "e00d2f9c0bfb508f25cb9cdd10ba5fa7",
    "title": "President Donald Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
    "link": "https://www.chicagotribune.com/2026/12/10/trump-us-china/",
@@ -450,6 +1498,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "9c67dbf45449d1ecfe6c52d168efb842",
+   "title": "Timeline: How and when Trump’s investment accounts traded millions in Nvidia stocks",
+   "link": "https://www.nbcnews.com/data-graphics/timeline-trumps-investment-accounts-traded-millions-nvidia-stocks-rcna611094",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Thu, 10 Dec 2026 05:32:00 GMT",
+   "image": "",
+   "summary_short": "Accounts linked to President Donald Trump have traded between $27 and $97 million in Nvidia shares since January 2025, according to federal disclosures.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accounts",
+    "nvidia",
+    "traded",
+    "trump",
+    "investment"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-11T18:26:19+00:00"
   },
   {
    "id": "958d022dc123b98d089375b73ee4ceea",
@@ -733,6 +1809,35 @@
    "first_seen": "2026-12-10T17:03:16+00:00"
   },
   {
+   "id": "eb754fe7e64d87ce2b98cdefaa6f6c3e",
+   "title": "Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US",
+   "link": "https://www.theguardian.com/world/2026/dec/10/ukraine-war-briefing-rubio-zelenskyy-ungrateful-trump",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Guardian",
+   "published": "Wed, 09 Dec 2026 21:42:00 GMT",
+   "image": "",
+   "summary_short": "Kyiv must show ‘appreciation and gratitude’, says Rubio; Austria votes to extend military service amid hybrid threats. What we know on day 1,751 ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "rubio",
+    "briefing",
+    "trump",
+    "ukraine",
+    "ungrateful"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
    "id": "c376896f0ef261c6b924a8b8d4d2d342",
    "title": "Trump administration calls for more security in NYC subway system following Jacky Liang's beating death",
    "link": "https://www.msn.com/en-us/news/other/trump-administration-calls-for-more-security-in-nyc-subway-system-following-jacky-liangs-beating-death/ar-AA2jdNBb",
@@ -759,6 +1864,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.227,
    "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "a1e915f9521c5cf32810c0a4d7a900f0",
+   "title": "Trump administration calls for more security in NYC subway system following Jacky Liang's beating death",
+   "link": "https://www.cbsnews.com/newyork/news/todd-blanche-mamdani-letter-nyc-subway-national-guard/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News",
+   "published": "Wed, 09 Dec 2026 20:28:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0P_jjyyBWAneOUR3_rMgRA&pid=News",
+   "summary_short": "The Trump administration is calling for even more security in the New York City subway system following the death of Jacky Liang.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "death",
+    "following",
+    "jacky",
+    "liang"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.227,
+   "first_seen": "2026-12-11T18:26:19+00:00"
   },
   {
    "id": "d03a94cd9bf1cd2ef32cc9be8e84d2aa",
@@ -789,33 +1922,32 @@
    "first_seen": "2026-12-10T17:03:16+00:00"
   },
   {
-   "id": "eb754fe7e64d87ce2b98cdefaa6f6c3e",
-   "title": "Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US",
-   "link": "https://www.theguardian.com/world/2026/dec/10/ukraine-war-briefing-rubio-zelenskyy-ungrateful-trump",
-   "sector": "World",
+   "id": "d41fcb0de2dba55e72ed1a1bcce199d4",
+   "title": "Trump administration threatens California’s coastal authority in clash over oil drilling and SpaceX",
+   "link": "https://www.latimes.com/environment/story/2026-12-09/trump-administration-final-czma-evaluation-will-strip-california-coastal-protections",
+   "sector": "America",
    "source": "rss",
-   "source_name": "The Guardian",
+   "source_name": "Los Angeles Times",
    "published": "Wed, 09 Dec 2026 17:48:00 GMT",
-   "image": "",
-   "summary_short": "Kyiv must show ‘appreciation and gratitude’, says Rubio; Austria votes to extend military service amid hybrid threats. What we know on day 1,751 ...",
+   "image": "http://www.bing.com/th?id=ONUT.wkDot0CuHONZ8HH90aslVA&pid=News",
+   "summary_short": "The Trump administration finding comes after months of controversy, more than 30,000 public comments and a fiery rebuttal from California environmental official",
    "why": "AI analysis pending — will retry next run.",
    "effect": "",
    "impact": "🟡 Medium",
    "category": "News",
    "topics": [
-    "War",
     "Donald Trump"
    ],
    "keywords": [
-    "rubio",
-    "briefing",
+    "administration",
+    "california",
     "trump",
-    "ukraine",
-    "ungrateful"
+    "authority",
+    "clash"
    ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.1,
-   "first_seen": "2026-12-10T17:03:16+00:00"
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-11T18:26:19+00:00"
   },
   {
    "id": "ec69061c0a7336d4a32023f30e337e94",
@@ -1800,6 +2932,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.188,
    "first_seen": "2026-12-10T17:03:16+00:00"
+  },
+  {
+   "id": "55c86babd9426803d16507bc57c4a278",
+   "title": "Trump administration withdraws American Bar Association council’s authority to accredit law schools",
+   "link": "https://www.cnn.com/2026/12/09/politics/american-bar-association-accreditation-revoked-education-department",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN",
+   "published": "Tue, 08 Dec 2026 16:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ICf7mjPtyWo8GsBuZQWdWQ&pid=News",
+   "summary_short": "The Trump administration on Wednesday stripped away the American Bar Association’s long-standing ability to accredit law schools, escalating its feud with the g",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "accredit",
+    "administration",
+    "american",
+    "association"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-11T18:26:19+00:00"
   },
   {
    "id": "6c3402213b272140d2532fc219029774",

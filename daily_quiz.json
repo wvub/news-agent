@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"New Israeli government: Destroying Hamas, expanding settlements, securing Jewish majority\"?",
-      "answer": "Middle East",
+      "question": "Which sector does this story belong to: \"'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing\"?",
+      "answer": "Crypto",
       "options": [
-        "Middle East",
         "Health",
-        "Markets",
-        "Europe"
-      ],
-      "explanation": "Direct policy agenda impacting the Gaza war, settlements, and Palestinian territory.",
-      "link": "https://www.middleeasteye.net/news/new-israeli-government-destroying-hamas-expanding-settlements-securing-jewish-majority",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a India headline today?",
-      "answer": "Netanyahu on brink with parliament set for tight vote on new government",
-      "options": [
-        "ESPN's Hale: \"more likely than not\" Jake Dickert leaves for Michigan",
-        "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-        "Netanyahu on brink with parliament set for tight vote on new government",
-        "The next big weight-loss drug is already raising unexpected safety questions"
-      ],
-      "explanation": "Threatens to end Benjamin Netanyahu's tenure amid a critical parliamentary vote.",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as\"?",
-      "answer": "Middle East",
-      "options": [
+        "Crypto",
         "Tech/AI",
-        "Middle East",
-        "Entertainment",
-        "Africa"
+        "Entertainment"
       ],
-      "explanation": "Major political shift ending Netanyahu's leadership in Israeli politics.",
-      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "explanation": "Political scrutiny of Nvidia leadership could result in tighter AI chip exports and regulation.",
+      "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a World headline today?",
-      "answer": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
+      "question": "Which of these was a Asia headline today?",
+      "answer": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
       "options": [
-        "Iran in public shutdown over flu outbreak and gas shortages",
-        "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
-        "‘Slow Horses’ Producer See-Saw Films and Fifth Season to Partner on TV Slate Including ‘Dangerous Liaisons’ and ‘Angus, Thongs and Full-Frontal Snogging’",
-        "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote"
+        "Car bomb kills three senior military officers in Kyiv",
+        "The Game Awards 2026 big announcements: 'The Witcher IV' date, new 'BioShock,' and remakes galore",
+        "Trump administration calls for more security in NYC subway system following Jacky Liang's beating death",
+        "Trump says Putin agrees to 2 holiday ceasefires with Ukraine"
       ],
-      "explanation": "Indicates US political interest during a critical vote that could reshape Israeli leadership.",
-      "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
+      "explanation": "Holiday ceasefires temporarily reduce armed conflict in the Russia-Ukraine war.",
+      "link": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end\"?",
-      "answer": "World",
+      "question": "Which sector does this story belong to: \"Militarised and fractured: 20 years of Mexico's drug war\"?",
+      "answer": "America",
       "options": [
         "World",
-        "India",
-        "Crypto",
+        "Markets",
+        "America",
+        "Tech/AI"
+      ],
+      "explanation": "Evaluates two decades of military-led counter-drug strategy resulting in vast casualties and instability.",
+      "link": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Middle East headline today?",
+      "answer": "Trump invites Eisenkot to White House, he tells Axios",
+      "options": [
+        "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+        "Why I didn’t miss CarPlay while driving the Rivian R2",
+        "Jake Dickert won't coach Wake Forest in CFP",
+        "Trump invites Eisenkot to White House, he tells Axios"
+      ],
+      "explanation": "US President Trump initiating contact with Israel's new PM shapes future bilateral relations and Middle East policy.",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrVGR5Zmw0Q3dqXzBHdU4zWXl0THBwSVA0Wk5HTWljSEJ3T2hvaTZ1a3ZxZ29jMzdFcXBMT1h6RjNUdXRRVmwtY1BWTDU5RU1Vc29aSEtKSjQwb29iLWxWaXVUVDNCR3dUcmFVZFkzS2w2N09CZklOejN3?oc=5",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"EU to raise minimum tobacco tax, extend levies to vapes\"?",
+      "answer": "Europe",
+      "options": [
+        "Markets",
+        "Tech/AI",
+        "Europe",
         "Sports"
       ],
-      "explanation": "Signals Russia's commitment to prolonged military conflict in Ukraine and geopolitical instability.",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+      "explanation": "Tax policy overhaul increases consumer costs for tobacco and vaping products across Europe.",
+      "link": "https://www.dw.com/en/eu-to-raise-minimum-tobacco-tax-extend-levies-to-vapes/a-80203535?maca=en-rss-en-all-1573-rdf",
       "difficulty": "easy"
     }
   ],

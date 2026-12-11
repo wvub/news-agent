@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-10T17:03:51+00:00",
-  "total_articles": 218,
+  "generated_at": "2026-12-11T18:26:28+00:00",
+  "total_articles": 222,
   "disputed_articles": 2,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "topic": "hoax",
+      "title": "In Moldova, unequal access to water is exacerbated by climate change",
+      "topic": "climate change",
       "source": "rss",
-      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.france24.com/en/tv-shows/focus/20261211-in-moldova-unequal-access-to-water-is-exacerbated-by-climate-change",
       "fact_checks": []
     },
     {
-      "title": "What makes collaboration last? New research examines governance in living labs",
-      "topic": "climate change",
-      "source": "rss",
-      "link": "https://phys.org/news/2026-12-collaboration-labs.html",
+      "title": "Pediatricians' Group Updates Measles Vaccination Advice",
+      "topic": "vaccination",
+      "source": "google_news",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3h4YThzbmwwRUhJUWprbWcyU0JZR1VMcUNGclg4MHA5allZV1ZBVGJ6NG92dERKN3NnS1FiRDdNZ1g5S0tpOW56bFktN2VoYjh0NXpzNk5QQ0ptc3NBTUpPTGZacUJZWHB2RTlkQ0tiMWlVZ1dQSkw1VkdGOEpZbVNTMjU5MFFLUXJvbHpBbGN4Vi10TjhyRFdmUQ?oc=5",
       "fact_checks": []
     }
   ]
