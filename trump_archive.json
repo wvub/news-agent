@@ -2,6 +2,1334 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "5fc49b4347baca68d1aec657f0f952b7",
+   "title": "Trump opens G20 after Burnham vows to respond 'robustly' to Russian cyber-attack",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BLWNqS3IybkVtM3B5MFJ3SzVSMWZ5TVdoaTA3S0dTUTdUck5MMW5QRHZER0pYRGxmS004T1ltVUdFWXdDZnVETEw2eGh6c0xTMGttdzhsYWY?oc=5",
+   "sector": "Europe",
+   "source": "google_news",
+   "source_name": "BBC",
+   "published": "Mon, 14 Dec 2026 17:29:22 GMT",
+   "image": "",
+   "summary_short": "Donald Trump launched G20 summit proceedings amid British warnings of firm retaliation against Russian cyber warfare operations. The cyber dispute underscored significant friction at the summit.",
+   "why": "Cyberwarfare threats and high-stakes summits heighten strategic tensions among major world powers.",
+   "effect": "Affects state cyber defenses, multilateral diplomacy, and national security alliances.",
+   "impact": "🔴 High",
+   "category": "Geopolitics",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "burnham",
+    "cyber-attack",
+    "opens",
+    "respond",
+    "robustly"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "9d991b709de9411d980e04f1177a7502",
+   "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "sector": "Crypto",
+   "source": "rss",
+   "source_name": "Cointelegraph",
+   "published": "Mon, 14 Dec 2026 17:27:42 +0000",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg",
+   "summary_short": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bitcoin",
+    "stocks",
+    "rise",
+    "slips",
+    "talks"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "ec6485b6f6660fd654d3d157ed209006",
+   "title": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcUd4QTJQd1UtZ1pmS3NpSWY0dDJrVjF2THB1dFlRNTVhU3Z6V2laYVloY28wSHh0ekM1Z3VycmNiUlU0WjdiTE9kMGNkY2I0d3piQU40aDRCLUU3bVVrbVRUQW5mVm5SZUxfU25KTm5JVXFKa29FeVJNRlFrTmQxa1V5WG8ycUlFM1NOS1l3TzhSLTMycmF2LW9XR2JoR2pZQm1HYVlWVGxIRENHZUJGMzY2SmpLTTBRWF9JVHRUMm1oaTNjM29xLWdtdnJrRDNmRGF4cFNiWkRPUm_SAeIBQVVfeXFMTzYwQ0xIMXN1WDVYb2U5blVJUjdpYmVCZlJEUzV1Vm9LZHBuWmI1N0YxM0lDaDltU2VJSFlTR2M0bUJQWVgtVGRxbFJvSUdFc2RfaTJCSGd1ZHF3eDdRWmlGbnhKbkFnaHY5d2hxcW15MElrektJb1dWNUFFRGRwdmZrTlV3RUpyVUY4bVo0REdBYUhDRFVjM3h2ekR4VjBxMHl1TlFxdHY1RDc0UG15U1NpVE9mSnJ4LXpfS3hIeURnOTZDMGE2WGRIbFMwTldpUXIyMmw5aVpHYW9VYkllTlU5UQ?oc=5",
+   "sector": "India",
+   "source": "google_news",
+   "source_name": "The Hindu",
+   "published": "Mon, 14 Dec 2026 17:16:39 GMT",
+   "image": "",
+   "summary_short": "India's Commerce Secretary stated that a trade deal between India and the United States will not be finalized during the G20 leaders' meeting.",
+   "why": "Delays in trade negotiations impact cross-border commerce, tariffs, and bilateral economic cooperation.",
+   "effect": "Affects Indian and American businesses, exporters, and trade policymakers.",
+   "impact": "🟡 Medium",
+   "category": "International Trade",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "commerce",
+    "deal",
+    "india-u",
+    "meet",
+    "modi-trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "1a5a07b04ee6ab584f9a666b80977c7f",
+   "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Mon, 14 Dec 2026 17:15:12 +0000",
+   "image": "",
+   "summary_short": "President Donald Trump addressed G20 leaders, asserting a record of settling multiple wars and expressing intent to resolve issues with Iran.",
+   "why": "U.S. diplomatic posture and foreign policy directly influence global conflict resolution and regional stability.",
+   "effect": "Affects international geopolitical relations, G20 leaders, and Middle Eastern stability, specifically regarding Iran.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "wars",
+    "done",
+    "iran",
+    "record"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "5333788757e52ca6d03c736b27cee3a9",
+   "title": "G20 summit live: Trump hosts world leaders in Miami for talks on trade, AI and Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHFUTWh6eXZSSU83emxTbDRzblBhUWs2XzUyNC12ZkhJbmhIRU9WeF9FVzRVUTh4THd4SHAzSUxqZ2hjeEpBTnUtYWg2Z3RkZkFUbmp5ZEFFS3F1NE5xWkdKNUlvemNyRzBFcU1DWlllU09xZ1A5S2liTE5Id1ZlcC1PT2tsYl9waW5LS2RlajNMRm9FWDZ5M2M4Mi1JNERPRnNydllqdVN4bkNxQzJIcQ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Mon, 14 Dec 2026 17:14:34 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "hosts",
+    "leaders",
+    "live",
+    "miami",
+    "summit"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "4105fbbf2754d45a79cdad3fca36ad39",
+   "title": "G20 Summit LIVE Updates: 'We Will Fix The Whole World': Trump At G20 Summit In Miami",
+   "link": "https://www.ndtv.com/world-news/pm-modi-us-visit-live-updates-narendra-modi-donald-trump-meeting-g20-summit-2026-miami-india-us-trade-deal-pm-modi-at-g20-may-seal-trade-with-us-12459722#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Mon, 14 Dec 2026 22:31:48 +0530",
+   "image": "https://c.ndtvimg.com/2026-12/r78pewkwd_modi-trump-xi_625x300_14_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+   "summary_short": "At the G20 Summit in Miami, President Trump delivered remarks on global resolution ahead of the presidency handover to the United Kingdom.",
+   "why": "Global summit declarations by superpower leadership signal international policy directions and multilateral transitions.",
+   "effect": "Affects international delegates, global governance mechanisms, and incoming summit presidency leadership.",
+   "impact": "🔴 High",
+   "category": "International Summit",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "summit",
+    "live",
+    "updates",
+    "miami",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.158,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "69d65749b8357b51faee86df6b3715ec",
+   "title": "'Contours Of India-US Trade Deal': What To Expect From PM Modi-Trump Meet",
+   "link": "https://www.ndtv.com/world-news/g20-summit-contours-of-india-us-trade-deal-what-to-expect-from-pm-modi-trump-meet-12463875#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Mon, 14 Dec 2026 22:29:10 +0530",
+   "image": "https://c.ndtvimg.com/2025-08/u89jmqn8_trump-modi-afp_625x300_28_August_25.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+   "summary_short": "Officials and analysts are assessing the framework of bilateral trade talks ahead of a scheduled meeting between Prime Minister Modi and President Trump.",
+   "why": "Bilateral trade discussions between major economies set expectations for economic policy and bilateral relations.",
+   "effect": "Affects economic planners, trade negotiators, and commercial sectors in both India and the United States.",
+   "impact": "🟡 Medium",
+   "category": "International Trade",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "meet",
+    "contours",
+    "deal",
+    "expect",
+    "india-us"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.4,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "2e57285f8ae4fffe13f43533eba71fc9",
+   "title": "China races to rescue earthquake victims | Global News Podcast",
+   "link": "https://www.youtube.com/watch?v=GjW6GZxsuD8",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-14T16:57:24+00:00",
+   "image": "https://i4.ytimg.com/vi/GjW6GZxsuD8/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News] Emergency workers in north-western China have been searching the rubble of buildings after an earthquake struck the province of Gansu killi",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "earthquake",
+    "global",
+    "podcast",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "a9787b6c442f1b120e774db8a79e0caa",
+   "title": "Trump sees trade, war and peace on agenda at G20 summit in Florida",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+   "sector": "India",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Mon, 14 Dec 2026 16:53:09 GMT",
+   "image": "",
+   "summary_short": "President Trump highlighted trade, armed conflict, and international peace as central priorities for the G20 summit hosted in Florida.",
+   "why": "Setting the agenda for a major international summit shapes global deliberations on economic and security conflicts.",
+   "effect": "Affects attending world leaders, global trade markets, and international security partnerships.",
+   "impact": "🔴 High",
+   "category": "International Summit",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agenda",
+    "florida",
+    "peace",
+    "sees",
+    "summit"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "8adf790e7aba46c5de2c588381311e33",
+   "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine",
+   "link": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-14T16:51:00Z",
+   "image": "",
+   "summary_short": "Donald Trump opened the G20 summit in Miami with an appeal for diplomatic settlements regarding conflicts in Ukraine and Iran. Russian officials indicated an openness to dialogue with international counterparts.",
+   "why": "Peace negotiations involving major conflicts hold profound consequences for global security.",
+   "effect": "Affects belligerent states, European security architecture, and international geopolitical stability.",
+   "impact": "🔴 High",
+   "category": "Geopolitics",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "deals",
+    "iran",
+    "peace",
+    "summit",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.35,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "fc4d8debc718bcd0172c83e1ede8f9f8",
+   "title": "Trump tells G20: Iran cannot have nuclear weapon",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-iran-cannot-have-nuclear-weapon",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Mon, 14 Dec 2026 16:46:58 +0000",
+   "image": "",
+   "summary_short": "Trump tells G20: Iran cannot have nuclear weapon In his opening remarks at the G20 Summit taking place on Monday in Florida, US President Donald Trump said that",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "nuclear",
+    "trump",
+    "weapon",
+    "tells"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.3,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "9c76663fcc208cb81d4d59606156033e",
+   "title": "G20 summit: Trump's agenda exposes growing divisions among world leaders",
+   "link": "https://www.youtube.com/watch?v=VAOzNOdvHAs",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-14T16:17:50+00:00",
+   "image": "https://i3.ytimg.com/vi/VAOzNOdvHAs/hqdefault.jpg",
+   "summary_short": "[YouTube · Al Jazeera] US President Donald Trump is hosting world leaders at the G20 summit in Florida amid growing geopolitical tensions, disagreements over gl",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "leaders",
+    "summit",
+    "growing",
+    "trump",
+    "world"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.025,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "7a441e7939f26976f84df86d1270d4d2",
+   "title": "Judge Orders Trump Administration to Keep Operating D.C. Golf Course",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZS0xeElfX3ZMRFBHdjR5RTdvZW9melYtQWdKN0NCeHdOZENXVnJuQlEwQU9jSl9ZengzSjZLdmlhOGJReHVyRXFRQ3pEdzNGT3VHSW5WSHRzUmE3emtfTGJ2aURNbVB3ODdoaV9hV3gtekVtMzhSbk5ZR2ZpT2NERkUyZFpFVWVkTEY2cjd4ak9Qb1NoWGt1RWc2dU1xYnR6c3MwZE1DeW5Tb21S?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "WSJ",
+   "published": "Mon, 14 Dec 2026 14:41:00 GMT",
+   "image": "",
+   "summary_short": "A judge ordered the Trump administration to keep operating a D.C. golf course.",
+   "why": "Judicial oversight of executive branch operations regarding public property.",
+   "effect": "The Trump administration must maintain operations at a specific D.C. golf course.",
+   "impact": "🟢 Low",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "course",
+    "golf",
+    "judge",
+    "keep"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "3ea55c5c8002b01e84c4c0d3b03e58ff",
+   "title": "Trump White House plots to run out clock on Democratic investigations, sources say",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFLQndIZW5taTdOVkRxSGR1SEhvVDAwLVdTSlRzLVBCMHJJNjc1cWFSemFxdTA3Yl9TZHBhM19mRG5ncWtiWlN3MWJCR0VtQUY0eUJES0p6RHBnTHVmRS14Y2J6NkVYdzltdHFUWTNmVzh6S3RsWkFQMWFsUXJHQjFaUVUzX1lCZGtNdXNwLXMwR3lsSVhEaXZCVlV0VlhEelZSbXI1cWFNWFhWZUlCRGJwU3o2TTFRZFF3OFNrWUk0WFQwWFRZ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Mon, 14 Dec 2026 13:42:49 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "clock",
+    "democratic",
+    "house",
+    "investigations",
+    "plots"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "5218cca65c53eac206bb2099c7e7ccf1",
+   "title": "Trump hosts Florida G20 summit with Mar-a-Lago dinner, but key leaders stay away",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNamtQcDdaOHR4WF9YUDY5YWVMT3lvcWZVVFg1elhvR1g5U2xYVWFXTFJwMWxVTFRXc0d5SHc4UVpIWmJ2SEhJMHE1ZGM3dzRfWk5BV21YbU9kbGtPZl9KeDR0OXhmN2JZRTVOZFd5d2NDTUZRLUp1Q2FzZUhRT1h4dXJWM2luVVI5cEprd3NObHo1SHFDVDhWQlo2eEJoRnFwTnNLVVc0Zmg2REJVTko3a0JORFI2ZkxKY25oYkh3dHk1LUhZcVJV?oc=5",
+   "sector": "Asia",
+   "source": "google_news",
+   "source_name": "The Straits Times",
+   "published": "Mon, 14 Dec 2026 13:08:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump hosted a G20 dinner at Mar-a-Lago in Florida, though several prominent international leaders skipped the event. The absences highlighted ongoing tensions surrounding the forum's agenda.",
+   "why": "Absence of key world leaders undermines diplomatic consensus at major multilateral forums.",
+   "effect": "Affects international multilateral relations, US diplomatic standing, and summit outcomes.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "away",
+    "dinner",
+    "florida",
+    "hosts",
+    "leaders"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "cce9c1411f74e8e45efd7396de5e6f8d",
+   "title": "Trump’s Case Against Lisa Cook Moves From the Courts to the White House",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSU9PUFpIYlFmamV6V21sdWtzOThndFF2RG4zSjZwTVhJcE5uQmdRY1dFdFF1bmZsMjB2c3FPVno2NXV6akN2RW5PcnhraFh0bFlLT2dxc1ZTLWtXalk4NWc5QVplTXFtSHVQTnpLaXdIZ1hfX01uS2FjcUtET3JJZ01fSll4QTlGc29LVw?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "WSJ",
+   "published": "Mon, 14 Dec 2026 12:54:00 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "case",
+    "cook",
+    "courts",
+    "house",
+    "lisa"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "bc4d7972e7f2157cd5eeae9136a192a5",
+   "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+   "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Mon, 14 Dec 2026 07:02:02 -0500",
+   "image": "",
+   "summary_short": "President Trump is hosting the G20 summit in Florida to discuss global issues while the White House holds a hearing regarding Fed Governor Lisa Cook.",
+   "why": "G20 diplomacy combined with domestic disputes over Federal Reserve leadership impacts global economics and governance.",
+   "effect": "Affects international summit attendees, Federal Reserve governance, and financial markets.",
+   "impact": "🔴 High",
+   "category": "International Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cook",
+    "hearing",
+    "summit",
+    "trump",
+    "florida"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.175,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "ca074246efbefaa4a4e1002b93c42665",
+   "title": "G20 accusations fly as Trump hosts world powers in Miami",
+   "link": "https://www.foxnews.com/live-news/g20-summit-miami-trump-putin-ukraine-december-14",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Mon, 14 Dec 2026 09:28:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.1m8swN61o8WSbde1w0Gmhg&pid=News",
+   "summary_short": "President Donald Trump is hosting world leaders in Miami, Florida, this week for a G20 summit, setting up clashes over U.S. trade policy and the war in Ukraine.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "miami",
+    "trump",
+    "world",
+    "accusations",
+    "hosts"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.8,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "00d660692bf56bee28ed7662e86e2b55",
+   "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Mon, 14 Dec 2026 04:03:21 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4675x3116+0+0/resize/4675x3116!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F4d%2Fdd047fa44df7847242feb321802b%2Fap26348063313718.jpg",
+   "summary_short": "The G20 summit commenced in Florida marked by significant absences and exclusions, including representatives from Saudi Arabia, Russia, and South Africa.",
+   "why": "Exclusions and absences of key heads of state undermine the cohesion of premier international economic forums.",
+   "effect": "Affects international diplomacy, summit agreements, and bilateral ties among major global economies.",
+   "impact": "🔴 High",
+   "category": "International Summit",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "summit",
+    "trump",
+    "absences",
+    "begins",
+    "florida"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.075,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "88db2ca49e16d0c8265044f05fb719f3",
+   "title": "Carney has no meeting planned with Trump at G20, but he's going to Mar-a-Lago",
+   "link": "https://www.cbc.ca/news/politics/carney-trump-g20-9.7460505?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Mon, 14 Dec 2026 04:02:48 EST",
+   "image": "https://i.cbc.ca/ais/3791e9ea-a1f3-46e0-b7a4-b37b6097b0ba,1797266826883/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C220%2C4224%2C2376%29%3B",
+   "summary_short": "Carney plans a visit to Mar-a-Lago despite no formal meeting scheduled with Trump.",
+   "why": "Political travel scheduling involving international figures and Donald Trump.",
+   "effect": "Diplomatic observers note political meetings and movements.",
+   "impact": "🟢 Low",
+   "category": "Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "carney",
+    "going",
+    "mar-a-lago",
+    "meeting",
+    "planned"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "7ce5d7f477516e3dcbe9a825bb3b35af",
+   "title": "Stephen Miller pushing for more experienced advisors: report",
+   "link": "https://www.msn.com/en-us/news/other/stephen-miller-pushing-for-more-experienced-advisors-report/ar-AA2jxACc",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Independent on MSN",
+   "published": "Mon, 14 Dec 2026 08:52:56 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FAe5QemLX6xrYXOawPPmmQ&pid=News",
+   "summary_short": "Stephen Miller is looking for one trait to help fill roles after mass exodus of Trump staffers - At least eight White House officials have left the administrati",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "miller",
+    "stephen",
+    "advisors",
+    "experienced",
+    "pushing"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "5053dcfb0d016af22a09a399ba6be600",
+   "title": "Judge Shuts Down Trump’s Prized Golf Course Revamp Until He Follows the Law",
+   "link": "https://www.yahoo.com/news/politics/articles/judge-shuts-down-trump-prized-165156436.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 14 Dec 2026 08:51:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.60qW-EQnoSr13kgAKRPPtA&pid=News",
+   "summary_short": "So the President is Invested’ After months of misrepresentations — if not outright lies — from the Trump administration, ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "course",
+    "follows",
+    "golf",
+    "judge"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.156,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "d1f5691751a40f30a61a3833ff6607a8",
+   "title": "Here’s How The Trump Administration Could Reportedly Stall Democrats’ Investigations—With Stephen Miller At The Helm",
+   "link": "https://www.msn.com/en-us/news/other/here-s-how-the-trump-administration-could-reportedly-stall-democrats-investigations-with-stephen-miller-at-the-helm/ar-AA2jxlaI",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Forbes on MSN",
+   "published": "Mon, 14 Dec 2026 08:46:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.b5eda22e8a7eb8d9154acd0ec687d20d&pid=News",
+   "summary_short": "The Trump administration is hoping it can use litigation to tie up Democrats’ ambitious plans to investigate the president and his allies.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "democrats",
+    "trump",
+    "helm",
+    "investigations"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "efa085781a8e0952f12d788c8adef5b5",
+   "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+   "link": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Axios",
+   "published": "Mon, 14 Dec 2026 08:44:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.4FIOeXCEjUz9sBC2785QMw&pid=News",
+   "summary_short": "President Trump said Monday that Russian President Vladimir Putin has agreed to extend a holiday ceasefire with Ukraine to include Dec. 24-26 as requested by Tr",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "ceasefire",
+    "extend",
+    "holiday",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "64067a73e4267e10717ce1028c209892",
+   "title": "‘Trump is destroying this country’: Actor’s hatred of president featured prominently in ‘SNL’ skit",
+   "link": "https://www.msn.com/en-us/news/other/trump-is-destroying-this-country-actor-s-hatred-of-president-featured-prominently-in-snl-skit/ar-AA2jxvhE",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com on MSN",
+   "published": "Mon, 14 Dec 2026 08:20:33 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.cba349cd8657d1e1788e2893959d0d3f&pid=News",
+   "summary_short": "The two-time Oscar winner's disdain of Trump brought a dose of reality to the bit.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "actor",
+    "country",
+    "destroying",
+    "featured"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "5a949680b7cc6665d5e8c582c91554c6",
+   "title": "Nancy Pelosi calls out Trump’s ‘great insecurity’ when asked about his legacy",
+   "link": "https://www.msn.com/en-us/news/other/nancy-pelosi-calls-out-trump-s-great-insecurity-when-asked-about-his-legacy/ar-AA2jwYKn",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NJ.com on MSN",
+   "published": "Mon, 14 Dec 2026 08:19:55 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.84c0b044b19fc95bd3426277f742d187&pid=News",
+   "summary_short": "Rep. Nancy Pelosi (D-Calif.) slammed President Donald Trump for attempting to put his name on buildings in Washington, D.C.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "nancy",
+    "pelosi",
+    "trump",
+    "asked",
+    "calls"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.8,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "d9aae3cf79cc1b9f6be270ff33f03538",
+   "title": "Trump Administration Didn’t Invite Ukraine’s Leader to G20 Summit",
+   "link": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Mon, 14 Dec 2026 08:10:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.MKg18TIVUOJv9swx6-BhgA&pid=News",
+   "summary_short": "President Vladimir V. Putin of Russia is expected to take part by video link, but Ukraine’s president, Volodymyr Zelensky, who took part in the 2022 summit, was",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "summit",
+    "ukraine",
+    "administration",
+    "invite",
+    "leader"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "9d0f9bc127a061c57cc1da7ccdb76940",
+   "title": "Jimmy Kimmel criticizes President Donald Trump over his Florida clubs’ plans to hire 179 seasonal foreign workers amid his administration’s ongoing immigration crackdown ...",
+   "link": "https://www.wonderwall.com/news/jimmy-kimmel-takes-swipe-donald-trump-over-florida-clubs-seeking-179-foreign-workers/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Mon, 14 Dec 2026 08:08:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wE8eFbd50bAnbqNhTx9rZw&pid=News",
+   "summary_short": "Jimmy Kimmel made fun of Donald Trump as his Florida clubs plan to hire 179 seasonal foreign workers amid an immigration crackdown.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "clubs",
+    "crackdown",
+    "donald",
+    "florida",
+    "foreign"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.017,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "c515abcc53f4b7265c0da7505f399157",
+   "title": "Trump again urges Saudi Arabia to normalize relations with Israel",
+   "link": "https://www.dailypress.com/2026/12/14/trump-saudi-arabia-israel-relations/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Daily Press",
+   "published": "Mon, 14 Dec 2026 08:03:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.tf1ppYFFHJ8Rge8Mr48foA&pid=News",
+   "summary_short": "DORAL, Fla. (AP) — President Donald Trump on Sunday once again urged Saudi Arabia to normalize relations with Israel but stopped short of articulating previous ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arabia",
+    "israel",
+    "normalize",
+    "relations",
+    "saudi"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.056,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "5ce48d0a30a3cb71ac2b60e47f30cf71",
+   "title": "Russia says it is on board with Trump's Christmas ceasefire plan",
+   "link": "https://www.politico.com/news/2026/12/14/russia-confirms-ceasefire-over-christmas-and-new-year",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Politico",
+   "published": "Mon, 14 Dec 2026 07:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.DKmjTaJU5ru0jOtcWAcJWA&pid=News",
+   "summary_short": "U.S. President Donald Trump initially announced the holiday ceasefire Friday after holding a phone call with Russian President Vladimir Putin. “My hope is that ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "russia",
+    "trump",
+    "board",
+    "christmas"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "f06bafa1d041990af49a77957f149f28",
+   "title": "Is Donald Trump running for office in 2028? Old video resurfaces",
+   "link": "https://www.msn.com/en-us/news/other/is-donald-trump-running-for-office-in-2028-old-video-resurfaces/ar-AA2jwp3A",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "USA TODAY on MSN",
+   "published": "Mon, 14 Dec 2026 06:51:29 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7DJJGTJxGhX69oeqTylY3Q&pid=News",
+   "summary_short": "President Donald Trump joked at the White House Correspondents' Dinner that he would run for fourth time in a video that is resurfacing on X. He can't.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "video",
+    "office",
+    "resurfaces"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.033,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "9384fc595b95a129610289b5e65731cf",
+   "title": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
+   "link": "https://www.msn.com/en-us/news/other/russian-confirms-ukraine-ceasefire-over-christmas-new-year-holidays/ar-AA2jwIH2",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Mon, 14 Dec 2026 06:15:29 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.19HYJNKzqf9QQG81GE8NNg&pid=News",
+   "summary_short": "Russia declared a holiday ceasefire Monday, which Ukraine looks set to accept as President Trump pushes to end the conflict.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "ukraine",
+    "christmas",
+    "confirms",
+    "holidays"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "c2806f5b1918d327f26eade5a4b1ce37",
+   "title": "Trump to host new Israeli PM in Florida next week",
+   "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Mon, 14 Dec 2026 05:17:58 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2853/live/989cc370-f779-11f1-ba1c-cb8c1304de57.jpg",
+   "summary_short": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "israeli",
+    "trump",
+    "florida",
+    "host",
+    "chief"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.048,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "61a162d4c9bbe71ae69355c223c82527",
+   "title": "Live updates: Trump hosts G20 leaders in Florida",
+   "link": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-russia-putin-china-xi-democrats-congress-live-updates-rcna614429",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Mon, 14 Dec 2026 04:29:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.u-AvXYOrd1xwWiNT-ZwzJQ&pid=News",
+   "summary_short": "Get live updates and the latest news as Trump hosts G20 leaders in Florida and a new NBC poll asks about priorities for the new Congress and people’s preferred ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "florida",
+    "hosts",
+    "leaders",
+    "live",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.209,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "06ad6988d59a14551095f95d47b2aa59",
+   "title": "Ivanka Trump ‘not considering’ UN ambassador role, despite POTUS floating her as possibility",
+   "link": "https://www.yahoo.com/news/politics/articles/ivanka-trump-not-considering-un-121531671.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 14 Dec 2026 04:15:00 GMT",
+   "image": "",
+   "summary_short": "Ivanka Trump says she is not considering the U.N. ambassador role after President Donald Trump floated her name, citing family life in Miami.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "ambassador",
+    "considering",
+    "ivanka",
+    "role"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "2e3a2efd2c9b584d58120026ceac12e5",
+   "title": "Trump Announces Third Russia-Ukraine Ceasefire for Christmas — Agreed Just Minutes Before His G20 Speech",
+   "link": "https://www.mediaite.com/media/tv/trump-announces-third-russia-ukraine-ceasefire-for-christmas-agreed-just-minutes-before-his-g20-speech/",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Mediaite",
+   "published": "Mon, 14 Dec 2026 04:04:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT._5nexJX4JKHFO-X03xGbFQ&pid=News",
+   "summary_short": "Trump said he had secured a further three-day pause in fighting, running from December 24th through December 26th, just before addressing world leaders.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "agreed",
+    "announces",
+    "ceasefire",
+    "christmas"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "41268c4ac75cc5445f5af91d6fc0febf",
+   "title": "It's starting to look like President Donald Trump can identify NFL quarterback talent that others miss",
+   "link": "https://www.msn.com/en-us/sports/football/it-s-starting-to-look-like-president-donald-trump-can-identify-nfl-quarterback-talent-that-others-miss/ar-AA2jvJ9G",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Mon, 14 Dec 2026 03:24:59 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.BJknL5PBwAGZ9Hrjgf1VLw&pid=News",
+   "summary_short": "Donald Trump predicted big things for NFL quarterbacks Mason Rudolph and Shedeur Sanders, and both now boast a combined 4-1 record as starters this season.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "identify",
+    "look",
+    "miss"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "df511123fb95967439f3ca407feab23a",
+   "title": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
+   "link": "https://www.msn.com/en-us/news/other/trump-urges-respect-for-putin-as-russian-leader-s-virtual-return-to-g20-fuels-tensions/ar-AA2jvm74",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News on MSN",
+   "published": "Mon, 14 Dec 2026 03:23:53 GMT",
+   "image": "",
+   "summary_short": "The mood in Miami is likely to take a frosty turn when Russian President Vladimir Putin dials in to the G20 summit on Monday, making a virtual return to the mee",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "putin",
+    "return",
+    "russian",
+    "virtual",
+    "fuels"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "24a1554a4b66cd4e4cadb921aa936eb5",
+   "title": "Putin claims Russia WILL observe Ukraine’s Trump-backed ceasefire over Christmas after tyrant rejected previous truces",
+   "link": "https://www.the-sun.com/news/17443014/putin-backs-trump-ukraine-ceasefire/",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The US Sun",
+   "published": "Mon, 14 Dec 2026 02:55:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.RLc42yohHsAi9EgTVG43Ww&pid=News",
+   "summary_short": "VLADIMIR Putin has declared a “complete” ceasefire with Ukraine over Christmas and New Year. The order comes just days after the Kremlin rejected European deman",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "christmas",
+    "putin",
+    "rejected",
+    "ukraine"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.017,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "37ecfeca925036e6ee0381b191a5be49",
+   "title": "Will Trump profit from G20 summit? List of leaders rejecting Doral stays",
+   "link": "https://www.aol.com/articles/trump-profit-g20-summit-list-103537000.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AOL",
+   "published": "Mon, 14 Dec 2026 02:35:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.aFi-B9ORtB365yGAy-Z-wg&pid=News",
+   "summary_short": "President Donald Trump will play host to the leaders of the world's biggest economies at his Miami-area golf resort next week.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "leaders",
+    "trump",
+    "doral",
+    "list",
+    "profit"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "ae21d10bbb823c627df41141ca36ec2a",
+   "title": "Donald Trump’s Curious Coin-Tossing Technique Has Critics Flipping Out. Again.",
+   "link": "https://www.huffpost.com/entry/donald-trump-coin-toss-army-navy-game_n_6b1f9639e4b0ae36ddeba805",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost",
+   "published": "Mon, 14 Dec 2026 02:22:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0uxvZ_fsFg5ak2B40jDNQg&pid=News",
+   "summary_short": "Donald Trump ’s strange coin-tossing technique went viral once again this weekend as he performed the ceremonial flip ahead of the 127th Army-Navy college footb",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "coin-tossing",
+    "donald",
+    "technique",
+    "trump",
+    "critics"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "5a0512cfa7d07e6b658d0b5b79ce33c2",
+   "title": "How support for Donald Trump impeachment has changed since midterms",
+   "link": "https://www.msn.com/en-us/news/other/how-support-for-donald-trump-impeachment-has-changed-since-midterms/ar-AA2jw2mD",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Mon, 14 Dec 2026 02:10:20 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.OxVuVFvO1bmLpycOdxTrrQ&pid=News",
+   "summary_short": "As Democrats prepare to take control of Congress, polls reveal a divided public and uncertainty over another impeachment bid.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "impeachment",
+    "changed",
+    "donald",
+    "midterms",
+    "since"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "9b9ead9fcacf29c63fe44a63ba70c74c",
+   "title": "Donald Trump Mocked After Floating Ivanka Trump Or Melania Trump For Major Role",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-mocked-after-floating-ivanka-trump-or-melania-trump-for-major-role/ar-AA2juXUY",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Sun, 13 Dec 2026 23:56:41 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.KM-wMwdwNgHSMRWsdsP_yQ&pid=News",
+   "summary_short": "The president’s daughter immediately dismissed the idea, though.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "floating",
+    "ivanka",
+    "major"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.062,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "f4e191972d998f43253575b463b45561",
+   "title": "Trump trade chief denies administration went soft on chips to maintain China truce",
+   "link": "https://www.politico.com/news/2026/12/13/trump-trade-chief-denies-administration-went-soft-on-chips-to-maintain-truce-with-china-01208837",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico",
+   "published": "Sun, 13 Dec 2026 09:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.XBpKvEFe2TCnAzRWcOOjiQ&pid=News",
+   "summary_short": "The Trump administration’s top trade official said Sunday that the administration is not pulling its punches on chip sales to China to avoid retaliation from Be",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "china",
+    "trade",
+    "trump",
+    "chief"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.175,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "f7e01b3664952b4a12235ce5018a65b6",
+   "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+   "link": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Sat, 12 Dec 2026 22:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.zPet81NSHnMYozHC1Om_fw&pid=News",
+   "summary_short": "The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "course",
+    "trump",
+    "administration",
+    "blocks",
+    "closing"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.067,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "a2da3e5d613607c6be0fe4fac57cb65f",
+   "title": "Judge orders Trump administration to keep D.C. golf course open and operating",
+   "link": "https://www.ms.now/news/trump-washington-dc-golf-course-judge",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ms",
+   "published": "Sat, 12 Dec 2026 21:18:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.fvfuLqSc_pMgEbg71w7mbQ&pid=News",
+   "summary_short": "U.S. District Judge Ana Reyes had already temporarily blocked the Trump administration from closing the course for renovations.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "course",
+    "judge",
+    "trump",
+    "golf"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "9d953e98ccd68b577f2d751b0eee051d",
+   "title": "Trump Held Tense Conversation With Zelenskyy And Agreed Ceasefire With Putin: Report",
+   "link": "https://www.msn.com/en-us/news/other/trump-held-tense-conversation-with-zelenskyy-and-agreed-ceasefire-with-putin-report/ar-AA2jq4Ie",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "International Business Times on MSN",
+   "published": "Sat, 12 Dec 2026 06:48:58 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.31426bed183fe292852b3de363702542&pid=News",
+   "summary_short": "President Donald Trump reportedly secured support from Russia and Ukraine for a holiday ceasefire, although fighting is continuing and tensions between Trump an",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "ceasefire",
+    "zelenskyy",
+    "agreed",
+    "conversation"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.333,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
    "id": "c3eefb8e30354af747745bb11ae450cf",
    "title": "Trump invites new Israel PM Eisenkot to White House",
    "link": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
@@ -201,6 +1529,35 @@
    "first_seen": "2026-12-11T18:26:19+00:00"
   },
   {
+   "id": "178736c073a733cf6e6b2b15ccd4413c",
+   "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
+   "link": "https://www.msn.com/en-us/news/other/trump-announces-ukraine-ceasefire-over-russia-s-christmas-after-putin-call/ar-AA2jnehw",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Wall Street Journal on MSN",
+   "published": "Fri, 11 Dec 2026 13:56:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.9AXOoq-2BVOKDtI9PqI2Ng&pid=News",
+   "summary_short": "The president also said that Russia and Ukraine agreed to a prisoner swap.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "russia",
+    "ukraine",
+    "announces",
+    "call",
+    "ceasefire"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
    "id": "02aee075087ca9561b29ea5f08176e4d",
    "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
@@ -227,6 +1584,63 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.091,
    "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "4af243d6f49fb57131f91d31aa8ad628",
+   "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
+   "link": "https://www.msn.com/en-us/news/other/trump-says-putin-agreed-to-holiday-ceasefire-in-ukraine/ar-AA2jn1OY",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "ABC News on MSN",
+   "published": "Fri, 11 Dec 2026 10:57:41 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.XCS8ZKxH86SWk1hGs5Re6A&pid=News",
+   "summary_short": "Putin says Trump agreed to release Russian journalist held by the U.S.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agreed",
+    "putin",
+    "trump",
+    "ceasefire",
+    "holiday"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "9bc263dd843813ef7b8a446472f367a8",
+   "title": "Trump administration says it’s shutting down at least 10 organ procurement organizations that didn’t meet standards",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-says-it-s-shutting-down-14-organ-procurement-organizations-that-didn-t-meet-standards/ar-AA2jloe3",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Fri, 11 Dec 2026 10:39:32 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.9cS7kg1e-_p3iZtYcUtdKg&pid=News",
+   "summary_short": "The Trump administration said it’s moving to shut down at least 10 organ procurement organizations that weren’t meeting minimum performance standards.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "least",
+    "organ",
+    "organizations",
+    "procurement"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.228,
+   "first_seen": "2026-12-14T17:43:07+00:00"
   },
   {
    "id": "5b0b0b0ec6616a27f907cc4c8074603d",

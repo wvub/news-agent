@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing\"?",
-      "answer": "Crypto",
+      "question": "Which sector does this story belong to: \"Nigeria is world's second-deadliest conflict nation after Ukraine - report\"?",
+      "answer": "Africa",
       "options": [
         "Health",
-        "Crypto",
-        "Tech/AI",
-        "Entertainment"
+        "America",
+        "Africa",
+        "Crypto"
       ],
-      "explanation": "Political scrutiny of Nvidia leadership could result in tighter AI chip exports and regulation.",
-      "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
+      "explanation": "Highlights widespread conflict and high death tolls in a major African nation.",
+      "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Asia headline today?",
-      "answer": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+      "question": "Which of these was a India headline today?",
+      "answer": "Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage",
       "options": [
-        "Car bomb kills three senior military officers in Kyiv",
-        "The Game Awards 2026 big announcements: 'The Witcher IV' date, new 'BioShock,' and remakes galore",
-        "Trump administration calls for more security in NYC subway system following Jacky Liang's beating death",
-        "Trump says Putin agrees to 2 holiday ceasefires with Ukraine"
+        "Inside Serbian town of Baric after deadly factory blast",
+        "Matt LaFleur’s late punt showed he didn’t learn from how Dan Campbell beat him",
+        "Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage",
+        "Modi's much-memed temple visit | The Listening Post #shorts"
       ],
-      "explanation": "Holiday ceasefires temporarily reduce armed conflict in the Russia-Ukraine war.",
-      "link": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+      "explanation": "Major disruptions to Microsoft 365 impair enterprise operations and communication worldwide.",
+      "link": "https://www.ndtv.com/world-news/microsoft-365-services-hit-by-network-disruption-hours-after-azure-storage-outage-12463648#publisher=newsstand",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Militarised and fractured: 20 years of Mexico's drug war\"?",
-      "answer": "America",
+      "question": "Which sector does this story belong to: \"Trump's Florida G20 summit begins Monday with some notable absences\"?",
+      "answer": "World",
+      "options": [
+        "Science",
+        "World",
+        "Entertainment",
+        "Crypto"
+      ],
+      "explanation": "Exclusions and absences of key heads of state undermine the cohesion of premier international economic forums.",
+      "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Europe headline today?",
+      "answer": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "options": [
+        "Serbia explosion death toll rises to 14 as thousands still displaced",
+        "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+        "Israel’s new government considers reversing Netanyahu’s renaming of October 7 war",
+        "Ekiti LG Poll: APC Sweeps All 38 Councils"
+      ],
+      "explanation": "Industrial or ammunition blasts causing mass casualties and displacement require extensive emergency response.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Nigeria: Nigeria Ranks As World's Second Deadliest Country As Jihadist Violence, Banditry \"?",
+      "answer": "Africa",
       "options": [
         "World",
+        "Africa",
         "Markets",
-        "America",
-        "Tech/AI"
+        "Asia"
       ],
-      "explanation": "Evaluates two decades of military-led counter-drug strategy resulting in vast casualties and instability.",
-      "link": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Middle East headline today?",
-      "answer": "Trump invites Eisenkot to White House, he tells Axios",
-      "options": [
-        "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
-        "Why I didn’t miss CarPlay while driving the Rivian R2",
-        "Jake Dickert won't coach Wake Forest in CFP",
-        "Trump invites Eisenkot to White House, he tells Axios"
-      ],
-      "explanation": "US President Trump initiating contact with Israel's new PM shapes future bilateral relations and Middle East policy.",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrVGR5Zmw0Q3dqXzBHdU4zWXl0THBwSVA0Wk5HTWljSEJ3T2hvaTZ1a3ZxZ29jMzdFcXBMT1h6RjNUdXRRVmwtY1BWTDU5RU1Vc29aSEtKSjQwb29iLWxWaXVUVDNCR3dUcmFVZFkzS2w2N09CZklOejN3?oc=5",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"EU to raise minimum tobacco tax, extend levies to vapes\"?",
-      "answer": "Europe",
-      "options": [
-        "Markets",
-        "Tech/AI",
-        "Europe",
-        "Sports"
-      ],
-      "explanation": "Tax policy overhaul increases consumer costs for tobacco and vaping products across Europe.",
-      "link": "https://www.dw.com/en/eu-to-raise-minimum-tobacco-tax-extend-levies-to-vapes/a-80203535?maca=en-rss-en-all-1573-rdf",
+      "explanation": "Assesses severe nationwide security threats and high mortality rates in Nigeria.",
+      "link": "https://allafrica.com/stories/202612140431.html",
       "difficulty": "easy"
     }
   ],

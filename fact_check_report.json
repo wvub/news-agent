@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-11T18:26:28+00:00",
-  "total_articles": 222,
-  "disputed_articles": 2,
+  "generated_at": "2026-12-14T17:43:34+00:00",
+  "total_articles": 227,
+  "disputed_articles": 0,
   "api_enabled": false,
-  "disputed_items": [
-    {
-      "title": "In Moldova, unequal access to water is exacerbated by climate change",
-      "topic": "climate change",
-      "source": "rss",
-      "link": "https://www.france24.com/en/tv-shows/focus/20261211-in-moldova-unequal-access-to-water-is-exacerbated-by-climate-change",
-      "fact_checks": []
-    },
-    {
-      "title": "Pediatricians' Group Updates Measles Vaccination Advice",
-      "topic": "vaccination",
-      "source": "google_news",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3h4YThzbmwwRUhJUWprbWcyU0JZR1VMcUNGclg4MHA5allZV1ZBVGJ6NG92dERKN3NnS1FiRDdNZ1g5S0tpOW56bFktN2VoYjh0NXpzNk5QQ0ptc3NBTUpPTGZacUJZWHB2RTlkQ0tiMWlVZ1dQSkw1VkdGOEpZbVNTMjU5MFFLUXJvbHpBbGN4Vi10TjhyRFdmUQ?oc=5",
-      "fact_checks": []
-    }
-  ]
+  "disputed_items": []
 }
