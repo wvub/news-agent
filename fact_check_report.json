@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-14T17:43:34+00:00",
-  "total_articles": 227,
-  "disputed_articles": 0,
+  "generated_at": "2026-12-15T21:54:50+00:00",
+  "total_articles": 229,
+  "disputed_articles": 1,
   "api_enabled": false,
-  "disputed_items": []
+  "disputed_items": [
+    {
+      "title": "Africa: Africa Must Manufacture Its Own Research-Based Medicines",
+      "topic": "vaccines",
+      "source": "rss",
+      "link": "https://allafrica.com/stories/202612150559.html",
+      "fact_checks": []
+    }
+  ]
 }

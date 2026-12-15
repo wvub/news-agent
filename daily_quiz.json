@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Nigeria is world's second-deadliest conflict nation after Ukraine - report\"?",
-      "answer": "Africa",
+      "question": "Which sector does this story belong to: \"Zelensky Says He Is Willing To Step Aside If Russia Ends War\"?",
+      "answer": "India",
       "options": [
-        "Health",
-        "America",
-        "Africa",
-        "Crypto"
+        "Tech/AI",
+        "Middle East",
+        "Asia",
+        "India"
       ],
-      "explanation": "Highlights widespread conflict and high death tolls in a major African nation.",
-      "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "explanation": "Potential major concession that could reshape negotiations to conclude the conflict.",
+      "link": "https://www.ndtv.com/world-news/volodymyr-zelensky-says-he-is-ready-to-step-aside-if-russia-stops-war-12469826#publisher=newsstand",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a India headline today?",
-      "answer": "Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage",
+      "question": "Which of these was a Africa headline today?",
+      "answer": "Africa: Advanced HIV Disease - Why People Are Still Falling Through the Gaps in HIV Care",
       "options": [
-        "Inside Serbian town of Baric after deadly factory blast",
-        "Matt LaFleur’s late punt showed he didn’t learn from how Dan Campbell beat him",
-        "Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage",
-        "Modi's much-memed temple visit | The Listening Post #shorts"
+        "iOS 27.3 gives Siri AI these 30+ new app actions, as revealed by Apple",
+        "Congress rejects 'War Department,' Hegseth's chosen name for the Pentagon",
+        "Who gets trusted access to frontier AI during a disease outbreak?",
+        "Africa: Advanced HIV Disease - Why People Are Still Falling Through the Gaps in HIV Care"
       ],
-      "explanation": "Major disruptions to Microsoft 365 impair enterprise operations and communication worldwide.",
-      "link": "https://www.ndtv.com/world-news/microsoft-365-services-hit-by-network-disruption-hours-after-azure-storage-outage-12463648#publisher=newsstand",
+      "explanation": "Persistent gaps in healthcare delivery threaten millions living with HIV across the continent.",
+      "link": "https://allafrica.com/stories/202612150433.html",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Trump's Florida G20 summit begins Monday with some notable absences\"?",
-      "answer": "World",
+      "question": "Which sector does this story belong to: \"Europe votes to develop independent astronaut programme\"?",
+      "answer": "Europe",
       "options": [
-        "Science",
-        "World",
+        "Tech/AI",
         "Entertainment",
-        "Crypto"
+        "Crypto",
+        "Europe"
       ],
-      "explanation": "Exclusions and absences of key heads of state undermine the cohesion of premier international economic forums.",
-      "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+      "explanation": "Europe is taking a major strategic leap toward space sovereignty independent of US partners.",
+      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
       "difficulty": "easy"
     },
     {
       "question": "Which of these was a Europe headline today?",
-      "answer": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "answer": "Zelensky says he is ready to step down if Russia ends the war",
       "options": [
-        "Serbia explosion death toll rises to 14 as thousands still displaced",
-        "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-        "Israel’s new government considers reversing Netanyahu’s renaming of October 7 war",
-        "Ekiti LG Poll: APC Sweeps All 38 Councils"
+        "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+        "Trump administration halts all FEMA disaster payments to Minnesota, New York Times reports",
+        "West Bengal Speaker’s conduct in appointment of Leader of the Opposition ‘very unfortunate’, says Calcutta HC",
+        "Zelensky says he is ready to step down if Russia ends the war"
       ],
-      "explanation": "Industrial or ammunition blasts causing mass casualties and displacement require extensive emergency response.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "explanation": "Significant diplomatic proposal offering a potential path toward ending the war in Ukraine.",
+      "link": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Nigeria: Nigeria Ranks As World's Second Deadliest Country As Jihadist Violence, Banditry \"?",
-      "answer": "Africa",
+      "question": "Which sector does this story belong to: \"Could Sudan’s war spill into a wider conflict in the Horn of Africa?\"?",
+      "answer": "World",
       "options": [
+        "Health",
         "World",
-        "Africa",
-        "Markets",
-        "Asia"
+        "America",
+        "Markets"
       ],
-      "explanation": "Assesses severe nationwide security threats and high mortality rates in Nigeria.",
-      "link": "https://allafrica.com/stories/202612140431.html",
+      "explanation": "Risk of regional destabilization involving Ethiopia, Egypt, and the Horn of Africa.",
+      "link": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
       "difficulty": "easy"
     }
   ],
