@@ -1,14 +1,28 @@
 {
-  "generated_at": "2026-12-15T21:54:50+00:00",
-  "total_articles": 229,
-  "disputed_articles": 1,
+  "generated_at": "2026-12-16T13:42:21+00:00",
+  "total_articles": 218,
+  "disputed_articles": 3,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "Africa: Africa Must Manufacture Its Own Research-Based Medicines",
-      "topic": "vaccines",
+      "title": "‘Political warfare’: Inside Russian ‘hybrid’ attacks in Europe",
+      "topic": "disinformation",
       "source": "rss",
-      "link": "https://allafrica.com/stories/202612150559.html",
+      "link": "https://www.france24.com/en/europe/20261216-political-warfare-inside-russian-hybrid-attacks-in-europe",
+      "fact_checks": []
+    },
+    {
+      "title": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+      "topic": "vaccine",
+      "source": "rss",
+      "link": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
+      "fact_checks": []
+    },
+    {
+      "title": "\"Not going to let the lies stand\": Nicolle Wallace fact checks Trump's Springfield claims at G20",
+      "topic": "fact-check",
+      "source": "rss",
+      "link": "https://www.primetimer.com/news/not-going-to-let-the-lies-stand-nicolle-wallace-fact-checks-trumps-springfield-claims-at-g20",
       "fact_checks": []
     }
   ]

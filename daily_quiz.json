@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Zelensky Says He Is Willing To Step Aside If Russia Ends War\"?",
-      "answer": "India",
-      "options": [
-        "Tech/AI",
-        "Middle East",
-        "Asia",
-        "India"
-      ],
-      "explanation": "Potential major concession that could reshape negotiations to conclude the conflict.",
-      "link": "https://www.ndtv.com/world-news/volodymyr-zelensky-says-he-is-ready-to-step-aside-if-russia-stops-war-12469826#publisher=newsstand",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Africa headline today?",
-      "answer": "Africa: Advanced HIV Disease - Why People Are Still Falling Through the Gaps in HIV Care",
-      "options": [
-        "iOS 27.3 gives Siri AI these 30+ new app actions, as revealed by Apple",
-        "Congress rejects 'War Department,' Hegseth's chosen name for the Pentagon",
-        "Who gets trusted access to frontier AI during a disease outbreak?",
-        "Africa: Advanced HIV Disease - Why People Are Still Falling Through the Gaps in HIV Care"
-      ],
-      "explanation": "Persistent gaps in healthcare delivery threaten millions living with HIV across the continent.",
-      "link": "https://allafrica.com/stories/202612150433.html",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Europe votes to develop independent astronaut programme\"?",
+      "question": "Which sector does this story belong to: \"Zelensky says he is ready to step down if Russia ends the war\"?",
       "answer": "Europe",
       "options": [
-        "Tech/AI",
-        "Entertainment",
-        "Crypto",
-        "Europe"
-      ],
-      "explanation": "Europe is taking a major strategic leap toward space sovereignty independent of US partners.",
-      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Europe headline today?",
-      "answer": "Zelensky says he is ready to step down if Russia ends the war",
-      "options": [
-        "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-        "Trump administration halts all FEMA disaster payments to Minnesota, New York Times reports",
-        "West Bengal Speaker’s conduct in appointment of Leader of the Opposition ‘very unfortunate’, says Calcutta HC",
-        "Zelensky says he is ready to step down if Russia ends the war"
+        "Europe",
+        "Sports",
+        "Asia",
+        "Health"
       ],
       "explanation": "Significant diplomatic proposal offering a potential path toward ending the war in Ukraine.",
       "link": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Tech/AI headline today?",
+      "answer": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+      "options": [
+        "LIVE: Commons statement on proposed BBC funding changes | BBC News",
+        "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+        "Putin gets a platform, Trump comes under scrutiny over G20 at Doral",
+        "Unrest challenges Lebanese government's pledge to disarm Hezbollah"
+      ],
+      "explanation": "Regulatory settlements are forcing major social media platforms to implement strict screen time limits for minors.",
+      "link": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Could Sudan’s war spill into a wider conflict in the Horn of Africa?\"?",
-      "answer": "World",
+      "question": "Which sector does this story belong to: \"States sue AI giants to halt ‘ultrahazardous’ AI development\"?",
+      "answer": "Tech/AI",
       "options": [
-        "Health",
         "World",
-        "America",
-        "Markets"
+        "Africa",
+        "Tech/AI",
+        "Middle East"
       ],
-      "explanation": "Risk of regional destabilization involving Ethiopia, Egypt, and the Horn of Africa.",
-      "link": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
+      "explanation": "Multi-state litigation against leading AI developers could drastically slow foundational AI development.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a America headline today?",
+      "answer": "Border Patrol agent charged with murder in killing of Alex Pretti",
+      "options": [
+        "Border Patrol agent charged with murder in killing of Alex Pretti",
+        "Every household to pay £150 levy to replace BBC licence fee, Burnham reveals | ITV News",
+        "146,000-year-old discovery reveals the hidden genius of ancient humans",
+        "AirPods Max 3: Everything to Expect"
+      ],
+      "explanation": "Criminal charges against a law enforcement officer during a high-profile immigration crackdown set a significant legal precedent.",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Canada's health-care system unprepared for major war, think-tank warns\"?",
+      "answer": "America",
+      "options": [
+        "Sports",
+        "Europe",
+        "Tech/AI",
+        "America"
+      ],
+      "explanation": "It exposes critical vulnerabilities in national infrastructure ahead of potential major global conflicts.",
+      "link": "https://www.cbc.ca/news/politics/health-care-war-ottawa-mobilization-9.7463258?cmp=rss",
       "difficulty": "easy"
     }
   ],

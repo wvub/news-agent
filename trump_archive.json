@@ -2,6 +2,595 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "9cf96693e4766dfb9e501f2942d93f2a",
+   "title": "Post-G20, Trump-Xi rapport and chip hints spark guarded optimism across Asia",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378354/post-g20-trump-xi-rapport-and-chip-hints-spark-guarded-optimism-across-asia",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Wed, 16 Dec 2026 13:30:11 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/8cf7c589-2c91-44b6-b398-e06198b552c1_86c9b450.jpg?itok=Dgtz6JEP&v=1797424085",
+   "summary_short": "Although the fourth and final meeting of 2026 between Donald Trump and Xi Jinping yielded no major deals, the US president’s cordiality and hint at easing chip ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "asia",
+    "chip",
+    "guarded",
+    "optimism",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.152,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "d1dd5f7e270df1646e5cdc5d91af0747",
+   "title": "Trump ends G20 saying Putin wants peace deal and that US open to agreeing AI guardrails if China does too – US politics live",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc0tNZnNBS243MnNORmVUbE9JME9TMmEySkNuRGJUQ0s3MDFSTmE0a05lZDE2LUFzd2NnZHAtVmRjeTI2dnNyM0QyV1NsVzJHTWgxX1dUU09xTmRyOWc5QjliRkpkMWk0Z05Wb2VtYU5pWHRwUDZfQWdOdlBqS2pVeWhwYk5ETWRiUzlRcHowVmo5QjZzMlV5U0JuUUI1MDJSRmVYc09WS0xsN2puSnRDdXNjeTBjRXdzNlgtcndsUExHUUhoTmM3a1lnejNRekt6dFBBcWI3ejREQ0dScXB1aw?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The Guardian",
+   "published": "Wed, 16 Dec 2026 12:50:03 GMT",
+   "image": "",
+   "summary_short": "Donald Trump concluded the G20 discussing potential peace deals with Russia and AI guardrails with China.",
+   "why": "International diplomacy involving Russia, China, and the US shapes global stability and tech governance.",
+   "effect": "Global superpowers navigate peace talks and potential AI guardrails.",
+   "impact": "🔴 High",
+   "category": "International Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agreeing",
+    "china",
+    "deal",
+    "ends",
+    "guardrails"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.112,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "a9e2e6382516cbd02211c6d7a42ac221",
+   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+   "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Wed, 16 Dec 2026 12:44:33 GMT",
+   "image": "",
+   "summary_short": "Falling token prices and reduced stablecoin reserves are eroding billions in crypto wealth tied to Donald Trump's family.",
+   "why": "Impacts family wealth tied to controversial cryptocurrency ventures.",
+   "effect": "Affects the financial standing of Donald Trump's family cryptocurrency project, World Liberty Financial.",
+   "impact": "🟡 Medium",
+   "category": "Cryptocurrency",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "crypto",
+    "family",
+    "trump",
+    "billions",
+    "evaporating"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "38d9cf1dedeaa78f7c5461ed6e0e70e6",
+   "title": "China, US agree to cooperate on chips in Xi-Trump talks",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmNERm9QM1lvRWRGdUYxbklpeXc2N1R0bHBKRmUxQ21wWTJ3MU1pRmxpbEd3Y0pYNm43aUh5VEV2d1JEMGtna1FxZk94blI3U1FhRUNxMjZJcHdjODZmVTJ1cFQ4bG8yR3BwRFZvZVNmQk8yaWpJRmhxN3BMeF9HUFlDU1BRVmZIdndjdWtIM0lxMGlLcTZhTw?oc=5",
+   "sector": "Asia",
+   "source": "google_news",
+   "source_name": "CNA",
+   "published": "Wed, 16 Dec 2026 12:20:02 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agree",
+    "china",
+    "chips",
+    "cooperate",
+    "talks"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "24474fd9d607332720b2b9287d5ad3fc",
+   "title": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVnRMZldBcUtlVTZIOHVPMVlJZk56czRTa2pSeVRqRGVnU1VmX2xsOXZfcVRfV09wQU84aDRiV2dnNXdMZVp1V2hRdTNMS0dtRGRyM0Rsd1ZBU3FuNGhaWDgtckNMcVl1UUhvSUtzNEpoWnQ0RUQ5eHJMeVl2ZWM4R0dHSjhSMWVsRjNqcmgwenJ4cVc5ZUlKampB?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "USA Today",
+   "published": "Wed, 16 Dec 2026 10:07:00 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "comes",
+    "doral",
+    "gets",
+    "platform",
+    "putin"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "9e5ac46c447ac8ee89bf05f84cff1f7c",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Wed, 16 Dec 2026 10:02:36 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
+   "summary_short": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "closes",
+    "deal",
+    "putin",
+    "saying",
+    "summit"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.006,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "c649a5a56da286e204fc0b81d98e1253",
+   "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 16 Dec 2026 05:00:00 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8060x5373+0+0/resize/8060x5373!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F17%2Fcf034ca94f669830b3f203731122%2Fap26344759228710.jpg",
+   "summary_short": "A firm tied to Howard Lutnick has secured secretive Pentagon funding via government backing.",
+   "why": "Financial ties between government officials and secretive Pentagon-backed firms raise transparency concerns.",
+   "effect": "Firms like USA Rare Earth receive significant federal and Wall Street backing.",
+   "impact": "🟡 Medium",
+   "category": "Government Corruption",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "firm",
+    "lutnick",
+    "customer",
+    "pentagon-funded",
+    "screwed-up"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.08,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "89e697c1d3204fea40514e754a3c9558",
+   "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 16 Dec 2026 04:09:36 -0500",
+   "image": "",
+   "summary_short": "A Border Patrol agent was charged with murder over the killing of Alex Pretti during an immigration crackdown.",
+   "why": "Criminal charges against a law enforcement officer during a high-profile immigration crackdown set a significant legal precedent.",
+   "effect": "Border Patrol agents and immigrants are affected by shifting accountability standards under immigration policy.",
+   "impact": "🔴 High",
+   "category": "Law Enforcement",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agent",
+    "alex",
+    "border",
+    "charged",
+    "killing"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "1c15e06e794ded9a09d5d2671257e841",
+   "title": "Howard Lutnick: Donald Trump’s hard-charging dealmaker in the hot seat over Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2w3Q2E3dDcwVlJsUlpKU0dfd0lEbjhIZXNRZmhKRFRya3l5TzBucnF3RlhpTUJJaTdPQmxLb1QxemRsWEp5TUc2WWtlcEpzdDZIc2dSazJ5TlV5Z0huN25DWFFfb0JMcDQzdTFQM3BXZVFxc1RDd1lBek5NVXROQ2p3T20?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "Financial Times",
+   "published": "Wed, 16 Dec 2026 06:01:10 GMT",
+   "image": "",
+   "summary_short": "Howard Lutnick is under scrutiny as a key Trump dealmaker handling technology and economic policies.",
+   "why": "It highlights key government figures managing high-stakes technology and trade issues.",
+   "effect": "Howard Lutnick faces intense scrutiny regarding Nvidia and administration trade deals.",
+   "impact": "🟡 Medium",
+   "category": "Government Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "dealmaker",
+    "donald",
+    "hard-charging",
+    "howard",
+    "lutnick"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "9a11d9cc4b4b0158131314a91e0963ca",
+   "title": "Trump told Xi he was ‘willing to export’ more chips to China, Beijing’s foreign ministry says",
+   "link": "https://www.msn.com/en-us/news/other/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijings-foreign-ministry-says/ar-AA2jH6Wc",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Wed, 16 Dec 2026 05:16:23 GMT",
+   "image": "",
+   "summary_short": "US President Donald Trump “expressed that the United States was willing to export more chips to China” during his Tuesday evening talks with Chinese leader Xi J",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "chips",
+    "export",
+    "trump",
+    "willing"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.229,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "5d50d37fe9b513cfec5e7ce1ce4d4a8e",
+   "title": "\"Not going to let the lies stand\": Nicolle Wallace fact checks Trump's Springfield claims at G20",
+   "link": "https://www.primetimer.com/news/not-going-to-let-the-lies-stand-nicolle-wallace-fact-checks-trumps-springfield-claims-at-g20",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Wed, 16 Dec 2026 04:48:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.DyqSEU5sCmtfUOnfaseRew&pid=News",
+   "summary_short": "MS NOW host Nicolle Wallace cut off a broadcast of President Donald Trump's speech at the G20 Summit to fact-check his claims about the migrant community in Spr",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "claims",
+    "nicolle",
+    "springfield",
+    "trump",
+    "wallace"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "bf8a9b47058d6b8fbf593ecd62c631ff",
+   "title": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China",
+   "link": "https://www.msn.com/en-us/news/other/china-s-xi-jinping-says-donald-trump-told-him-the-us-could-export-more-computing-chips-to-china/ar-AA2jFL4V",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News on MSN",
+   "published": "Wed, 16 Dec 2026 04:42:51 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Edg8KJq7ryDp4sWL1xnW_Q&pid=News",
+   "summary_short": "U.S. President Donald Trump told Chinese President Xi Jinping at the Group of 20 summit that the United States is willing to export more computing chips to Chin",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "chips",
+    "computing",
+    "donald",
+    "export"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.312,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "9f6efb01e4ee5145302e8ecaa3043223",
+   "title": "Live updates: Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
+   "link": "https://apnews.com/live/trump-politics-congress-updates-12-16-2026",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Wed, 16 Dec 2026 04:26:00 GMT",
+   "image": "",
+   "summary_short": "Trump gives Xi the VIP treatment at G20, Trump says ‘there’s no corruption' when asked about hosting G20 at his resort, Trump administration asks an appeals cou",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "gives",
+    "treatment",
+    "followed",
+    "little"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.026,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "7df6876416b09670da153045d74b8d7a",
+   "title": "Donald Trump Jokes ‘Carpet Is Ruined’ After Walking on It With Indian PM",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/donald-trump-jokes-carpet-ruined-110735852.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Wed, 16 Dec 2026 03:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wdkjTM6MOcw99Jg9a6wR3Q&pid=News",
+   "summary_short": "Donald Trump had an amusing reaction to the condition of the white carpet in a replica of the Oval Office at his Florida resort. While giving Indian Prime Minis",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "carpet",
+    "donald",
+    "indian",
+    "trump",
+    "jokes"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "f05037ffa65b12ab28e91dbc02c0a5c3",
+   "title": "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDJOa1dEZU5lSWxrOUQ2bGVWcGgteURtN2JJd1VIemZVVG9MYlZ0Q21mTW1Cd0hOTlhLME5ZZVFXek1SaUtLV0F1QU1vZEVxNk9wX053Y2luYU1QVXN4alFvQ3JBZjBQNXR1UTI1Q3JvRDUwZlI3aEU1SVUyMGkyVkxKcENNaE0?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Wed, 16 Dec 2026 02:12:45 GMT",
+   "image": "",
+   "summary_short": "At the conclusion of the G20 summit, Donald Trump publicly blamed Ukrainian President Zelensky for the ongoing war.",
+   "why": "Shifts geopolitical narratives regarding blame for the Ukraine conflict.",
+   "effect": "Affects US-Ukraine relations and international diplomatic alignment on the war.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "blames",
+    "ends",
+    "summit",
+    "trump",
+    "ukraine"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "ec81bf45aeb9f0b64f2b76830fe30af8",
+   "title": "G20 exposes rifts between Trump and allies on Russia",
+   "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Wed, 16 Dec 2026 01:44:27 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
+   "summary_short": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "allies",
+    "exposes",
+    "rifts",
+    "russia",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "f8ab00fd13e8b00b54d56c05488d54e6",
+   "title": "Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkZPVEMxZVdWQ1lVUG5nY0t5RFVwZW9UOXBEUHNqZ2pxc2VITmhabFRaUWVocXJzbmxydlYycTY2dkxFQXdwZksxaUtHb3FCV1pvWGU4dFI4bFdJMFVySEpmdmhTS3VwRFlubW9NVTh6dnl2bG96cjVUdl9RdW4xTQ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "CNN",
+   "published": "Wed, 16 Dec 2026 01:02:00 GMT",
+   "image": "",
+   "summary_short": "During a G20 news conference, Donald Trump deflected corruption questions and echoed pro-Putin talking points.",
+   "why": "Shapes international diplomatic discourse and US foreign policy stances.",
+   "effect": "Affects US relations with Russia and international perceptions of American leadership.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bristles",
+    "conference",
+    "corruption",
+    "offers",
+    "point"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "68bed39636cd3bc2fcf76bd81285b974",
+   "title": "Hillary Clinton Mocks Donald Trump at G20 With Cartoon Depicting POTUS as Santa Giving Putin Gifts",
+   "link": "https://www.aol.com/articles/hillary-clinton-mocks-donald-trump-083254000.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AOL",
+   "published": "Wed, 16 Dec 2026 00:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FcKBqT559HjPC_GjYLkcDw&pid=News",
+   "summary_short": "Ten years after the 2016 U.S. presidential election, Hillary Clinton is still holding President Donald Trump to account. In an X post on Tuesday, December 15, t",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "clinton",
+    "donald",
+    "hillary",
+    "trump",
+    "cartoon"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "751ad064dc99405d17e6db3683be67f9",
+   "title": "Jimmy Kimmel Recounts All of Trump’s ‘Prestigious, Made-Up Awards’",
+   "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-donald-trump-prestigious-made-up-awards-1235676888/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Rolling Stone",
+   "published": "Wed, 16 Dec 2026 00:12:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.JTcu6Wjj3XTzuz9ueF2mkQ&pid=News",
+   "summary_short": "Jimmy Kimmel recounted all of the \"prestigious, made-up awards\" that have been given to Donald Trump on 'Jimmy Kimmel Live.' ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "jimmy",
+    "kimmel",
+    "awards",
+    "made-up",
+    "prestigious"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "49958ad0d03d33f469828ed4c6965262",
+   "title": "Donald Trump’s G20 entrance music inspires a symphony of snark",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-s-g20-entrance-music-inspires-a-symphony-of-snark/ar-AA2jExeM",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Wed, 16 Dec 2026 00:03:38 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ZaujbgcNzosK8Wc8tzGB4g&pid=News",
+   "summary_short": "“The SNL skits write themselves,” one critic of many mocked on social media.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "entrance",
+    "inspires",
+    "music",
+    "snark"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.267,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "7db3f660d6f620a568074adfea3d04e5",
+   "title": "“He charges world leaders”: Kaitlan Collins takes a shot at POTUS Donald Trump in an X post after their fierce exchange at G20 Summit",
+   "link": "https://www.primetimer.com/news/kaitlan-collins-takes-a-shot-at-potus-donald-trump-in-an-x-post-after-their-fierce-exchange-at-g20-summit",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Tue, 15 Dec 2026 23:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.cE5cSWfcUkOPi8eC11s_nQ&pid=News",
+   "summary_short": "Kaitlan Collins calls out Donald Trump over his G20 resort decision after their heated exchange, as the president also addresses AI regulations and China’s role",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "collins",
+    "donald",
+    "exchange",
+    "kaitlan",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
    "id": "f282c317ee7b8194f9e0d5a2950f2c86",
    "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
    "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
@@ -38,11 +627,11 @@
    "source_name": "Ars Technica",
    "published": "Tue, 15 Dec 2026 19:44:38 +0000",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae-500x372.png",
-   "summary_short": "Cases of the parasitic flies have tripled since the start of November.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "Texas lawmakers urge Donald Trump to initiate a fast-track federal response to contain a surge in destructive screwworm cases.",
+   "why": "Screwworm outbreak poses agricultural threats to livestock, prompting urgent federal emergency policy requests.",
+   "effect": "Affects livestock farmers in Texas, agricultural supply chains, and federal policy.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Agricultural Crisis",
    "topics": [
     "Donald Trump"
    ],
@@ -311,6 +900,34 @@
    "first_seen": "2026-12-15T21:54:11+00:00"
   },
   {
+   "id": "3e21070f83cf687b42a4de6006b87eed",
+   "title": "Trump administration to extend Obamacare enrollment period, WSJ reports",
+   "link": "https://www.msn.com/en-us/money/general/trump-administration-to-extend-obamacare-enrollment-period-wsj-reports/ar-AA2jDxGa",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Reuters on MSN",
+   "published": "Tue, 15 Dec 2026 15:07:06 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.zuZi4Zzeu50JPCLCCjOpbg&pid=News",
+   "summary_short": "Dec 15 (Reuters) - The Trump administration will extend the enrollment period for Affordable Care Act health plans after insurers and insurance agents complaine",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "enrollment",
+    "extend",
+    "period",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.15,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
    "id": "d38cf5f2a9ef5c215ccc0674c483426e",
    "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
    "link": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
@@ -368,6 +985,34 @@
    "first_seen": "2026-12-15T21:54:11+00:00"
   },
   {
+   "id": "754e011c5b29fdccde5cc8e2df5bb60e",
+   "title": "Trump administration extends Obamacare enrollment deadline",
+   "link": "https://www.politico.com/news/2026/12/15/trump-administration-extends-obamacare-enrollment-deadline-01212891",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico",
+   "published": "Tue, 15 Dec 2026 13:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7tEtIzFt938JybwYLvDrbA&pid=News",
+   "summary_short": "The Centers for Medicare and Medicaid Services plans to extend the deadline for 2027 Affordable Care Act enrollment to Dec. 22 for coverage starting Jan. 1, acc",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "deadline",
+    "enrollment",
+    "administration",
+    "extends",
+    "obamacare"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
    "id": "88dd3817ca268c6358434e97761607ec",
    "title": "PHOTOS: Tinubu, First Lady Attend Trump’s G20 Dinner In Florida",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObTJHM28wX2k2LTQwSk9BLWktVG0xVHR3WGZTdkFZNUlmQUkzb2hBZGZtWDAxY3pLLTZsMXFNRXVsQTltd2RjMkNwbGREcGRYZjhNTHJlcUZ4NVdmZUFqQ1hKb0lZdEZZY3JfUHQ1ZHMtWDFKMDRjZVlUMVVlUEFJTmFlRjRxc3pqTlQ3MnVmdDF0eWFQZWFSa3ZNSEJoaFox?oc=5",
@@ -394,6 +1039,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.25,
    "first_seen": "2026-12-15T21:54:11+00:00"
+  },
+  {
+   "id": "4527763ed398c14d701fe6c7b04fb9af",
+   "title": "President Donald Trump opens his speech to world leaders at the G20 banquet with a joke about his marriage to Melania Trump: ‘My wife did not like that joke very much’",
+   "link": "https://www.wonderwall.com/politics/president-donald-trump-opens-speech-world-leaders-g20-banquet-joke-about-marriage-melania-trump/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Tue, 15 Dec 2026 13:38:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.9J9HYYmzqPjVK3mmXzOiGQ&pid=News",
+   "summary_short": "President Donald Trump opened his speech to world leaders at the G20 banquet with a joke about his marriage to Melania Trump.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "joke",
+    "banquet",
+    "donald",
+    "leaders"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.26,
+   "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
    "id": "05ed95792fcc069acfc6dc5dba51d52d",
@@ -761,6 +1434,34 @@
    "first_seen": "2026-12-14T17:43:07+00:00"
   },
   {
+   "id": "8029aaa912f723a8bb07717ff17de381",
+   "title": "Donald Trump faces revolt from key conservative allies over FISA",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-faces-revolt-from-key-conservative-allies-over-fisa/ar-AA2jCAw8",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Tue, 15 Dec 2026 10:19:05 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.cc9604004defd1c57a63eaade143a37a&pid=News",
+   "summary_short": "Trump has urged Congress to renew FISA, but not all Republicans in Congress are on board.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "fisa",
+    "trump",
+    "allies",
+    "congress",
+    "conservative"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
    "id": "0c3b95458900cb4b86b4311abc62d0da",
    "title": "Trump administration cuts FEMA disaster aid to Minnesota",
    "link": "https://www.msn.com/en-us/news/other/trump-administration-cuts-fema-disaster-aid-to-minnesota/ar-AA2jCsWa",
@@ -815,6 +1516,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.15,
    "first_seen": "2026-12-15T21:54:11+00:00"
+  },
+  {
+   "id": "66d382b6be33a23fe98f89181ca8de5a",
+   "title": "12 Republican states join Trump critics to sue administration over prediction markets",
+   "link": "https://www.msn.com/en-us/news/other/12-republican-states-join-trump-critics-to-sue-administration-over-prediction-markets/ar-AA2jyqwM",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Tue, 15 Dec 2026 09:13:03 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.h9vULvFmE0hVjwcdxpJeDw&pid=News",
+   "summary_short": "A dozen Republican-run states teamed up with staunch critics of President Donald Trump to sue his administration on Monday, claiming that new federal regulation",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "critics",
+    "markets",
+    "prediction",
+    "states"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
    "id": "672d5e2a9a0c1a9e89073838fb0cd950",
@@ -930,6 +1659,35 @@
    "first_seen": "2026-12-15T21:54:11+00:00"
   },
   {
+   "id": "c1fad9b57dd849c613e756c547ab332d",
+   "title": "Trump hails Russia-Ukraine holiday ceasefire, says ‘tremendous hatred’ between Putin and Zelensky stands in way of peace deal",
+   "link": "https://www.msn.com/en-in/news/world/trump-hails-russia-ukraine-holiday-ceasefire-says-tremendous-hatred-between-putin-and-zelensky-stands-in-way-of-peace-deal/ar-AA2jBUVQ?ocid=BingNewsVerp",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Hindustan Times on MSN",
+   "published": "Tue, 15 Dec 2026 07:54:29 GMT",
+   "image": "",
+   "summary_short": "Trump said personal animosity between the Russian and Ukrainian leaders is making peace negotiations difficult.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "peace",
+    "trump",
+    "ceasefire",
+    "deal",
+    "hails"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.042,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
    "id": "a4640541087da5990a889ceebd1a8c4f",
    "title": "Trump administration settles with federal employee unions over mass layoffs",
    "link": "https://www.baltimoresun.com/2026/12/15/trump-administration-settles-with-federal-employee-unions-over-mass-layoffs/",
@@ -955,6 +1713,34 @@
    ],
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.214,
+   "first_seen": "2026-12-15T21:54:11+00:00"
+  },
+  {
+   "id": "cf2382f3a6cbac0549c73a632114af61",
+   "title": "Trump Administration Agrees To Limits On Its Mass Layoff Plans",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-agrees-to-limits-on-its-mass-layoff-plans/ar-AA2jxWWv",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Tue, 15 Dec 2026 05:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.viXIToPGnOikEjYjfCa0_A&pid=News",
+   "summary_short": "Though the deal won’t undo past cuts, federal employees who were already let go would get preference to be rehired.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "agrees",
+    "layoff",
+    "limits",
+    "mass"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
    "first_seen": "2026-12-15T21:54:11+00:00"
   },
   {
@@ -984,6 +1770,34 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.135,
    "first_seen": "2026-12-15T21:54:11+00:00"
+  },
+  {
+   "id": "914a7f25086873602c9ae01e8f9bb96b",
+   "title": "Minnesota leaders demand answers after Trump administration halts FEMA aid",
+   "link": "https://www.startribune.com/fema-disaster-aid-halt-minnesota-tim-walz-donald-trump/601945587",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Star Tribune",
+   "published": "Tue, 15 Dec 2026 02:33:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.bC3Pu6FELPxxTgFrlUkk-Q&pid=News",
+   "summary_short": "A year ago, Trump sent an armed militia that killed two of our neighbors in the streets,” Walz posted on X. “Today, he’s jeopardizing our safety again - pulling",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "fema",
+    "trump",
+    "administration",
+    "answers",
+    "demand"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
    "id": "9d9dc5c62950b82e3ef01348465bd18e",
@@ -1354,34 +2168,6 @@
    "first_seen": "2026-12-14T17:43:07+00:00"
   },
   {
-   "id": "cf2382f3a6cbac0549c73a632114af61",
-   "title": "Trump Administration Agrees To Limits On Its Mass Layoff Plans",
-   "link": "https://www.msn.com/en-us/news/other/trump-administration-agrees-to-limits-on-its-mass-layoff-plans/ar-AA2jxWWv",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "HuffPost on MSN",
-   "published": "Mon, 14 Dec 2026 16:50:31 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.viXIToPGnOikEjYjfCa0_A&pid=News",
-   "summary_short": "Though the deal won’t undo past cuts, federal employees who were already let go would get preference to be rehired.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "agrees",
-    "layoff",
-    "limits",
-    "mass"
-   ],
-   "sentiment_label": "Negative 😞",
-   "sentiment_score": -0.25,
-   "first_seen": "2026-12-15T21:54:11+00:00"
-  },
-  {
    "id": "fc4d8debc718bcd0172c83e1ede8f9f8",
    "title": "Trump tells G20: Iran cannot have nuclear weapon",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-iran-cannot-have-nuclear-weapon",
@@ -1662,6 +2448,35 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.136,
    "first_seen": "2026-12-15T21:54:11+00:00"
+  },
+  {
+   "id": "9384fc595b95a129610289b5e65731cf",
+   "title": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
+   "link": "https://www.msn.com/en-us/news/other/russian-confirms-ukraine-ceasefire-over-christmas-new-year-holidays/ar-AA2jwIH2",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Mon, 14 Dec 2026 11:22:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.2de55818eb9a16e40382e59ddb2a295b&pid=News",
+   "summary_short": "Russia declared a holiday ceasefire Monday, which Ukraine looks set to accept as President Trump pushes to end the conflict.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "ukraine",
+    "christmas",
+    "confirms",
+    "holidays"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-14T17:43:07+00:00"
   },
   {
    "id": "fd2aab38f5e1ccd69a03e2df4383a17e",
@@ -2085,35 +2900,6 @@
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
-   "first_seen": "2026-12-14T17:43:07+00:00"
-  },
-  {
-   "id": "9384fc595b95a129610289b5e65731cf",
-   "title": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
-   "link": "https://www.msn.com/en-us/news/other/russian-confirms-ukraine-ceasefire-over-christmas-new-year-holidays/ar-AA2jwIH2",
-   "sector": "World",
-   "source": "rss",
-   "source_name": "CBS News on MSN",
-   "published": "Mon, 14 Dec 2026 06:15:29 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.19HYJNKzqf9QQG81GE8NNg&pid=News",
-   "summary_short": "Russia declared a holiday ceasefire Monday, which Ukraine looks set to accept as President Trump pushes to end the conflict.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "ceasefire",
-    "ukraine",
-    "christmas",
-    "confirms",
-    "holidays"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.068,
    "first_seen": "2026-12-14T17:43:07+00:00"
   },
   {
