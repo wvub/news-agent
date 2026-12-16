@@ -1,28 +1,35 @@
 {
-  "generated_at": "2026-12-16T13:42:21+00:00",
-  "total_articles": 218,
-  "disputed_articles": 3,
+  "generated_at": "2026-12-16T22:19:29+00:00",
+  "total_articles": 225,
+  "disputed_articles": 4,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "‘Political warfare’: Inside Russian ‘hybrid’ attacks in Europe",
+      "title": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?",
       "topic": "disinformation",
       "source": "rss",
-      "link": "https://www.france24.com/en/europe/20261216-political-warfare-inside-russian-hybrid-attacks-in-europe",
+      "link": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
       "fact_checks": []
     },
     {
-      "title": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
-      "topic": "vaccine",
+      "title": "Is Europe ready to fight a hybrid war?",
+      "topic": "disinformation",
       "source": "rss",
-      "link": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
+      "link": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
       "fact_checks": []
     },
     {
-      "title": "\"Not going to let the lies stand\": Nicolle Wallace fact checks Trump's Springfield claims at G20",
-      "topic": "fact-check",
+      "title": "CDC points to past failures on vaccines. Data shows it's not improving",
+      "topic": "vaccines",
+      "source": "google_news",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRU90OC1BZEg1ZjNqaU9xZng3cmNxMEstYmV0bE1mVkVpbFhDaGlrYTNFMGFZeTloblVJSWhHd0Q3WFlMZGVRSnJmaXB2MzZOc3NuVWtnVmU1czVjNGNnSUF1bEdMUVV6R09nb0VPdk1vX1dzc3hVaDRTaFlRbE13akJ3aUdzVkhGdGwzMnJSeWMzWVRxOVZET3QzT3plOW9zUV8yOTZNejZ3S3l5Wlh5d3NR?oc=5",
+      "fact_checks": []
+    },
+    {
+      "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+      "topic": "vaccination",
       "source": "rss",
-      "link": "https://www.primetimer.com/news/not-going-to-let-the-lies-stand-nicolle-wallace-fact-checks-trumps-springfield-claims-at-g20",
+      "link": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
       "fact_checks": []
     }
   ]

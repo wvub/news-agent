@@ -2,6 +2,430 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "93db6591d90d11d36647e00e4a7bab32",
+   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Wed, 16 Dec 2026 21:50:42 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+   "summary_short": "The US Supreme Court agreed to review the $83 million defamation judgment against Donald Trump awarded to E. Jean Carroll.",
+   "why": "Supreme Court review could redefine presidential immunity limits concerning civil defamation judgments.",
+   "effect": "Affects Donald Trump, E. Jean Carroll, and legal standards for executive liability.",
+   "impact": "🔴 High",
+   "category": "Legal Affairs",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "carroll",
+    "jean",
+    "court",
+    "judgement",
+    "review"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "a7d943b198aeda2229748e6a1e0cd1e9",
+   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Wed, 16 Dec 2026 21:29:28 GMT",
+   "image": "",
+   "summary_short": "Dr. Oz missed an ethics deadline and sold hospital bonds on the same day as a federal funding announcement.",
+   "why": "Involves ethics violations by a high-profile government official in a key administration role.",
+   "effect": "Affects public trust in the Trump administration's healthcare oversight and Dr. Oz's political standing.",
+   "impact": "🟡 Medium",
+   "category": "Political Ethics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "federal",
+    "announcement",
+    "bonds",
+    "deadline",
+    "ethics"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "97be64ff246435113bd314349b25fc97",
+   "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+   "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Wed, 16 Dec 2026 20:59:38 +0000",
+   "image": "",
+   "summary_short": "The Supreme Court will consider a DOJ petition seeking to overturn an $83.3 million defamation award against Donald Trump.",
+   "why": "Tests the boundaries of the Westfall Act and government intervention in shielding officials from civil liabilities.",
+   "effect": "Affects the US Department of Justice, executive branch legal protections, and Donald Trump.",
+   "impact": "🔴 High",
+   "category": "Legal Affairs",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "court",
+    "defamation",
+    "push",
+    "review",
+    "shield"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.33,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "a474928b77b0cf56ab391bab714d4968",
+   "title": "Trump ramps up pressure on Cuba’s leaders | DW News",
+   "link": "https://www.youtube.com/watch?v=53WgLzbOoHY",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-16T20:30:09+00:00",
+   "image": "https://i2.ytimg.com/vi/53WgLzbOoHY/hqdefault.jpg",
+   "summary_short": "US President Donald Trump ramped up pressure and threatened military intervention against Cuba.",
+   "why": "Escalates diplomatic and potential military tensions between the US and Cuba.",
+   "effect": "Cuban leadership and US-Cuba diplomatic relations face mounting pressure and threats.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "leaders",
+    "pressure",
+    "ramps"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.017,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "0af04d3b6102bdc594ed0d560620c2aa",
+   "title": "Democratic Representative Chris Deluzio sits down with Al Jazeera | This is America",
+   "link": "https://www.youtube.com/watch?v=GM6mx2tjOLg",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-16T20:30:08+00:00",
+   "image": "https://i4.ytimg.com/vi/GM6mx2tjOLg/hqdefault.jpg",
+   "summary_short": "Democratic Representative Chris Deluzio discussed congressional plans to rein in President Donald Trump.",
+   "why": "Signals upcoming legislative clashes between Congress and the executive branch.",
+   "effect": "US lawmakers and the presidency prepare for political showdowns over past policies.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democratic",
+    "jazeera",
+    "america",
+    "chris",
+    "congress"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.01,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "6f6c4e2290c812fb3c7afe4ab8569dca",
+   "title": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
+   "link": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-16T19:34:00Z",
+   "image": "",
+   "summary_short": "The US Supreme Court agreed to hear Donald Trump's appeal regarding an $83 million defamation judgment awarded to writer E. Jean Carroll. The ruling will determine if the former president remains liable for damages.",
+   "why": "It tests presidential legal immunity and damages liability at the nation's highest court.",
+   "effect": "Affects Donald Trump and E. Jean Carroll regarding an $83 million defamation judgment.",
+   "impact": "🟡 Medium",
+   "category": "Legal Proceedings",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "appeal",
+    "carroll",
+    "case",
+    "court",
+    "hear"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "d3c59fe64d442d2b28019d959551dee2",
+   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUsxT2dRYzFMOG9SWTZZWXZUVFl5d0trOG1Xa2F3eU9SVUhOWld5cEdCNmpOVXlobXlNOFhPSFc1RVVvMzdfSFJVbDR2MndHNkowekh3VkpMRzNnNkpfSEowYU1CcWRkV2tLZ2s0eWNCekg1eFlybE5HQl91TnNXejlRNFpWY3dPb2VmeWhreXRUektqRVdHOdIBngFBVV95cUxPMV9YYVlwaC1nYWlrdFppVFdqWWVHc3lEdEIxblNJRERxTVVXRnJ1dENISDFSeTRlWmd4MUxDYXR0b0J5M0hEM2NNcWNaVHF5TUphMGp5WUtWdFk1SEpnTHdHckU5SHlKbDVnbm1aeVVjSEdlZ1ZMWUFWZ01pYU5aVzNHLTZQdWh1NmVZNVlIak1Wb3ZxczhLcEJDbGV0QQ?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "CNBC",
+   "published": "Wed, 16 Dec 2026 18:28:36 GMT",
+   "image": "",
+   "summary_short": "Commentator Jeanine Pirro criticized JPMorgan Chase and Capital One for closing Donald Trump's accounts while acknowledging no laws were violated. The remarks renewed discussion regarding political debanking.",
+   "why": "Debates over political debanking affect commercial banking practices, regulatory standards, and political figures.",
+   "effect": "Affects major financial institutions, political candidates, and commercial banking regulatory policies.",
+   "impact": "🟡 Medium",
+   "category": "Banking Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "broken",
+    "capital",
+    "chase",
+    "debanking",
+    "jpmorgan"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.4,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "0fdf644d51d4292ff76ae551413a44fc",
+   "title": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Wed, 16 Dec 2026 18:26:21 GMT",
+   "image": "",
+   "summary_short": "Ukraine and Russia completed a prisoner swap of 1,000 personnel observed by US envoys Witkoff and Kushner.",
+   "why": "Major prisoner exchanges signal diplomatic communication channels and potential momentum toward conflict resolution.",
+   "effect": "Affects Ukrainian and Russian service members, their families, and ongoing peace negotiations.",
+   "impact": "🔴 High",
+   "category": "Prisoner Exchange",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "gaze",
+    "kushner",
+    "prisoners",
+    "russia",
+    "swap"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "eb69de1af5980a7ec451db73c376b6e8",
+   "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "Bloomberg",
+   "published": "Wed, 16 Dec 2026 17:00:12 GMT",
+   "image": "",
+   "summary_short": "The US dollar reached its highest level since tariffs were unveiled in early 2025.",
+   "why": "Major currency movement driven by presidential trade policy.",
+   "effect": "Global currency markets and international trade balances react to a stronger dollar.",
+   "impact": "🔴 High",
+   "category": "Currency Market",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "dollar",
+    "highest",
+    "since",
+    "tariffs",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "e737d2001d0d804fc27269be9f1a6bb2",
+   "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 16 Dec 2026 11:45:02 -0500",
+   "image": "",
+   "summary_short": "An analysis explores the institutional dynamics and policy battles expected between a Democratic-controlled Congress and a Trump White House. The balance of power will shape legislative and oversight agendas.",
+   "why": "Divided government powers determine legislative passage, federal appointments, and executive oversight.",
+   "effect": "Affects the US executive branch, federal legislative priorities, and American citizens.",
+   "impact": "🔴 High",
+   "category": "US Governance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "house",
+    "congress",
+    "democrat-controlled",
+    "trump",
+    "white"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.051,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "50324692bd4553ec9a20367b27d54ff3",
+   "title": "China says Trump pledged chips, slammed Taiwan during Xi dinner",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG1lU0JPcDczWm5BS3cyNWxzaXpZemMtWE8tbGR4Wk1jVkFNcGdNT2pKakZhNnYxdno3MC1XT1pUcHUyYmQ5c0xXYTVEX3ZNdm1pTi1XeGk5ZlhvUy1KU1RxSm43VDlrbnoyVVdRdExqdVYxbUIwQjBCeFRvM0hySjlDS1JseVY0OUxVeTA4UGE1U2ZWYkRKeQ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Politico",
+   "published": "Wed, 16 Dec 2026 16:42:00 GMT",
+   "image": "",
+   "summary_short": "China stated that Trump pledged chips and criticized Taiwan during a dinner with Xi.",
+   "why": "Signals geopolitical friction between superpowers over technology and Taiwan.",
+   "effect": "US-China relations and Taiwanese semiconductor industry face diplomatic pressure.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "chips",
+    "dinner",
+    "pledged",
+    "slammed"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "ba4eeda76017788715b7c8cd71e3f207",
+   "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdWNNMWR5aHY1MDFfb0Z4NXQ3Z3hhbzFnYjBuSkVQNmxrYWZKQ2FGOUpqeTVvMGswek03d0M2bTVTci05MHFFWmJVOW1temotOURNREZVMEdwYWdKV0hob2dNNm5ub0hfc2JGQ2gtN1J5Q3NUY3VYbFpHVDU5WFFFakhaVFBEcEh3TmZTZkMyeHZoM3ozVWdLOG1OOElqMDBQbmlKS2NCOEZETU0?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "AP News",
+   "published": "Wed, 16 Dec 2026 16:24:00 GMT",
+   "image": "",
+   "summary_short": "French President Macron criticized Trump's statements on Ukraine as President Zelenskyy sought air defense support in Paris.",
+   "why": "Diverging Western approaches over Ukraine military aid strain transatlantic alliance cohesion.",
+   "effect": "Affects Franco-American relations, Ukrainian defense capabilities, and NATO diplomatic consensus.",
+   "impact": "🔴 High",
+   "category": "Diplomatic Tensions",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "defense",
+    "help",
+    "macron",
+    "missile",
+    "paris"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "26fbf44271685a1bd07bdca969474c79",
+   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Wed, 16 Dec 2026 14:22:58 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+   "summary_short": "Over 2,000 prisoners of war were exchanged between Russia and Ukraine in Belarus with US envoys present.",
+   "why": "The largest prisoner exchange of the war represents significant diplomatic engagement involving foreign mediators.",
+   "effect": "Directly impacts over 2,000 prisoners of war, their families, and wartime diplomacy.",
+   "impact": "🔴 High",
+   "category": "Prisoner Exchange",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "largest",
+    "attend",
+    "envoys",
+    "kushner",
+    "prisoner"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.6,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "4df8d424802e23da956ef5d3aa0c5577",
+   "title": "Mexican President Corrects Trump After He Refers to Her as ‘A Great Ballet Dancer’: ‘I Studied for a Doctorate’",
+   "link": "https://www.msn.com/en-us/news/other/mexican-president-corrects-trump-after-he-refers-to-her-as-a-great-ballet-dancer-i-studied-for-a-doctorate/ar-AA2jIqNh",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "People on MSN",
+   "published": "Wed, 16 Dec 2026 14:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.23368853709d73a1fff0703db01f8755&pid=News",
+   "summary_short": "Mexican President Claudia Sheinbaum corrected Trump after he mistakenly referred to her as a ballet dancer.",
+   "why": "Highlights a minor diplomatic gaffe between the U.S. and Mexican leaders.",
+   "effect": "Mexican President Claudia Sheinbaum and Donald Trump's diplomatic rapport.",
+   "impact": "🟢 Low",
+   "category": "Diplomatic Gaffe",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "doctorate",
+    "ballet",
+    "corrects",
+    "dancer",
+    "great"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.433,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "47ddf3f735bad3edf1ee5830b021675d",
+   "title": "Trump’s handpicked emissaries, Steve Witkoff and Jared Kushner, struggle to end the Russia-Ukraine war",
+   "link": "https://www.nbcnews.com/politics/trump-administration/trump-picks-steve-witkoff-jared-kushner-struggle-russia-ukraine-war-rcna613497",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Wed, 16 Dec 2026 14:00:00 GMT",
+   "image": "",
+   "summary_short": "Trump's envoys Steve Witkoff and Jared Kushner struggle to negotiate an end to the Russia-Ukraine war.",
+   "why": "Concerns international conflict resolution efforts between Russia and Ukraine.",
+   "effect": "Ukraine and Russia, as diplomatic efforts face ongoing challenges.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "emissaries",
+    "handpicked",
+    "jared",
+    "kushner",
+    "russia-ukraine"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.309,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
    "id": "9cf96693e4766dfb9e501f2942d93f2a",
    "title": "Post-G20, Trump-Xi rapport and chip hints spark guarded optimism across Asia",
    "link": "https://www.scmp.com/news/china/diplomacy/article/3378354/post-g20-trump-xi-rapport-and-chip-hints-spark-guarded-optimism-across-asia",
@@ -28,6 +452,90 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.152,
    "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "c166d7e5699cfffd086edd49825ad255",
+   "title": "Donald Trump And Melania’s Alleged Marriage Issues Take The Spotlight Again After G20 Stairs Viral Moment",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-and-melania-s-alleged-marriage-issues-take-the-spotlight-again-after-g20-stairs-viral-moment/ar-AA2jIiS9",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Wed, 16 Dec 2026 13:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.X8pgWNWo1wpPzLeOIta7bQ&pid=News",
+   "summary_short": "Recent viral moments have reignited media speculation regarding Donald and Melania Trump's marriage.",
+   "why": "Focuses on tabloid-style reporting regarding the personal lives of political figures.",
+   "effect": "The Trump family's public image and media coverage.",
+   "impact": "🟢 Low",
+   "category": "Celebrity News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "marriage",
+    "melania",
+    "alleged"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "10f19827e3b0b4c13f0a182f01a3a9e2",
+   "title": "Trump administration extends enrollment period for Affordable Care Act coverage",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-extends-enrollment-period-for-affordable-care-act-coverage/ar-AA2jIsFu",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "UPI on MSN",
+   "published": "Wed, 16 Dec 2026 13:26:30 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.BJIWfgR4NPZel81iKUmWWA&pid=News",
+   "summary_short": "The Trump administration extended the enrollment deadline for Affordable Care Act coverage to December 22.",
+   "why": "Affects healthcare access and insurance enrollment deadlines for many Americans.",
+   "effect": "Uninsured Americans seeking healthcare coverage through the Affordable Care Act marketplace.",
+   "impact": "🟡 Medium",
+   "category": "Healthcare Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "coverage",
+    "administration",
+    "affordable",
+    "care",
+    "enrollment"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "1677563b824dfcc815660604836dd5ad",
+   "title": "What to know about Trump’s urgent Epstein files deadline",
+   "link": "https://www.msn.com/en-us/news/other/what-to-know-about-trump-s-urgent-epstein-files-deadline/ar-AA2jInZS",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com on MSN",
+   "published": "Wed, 16 Dec 2026 13:02:58 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.cba349cd8657d1e1788e2893959d0d3f&pid=News",
+   "summary_short": "President Trump faces an urgent deadline regarding the release of files related to Jeffrey Epstein.",
+   "why": "Involves transparency and high-profile political records regarding Jeffrey Epstein.",
+   "effect": "The public and political figures facing scrutiny over the impending document release.",
+   "impact": "🟡 Medium",
+   "category": "Political Scandal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "deadline",
+    "epstein",
+    "files",
+    "know"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T22:19:28+00:00"
   },
   {
    "id": "d1dd5f7e270df1646e5cdc5d91af0747",
@@ -86,6 +594,34 @@
    "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
+   "id": "60319820ccf7844fb841803babedd7f2",
+   "title": "Leaked, high-level UK memo with brutal new Trump nickname sparks international furor",
+   "link": "https://www.msn.com/en-us/news/other/leaked-high-level-uk-memo-with-brutal-new-trump-nickname-sparks-international-furor/ar-AA2jHErO",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "OregonLive.com on MSN",
+   "published": "Wed, 16 Dec 2026 12:26:18 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.33bfcec2b1987ad3d7491daa333f6e9a&pid=News",
+   "summary_short": "A leaked British diplomatic memo featuring a derogatory nickname for Trump has sparked an international furor.",
+   "why": "Strains diplomatic relations between the United States and the United Kingdom.",
+   "effect": "U.S. and U.K. diplomatic channels following an embarrassing leaked memo.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Incident",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "brutal",
+    "furor",
+    "high-level",
+    "international",
+    "leaked"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.185,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
    "id": "38d9cf1dedeaa78f7c5461ed6e0e70e6",
    "title": "China, US agree to cooperate on chips in Xi-Trump talks",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmNERm9QM1lvRWRGdUYxbklpeXc2N1R0bHBKRmUxQ21wWTJ3MU1pRmxpbEd3Y0pYNm43aUh5VEV2d1JEMGtna1FxZk94blI3U1FhRUNxMjZJcHdjODZmVTJ1cFQ4bG8yR3BwRFZvZVNmQk8yaWpJRmhxN3BMeF9HUFlDU1BRVmZIdndjdWtIM0lxMGlLcTZhTw?oc=5",
@@ -112,6 +648,62 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "7d2985f40668b66427869861c9e70cd6",
+   "title": "SCOTUS will hear Trump administration's appeal of E Jean Carroll defamation suit",
+   "link": "https://www.msn.com/en-us/news/other/scotus-will-hear-trump-administrations-appeal-of-e-jean-carroll-defamation-suit/ar-AA2jHaOI",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News on MSN",
+   "published": "Wed, 16 Dec 2026 12:13:09 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.E1mJhS_pJC0K1Z71UJRi9w&pid=News",
+   "summary_short": "The Supreme Court agreed to hear the Trump administration's appeal of an $83 million defamation verdict.",
+   "why": "Sets legal precedents concerning presidential defamation liability and executive accountability.",
+   "effect": "Donald Trump and E. Jean Carroll regarding the multi-million dollar defamation verdict.",
+   "impact": "🔴 High",
+   "category": "Legal Battle",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "carroll",
+    "trump",
+    "administration",
+    "appeal",
+    "defamation"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "c9aa965806ff85bfbf3def13d6b7a312",
+   "title": "Every pollster showing Donald Trump's approval rating at a record low",
+   "link": "https://www.msn.com/en-us/news/other/every-pollster-showing-donald-trump-s-approval-rating-at-a-record-low/ar-AA2jHBjB",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Wed, 16 Dec 2026 10:07:35 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.4W-lHEFkK5r41A41QCndmA&pid=News",
+   "summary_short": "New polling data shows Donald Trump's presidential approval rating dropping to a record low of 32 percent.",
+   "why": "Reflects widespread domestic political dissatisfaction with the presidency.",
+   "effect": "President Donald Trump's political leverage is weakened by sliding public support.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "approval",
+    "donald",
+    "pollster",
+    "rating"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.045,
+   "first_seen": "2026-12-16T22:19:28+00:00"
   },
   {
    "id": "24474fd9d607332720b2b9287d5ad3fc",
@@ -226,6 +818,118 @@
    "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
+   "id": "e20795e452d64b525a13677b0fbf0711",
+   "title": "China’s Xi Jinping says Donald Trump told him the US could export more computing chips to China",
+   "link": "https://www.bostonherald.com/2026/12/16/china-more-chips-nvidia-trump/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Boston Herald",
+   "published": "Wed, 16 Dec 2026 08:45:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.LiSmBAVrMDEieQaV4Fsc9Q&pid=News",
+   "summary_short": "President Trump told Chinese President Xi Jinping that the U.S. might export more computing chips to China.",
+   "why": "It affects global semiconductor trade and U.S.-China technology relations.",
+   "effect": "Global tech markets and chip manufacturers as trade restrictions potentially ease.",
+   "impact": "🔴 High",
+   "category": "Tech Trade",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "chips",
+    "computing",
+    "donald",
+    "export"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.312,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "efd6813812533365da56808accaaf929",
+   "title": "The Trump administration says AI so far is changing jobs, not eliminating them, in a new tracker",
+   "link": "https://apnews.com/article/trump-ai-jobs-nvidia-hacks-278819ecc55d96fa621cc0d75a5e80cc",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Wed, 16 Dec 2026 08:03:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Ccwzt-vMXK9G6oR0BTIxXA&pid=News",
+   "summary_short": "The Trump administration launched a tracker indicating that artificial intelligence is currently changing jobs rather than eliminating them.",
+   "why": "Addresses the societal and economic impact of emerging artificial intelligence technologies.",
+   "effect": "American workers and businesses navigating the integration of AI into the economy.",
+   "impact": "🟡 Medium",
+   "category": "AI Breakthrough",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "trump",
+    "changing",
+    "eliminating",
+    "jobs"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.121,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "ca3ba087d41645ab1d4effc10a2b8068",
+   "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+   "link": "https://www.bostonherald.com/2026/12/16/trump-sudan-temporary-deportation-protections/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Boston Herald",
+   "published": "Wed, 16 Dec 2026 07:33:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.RiAKm8CDAAC0-zMaHdlf4A&pid=News",
+   "summary_short": "The Trump administration is ending temporary protected status for approximately 1,800 Sudanese nationals.",
+   "why": "Directly impacts the legal status and livelihoods of foreign nationals residing in the U.S.",
+   "effect": "Nearly 1,800 Sudanese nationals facing the loss of deportation protections and work authorization.",
+   "impact": "🔴 High",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "deportation",
+    "ending",
+    "nationals",
+    "temporary"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "cf8b6ab86fc63b7e1fd76e85e737652e",
+   "title": "Jimmy Kimmel: Trump has more ‘prestigious, made-up awards’ than any president",
+   "link": "https://www.al.com/politics/2026/12/jimmy-kimmel-trump-has-more-prestigious-made-up-awards-than-any-president.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com",
+   "published": "Wed, 16 Dec 2026 06:45:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Jz9A8sXO4JGefu1ISlNOXQ&pid=News",
+   "summary_short": "Late-night host Jimmy Kimmel mocked Donald Trump for eagerly accepting numerous made-up awards.",
+   "why": "Late-night comedic political commentary.",
+   "effect": "Television viewers and political observers entertained by satirical commentary.",
+   "impact": "🟢 Low",
+   "category": "Political Satire",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "awards",
+    "jimmy",
+    "kimmel",
+    "made-up",
+    "president"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
    "id": "1c15e06e794ded9a09d5d2671257e841",
    "title": "Howard Lutnick: Donald Trump’s hard-charging dealmaker in the hot seat over Nvidia",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2w3Q2E3dDcwVlJsUlpKU0dfd0lEbjhIZXNRZmhKRFRya3l5TzBucnF3RlhpTUJJaTdPQmxLb1QxemRsWEp5TUc2WWtlcEpzdDZIc2dSazJ5TlV5Z0huN25DWFFfb0JMcDQzdTFQM3BXZVFxc1RDd1lBek5NVXROQ2p3T20?oc=5",
@@ -252,6 +956,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.25,
    "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "9eb504d50b830f0775eb74458300d22b",
+   "title": "Cuba says no talks happening with US even as Trump administration ramps up pressure",
+   "link": "https://www.thenewstribune.com/news/nation-world/world/article318588165.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The News Tribune",
+   "published": "Wed, 16 Dec 2026 05:33:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7leIGN2OnAYxcs4COiDezw&pid=News",
+   "summary_short": "Cuba reported that no diplomatic talks are occurring despite increased pressure from the Trump administration.",
+   "why": "Reflects ongoing diplomatic and economic friction between the U.S. and Cuba.",
+   "effect": "U.S.-Cuba diplomatic relations as pressure from Washington increases.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "pressure",
+    "administration",
+    "happening",
+    "ramps"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-16T22:19:28+00:00"
   },
   {
    "id": "9a11d9cc4b4b0158131314a91e0963ca",
@@ -338,6 +1070,34 @@
    "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
+   "id": "8168975878f175b908d0f682e3702dd1",
+   "title": "Live updates: Trump discusses chip exports with China’s Xi; Supreme Court to take up $83M E. Jean Carroll verdict",
+   "link": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-russia-ukraine-china-ai-iran-fisa-congress-live-updates-rcna614823",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Wed, 16 Dec 2026 04:28:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.RrgU5BYxg-HX7kcqJGaLsQ&pid=News",
+   "summary_short": "President Trump discussed chip exports at the G20 while the Supreme Court prepares to hear a major defamation appeal.",
+   "why": "Combines major international summits with significant domestic legal battles.",
+   "effect": "U.S. legal system and international trade relationships.",
+   "impact": "🔴 High",
+   "category": "News Roundup",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "live",
+    "trump",
+    "updates",
+    "carroll",
+    "china"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.258,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
    "id": "9f6efb01e4ee5145302e8ecaa3043223",
    "title": "Live updates: Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
    "link": "https://apnews.com/live/trump-politics-congress-updates-12-16-2026",
@@ -392,6 +1152,62 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.3,
    "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "300b0f44aa289b31d594baa287a304a8",
+   "title": "Beijing says Trump offered Xi more chips, affirmed Taiwan stance at private dinner",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1pLc0hwS0tYRnBHd1JzYmNjWUFsSWswX014RC1QV2gxRF8xY2J0MkdwcVBJbVUyUzVVMEI4TWQ2RzZNY09ZMkNTU3dQTW9IQVJRTG1NMFdBTi1jZ2VrenRQMUU2WHZ3Z3NQZU8tbnV0dlRsLU5xaUR3OXE1WHZNTHlOUHFxY0xWVVRwSXZSeHVjY3FXZnVLTXAySy1UbEpuWGFORDRadE85Y0FPRmFBckhB0gGyAUFVX3lxTFB2Nlo3bWZmaUJ6elMyRFhQZDJMWmtSVUhiSElmYVRQclJwYVBtNFU1SzZfZDJqQ05GSldyM3gtNU5zYmhHOUVSUVJsZmxCczFmbmRLMHdnTmNQcWVOOUlMTnRWc2RnOHcya3EtQ0pZSXZVaXZ6TjhtU0RqeFRyTGpiRzZtWFZWSThxQ3hkMUpfQ2NkbDdMR1NlWEJHenU3UWhOTnBwb2hBN1B1VGtFZUtzV3c?oc=5",
+   "sector": "Asia",
+   "source": "google_news",
+   "source_name": "South China Morning Post",
+   "published": "Wed, 16 Dec 2026 02:26:29 GMT",
+   "image": "",
+   "summary_short": "Beijing claims Donald Trump offered concessions on chips and reaffirmed his Taiwan stance during a private dinner with Xi Jinping.",
+   "why": "Direct high-level statements on semiconductors and Taiwan significantly influence US-China geopolitical strategy.",
+   "effect": "Affects US-China diplomatic relations, the global semiconductor industry, and security in Taiwan.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "affirmed",
+    "beijing",
+    "chips",
+    "dinner",
+    "offered"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "67baf7c62b73a0d532ca79633f8362c2",
+   "title": "British Ambassador Has Rather Undiplomatic Description Of Donald Trump In Leaked Memo",
+   "link": "https://www.msn.com/en-us/news/other/british-ambassador-has-rather-undiplomatic-description-of-donald-trump-in-leaked-memo/ar-AA2jFMqI",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Wed, 16 Dec 2026 02:14:27 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7y4-LeTFVkoibBnjBgJ63A&pid=News",
+   "summary_short": "A British ambassador reportedly used unflattering bird metaphors to describe Donald Trump in a leaked memo.",
+   "why": "Diplomatic gossip regarding leaked internal memos.",
+   "effect": "UK-US diplomatic relations and public perception of political figures.",
+   "impact": "🟢 Low",
+   "category": "Diplomacy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ambassador",
+    "british",
+    "description",
+    "donald",
+    "leaked"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T22:19:28+00:00"
   },
   {
    "id": "f05037ffa65b12ab28e91dbc02c0a5c3",
@@ -479,6 +1295,34 @@
    "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
+   "id": "fa15cdbacc613369f81e71bc2bc7a50c",
+   "title": "The Latest: Trump Administration Begins Tracking How AI Is Transforming the US Economy",
+   "link": "https://www.usnews.com/news/politics/articles/2026-12-16/the-latest-trump-gives-xi-vip-treatment-at-g20-with-little-substance-showing-from-their-meetings",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "U.S. News & World Report",
+   "published": "Wed, 16 Dec 2026 00:44:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.VrJ59556mxFSQKcLD1WOhQ&pid=News",
+   "summary_short": "The administration began tracking AI's economic impact while Trump dismissed corruption questions at the G20.",
+   "why": "Combines economic monitoring of AI with executive friction over corruption allegations.",
+   "effect": "U.S. economic policy trackers and public transparency regarding presidential actions.",
+   "impact": "🟡 Medium",
+   "category": "Economic Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "begins",
+    "economy",
+    "tracking"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
    "id": "68bed39636cd3bc2fcf76bd81285b974",
    "title": "Hillary Clinton Mocks Donald Trump at G20 With Cartoon Depicting POTUS as Santa Giving Putin Gifts",
    "link": "https://www.aol.com/articles/hillary-clinton-mocks-donald-trump-083254000.html",
@@ -536,18 +1380,18 @@
   },
   {
    "id": "49958ad0d03d33f469828ed4c6965262",
-   "title": "Donald Trump’s G20 entrance music inspires a symphony of snark",
+   "title": "Donald Trump’s G20 Entrance Music Inspires A Symphony Of Snark",
    "link": "https://www.msn.com/en-us/news/other/donald-trump-s-g20-entrance-music-inspires-a-symphony-of-snark/ar-AA2jExeM",
    "sector": "America",
    "source": "rss",
    "source_name": "HuffPost on MSN",
    "published": "Wed, 16 Dec 2026 00:03:38 GMT",
    "image": "http://www.bing.com/th?id=ONUT.ZaujbgcNzosK8Wc8tzGB4g&pid=News",
-   "summary_short": "“The SNL skits write themselves,” one critic of many mocked on social media.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Donald Trump's entrance music at the G20 summit drew widespread mocking on social media.",
+   "why": "It is a matter of public commentary and social media reaction rather than policy.",
+   "effect": "Public discourse and social media users engaging in political satire.",
+   "impact": "🟢 Low",
+   "category": "Pop Culture",
    "topics": [
     "Donald Trump"
    ],
@@ -1049,11 +1893,11 @@
    "source_name": "Wonderwall",
    "published": "Tue, 15 Dec 2026 13:38:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.9J9HYYmzqPjVK3mmXzOiGQ&pid=News",
-   "summary_short": "President Donald Trump opened his speech to world leaders at the G20 banquet with a joke about his marriage to Melania Trump.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "President Trump joked about his marriage to Melania during his opening speech at the G20 banquet.",
+   "why": "Relates to lighthearted remarks made by a world leader at a public banquet.",
+   "effect": "Attendees at the G20 banquet and public perception of the president's humor.",
+   "impact": "🟢 Low",
+   "category": "Public Relations",
    "topics": [
     "Donald Trump"
    ],
@@ -1218,11 +2062,11 @@
    "source_name": "NPR",
    "published": "Tue, 15 Dec 2026 12:03:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.ltGLQRWVQiT9xZzJEpsnYQ&pid=News",
-   "summary_short": "Minnesota residents are still recovering from torrential rainstorms that hit in September. But the Trump administration is blocking Federal Emergency Management",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "The Trump administration is blocking FEMA relief funds from reaching flood-stricken communities in Minnesota.",
+   "why": "Denies essential financial support to citizens recovering from severe flooding.",
+   "effect": "Flood victims in Minnesota who are unable to access federal emergency assistance.",
+   "impact": "🔴 High",
+   "category": "Disaster Relief",
    "topics": [
     "Donald Trump"
    ],
@@ -1554,11 +2398,11 @@
    "source_name": "Associated Press News",
    "published": "Tue, 15 Dec 2026 08:56:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.lMCMJqZNAZ-8AMX26o5hDw&pid=News",
-   "summary_short": "The Justice Department has asked a federal appeals court to allow construction of President Donald Trump's memorial arch in Washington, D.C., citing national se",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "The Justice Department cited national security in asking an appeals court to allow construction of a memorial arch.",
+   "why": "Involves local urban construction and national security justifications in Washington, D.C.",
+   "effect": "Federal courts and urban planning initiatives in the nation's capital.",
+   "impact": "🟢 Low",
+   "category": "Legal Action",
    "topics": [
     "Donald Trump"
    ],
@@ -1688,6 +2532,34 @@
    "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
+   "id": "20362b216675af860d29df5e7badec91",
+   "title": "Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution",
+   "link": "https://www.denverpost.com/2026/12/15/fema-minnesota/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Denver Post",
+   "published": "Tue, 15 Dec 2026 07:33:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.w6GRkC75aEQsZW8cZsMVOQ&pid=News",
+   "summary_short": "FEMA suspended disaster aid funds for Minnesota in a move critics describe as political retaliation.",
+   "why": "Withholds critical disaster relief funds from a state recovering from severe natural disasters.",
+   "effect": "Minnesota residents and state officials relying on federal disaster recovery assistance.",
+   "impact": "🔴 High",
+   "category": "Disaster Relief",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "disaster",
+    "funds",
+    "minnesota",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.188,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
    "id": "a4640541087da5990a889ceebd1a8c4f",
    "title": "Trump administration settles with federal employee unions over mass layoffs",
    "link": "https://www.baltimoresun.com/2026/12/15/trump-administration-settles-with-federal-employee-unions-over-mass-layoffs/",
@@ -1713,34 +2585,6 @@
    ],
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.214,
-   "first_seen": "2026-12-15T21:54:11+00:00"
-  },
-  {
-   "id": "cf2382f3a6cbac0549c73a632114af61",
-   "title": "Trump Administration Agrees To Limits On Its Mass Layoff Plans",
-   "link": "https://www.msn.com/en-us/news/other/trump-administration-agrees-to-limits-on-its-mass-layoff-plans/ar-AA2jxWWv",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "HuffPost on MSN",
-   "published": "Tue, 15 Dec 2026 05:34:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.viXIToPGnOikEjYjfCa0_A&pid=News",
-   "summary_short": "Though the deal won’t undo past cuts, federal employees who were already let go would get preference to be rehired.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "agrees",
-    "layoff",
-    "limits",
-    "mass"
-   ],
-   "sentiment_label": "Negative 😞",
-   "sentiment_score": -0.25,
    "first_seen": "2026-12-15T21:54:11+00:00"
   },
   {
@@ -2168,6 +3012,34 @@
    "first_seen": "2026-12-14T17:43:07+00:00"
   },
   {
+   "id": "cf2382f3a6cbac0549c73a632114af61",
+   "title": "Trump Administration Agrees To Limits On Its Mass Layoff Plans",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-agrees-to-limits-on-its-mass-layoff-plans/ar-AA2jxWWv",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Mon, 14 Dec 2026 16:50:31 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.viXIToPGnOikEjYjfCa0_A&pid=News",
+   "summary_short": "The Trump administration agreed to certain limits regarding its federal mass layoff plans.",
+   "why": "Affects the job security and employment status of federal government workers.",
+   "effect": "Federal employees facing potential job cuts and rehiring preferences after layoffs.",
+   "impact": "🔴 High",
+   "category": "Labor Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "agrees",
+    "layoff",
+    "limits",
+    "mass"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-15T21:54:11+00:00"
+  },
+  {
    "id": "fc4d8debc718bcd0172c83e1ede8f9f8",
    "title": "Trump tells G20: Iran cannot have nuclear weapon",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-iran-cannot-have-nuclear-weapon",
@@ -2477,6 +3349,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.068,
    "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "fe8f75e0db29f2811af0749905211aac",
+   "title": "Russia confirms Ukraine ceasefire over Christmas, New Year holidays",
+   "link": "https://www.msn.com/en-us/news/other/russian-confirms-ukraine-ceasefire-over-christmas-new-year-holidays/ar-AA2jwIH2",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Mon, 14 Dec 2026 11:22:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.19HYJNKzqf9QQG81GE8NNg&pid=News",
+   "summary_short": "Russia declared a holiday ceasefire Monday, which Ukraine looks set to accept as President Trump pushes to end the conflict.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "russia",
+    "ukraine",
+    "christmas",
+    "confirms"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-16T22:19:28+00:00"
   },
   {
    "id": "fd2aab38f5e1ccd69a03e2df4383a17e",
@@ -2903,6 +3804,34 @@
    "first_seen": "2026-12-14T17:43:07+00:00"
   },
   {
+   "id": "f4528379368ddc45540ac0295519e3f5",
+   "title": "Judge Again Orders Trump Administration to Remove Immigration Enforcement Rules From FEMA Grants",
+   "link": "https://www.usnews.com/news/politics/articles/2026-12-14/judge-again-orders-trump-administration-to-remove-immigration-enforcement-rules-from-fema-grants",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "U.S. News & World Report",
+   "published": "Mon, 14 Dec 2026 07:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FJyPI08KQf6aSQCLZ51u5A&pid=News",
+   "summary_short": "A federal judge ordered the administration to remove immigration enforcement rules from emergency preparedness grants.",
+   "why": "Determines the legal boundaries of tying immigration enforcement to federal emergency grants.",
+   "effect": "State emergency management agencies and federal grant administration rules.",
+   "impact": "🟡 Medium",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "enforcement",
+    "grants",
+    "immigration",
+    "judge"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
    "id": "c2806f5b1918d327f26eade5a4b1ce37",
    "title": "Trump to host new Israeli PM in Florida next week",
    "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
@@ -3327,6 +4256,35 @@
    "first_seen": "2026-12-14T17:43:07+00:00"
   },
   {
+   "id": "fe53889b652bdc7df2ea8a2c67ef06f4",
+   "title": "Trump Held Tense Conversation With Zelenskyy And Agreed Ceasefire With Putin: Report",
+   "link": "https://www.ibtimes.com/trump-putin-zelenskyy-holiday-ceasefire-prisoner-exchange-3810812",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "International Business Times",
+   "published": "Sat, 12 Dec 2026 06:48:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.A-0nJl0E4MCdU58677HiRQ&pid=News",
+   "summary_short": "President Donald Trump reportedly secured support from Russia and Ukraine for a holiday ceasefire, although fighting is continuing and tensions between Trump an",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "ceasefire",
+    "zelenskyy",
+    "agreed",
+    "conversation"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.333,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
    "id": "c3eefb8e30354af747745bb11ae450cf",
    "title": "Trump invites new Israel PM Eisenkot to White House",
    "link": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
@@ -3553,6 +4511,64 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "38c519c0e42fae32c6a3b9159ba3fab3",
+   "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
+   "link": "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Wall Street Journal",
+   "published": "Fri, 11 Dec 2026 13:56:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.v1LwMzUkh6Sqpg1HUAyjCQ&pid=News",
+   "summary_short": "The president also said that Russia and Ukraine agreed to a prisoner swap.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "russia",
+    "ukraine",
+    "announces",
+    "call",
+    "ceasefire"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "f4019cdc12e4f5b88dd462078d44bd57",
+   "title": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call",
+   "link": "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Washington Post",
+   "published": "Fri, 11 Dec 2026 12:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.n2cQNPP8IvyxX9kbZtWYig&pid=News",
+   "summary_short": "President Donald Trump said Friday that Russian President Vladimir Putin had agreed to a temporary ceasefire in Ukraine around the upcoming holidays. Russia agr",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "russia",
+    "ukraine",
+    "agreed",
+    "agrees"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-16T22:19:28+00:00"
   },
   {
    "id": "d15fbfc8e79f313e154975f10aa373be",
