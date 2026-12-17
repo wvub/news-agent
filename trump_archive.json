@@ -2,13 +2,489 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "c6f9bd1f8dbe660c96565ec022a84b9a",
+   "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+   "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Thu, 17 Dec 2026 19:03:33 GMT",
+   "image": "",
+   "summary_short": "Congress overrode a presidential veto on an Epstein files bill, prompting a planned DOJ legal challenge.",
+   "why": "Demonstrates a rare congressional override and sparks a high-stakes legal battle over government records.",
+   "effect": "The Department of Justice plans a legal challenge after Congress overrode a presidential veto.",
+   "impact": "🔴 High",
+   "category": "Government Accountability",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "epstein",
+    "trump",
+    "blanche",
+    "challenge"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "06480209fe7aca87ee312f01eff57c9c",
+   "title": "US Senate voting on overriding Trump's veto of new Epstein files bill",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54VlFzSWNad2NlbUI4Wm1rN29pZGpsbWt2dEpLUExjQzV1bG5ZVTk2NUlvOHE0ak9BaFpaY2VqTEJ6N3JVQW1HRVJSbjZUdm9CdFUzaGFOUHA?oc=5",
+   "sector": "Europe",
+   "source": "google_news",
+   "source_name": "BBC",
+   "published": "Thu, 17 Dec 2026 18:56:28 GMT",
+   "image": "",
+   "summary_short": "The US Senate is voting on whether to override a presidential veto on a bill regarding Epstein files.",
+   "why": "Demonstrates a direct legislative challenge to presidential authority.",
+   "effect": "Affects government transparency and presidential veto power.",
+   "impact": "🔴 High",
+   "category": "Political Conflict",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "epstein",
+    "files",
+    "overriding",
+    "senate"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "8b0de279797205057d05c4cfc41508e7",
+   "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pR0FmNjhhdE12UW9adFYxWWUxN2F6SEIwbG5Fcl92bVVWdkNuNVl5MTNLaktQaUhsUjRrVGdJRlJqOWRsSzM0LVd2ZDRscXlJV25rOG9mcHp4bWxqVDFGZE9SdEdYNWFoLVBiRlllT2dTUFZUN1lYczVsbVNtVGPSAYQBQVVfeXFMTjJMdm9jU3BWbzBwTklrekVacnU0RmFJSkhTeWFMUi14M3RPU3oxTnQ4Z1J2SXZacnd3UFQtMGlSOHRnak9DSm9jM2lvajZiYnA5bHp2NFBfTHVGeDZXcFZCbWVta1JsUEhXb1MtdFVRLVZKN3pfRWgtTk9UOGNBaVZ4MG9B?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "CNBC",
+   "published": "Thu, 17 Dec 2026 18:54:00 GMT",
+   "image": "",
+   "summary_short": "Lutnick defended the pace of restrictions on chip sales during live congressional updates.",
+   "why": "Involves regulatory enforcement on high-tech corporate trade.",
+   "effect": "Tech companies face stricter government oversight on international sales.",
+   "impact": "🟡 Medium",
+   "category": "Tech Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chip",
+    "commerce",
+    "defends",
+    "live",
+    "lutnick"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "9d854d8bcfd1888ca036660397214e25",
+   "title": "Why did Trump veto the Epstein files bill? | Global News Podcast",
+   "link": "https://www.youtube.com/watch?v=BxGT-c4Zrg0",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-17T18:51:45+00:00",
+   "image": "https://i3.ytimg.com/vi/BxGT-c4Zrg0/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News] President Donald Trump has clashed with Democrats and Republicans in Congress over a bill that would force the government to release more o",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "epstein",
+    "bill",
+    "files",
+    "veto"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "66220c3b7d642a794883a93f7e3e4aeb",
+   "title": "Epstein Files Live Updates: House Debates Before Vote on Overriding Trump’s Veto",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZdEtDT1F6a1hpRGh0ZkEySmNKd3RyUXRtQllrQzR0T2pXUzg2OEJQRmk4V2NMM3Z1eF9mUUFrZVl2dVdlX0lRVlVQUjIxTUtGM3RlUmlFb29wZTl5MHd5cXozbXZrLUdRQ0JqX2thOHBXd25aQnFyT3dyME8?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Thu, 17 Dec 2026 18:48:10 GMT",
+   "image": "",
+   "summary_short": "The House debated before voting on overriding a presidential veto regarding Epstein files.",
+   "why": "Highlights high-stakes legislative battles involving government accountability.",
+   "effect": "Lawmakers debate transparency measures directly challenging the administration.",
+   "impact": "🟡 Medium",
+   "category": "Political Conflict",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "debates",
+    "epstein",
+    "files",
+    "house",
+    "live"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "1e5f36f4b34d62be7c5a61177e0ce598",
+   "title": "In extraordinary act of defiance, Republican Congress moves quickly to override Trump Epstein veto",
+   "link": "https://www.channelnewsasia.com/world/in-extraordinary-act-defiance-republican-congress-moves-quickly-override-trump-epstein-veto-6723771",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "CNA",
+   "published": "Fri, 18 Dec 2026 02:35:00 +0800",
+   "image": "https://dam.mediacorp.sg/image/upload/s--rfgu5y0V--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-17T175032Z_4_LYNXNPEMBG1TH_RTROPTP_3_USA-TRUMP-EPSTEIN.JPG?itok=Db36xr9V",
+   "summary_short": "Republican Congress quickly moved to override a presidential veto in a rare act of defiance.",
+   "why": "Demonstrates rare legislative defiance against executive power.",
+   "effect": "US political balance between Congress and the Trump administration.",
+   "impact": "🔴 High",
+   "category": "Political Conflict",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "congress",
+    "defiance",
+    "trump",
+    "epstein",
+    "extraordinary"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.236,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "a1fdf1a2cca49f61906f10c29b1d2144",
+   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Thu, 17 Dec 2026 13:25:13 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg",
+   "summary_short": "Commerce Secretary Lutnick defended his approach to Nvidia chips during a combative Senate hearing.",
+   "why": "Examines government oversight of critical technology supply chains and export controls.",
+   "effect": "Commerce Secretary Lutnick defends policy decisions amidst scrutiny over Nvidia chip exports.",
+   "impact": "🟡 Medium",
+   "category": "Congressional Oversight",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "banking",
+    "committee",
+    "hearing",
+    "lutnick",
+    "nvidia"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "ddf50ccc2ab2e0ee4f68e606c57dce4e",
+   "title": "US House votes to approve Chinese car ban, sends to Trump",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Thu, 17 Dec 2026 18:11:21 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/cd5e605e-1ed8-42cd-9b6d-3b57e41bd7ca_bba5b459.jpg?itok=iXnHJLMz&v=1797531066",
+   "summary_short": "The US House approved a ban on Chinese cars over national security concerns, sending it to President Trump.",
+   "why": "Major trade legislation banning Chinese cars heads to the US president.",
+   "effect": "Automotive industry and US-China trade relations.",
+   "impact": "🔴 High",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chinese",
+    "house",
+    "legislation",
+    "trump",
+    "approve"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.179,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "dbe70b4b29e8c167bca6ef26ac05c920",
+   "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Thu, 17 Dec 2026 18:09:44 +0000",
+   "image": "",
+   "summary_short": "Donald Trump vetoed a bill that would have compelled his administration to release more files related to Jeffrey Epstein.",
+   "why": "Keeps sensitive government information hidden and sparks debate on executive transparency.",
+   "effect": "The public and investigators are blocked from accessing additional Jeffrey Epstein documents.",
+   "impact": "🟡 Medium",
+   "category": "Political Transparency",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "donald",
+    "epstein",
+    "files",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "d8a12a856bed65fedd720b7f24da2153",
+   "title": "EU leaders embrace Zelenskyy after G20 snub | DW News",
+   "link": "https://www.youtube.com/shorts/QPQj06jx_Qk",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-17T18:00:08+00:00",
+   "image": "https://i2.ytimg.com/vi/QPQj06jx_Qk/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] Leaders of the European Union have rallied behind Ukraine's President Volodymyr Zelenskyy after Donald Trump excluded him from the G20 meeti",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "leaders",
+    "zelenskyy",
+    "dwnews",
+    "embrace",
+    "facebook"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.033,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "f6c3ed76800527d8f06f0a769b608abd",
+   "title": "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador",
+   "link": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Thu, 17 Dec 2026 12:50:17 EST",
+   "image": "https://i.cbc.ca/ais/41c6e73d-d594-4a59-bae0-113a2325483b,1797526780809/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C202%2C3550%2C1996%29%3B",
+   "summary_short": "A U.S. ambassador warned Canada to take upcoming auto tariff threats very seriously.",
+   "why": "Threatens major economic disruption for the Canadian automotive sector.",
+   "effect": "Canadian automotive and manufacturing industries face potential massive tariffs.",
+   "impact": "🔴 High",
+   "category": "Trade Tariffs",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ambassador",
+    "canada",
+    "seriously",
+    "threat",
+    "autos"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.289,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "2c71217e106b06f4f8504d0d4b814b04",
+   "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Thu, 17 Dec 2026 17:40:59 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/2d307f70-d650-4b14-a5fd-39b6b66c39a5_3b3fabaa.jpg?itok=EXyfE8Ab&v=1797529240",
+   "summary_short": "President Trump fired deputy UN ambassador Tammy Bruce amid internal turmoil.",
+   "why": "Reflects internal turmoil within US diplomatic leadership at the UN.",
+   "effect": "US diplomatic mission at the United Nations.",
+   "impact": "🟡 Medium",
+   "category": "Political Dismissal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bruce",
+    "official",
+    "trump",
+    "administration",
+    "ambassador"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "030b1a5283b8585415211f3cecc93493",
+   "title": "US Commerce Secretary Howard Lutnick testifying about Nvidia chip exports to China - follow live",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtdV9CamU4MEczNXBIX2tIREtSSE95QXp3RnN4b2xpZzIxUzV6a2JlN3dkMFNDQTEwbUtoR2NLS0RyZERsQTNkeXpBcGxBcDBWazdQdXpkdVk?oc=5",
+   "sector": "Europe",
+   "source": "google_news",
+   "source_name": "BBC",
+   "published": "Thu, 17 Dec 2026 17:39:04 GMT",
+   "image": "",
+   "summary_short": "US Commerce Secretary Howard Lutnick is testifying regarding semiconductor exports to China.",
+   "why": "Addresses crucial national security and technology export regulations.",
+   "effect": "Informs policymakers and industry stakeholders about semiconductor trade controls.",
+   "impact": "🟡 Medium",
+   "category": "Tech Trade",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "chip",
+    "commerce",
+    "exports",
+    "follow"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "a4742d4b5677603f364130919b72e5ec",
+   "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
+   "link": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
+   "sector": "Health",
+   "source": "rss",
+   "source_name": "STAT",
+   "published": "Thu, 17 Dec 2026 16:54:29 +0000",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307936763-1024x576.jpg",
+   "summary_short": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously t",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "days",
+    "employees",
+    "extra",
+    "health",
+    "holidays"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.026,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "7fc8c015b91221191f976e999b4bfb06",
+   "title": "US Congress overrides Trump's veto of Epstein files bill",
+   "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-17T16:43:00Z",
+   "image": "",
+   "summary_short": "US Congress successfully overrode a presidential veto on the Epstein files bill.",
+   "why": "Marks a historic bipartisan rebuke of presidential power.",
+   "effect": "Diminishes presidential influence in Washington as Congress successfully overrides the veto.",
+   "impact": "🔴 High",
+   "category": "Political Conflict",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "veto",
+    "bill",
+    "congress",
+    "epstein"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "795738c456317f753763ba5318147a7e",
+   "title": "South Africa: Kenya, Nigeria 'Missed Opportunity' to Defend South Africa at Trump's G20",
+   "link": "https://allafrica.com/stories/202612170384.html",
+   "sector": "Africa",
+   "source": "rss",
+   "source_name": "AllAfrica",
+   "published": "Thu, 17 Dec 2026 12:34:10 GMT",
+   "image": "",
+   "summary_short": "South Africa expressed disappointment after Kenya and Nigeria failed to defend its G20 exclusion.",
+   "why": "Highlights regional diplomatic divides and responses to Western policies.",
+   "effect": "Strains diplomatic relations between African nations and South Africa.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "africa",
+    "south",
+    "kenya",
+    "nigeria",
+    "defend"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.6,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "f5745818fec7c7aec681f44255a3b1e8",
+   "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+   "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Thu, 17 Dec 2026 07:13:24 -0500",
+   "image": "",
+   "summary_short": "President Trump vetoed an Epstein transparency bill, while the Supreme Court prepares to hear a DOJ appeal regarding E. Jean Carroll's case.",
+   "why": "Involves presidential vetoes and high-stakes legal battles concerning the US administration.",
+   "effect": "Donald Trump faces legal scrutiny and transparency roadblocks.",
+   "impact": "🔴 High",
+   "category": "Legal & Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "bill",
+    "appeal",
+    "carroll",
+    "case"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
    "id": "a21b7220238c595c6ddf16efcc679c1f",
    "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
    "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
    "sector": "Africa",
    "source": "rss",
    "source_name": "BBC",
-   "published": "Thu, 17 Dec 2026 08:26:03 GMT",
+   "published": "Thu, 17 Dec 2026 10:55:00 GMT",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/186d/live/67bae720-f9f2-11f1-a051-a35bc9f6d60d.jpg",
    "summary_short": "South Africa criticized Nigeria and Kenya for remaining silent on its exclusion from the G20.",
    "why": "It reflects diplomatic friction over African representation at major international summits.",
@@ -28,6 +504,90 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "0463dc9e51fb1d149b43389322aa8165",
+   "title": "The Five Republicans Who Voted Against Overriding Trump’s Epstein Files Veto",
+   "link": "https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "TIME",
+   "published": "Thu, 17 Dec 2026 10:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.SFlm_OelM3gqczdu_efGrw&pid=News",
+   "summary_short": "The U.S. House voted overwhelmingly to override Trump’s last-minute veto of the Epstein Files Transparency Act II, but five Republicans backed Trump's decision.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "epstein",
+    "files",
+    "five",
+    "republicans"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "115d3edd3ddfc6c0060b53e7ff012c31",
+   "title": "Republican-led House rebukes Donald Trump on Epstein files bill",
+   "link": "https://www.usatoday.com/story/news/politics/2026/12/17/epstein-files-bill-trump-veto-override-vote/93275815007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "USA TODAY",
+   "published": "Thu, 17 Dec 2026 08:47:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Dv5wDcozIX4owJR9EHI1Pw&pid=News",
+   "summary_short": "The House of Representatives overwhelmingly voted to override President Donald Trump 's veto of a bill intended to compel the Department of Justice to release m",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "donald",
+    "files",
+    "house",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.175,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "2c28f99ce50230789da9b51ce0de65b8",
+   "title": "Congressman Rips Donald Trump With Blistering Insult After Epstein Files Veto",
+   "link": "https://www.yahoo.com/news/politics/articles/congressman-rips-donald-trump-blistering-162747997.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Thu, 17 Dec 2026 08:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nnaPsmdrVtPDgi8A-8B2Hw&pid=News",
+   "summary_short": "Rep. Jim McGovern has criticized President Donald Trump over his decision to veto legislation concerning the Jeffrey Epstein files. The Massachusetts Democrat b",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "epstein",
+    "files",
+    "trump",
+    "veto"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T19:11:45+00:00"
   },
   {
    "id": "1a762dd1f1fed1a0c532e297cc2629d6",
@@ -86,6 +646,34 @@
    "first_seen": "2026-12-17T08:36:32+00:00"
   },
   {
+   "id": "8217c107da6d08080f032605ed9dfddc",
+   "title": "House votes overwhelmingly to override Trump's veto of Epstein transparency bill. Senate comes next",
+   "link": "https://www.yahoo.com/news/politics/articles/house-moves-quickly-override-trumps-145532327.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Thu, 17 Dec 2026 06:55:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.KqFxE72xRlZSERJoJwxyrg&pid=News",
+   "summary_short": "The House voted Thursday in a sharp rebuke of President Donald Trump to override his veto of a bill that seeks to force the release of more records on Jeffrey E",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "veto",
+    "bill",
+    "epstein",
+    "house",
+    "override"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.219,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
    "id": "422d3136b03870be143080ba27f3e615",
    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
@@ -114,6 +702,34 @@
    "first_seen": "2026-12-17T08:36:32+00:00"
   },
   {
+   "id": "bfc2cfdf32ebc443543af4911b66d9a7",
+   "title": "Donald Trump takes center stage at Golf Channel Games, then makes an early exit",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-takes-center-stage-at-golf-channel-games-then-makes-an-early-exit/ar-AA2jMG0K",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Golfweek on MSN",
+   "published": "Thu, 17 Dec 2026 06:16:03 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.6jLGswW0KXKf85sfBeQGDw&pid=News",
+   "summary_short": "Trump watched eight of the best golfers in the world, including No. 1 Scottie Scheffler and No. 2 Rory McIlroy, compete in the most unconventional golf event of",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "golf",
+    "trump",
+    "center",
+    "channel",
+    "donald"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.375,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
    "id": "9e66a9516a39fe823bb7cf300455f6be",
    "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5",
@@ -140,6 +756,90 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "c01c154f2ff8129fd9c4129db7c5e0dd",
+   "title": "'Environmental' out, 'Revitalization' in: Trump administration renames nuclear cleanup office",
+   "link": "https://www.msn.com/en-us/news/other/environmental-out-revitalization-in-trump-administration-renames-nuclear-cleanup-office/ar-AA2jO0nc",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The News Tribune on MSN",
+   "published": "Thu, 17 Dec 2026 05:57:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.t-1yIr-cje6w41SC6MRVcw&pid=News",
+   "summary_short": "Data centers are one possibility for land at the Energy Department's largest cleanup project, in Washington state.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cleanup",
+    "administration",
+    "environmental",
+    "nuclear",
+    "office"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "b95ddf1799c1d6b96f66a1b4a3b2baa4",
+   "title": "Trump administration announces fee-free days at US national parks in 2027",
+   "link": "https://www.baltimoresun.com/2026/12/17/trump-administration-announces-fee-free-days-at-us-national-parks-in-2027/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Baltimore Sun",
+   "published": "Thu, 17 Dec 2026 05:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.KCF6E-wICGV6um8e4XO9jA&pid=News",
+   "summary_short": "The fee-free days are Feb. 15, Presidents Day; June 14, Flag Day and President Donald Trump’s birthday; Aug. 25, the National Park Service’s birthday; Oct. 27, ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "birthday",
+    "days",
+    "fee-free",
+    "national",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "f3c31e0d7106d1e4f517e8520d3b813b",
+   "title": "Trump fires senior official who is vowing to ‘tell my story’ soon",
+   "link": "https://www.mlive.com/politics/2026/12/trump-fires-senior-official-who-is-vowing-to-tell-my-story-soon.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive",
+   "published": "Thu, 17 Dec 2026 05:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.E2oxt6wfTag5x5Xqqqw2Cg&pid=News",
+   "summary_short": "Tammy Bruce, deputy U.S. ambassador to the United Nations, broke her silence Thursday after several outlets reported she was fired by President Donald Trump. In",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "bruce",
+    "fires",
+    "official",
+    "senior"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T19:11:45+00:00"
   },
   {
    "id": "e6163bba407ed92064384b73c5e32a83",
@@ -225,6 +925,174 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "58bc7a5584879f8601a61b003ab0b489",
+   "title": "Jimmy Kimmel Thanks President Trump After Scoring Disney Deal",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYnVqS3ZsM3lvSnU1R2Z0d2xxU2tKZ0ZmUjBuX2tybWUxbzBfRlM3ZFBCQ3kxX2FCX0ROUHdiWnVuNkIyTXd5anJHNnkxaG1oc2QyS2JpNWUxbFB1TEIwVmtJdHdlejlMTm54YU5ETHNwbjZRR01Fek5GZVJfX1c4WnRyejVHSE9qRnhDYjkzZzIzQQ?oc=5",
+   "sector": "Entertainment",
+   "source": "google_news",
+   "source_name": "Deadline",
+   "published": "Thu, 17 Dec 2026 05:07:00 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "deal",
+    "disney",
+    "jimmy",
+    "kimmel",
+    "president"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "d1990a62c2b19f183fb2c2ee0adde751",
+   "title": "Poll of the day: will Donald Trump’s Epstein veto end his control of the GOP?",
+   "link": "https://www.msn.com/en-us/news/other/poll-of-the-day-will-donald-trump-s-epstein-veto-end-his-control-of-the-gop/ar-AA2jMTU1",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Thu, 17 Dec 2026 04:07:32 GMT",
+   "image": "http://www.bing.com/th?id=ONUT._mLNdmAqQrwyh9GkgENt3w&pid=News",
+   "summary_short": "Vote in today's poll: will Donald Trump's Epstein bill veto be the moment Republican patience with the president finally snaps?",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "epstein",
+    "poll",
+    "trump",
+    "veto"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "607514690b711b4eabfddd6a12f961a1",
+   "title": "Lutnick Blames Trump Administration for Slow-Walking Adds to Trade Blacklist",
+   "link": "https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony/card/lutnick-blames-trump-administration-for-slow-walking-adds-to-trade-blacklist-RpeGhGXcstGiS1atI5Ux",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Wall Street Journal",
+   "published": "Thu, 17 Dec 2026 04:07:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.e5cWKmLRJ9e8qWzH1F0i4Q&pid=News",
+   "summary_short": "Sen. Chris Van Hollen (D., Md.) grilled Howard Lutnick about what he described as the Commerce Department’s failure to add over 100 companies to the Entity List",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "blacklist",
+    "lutnick",
+    "trade",
+    "adds",
+    "administration"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.317,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "a7536141dcaeffab7e9aca94750db9c0",
+   "title": "Trump blasted for huge Epstein veto gaffe: ‘Dude doesn’t know how this works’",
+   "link": "https://www.al.com/politics/2026/12/trump-blasted-for-huge-epstein-veto-gaffe-dude-doesnt-know-how-this-works.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com",
+   "published": "Thu, 17 Dec 2026 03:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.3htLIJYuFpIsIuDjIBfdWw&pid=News",
+   "summary_short": "President Donald Trump is being excoriated after making a colossal blunder regarding his veto of the Epstein Files Transparency Act II. The president in an earl",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "trump",
+    "veto",
+    "blasted",
+    "dude"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.047,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "5af7ec8e67b7f4e24188c76b41643108",
+   "title": "Oklahoma AG Drummond sues Trump administration over federal sports betting rule",
+   "link": "https://www.kansascity.com/sports/article318606364.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Kansas City Star",
+   "published": "Thu, 17 Dec 2026 02:58:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.d7Z4sUXuBJt8MRFkq3_DWQ&pid=News",
+   "summary_short": "Oklahoma Attorney General Gentner Drummond is suing the Trump administration alongside 23 other states over a new rule limiting state and tribal authority over ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "drummond",
+    "oklahoma",
+    "rule",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.02,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "77cb7a9fa05cc24d2b1cda4533ce1328",
+   "title": "Fox News’ Brian Kilmeade Calls Out Donald Trump Over ‘Disturbing’ Stance",
+   "link": "https://www.huffpost.com/entry/brian-kilmeade-donald-trump-russia_n_6b238a79e4b0f4f0202dc00c",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost",
+   "published": "Thu, 17 Dec 2026 01:32:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.BaH80DibWvrXZuYVEBJt_Q&pid=News",
+   "summary_short": "Fox News’ Brian Kilmeade on Wednesday called out what he described as Donald Trump’s “deference” to Russian President Vladimir Putin. The “Fox & Friends” anchor",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "brian",
+    "donald",
+    "kilmeade",
+    "stance"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-17T19:11:45+00:00"
   },
   {
    "id": "1ee8c89f9f2831e68b447de0ae66c242",
@@ -598,7 +1466,7 @@
    "source": "rss",
    "source_name": "ABC News on MSN",
    "published": "Wed, 16 Dec 2026 19:04:14 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.FWmSi1XUyCIp0NemsFVwVw&pid=News",
+   "image": "http://www.bing.com/th?id=ORMS.fb34f1d0eb964521dd06215ef532fcc3&pid=News",
    "summary_short": "Former intelligence officials and an Air Force secretary sued the Trump administration over constitutional violations.",
    "why": "Constitutional challenges against executive actions establish important legal precedents.",
    "effect": "The Trump administration faces judicial scrutiny over alleged constitutional rights violations.",
@@ -815,6 +1683,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "4cb35952c10055b022c7f42d0d6de5d5",
+   "title": "Mamdani administration takes law-and-order tack in partnership with Trump justice officials",
+   "link": "https://www.msn.com/en-us/news/other/mamdani-administration-takes-law-and-order-tack-in-partnership-with-trump-justice-officials/ar-AA2jIc8f",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico on MSN",
+   "published": "Wed, 16 Dec 2026 15:46:01 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.q96z0NxJg2f6l19PdE7DYQ&pid=News",
+   "summary_short": "The FBI announced a new initiative to route transit crimes through the more stringent federal court system alongside NYPD Commissioner Jessica Tisch and a top f",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "federal",
+    "justice",
+    "law-and-order",
+    "mamdani"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.379,
+   "first_seen": "2026-12-17T19:11:45+00:00"
   },
   {
    "id": "6dd7eb6973bd23e899d5cf1ebea6ec64",
@@ -1127,6 +2023,34 @@
    "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
+   "id": "3f50a7b3e521b2f7da18218d0d28cfae",
+   "title": "Every Pollster Showing Donald Trump’s Approval Rating at a Record Low",
+   "link": "https://www.newsweek.com/every-pollster-showing-donald-trumps-approval-rating-at-a-record-low-12831639",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Wed, 16 Dec 2026 12:29:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.YrIqrU0qyku-FP4fMYgSNQ&pid=News",
+   "summary_short": "Marquette is not the only pollster showing Trump’s approval rating at a record low. At least three others showed his recent approval rating in December to be lo",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "approval",
+    "rating",
+    "pollster",
+    "record",
+    "showing"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
    "id": "60319820ccf7844fb841803babedd7f2",
    "title": "Leaked, high-level UK memo with brutal new Trump nickname sparks international furor",
    "link": "https://www.msn.com/en-us/news/other/leaked-high-level-uk-memo-with-brutal-new-trump-nickname-sparks-international-furor/ar-AA2jHErO",
@@ -1323,6 +2247,35 @@
    "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
+   "id": "b0f394c9278f6b5bd71b252279a07535",
+   "title": "Trump is worse than just a war hawk. He is a ‘phantom dove’",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/16/trump-foreign-policy-wars",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Guardian",
+   "published": "Wed, 16 Dec 2026 09:52:00 GMT",
+   "image": "",
+   "summary_short": "The president lacks an underlying view of where in the world US interests lie, of what needs protecting and what does not ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "dove",
+    "hawk",
+    "phantom",
+    "trump",
+    "worse"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.4,
+   "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
    "id": "ba81cda887f379ec177f70d38ffa146d",
    "title": "Trump administration extends ACA enrollment deadline by a week, to Dec. 22",
    "link": "https://www.msn.com/en-us/money/markets/trump-administration-extends-aca-enrollment-deadline-by-a-week-to-dec-22/ar-AA2jHULL",
@@ -1349,6 +2302,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.068,
    "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "4980a548043a1fad7712cbdcf717ece1",
+   "title": "The Trump administration says AI so far is changing jobs, not eliminating them, in a new tracker",
+   "link": "https://www.ocregister.com/2026/12/16/trump-ai-jobs-si-workforce-hub/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Orange County Register",
+   "published": "Wed, 16 Dec 2026 09:19:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.C3-ATRMQyV6Qsi-KDWxpbQ&pid=News",
+   "summary_short": "The Trump administration on Wednesday launched a new initiative to monitor how artificial intelligence is reshaping the U.S. economy — an effort to try to reass",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "trump",
+    "changing",
+    "eliminating",
+    "jobs"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.121,
+   "first_seen": "2026-12-17T19:11:45+00:00"
   },
   {
    "id": "89e697c1d3204fea40514e754a3c9558",
@@ -1489,6 +2470,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.1,
    "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "f343d2fa74fdbd933270a3df6567cb1a",
+   "title": "Trump Administration Is Ending Temporary Deportation Protections for Sudanese Nationals",
+   "link": "https://www.usnews.com/news/politics/articles/2026-12-16/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "U.S. News & World Report",
+   "published": "Wed, 16 Dec 2026 07:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.uK0VEVRPCUI05E9Zzd5aSA&pid=News",
+   "summary_short": "President Donald Trump’s administration is ending a temporary status that had protected nearly 1,800 nationals of Sudan from deportation and allowed them to leg",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "deportation",
+    "ending",
+    "nationals",
+    "temporary"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-17T19:11:45+00:00"
   },
   {
    "id": "cf8b6ab86fc63b7e1fd76e85e737652e",
@@ -1920,11 +2929,11 @@
    "source_name": "U.S. News & World Report",
    "published": "Wed, 16 Dec 2026 00:44:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.VrJ59556mxFSQKcLD1WOhQ&pid=News",
-   "summary_short": "The administration began tracking AI's economic impact while Trump dismissed corruption questions at the G20.",
-   "why": "Combines economic monitoring of AI with executive friction over corruption allegations.",
-   "effect": "U.S. economic policy trackers and public transparency regarding presidential actions.",
+   "summary_short": "President Donald Trump angrily dismissed questions about corruption and self-dealing as he closed the Group of 20 summit at one of his Florida golf resorts afte",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
    "impact": "🟡 Medium",
-   "category": "Economic Policy",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],
@@ -2359,6 +3368,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.083,
    "first_seen": "2026-12-15T21:54:11+00:00"
+  },
+  {
+   "id": "f01ccd0b0c5292f0b77be8cabfc1cb8e",
+   "title": "Trump advocates for an Epstein Victims Bill of Rights after controversial veto",
+   "link": "https://www.foxnews.com/politics/trump-advocates-epstein-victims-bill-rights-controversial-veto",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Tue, 15 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Ij0SEJ9AuT5mJ7bD8e1WSw&pid=News",
+   "summary_short": "In the wake of his controversial veto of the Epstein Files Transparency Act II, President Donald Trump is urging Congress to pass an Epstein Victims Bill of Rig",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "bill",
+    "controversial",
+    "rights",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.55,
+   "first_seen": "2026-12-17T19:11:45+00:00"
   },
   {
    "id": "3e21070f83cf687b42a4de6006b87eed",
@@ -2977,34 +4014,6 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.15,
    "first_seen": "2026-12-15T21:54:11+00:00"
-  },
-  {
-   "id": "66d382b6be33a23fe98f89181ca8de5a",
-   "title": "12 Republican states join Trump critics to sue administration over prediction markets",
-   "link": "https://www.msn.com/en-us/news/other/12-republican-states-join-trump-critics-to-sue-administration-over-prediction-markets/ar-AA2jyqwM",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "CNN on MSN",
-   "published": "Tue, 15 Dec 2026 09:13:03 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.h9vULvFmE0hVjwcdxpJeDw&pid=News",
-   "summary_short": "A dozen Republican-run states teamed up with staunch critics of President Donald Trump to sue his administration on Monday, claiming that new federal regulation",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "critics",
-    "markets",
-    "prediction",
-    "states"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.136,
-   "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
    "id": "672d5e2a9a0c1a9e89073838fb0cd950",
@@ -3797,6 +4806,34 @@
    "first_seen": "2026-12-14T17:43:07+00:00"
   },
   {
+   "id": "66d382b6be33a23fe98f89181ca8de5a",
+   "title": "12 Republican states join Trump critics to sue administration over prediction markets",
+   "link": "https://www.msn.com/en-us/news/other/12-republican-states-join-trump-critics-to-sue-administration-over-prediction-markets/ar-AA2jyqwM",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Mon, 14 Dec 2026 14:23:21 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.h9vULvFmE0hVjwcdxpJeDw&pid=News",
+   "summary_short": "Nine Republican-run states teamed up with staunch critics of President Donald Trump to sue his administration on Monday, claiming that new federal regulations p",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "critics",
+    "markets",
+    "prediction",
+    "states"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
    "id": "3ea55c5c8002b01e84c4c0d3b03e58ff",
    "title": "Trump White House plots to run out clock on Democratic investigations, sources say",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFLQndIZW5taTdOVkRxSGR1SEhvVDAwLVdTSlRzLVBCMHJJNjc1cWFSemFxdTA3Yl9TZHBhM19mRG5ncWtiWlN3MWJCR0VtQUY0eUJES0p6RHBnTHVmRS14Y2J6NkVYdzltdHFUWTNmVzh6S3RsWkFQMWFsUXJHQjFaUVUzX1lCZGtNdXNwLXMwR3lsSVhEaXZCVlV0VlhEelZSbXI1cWFNWFhWZUlCRGJwU3o2TTFRZFF3OFNrWUk0WFQwWFRZ?oc=5",
@@ -4278,6 +5315,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-14T17:43:07+00:00"
+  },
+  {
+   "id": "8fe22a52b6f9f63bc1cca205ec4b1374",
+   "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
+   "link": "https://www.msn.com/en-us/news/other/trump-to-host-leaders-including-xi-jinping-for-g20-summit-at-his-florida-resort/ar-AA2jvPJ9?ocid=BingNewsVerp",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "ABC News on MSN",
+   "published": "Mon, 14 Dec 2026 08:30:30 GMT",
+   "image": "",
+   "summary_short": "This marks Trump's first G20 summit of his second presidency.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "announces",
+    "ceasefire",
+    "christmas",
+    "russia"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-17T19:11:45+00:00"
   },
   {
    "id": "64067a73e4267e10717ce1028c209892",

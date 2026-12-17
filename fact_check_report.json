@@ -1,28 +1,21 @@
 {
-  "generated_at": "2026-12-17T08:36:33+00:00",
-  "total_articles": 210,
-  "disputed_articles": 3,
+  "generated_at": "2026-12-17T19:12:06+00:00",
+  "total_articles": 214,
+  "disputed_articles": 2,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?",
-      "topic": "disinformation",
+      "title": "STAT+: CDC backs vaccines in measles fight",
+      "topic": "vaccines",
       "source": "rss",
-      "link": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
+      "link": "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss",
       "fact_checks": []
     },
     {
-      "title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
+      "title": "STAT+: Pharmalittle: We’re reading about mRNA cancer vaccine results, betting on clinical trials, and more",
       "topic": "vaccine",
       "source": "rss",
-      "link": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
-      "fact_checks": []
-    },
-    {
-      "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
-      "topic": "vaccination",
-      "source": "rss",
-      "link": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
+      "link": "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/?utm_campaign=rss",
       "fact_checks": []
     }
   ]
