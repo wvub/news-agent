@@ -2,6 +2,399 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "a21b7220238c595c6ddf16efcc679c1f",
+   "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+   "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+   "sector": "Africa",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Thu, 17 Dec 2026 08:26:03 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/186d/live/67bae720-f9f2-11f1-a051-a35bc9f6d60d.jpg",
+   "summary_short": "South Africa criticized Nigeria and Kenya for remaining silent on its exclusion from the G20.",
+   "why": "It reflects diplomatic friction over African representation at major international summits.",
+   "effect": "South African officials express disappointment over regional diplomatic silence regarding G20 exclusion.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Tensions",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "africa",
+    "south",
+    "criticises",
+    "exclusion",
+    "kenya"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "1a762dd1f1fed1a0c532e297cc2629d6",
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Thu, 17 Dec 2026 07:32:21 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+   "summary_short": "President Trump vetoed a bill mandating the release of additional Epstein documents.",
+   "why": "It delays the public release of sensitive government files.",
+   "effect": "Affects public transparency and victims seeking accountability.",
+   "impact": "🟡 Medium",
+   "category": "Government Transparency",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "deadline",
+    "epstein",
+    "files",
+    "minutes"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "bd7fcb51474b04726d489dee641f3195",
+   "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+   "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Thu, 17 Dec 2026 07:29:23 GMT",
+   "image": "",
+   "summary_short": "Trump vetoed a bill allowing Epstein survivors to sue, prompting the House to plan an immediate override vote.",
+   "why": "Triggers an immediate constitutional showdown between the executive branch and Congress.",
+   "effect": "Lawmakers and survivors are forced to organize a congressional override vote against the presidential veto.",
+   "impact": "🔴 High",
+   "category": "Political Conflict",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "epstein",
+    "house",
+    "override",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "422d3136b03870be143080ba27f3e615",
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Thu, 17 Dec 2026 06:22:05 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+   "summary_short": "India and the EU signed a landmark trade agreement as global trade dynamics shift.",
+   "why": "A massive bilateral trade deal alters global economic alliances amid US trade shifts.",
+   "effect": "Indian and European Union markets, industries, and consumers benefit from opened trade borders.",
+   "impact": "🔴 High",
+   "category": "Trade Agreement",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "global",
+    "india",
+    "sign",
+    "trade",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "9e66a9516a39fe823bb7cf300455f6be",
+   "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Thu, 17 Dec 2026 06:08:48 GMT",
+   "image": "",
+   "summary_short": "President Trump vetoed the Epstein files bill just minutes before it was set to become law.",
+   "why": "Stalls a major piece of transparency legislation concerning high-profile figures and government accountability.",
+   "effect": "Congress and the public face renewed political battles over the withheld Epstein files.",
+   "impact": "🔴 High",
+   "category": "Political Veto",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "announces",
+    "bill",
+    "epstein",
+    "files",
+    "minutes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "e6163bba407ed92064384b73c5e32a83",
+   "title": "Trump vetoes second Epstein transparency bill",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Thu, 17 Dec 2026 00:26:09 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5211x3474+0+0/resize/5211x3474!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F8f%2F0c17239842798f45465eacae440e%2Fgettyimages-2307871555.jpg",
+   "summary_short": "President Trump vetoed a bipartisan Epstein transparency bill, drawing rare intra-party opposition.",
+   "why": "It challenges bipartisan legislative oversight and presidential transparency measures.",
+   "effect": "Congress and the public are denied further government transparency regarding Jeffrey Epstein.",
+   "impact": "🔴 High",
+   "category": "Political Veto",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "second",
+    "bill",
+    "epstein",
+    "transparency",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "981cb945547c1ea6cca8b7731814a83e",
+   "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04VjEtXzRySHJhbjNSbVlnVGxOVHhPamkyOVVxNVdjcVY2UXBHUm5RV1E4ZmpTVUd3QkZUWkhCZjd2QnpibEdwWjIzTC00MWgxWGdHS29YbmE0RlFzSi1OU1dNS2pUZXNuZTMycjBkMl9RazZE0gF6QVVfeXFMUHVxejY0Vl9hWVh4Yk1pUV83anZLeUlUQVFDOFBDV3oyRWhQS3ZDZkx1Si1PQWhveTRNdzhTeU80NzhvZjhYSnVhN3ZvRXZ1NU9ELWZYRVR3MlVadVJxSGxFYVBNeFFIQmZQeU1WODB4T1RndkxYdVExd2c?oc=5",
+   "sector": "India",
+   "source": "google_news",
+   "source_name": "Al Jazeera",
+   "published": "Thu, 17 Dec 2026 05:14:08 GMT",
+   "image": "",
+   "summary_short": "President Trump vetoed the Epstein files bill just before the midnight deadline.",
+   "why": "It blocks transparency measures regarding high-profile legal records.",
+   "effect": "Affects public access to government documents and political accountability.",
+   "impact": "🟡 Medium",
+   "category": "Government Transparency",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "deadline",
+    "epstein",
+    "midnight",
+    "minutes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "c17684219ff423f316ecfc95cf9cb136",
+   "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Thu, 17 Dec 2026 05:13:55 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c6a3/live/1353bc60-f9f3-11f1-857b-116d6e26972c.jpg",
+   "summary_short": "Ukrainian President Zelenskyy dismissed Donald Trump's claims that Kyiv opposes peace deals.",
+   "why": "Diplomatic friction between Washington and Kyiv complicates ongoing international peace negotiations.",
+   "effect": "US-Ukraine diplomatic relations and international perceptions of Western backing are strained.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "deal",
+    "nonsense",
+    "peace",
+    "remark"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "1ee8c89f9f2831e68b447de0ae66c242",
+   "title": "Lutnick to face tough questions from senators as Nvidia scandal threatens Trump’s second-term agenda",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3VqNXBiVTIxR0tBQWExX3R3N1BkSXhLeWFVbmg0em5XTjN6cndGclVYYXFCQXlScF9WNXRlUkhSN0t6M29MenA2aFk0ZS1BcllLQVZrOVBkMlB3czdtN3V3aVM0NVNuNTcycGNUdWRObnY2b2QzQjQ3QXVhQ1hXenB1SnJWUlNReGh1QXB1QW9BUjRSRUdZakhKNmxKQ2c?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "NBC News",
+   "published": "Thu, 17 Dec 2026 00:37:00 GMT",
+   "image": "",
+   "summary_short": "Nominee Lutnick faces tough Senate questioning as a growing Nvidia scandal threatens the administration's agenda.",
+   "why": "Threatens the political stability of the administration's second-term agenda through congressional scrutiny.",
+   "effect": "The Trump administration and nominee Lutnick face intense political pressure and questioning.",
+   "impact": "🔴 High",
+   "category": "Political Scandal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agenda",
+    "face",
+    "lutnick",
+    "nvidia",
+    "questions"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.389,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "3cf8aa3e9abfdcaaf9511f3813a407a9",
+   "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 16 Dec 2026 18:35:16 -0500",
+   "image": "",
+   "summary_short": "Cuba pardoned over 700 prisoners amidst mounting pressure from the United States.",
+   "why": "It shows shifting diplomatic and domestic dynamics in Cuba.",
+   "effect": "Affects over 700 released prisoners and US-Cuba relations.",
+   "impact": "🟡 Medium",
+   "category": "Human Rights",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "pressure",
+    "prisoners",
+    "frees",
+    "political"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.009,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "65973e3acd28117c00e4e8f293f68d2f",
+   "title": "“They have the Epstein Yips”: Donald Trump says he’s “exonerated” and claims he doesn’t want victims to be “political pawns” as he vetoes Epstein bill",
+   "link": "https://www.primetimer.com/news/they-have-the-epstein-yips-donald-trump-says-he-s-exonerated-and-claims-he-doesn-t-want-victims-to-be-political-pawns-as-he-vetoes-epstein-bill",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Wed, 16 Dec 2026 23:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FW-bXzSDEE5L0ngDE9OZ6w&pid=News",
+   "summary_short": "President Trump vetoed an Epstein bill, claiming exoneration and criticizing victims as political pawns.",
+   "why": "Presidential vetoes on high-profile accountability bills impact public trust and justice.",
+   "effect": "Epstein victims and lawmakers are blocked from suing the DOJ over compliance failures.",
+   "impact": "🔴 High",
+   "category": "Political Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "bill",
+    "victims",
+    "claims",
+    "donald"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.017,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "89b7c24b8a070965d63a0fd31aee6012",
+   "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 16 Dec 2026 17:57:06 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/7139x4760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg",
+   "summary_short": "Civil rights groups are suing the Trump administration over an English-only voter registration rule.",
+   "why": "It restricts accessibility to voter registration resources for naturalized citizens.",
+   "effect": "Naturalized U.S. citizens face barriers due to English-only voter registration forms.",
+   "impact": "🟡 Medium",
+   "category": "Voting Rights",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "federal",
+    "registration",
+    "trump",
+    "voter",
+    "english-only"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "3caf699d0564d6d5a049ba205f2eab3d",
+   "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 16 Dec 2026 17:52:15 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7560x5043+0+0/resize/7560x5043!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F2e%2F5056be2740cb80eeaf497ca8c061%2Fgettyimages-2283286829.jpg",
+   "summary_short": "The House ethics committee recommended a censure vote against recently pardoned Rep. Henry Cuellar.",
+   "why": "It addresses congressional accountability for accepted foreign payments.",
+   "effect": "Rep. Henry Cuellar faces potential disciplinary action in the House despite a prior presidential pardon.",
+   "impact": "🟢 Low",
+   "category": "Congressional Ethics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "censure",
+    "house",
+    "cuellar",
+    "facing",
+    "henry"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
+   "id": "d8b14c7666388af55c856b8aa424eb7f",
+   "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0hXMGtUX3R2RF85dTRSSEo2WjUtdkpJNVNSYWVBU2xGNVRWU3NKSV9jZW0xQTUwR2JWZTh5QjFOZlhqcGx5NjltdlNWcGdfbmpic3hqUEgtbnd0SzU4bm1CX2llNk1HRmFJZEd1SHNKR1d5R2xuMzAxenZxdUo4b0NrMU5JSFJx?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Wed, 16 Dec 2026 22:41:31 GMT",
+   "image": "",
+   "summary_short": "World leaders openly pushed back against controversial US administration policies during the G20 summit.",
+   "why": "Affects international trade relations and diplomatic consensus among major global economies.",
+   "effect": "Global leaders and US foreign policy interests clash over trade and economic regulations.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "leaders",
+    "policies",
+    "push",
+    "summit",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
    "id": "93db6591d90d11d36647e00e4a7bab32",
    "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
@@ -28,6 +421,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "ae21b6dc5642a5e7463bd21117108f90",
+   "title": "ABC renews Jimmy Kimmel’s late-night show through 2028 following clashes with Trump",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPampTeC1Rb194OXdGZlBJLTVHZVZFTDRDLUg4MzRpMWRDOUZYQjFiWTBDU3Vza2hFcFQxaWZWYnR6VDJQbkRuZmRrYTJEVDJTa2x3UFVNNU5tbVFVMkVoaThxV3lYWXZzT0QwN1BrbWtlYUsySXQ3TUxQZ1NfclgzaHR2UlR1eGJwUEY2OVFPa19xQVNkQVlmWmFyaDNIVWtGVVN5Vy1HTXFxdw?oc=5",
+   "sector": "Entertainment",
+   "source": "google_news",
+   "source_name": "MS NOW",
+   "published": "Wed, 16 Dec 2026 21:48:53 GMT",
+   "image": "",
+   "summary_short": "ABC renewed Jimmy Kimmel's late-night show through 2028 following recent political clashes.",
+   "why": "Late-night renewals amidst political tensions highlight the intersection of media and political discourse.",
+   "effect": "ABC secures Jimmy Kimmel's show through 2028, stabilizing its late-night broadcasting lineup.",
+   "impact": "🟡 Medium",
+   "category": "Media Industry",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "clashes",
+    "following",
+    "jimmy",
+    "kimmel",
+    "late-night"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
   },
   {
    "id": "a7d943b198aeda2229748e6a1e0cd1e9",
@@ -170,6 +591,34 @@
    "first_seen": "2026-12-16T22:19:28+00:00"
   },
   {
+   "id": "42a4d8a2b56ffa2740ef90d1be5f7012",
+   "title": "Former Air Force secretary, 10 former intel officials sue Trump administration",
+   "link": "https://www.msn.com/en-us/news/other/former-air-force-secretary-10-former-intel-officials-sue-trump-administration/ar-AA2jJ1P3",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News on MSN",
+   "published": "Wed, 16 Dec 2026 19:04:14 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FWmSi1XUyCIp0NemsFVwVw&pid=News",
+   "summary_short": "Former intelligence officials and an Air Force secretary sued the Trump administration over constitutional violations.",
+   "why": "Constitutional challenges against executive actions establish important legal precedents.",
+   "effect": "The Trump administration faces judicial scrutiny over alleged constitutional rights violations.",
+   "impact": "🟡 Medium",
+   "category": "Legal Challenge",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "former",
+    "administration",
+    "force",
+    "intel",
+    "officials"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.083,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
    "id": "d3c59fe64d442d2b28019d959551dee2",
    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUsxT2dRYzFMOG9SWTZZWXZUVFl5d0trOG1Xa2F3eU9SVUhOWld5cEdCNmpOVXlobXlNOFhPSFc1RVVvMzdfSFJVbDR2MndHNkowekh3VkpMRzNnNkpfSEowYU1CcWRkV2tLZ2s0eWNCekg1eFlybE5HQl91TnNXejlRNFpWY3dPb2VmeWhreXRUektqRVdHOdIBngFBVV95cUxPMV9YYVlwaC1nYWlrdFppVFdqWWVHc3lEdEIxblNJRERxTVVXRnJ1dENISDFSeTRlWmd4MUxDYXR0b0J5M0hEM2NNcWNaVHF5TUphMGp5WUtWdFk1SEpnTHdHckU5SHlKbDVnbm1aeVVjSEdlZ1ZMWUFWZ01pYU5aVzNHLTZQdWh1NmVZNVlIak1Wb3ZxczhLcEJDbGV0QQ?oc=5",
@@ -225,6 +674,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.5,
    "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "c16449980f98da0c9383643e07e9f098",
+   "title": "Trump administration change allows guns inside US national parks facilities",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-change-allows-guns-inside-us-national-parks-facilities/ar-AA2jJbhY",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "BBC on MSN",
+   "published": "Wed, 16 Dec 2026 18:20:44 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0u_lnKoRexd7_WzlO3FGtw&pid=News",
+   "summary_short": "A policy change by the Trump administration now allows guns inside US national parks facilities.",
+   "why": "Gun policy revisions alter public safety regulations in federal recreational areas.",
+   "effect": "Park visitors are permitted to carry firearms inside US national park facilities.",
+   "impact": "🟡 Medium",
+   "category": "Gun Rights",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "national",
+    "administration",
+    "allows",
+    "change",
+    "facilities"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
   },
   {
    "id": "eb69de1af5980a7ec451db73c376b6e8",
@@ -340,10 +817,38 @@
    "first_seen": "2026-12-16T22:19:28+00:00"
   },
   {
+   "id": "6dd7eb6973bd23e899d5cf1ebea6ec64",
+   "title": "EU and India Sign Trade Agreement in Shift Away From Trump",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzdvOHBjTkgxT1Y5bE1STXNLYVhVTUpRNzB1dUNyeExUSEQtX0lSajhWcFVvWVRSRGc1WDdzbFZ4NmdtemxmSmdVcl80aVhhVjdGZW13NkJna09OcEhXY0pWdlh0ejdhUjNjMjZsRTMyTElqc21BSHhhRG0tclpIcU5GSWNvOHVfem1Ja1BFZTAyLUYzcUFkbm91QVQ4eW1kb0JXN3NwNGZrbTY2YXc?oc=5",
+   "sector": "India",
+   "source": "google_news",
+   "source_name": "Bloomberg",
+   "published": "Wed, 16 Dec 2026 15:36:27 GMT",
+   "image": "",
+   "summary_short": "The EU and India signed a trade agreement amidst a strategic pivot away from Trump's policies.",
+   "why": "It demonstrates a strategic geopolitical shift in trade alliances away from US policies.",
+   "effect": "Affects European and Indian economies as well as global trade dynamics.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Shift",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agreement",
+    "away",
+    "india",
+    "shift",
+    "sign"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
    "id": "26fbf44271685a1bd07bdca969474c79",
    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "sector": "World",
+   "sector": "Europe",
    "source": "rss",
    "source_name": "BBC",
    "published": "Wed, 16 Dec 2026 14:22:58 GMT",
@@ -564,6 +1069,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.112,
    "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "e55d897a4def1d67770c21525e9ff489",
+   "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+   "link": "https://www.ocregister.com/2026/12/16/trump-sudan-temporary-deportation-protections/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Orange County Register",
+   "published": "Wed, 16 Dec 2026 12:48:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jbrAwrtQC6iimhoFHnRmmA&pid=News",
+   "summary_short": "The Trump administration is ending temporary deportation protections for nearly 1,800 Sudanese nationals.",
+   "why": "Immigration policy changes disrupt the legal status and livelihoods of foreign nationals.",
+   "effect": "Sudanese nationals lose deportation protections and work authorization in the US.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "deportation",
+    "ending",
+    "nationals",
+    "temporary"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-17T08:36:32+00:00"
   },
   {
    "id": "a9e2e6382516cbd02211c6d7a42ac221",
@@ -790,6 +1323,34 @@
    "first_seen": "2026-12-16T13:42:00+00:00"
   },
   {
+   "id": "ba81cda887f379ec177f70d38ffa146d",
+   "title": "Trump administration extends ACA enrollment deadline by a week, to Dec. 22",
+   "link": "https://www.msn.com/en-us/money/markets/trump-administration-extends-aca-enrollment-deadline-by-a-week-to-dec-22/ar-AA2jHULL",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNBC on MSN",
+   "published": "Wed, 16 Dec 2026 09:34:24 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jZQQUtPplBdh9WMt95Ck5g&pid=News",
+   "summary_short": "The ACA enrollment deadline was extended by a week due to identity verification snags.",
+   "why": "Administrative deadline adjustments assist citizens facing technical obstacles during sign-ups.",
+   "effect": "Americans have more time to navigate identity verification hurdles for Obamacare.",
+   "impact": "🟡 Medium",
+   "category": "Healthcare Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "deadline",
+    "enrollment",
+    "administration",
+    "extends",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
    "id": "89e697c1d3204fea40514e754a3c9558",
    "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
@@ -825,7 +1386,7 @@
    "source": "rss",
    "source_name": "Boston Herald",
    "published": "Wed, 16 Dec 2026 08:45:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.LiSmBAVrMDEieQaV4Fsc9Q&pid=News",
+   "image": "",
    "summary_short": "President Trump told Chinese President Xi Jinping that the U.S. might export more computing chips to China.",
    "why": "It affects global semiconductor trade and U.S.-China technology relations.",
    "effect": "Global tech markets and chip manufacturers as trade restrictions potentially ease.",
@@ -842,8 +1403,36 @@
     "export"
    ],
    "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.312,
+   "sentiment_score": 0.225,
    "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "b50819095d5224aac984b4d033c44ffa",
+   "title": "Trump administration extends enrollment period for Obamacare coverage",
+   "link": "https://www.upi.com/Top_News/US/2026/12/16/trump-administration-extends-obamacare-enrollment-deadline/9061797455096/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "UPI",
+   "published": "Wed, 16 Dec 2026 08:26:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ODWcMkuvlsumgaWaXkwbMA&pid=News",
+   "summary_short": "The Trump administration extended the healthcare marketplace enrollment deadline to Dec. 22.",
+   "why": "Healthcare enrollment deadline extensions directly affect millions seeking medical insurance.",
+   "effect": "Uninsured Americans gain extra time to enroll in healthcare marketplace coverage.",
+   "impact": "🟡 Medium",
+   "category": "Healthcare Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "coverage",
+    "administration",
+    "enrollment",
+    "extends",
+    "obamacare"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
   },
   {
    "id": "efd6813812533365da56808accaaf929",
@@ -1124,6 +1713,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.026,
    "first_seen": "2026-12-16T13:42:00+00:00"
+  },
+  {
+   "id": "e4c4ff1fbc7a8c9688159162efe66918",
+   "title": "Supreme Court will hear Trump administration's appeal of $83 million E. Jean Carroll defamation suit",
+   "link": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News",
+   "published": "Wed, 16 Dec 2026 04:14:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ht01u6mNRFnpK7ygRfV2hA&pid=News",
+   "summary_short": "The Supreme Court agreed to hear Trump's appeal of an $83 million defamation judgment.",
+   "why": "Supreme Court rulings on presidential liabilities set major legal precedents for executive office holders.",
+   "effect": "Donald Trump's multimillion-dollar defamation judgment will be reviewed by the nation's highest court.",
+   "impact": "🔴 High",
+   "category": "Legal Battle",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "appeal",
+    "carroll",
+    "court",
+    "defamation",
+    "hear"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
   },
   {
    "id": "7df6876416b09670da153045d74b8d7a",
@@ -1837,11 +2454,11 @@
    "source_name": "Politico",
    "published": "Tue, 15 Dec 2026 13:49:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.7tEtIzFt938JybwYLvDrbA&pid=News",
-   "summary_short": "The Centers for Medicare and Medicaid Services plans to extend the deadline for 2027 Affordable Care Act enrollment to Dec. 22 for coverage starting Jan. 1, acc",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "CMS extended the 2027 Affordable Care Act enrollment deadline to December 22.",
+   "why": "Extension of healthcare sign-up windows impacts public access to affordable insurance.",
+   "effect": "Consumers secure additional time to obtain coverage starting the following January.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Healthcare Policy",
    "topics": [
     "Donald Trump"
    ],
@@ -2568,11 +3185,11 @@
    "source_name": "The Baltimore Sun",
    "published": "Tue, 15 Dec 2026 06:37:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.8CUGee_JJdGX5Hsydx8hsg&pid=News",
-   "summary_short": "The agreement with federal employee unions requires the federal government to follow a certain process in both announcing and carrying out reductions in force, ",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "The administration settled with federal employee unions regarding guidelines for mass layoffs.",
+   "why": "Labor agreements dictate federal workforce stability and employment protocols.",
+   "effect": "Federal employee unions secure formal notice requirements for government workforce reductions.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Labor Relations",
    "topics": [
     "Donald Trump"
    ],
@@ -2614,6 +3231,34 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.135,
    "first_seen": "2026-12-15T21:54:11+00:00"
+  },
+  {
+   "id": "bc1953b08950f1e2418a4fabad022d5f",
+   "title": "Trump administration cuts FEMA disaster aid to Minnesota",
+   "link": "https://www.upi.com/Top_News/US/2026/12/15/trump-administration-halts-disaster-aid-minnesota/6581797356671/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "UPI",
+   "published": "Tue, 15 Dec 2026 05:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.KMkq31RMElWywc4BMTQG2g&pid=News",
+   "summary_short": "The Trump administration halted federal disaster aid and millions in funding to Minnesota.",
+   "why": "Halting disaster relief funding strains state recovery efforts after natural calamities.",
+   "effect": "Minnesota state officials and local recovery programs lose access to millions in federal aid.",
+   "impact": "🟡 Medium",
+   "category": "Federal Funding",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "minnesota",
+    "administration",
+    "disaster",
+    "trump",
+    "cuts"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-17T08:36:32+00:00"
   },
   {
    "id": "914a7f25086873602c9ae01e8f9bb96b",
@@ -3272,11 +3917,11 @@
    "source_name": "Fox News",
    "published": "Mon, 14 Dec 2026 11:40:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.LV6IjUdVrJGtutbuylfvug&pid=News",
-   "summary_short": "President Donald Trump's Christmas ceasefire in Ukraine runs Dec. 24-26, drawing praise from Jared Kushner and skepticism from Friedrich Merz at the G20.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "President Donald Trump announced a holiday ceasefire in the Russia-Ukraine war, drawing varied international reactions.",
+   "why": "It involves high-level international diplomacy and affects the trajectory of the ongoing Russia-Ukraine war.",
+   "effect": "Global leaders react with mixed praise and skepticism to the holiday ceasefire brokered by the U.S. administration.",
+   "impact": "🔴 High",
+   "category": "International Diplomacy",
    "topics": [
     "War",
     "Donald Trump"
@@ -3359,11 +4004,11 @@
    "source_name": "CBS News on MSN",
    "published": "Mon, 14 Dec 2026 11:22:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.19HYJNKzqf9QQG81GE8NNg&pid=News",
-   "summary_short": "Russia declared a holiday ceasefire Monday, which Ukraine looks set to accept as President Trump pushes to end the conflict.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Russia declared a holiday ceasefire over Christmas and New Year, backed by US diplomatic pressure.",
+   "why": "Holiday ceasefires offer temporary relief in devastating armed conflicts.",
+   "effect": "Civilians and soldiers in the Russia-Ukraine war experience a temporary halt in fighting.",
+   "impact": "🔴 High",
+   "category": "Ceasefire Agreement",
    "topics": [
     "War",
     "Donald Trump"
@@ -3783,11 +4428,11 @@
    "source_name": "Politico",
    "published": "Mon, 14 Dec 2026 07:50:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.DKmjTaJU5ru0jOtcWAcJWA&pid=News",
-   "summary_short": "U.S. President Donald Trump initially announced the holiday ceasefire Friday after holding a phone call with Russian President Vladimir Putin. “My hope is that ",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "U.S. President Donald Trump announced a holiday ceasefire in Ukraine following a phone call with Russian President Vladimir Putin.",
+   "why": "It affects ongoing military conflict and international diplomacy between major global powers.",
+   "effect": "Civilians and soldiers in Russia and Ukraine may experience temporary relief from active combat.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Conflict",
    "topics": [
     "War",
     "Donald Trump"
@@ -4235,11 +4880,11 @@
    "source_name": "International Business Times on MSN",
    "published": "Sat, 12 Dec 2026 06:48:58 GMT",
    "image": "http://www.bing.com/th?id=ORMS.31426bed183fe292852b3de363702542&pid=News",
-   "summary_short": "President Donald Trump reportedly secured support from Russia and Ukraine for a holiday ceasefire, although fighting is continuing and tensions between Trump an",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "President Donald Trump reportedly secured holiday ceasefire agreements from Russia and Ukraine amid ongoing tensions.",
+   "why": "It highlights diplomatic friction between key leaders while attempting to broker peace.",
+   "effect": "U.S., Ukrainian, and Russian leadership navigate tense diplomatic relations despite agreeing to a temporary holiday truce.",
+   "impact": "🔴 High",
+   "category": "Diplomatic Tensions",
    "topics": [
     "War",
     "Donald Trump"
@@ -4456,6 +5101,35 @@
    "first_seen": "2026-12-11T18:26:19+00:00"
   },
   {
+   "id": "ed782006ea0ee0087a477e7ea15f1b71",
+   "title": "Is Trump’s “Holiday Ceasefire” for real?",
+   "link": "https://www.yahoo.com/news/politics/articles/trump-holiday-ceasefire-real-223000559.html",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Fri, 11 Dec 2026 14:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.21KK641uJ6t_sckeURRm9w&pid=News",
+   "summary_short": "Analysts question the viability of proposed holiday ceasefires covering New Year and Russian Orthodox Christmas.",
+   "why": "The credibility of proposed holiday truces influences regional stability and diplomatic trust.",
+   "effect": "Observers and policymakers evaluate the sincerity and potential longevity of proposed holiday ceasefires.",
+   "impact": "🟡 Medium",
+   "category": "Truce Analysis",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "january",
+    "trump",
+    "ceasefire",
+    "holiday",
+    "real"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.047,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
    "id": "d27fae276470f1a1304accea0a9d1382",
    "title": "Beyond Trump: Jason Stanley on big money and the global threat to democracy | DW News",
    "link": "https://www.youtube.com/watch?v=_-DVDMRCs14",
@@ -4492,11 +5166,11 @@
    "source_name": "The Wall Street Journal on MSN",
    "published": "Fri, 11 Dec 2026 13:56:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.9AXOoq-2BVOKDtI9PqI2Ng&pid=News",
-   "summary_short": "The president also said that Russia and Ukraine agreed to a prisoner swap.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "President Trump announced a holiday ceasefire agreement alongside a planned prisoner swap between Russia and Ukraine.",
+   "why": "It involves humanitarian agreements and military pauses in a major active conflict.",
+   "effect": "Captive personnel and affected populations benefit from a temporary truce and prisoner exchange.",
+   "impact": "🔴 High",
+   "category": "Prisoner Exchange",
    "topics": [
     "War",
     "Donald Trump"
@@ -4685,6 +5359,35 @@
    "first_seen": "2026-12-14T17:43:07+00:00"
   },
   {
+   "id": "7a8614f296e4f362f30dad3b246d159f",
+   "title": "Trump Says Putin Agrees To ‘Holiday Ceasefire’",
+   "link": "https://www.msn.com/en-us/news/other/trump-says-putin-agrees-to-holiday-ceasefire/ar-AA2jn8Ls",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Forbes on MSN",
+   "published": "Fri, 11 Dec 2026 10:05:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.1274abd7173e965ab1f41f29e6965f99&pid=News",
+   "summary_short": "President Trump announced a holiday ceasefire agreement while Ukrainian leadership expressed growing fatigue with his approach to Putin.",
+   "why": "It underscores shifting political alliances and growing strains in U.S.-Ukraine relations.",
+   "effect": "Ukrainian leadership faces political strain over perceived U.S. favoritism toward Russia.",
+   "impact": "🟡 Medium",
+   "category": "Political Relations",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "putin",
+    "trump",
+    "agrees",
+    "ceasefire",
+    "holiday"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.067,
+   "first_seen": "2026-12-17T08:36:32+00:00"
+  },
+  {
    "id": "5b0b0b0ec6616a27f907cc4c8074603d",
    "title": "Trump says Putin agrees to Ukraine ceasefire during holidays",
    "link": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays",
@@ -4712,6 +5415,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.021,
    "first_seen": "2026-12-11T18:26:19+00:00"
+  },
+  {
+   "id": "fcfe5efcfc4be36d87f3e1e9b75574b0",
+   "title": "Putin agrees to 'Holiday Ceasefire' over New Year, Orthodox Christmas, Trump says, despite Russia's repeated truce violations",
+   "link": "https://www.yahoo.com/news/us/articles/putin-agrees-holiday-ceasefire-over-174944254.html",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Fri, 11 Dec 2026 09:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nzuND0kzP3AQ9sD-Pv7zeA&pid=News",
+   "summary_short": "Putin reportedly agreed to multiple holiday ceasefires announced by Trump, despite a history of broken truces.",
+   "why": "Past truce violations raise doubts about whether this diplomatic agreement will hold on the ground.",
+   "effect": "Troops and civilians face uncertainty regarding whether the announced holiday ceasefires will actually be respected.",
+   "impact": "🔴 High",
+   "category": "Ceasefire Agreement",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "putin",
+    "trump",
+    "agrees",
+    "christmas"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.027,
+   "first_seen": "2026-12-17T08:36:32+00:00"
   },
   {
    "id": "f077aa2f846b1b05b41cc7b086b6457b",

@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Zelensky says he is ready to step down if Russia ends the war\"?",
-      "answer": "Europe",
+      "question": "Which sector does this story belong to: \"STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status\"?",
+      "answer": "Health",
       "options": [
+        "Science",
         "Europe",
-        "Sports",
-        "Asia",
-        "Health"
+        "Health",
+        "Africa"
       ],
-      "explanation": "Significant diplomatic proposal offering a potential path toward ending the war in Ukraine.",
-      "link": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+      "explanation": "Directly impacts national health policy and vaccination strategies to control ongoing outbreaks.",
+      "link": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Tech/AI headline today?",
-      "answer": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+      "question": "Which of these was a India headline today?",
+      "answer": "India-EU Free Trade Agreement, interim agreement with U.S., Canada trade pact: Highlights of PM Modi’s four-nation tour",
       "options": [
-        "LIVE: Commons statement on proposed BBC funding changes | BBC News",
-        "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
-        "Putin gets a platform, Trump comes under scrutiny over G20 at Doral",
-        "Unrest challenges Lebanese government's pledge to disarm Hezbollah"
+        "Will Ukraine War end if Zelensky resigns?",
+        "Restaurant in Japan bans Singaporeans over last-minute reservation cancellation, Asia News",
+        "India-EU Free Trade Agreement, interim agreement with U.S., Canada trade pact: Highlights of PM Modi’s four-nation tour",
+        "Russia says it is on board with Trump's Christmas ceasefire plan"
       ],
-      "explanation": "Regulatory settlements are forcing major social media platforms to implement strict screen time limits for minors.",
-      "link": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+      "explanation": "It significantly alters international trade partnerships and economic agreements for India.",
+      "link": "https://www.thehindu.com/news/national/india-canada-trade-pact-interim-deal-with-us-key-takeaways-from-pm-modi-4-nation-tour/article71816765.ece",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"States sue AI giants to halt ‘ultrahazardous’ AI development\"?",
-      "answer": "Tech/AI",
+      "question": "Which sector does this story belong to: \"ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy mark\"?",
+      "answer": "Markets",
+      "options": [
+        "Entertainment",
+        "Markets",
+        "Health",
+        "Europe"
+      ],
+      "explanation": "Involves billions of dollars in foreign direct investment, shaping Asian energy markets.",
+      "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Middle East headline today?",
+      "answer": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+      "options": [
+        "“They have the Epstein Yips”: Donald Trump says he’s “exonerated” and claims he doesn’t want victims to be “political pawns” as he vetoes Epstein bill",
+        "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+        "Here’s what happened in crypto today",
+        "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law"
+      ],
+      "explanation": "Stalls a major piece of transparency legislation concerning high-profile figures and government accountability.",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths\"?",
+      "answer": "Health",
       "options": [
         "World",
+        "Health",
         "Africa",
-        "Tech/AI",
-        "Middle East"
+        "Markets"
       ],
-      "explanation": "Multi-state litigation against leading AI developers could drastically slow foundational AI development.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a America headline today?",
-      "answer": "Border Patrol agent charged with murder in killing of Alex Pretti",
-      "options": [
-        "Border Patrol agent charged with murder in killing of Alex Pretti",
-        "Every household to pay £150 levy to replace BBC licence fee, Burnham reveals | ITV News",
-        "146,000-year-old discovery reveals the hidden genius of ancient humans",
-        "AirPods Max 3: Everything to Expect"
-      ],
-      "explanation": "Criminal charges against a law enforcement officer during a high-profile immigration crackdown set a significant legal precedent.",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Canada's health-care system unprepared for major war, think-tank warns\"?",
-      "answer": "America",
-      "options": [
-        "Sports",
-        "Europe",
-        "Tech/AI",
-        "America"
-      ],
-      "explanation": "It exposes critical vulnerabilities in national infrastructure ahead of potential major global conflicts.",
-      "link": "https://www.cbc.ca/news/politics/health-care-war-ottawa-mobilization-9.7463258?cmp=rss",
+      "explanation": "Provides substantial philanthropic funding to combat severe global health crises.",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2F0Z1lKWE5UelpCbXl4eGpMR3VNYTlFVlcxZ0lJenE5c0xIWm9lcGk5U0k5Q3NKaTE3OF9oQ0Q2UW0ydzRpTzFRZXR2UGZXV1pFb2dtcl9IWTdFWWlnSVJTUEdzcWNiQ1k5UEdyNlhlRE1UcmFCcHcwd01qU3BpUVJ1MjdhajRoTXg0Xy1JMDF3dG00VkVSNmt4bmZUZmItOWtiZldlTVNCZlo1cWhGT1ZsTzAzSV9lUXhsTURDdXhzbzgwZmNHamdLUjVJZllHN3JMR0p1cw?oc=5",
       "difficulty": "easy"
     }
   ],

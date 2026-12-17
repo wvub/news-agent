@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T22:19:29+00:00",
-  "total_articles": 225,
-  "disputed_articles": 4,
+  "generated_at": "2026-12-17T08:36:33+00:00",
+  "total_articles": 210,
+  "disputed_articles": 3,
   "api_enabled": false,
   "disputed_items": [
     {
@@ -12,17 +12,10 @@
       "fact_checks": []
     },
     {
-      "title": "Is Europe ready to fight a hybrid war?",
-      "topic": "disinformation",
+      "title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
+      "topic": "vaccine",
       "source": "rss",
-      "link": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
-      "fact_checks": []
-    },
-    {
-      "title": "CDC points to past failures on vaccines. Data shows it's not improving",
-      "topic": "vaccines",
-      "source": "google_news",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRU90OC1BZEg1ZjNqaU9xZng3cmNxMEstYmV0bE1mVkVpbFhDaGlrYTNFMGFZeTloblVJSWhHd0Q3WFlMZGVRSnJmaXB2MzZOc3NuVWtnVmU1czVjNGNnSUF1bEdMUVV6R09nb0VPdk1vX1dzc3hVaDRTaFlRbE13akJ3aUdzVkhGdGwzMnJSeWMzWVRxOVZET3QzT3plOW9zUV8yOTZNejZ3S3l5Wlh5d3NR?oc=5",
+      "link": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
       "fact_checks": []
     },
     {
