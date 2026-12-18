@@ -2,6 +2,343 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "2edad9e6d37522ad8a89636d75ab9fca",
+   "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Fri, 18 Dec 2026 18:52:37 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/3e7fd87b-c8d2-4345-a816-978a712a4400_b4a79f34.jpg?itok=ICTlHIFp&v=1797619946",
+   "summary_short": "The Trump administration added an Indonesian affiliate of Megaspeed to a trade blacklist. The action forms part of broader measures against advanced chip smuggling into China.",
+   "why": "Escalates US-China technological competition and impacts global semiconductor supply and export chains.",
+   "effect": "Limits Megaspeed's access to US technologies and restricts advanced chip smuggling channels into China.",
+   "impact": "🔴 High",
+   "category": "Trade Restrictions",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "megaspeed",
+    "administration",
+    "nvidia",
+    "scandal",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.119,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "ad2804248a08bb1173b9aa3d4b263a07",
+   "title": "US farm bill passes Senate, heads to Trump for signature",
+   "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Fri, 18 Dec 2026 17:58:07 +0000",
+   "image": "",
+   "summary_short": "The US Senate passed a farm bill, sending the legislation to Donald Trump for his signature.",
+   "why": "Major agricultural legislation affects national food security, farmer subsidies, and economic policy.",
+   "effect": "Affects US farmers and agricultural markets by securing safety nets and ending gridlock.",
+   "impact": "🔴 High",
+   "category": "Agricultural Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "farm",
+    "heads",
+    "passes",
+    "senate"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "790be1fd491e610bbd53724047fcb1c0",
+   "title": "Mauritius says it has agreed to Chagos Islands ‘road map’ with UK",
+   "link": "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Fri, 18 Dec 2026 17:47:49 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/373cf106-7990-4bb3-9e72-7ecc497306b6_71d32124.jpg?itok=TlwTcMfq&v=1797616066",
+   "summary_short": "Mauritius agreed to a formal roadmap with the United Kingdom regarding the transfer of sovereignty over the Chagos Islands. The pact safeguards the critical Diego Garcia military installation.",
+   "why": "Resolves a long-standing sovereignty dispute and secures strategic Western military basing rights in the Indian Ocean.",
+   "effect": "Impacts territorial sovereignty for Mauritius while preserving joint UK-US military base operations on Diego Garcia.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Agreement",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agreed",
+    "islands",
+    "mauritius",
+    "road",
+    "chagos"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.45,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "47adc298eafc0f4abbce3eb5ba5b5580",
+   "title": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM0w3d1I4aVFOQWUyeTlRay1Kcm1SUEJnUEFJMUhrNWVia0hrREdWd2RuMlRJV2ZFYWwyWG9mdThnMlpRMGFZSVVDWXNMYmFoZGR2NUFHNjgyMzFWX25Fbk56MFFuazNybF83RGxkbkp4YWgtUVFHUUVvS1JSb2pyNTgtcm5ScDBIakpGSUlsbGVtQXZCQVF4M2dDaWF1RVV2c0xLbjM2b0JkZHI0R3F3TDU0S2I4QQ?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "NBC News",
+   "published": "Fri, 18 Dec 2026 15:48:34 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "cuts",
+    "delays",
+    "farm",
+    "measure"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "4aa5eae43e0f3866a9bb989dcf30cfe5",
+   "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHBqT0xlVU1INV9WMnlNN3ZGMDNSSmZTTlhYQl9FcEhGaEJ0NGJxSkVGWXpocDNHNEVEQ21objh3WFNBa0tJdTFVVHFFT1BHWHAxc2FkRWtvYmg3NjBYc3hiTDhTU2l2Z0lqUHgwc0h1WTZiazMwWF9RandJcjRXUFJnTno2S3BCYlBnV3BzSUJfUWFOOWhV?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "NPR",
+   "published": "Fri, 18 Dec 2026 15:26:52 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "fight",
+    "files",
+    "gets",
+    "massie"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "0a31c3a16ea10661394ca56f00f4b3ad",
+   "title": "'We need a shield for our operations in the EU': International Criminal Court judge Guillou",
+   "link": "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "France 24",
+   "published": "Fri, 18 Dec 2026 14:54:18 GMT",
+   "image": "https://s.france24.com/media/display/7221437a-fa2f-11f1-a495-b345180e84f4/w:1024/p:16x9/GUILLOU-PLAN-GUILLOU2.png",
+   "summary_short": "An International Criminal Court judge urged legal safeguards within the European Union for court operations. The appeal followed the European Parliament awarding the ICC the Sakharov Prize.",
+   "why": "Highlights institutional tensions between European judicial defenders and US political skepticism toward international courts.",
+   "effect": "Strengthens legal protection for ICC judges while hardening diplomatic divisions between European institutions and Washington.",
+   "impact": "🟡 Medium",
+   "category": "International Justice",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "court",
+    "criminal",
+    "guillou",
+    "international",
+    "judge"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.022,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "697a64edbd9d8fde01549c1a72b5dc37",
+   "title": "Rabidly anti-Trump late-night host switches gears, gives thanks to president",
+   "link": "https://www.msn.com/en-us/news/other/rabidly-anti-trump-late-night-host-switches-gears-gives-thanks-to-president/ar-AA2jThsR",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "MLive - GrandRapids/Muskegon/Kalamazoo on MSN",
+   "published": "Fri, 18 Dec 2026 10:46:56 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nS1M99oHMU8rXk3GbzNJMA&pid=News",
+   "summary_short": "“I would be at home enjoying my life right now.” ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "anti-trump",
+    "gears",
+    "gives",
+    "host",
+    "late-night"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.329,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "9227c710d1dccf1adb96b6ba1f2e6ddb",
+   "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
+   "link": "https://www.bostonglobe.com/2026/12/18/nation/turning-point-americafest-trump-republicans/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Boston Globe",
+   "published": "Fri, 18 Dec 2026 10:40:00 GMT",
+   "image": "",
+   "summary_short": "PHOENIX (AP) — As Turning Point USA convened its flagship annual conference on Thursday, no one had a blunter assessment of Republicans’ colossal midterm losses",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "point",
+    "turning",
+    "americafest",
+    "confronts",
+    "opens"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "41a4e828c2c0ccae48f57ab920e5b4f0",
+   "title": "New details reveal top Trump official may sit out 2028 presidential race",
+   "link": "https://www.msn.com/en-us/news/other/new-details-reveal-top-trump-official-may-sit-out-2028-presidential-race/ar-AA2jSX4h",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NJ.com on MSN",
+   "published": "Fri, 18 Dec 2026 10:07:53 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.62f3c04616c0cf5ff82c4ee0f979e899&pid=News",
+   "summary_short": "He is weighing several factors, including his relationship with the vice president.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "details",
+    "official",
+    "presidential",
+    "race",
+    "reveal"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.212,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "d8c7eda08200a5426ae93ef1a1510348",
+   "title": "Tom Fazio backs out of work on Donald Trump's takeover at East Potomac",
+   "link": "https://www.msn.com/en-us/news/other/tom-fazio-backs-out-of-work-on-donald-trump-s-takeover-at-east-potomac/ar-AA2jSw6H",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Golfweek on MSN",
+   "published": "Fri, 18 Dec 2026 10:07:23 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.TEVHU0CDJT6KDi14IZ88jg&pid=News",
+   "summary_short": "The controversial overhaul of East Potomac Golf Links spearheaded by the Trump administration needs a new golf course architect.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "east",
+    "potomac",
+    "trump",
+    "backs",
+    "donald"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.343,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "e3cad084ce5d26ca48a84a1da3cf3d3e",
+   "title": "Years After Hillary Clinton’s Bruising Defeat to Donald Trump, She’s Now Posting Hideous AI Slop Just Like Him",
+   "link": "https://www.msn.com/en-us/news/other/years-after-hillary-clinton-s-bruising-defeat-to-donald-trump-she-s-now-posting-hideous-ai-slop-just-like-him/ar-AA2jSAue",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Futurism on MSN",
+   "published": "Fri, 18 Dec 2026 09:51:25 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.1a9835f4ab2df5c05fb2aa75601750a8&pid=News",
+   "summary_short": "Good grief. The post Years After Hillary Clinton’s Bruising Defeat to Donald Trump, She’s Now Posting Hideous AI Slop Just Like Him appeared first on Futurism.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bruising",
+    "clinton",
+    "defeat",
+    "donald",
+    "hideous"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "16dd9f06e472f9e46635985f18979412",
+   "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+   "link": "https://www.msn.com/en-us/news/other/ukraine-attacks-crimean-bridge-a-week-before-us-negotiated-holiday-ceasefire/ar-AA2jSb5y",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Reuters on MSN",
+   "published": "Fri, 18 Dec 2026 08:46:48 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.zt_bBDVNCamREjOKdZjszA&pid=News",
+   "summary_short": "MOSCOW, Dec 18 (Reuters) - Ukraine attacked a Russian bridge to annexed Crimea on Friday, targeting a flagship project of President Vladimir Putin less than a w",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bridge",
+    "ceasefire",
+    "holiday",
+    "ukraine",
+    "attacks"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.083,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
    "id": "ec3ed41deab0231bff261f3515f8e3ef",
    "title": "Expert picks apart Trump’s defence of Epstein files veto",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
@@ -56,6 +393,62 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "9aef6143f0f8e345c34c7a6362cd7bcc",
+   "title": "Trump administration reawakens ire over Epstein files as Lutnick faces grilling on Nvidia",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-reawakens-ire-over-epstein-files-as-lutnick-faces-grilling-on-nvidia/vi-AA2jRDuB",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Fri, 18 Dec 2026 06:24:31 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0BTrPYuagbViaNM4LntD6w&pid=News",
+   "summary_short": "Lawmakers reacted with anger after President Trump vetoed the Epstein files bill that both chambers of Congress had approved. Meanwhile, Commerce Secretary Howa",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "files",
+    "lutnick",
+    "trump",
+    "administration"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.7,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "1814702119b14fa212e30d9c3b385c71",
+   "title": "A report says Fox & Friends spent only 82 seconds covering President Donald Trump’s veto of the Epstein Files Transparency Act during its four-hour morning broadcast — then ...",
+   "link": "https://www.wonderwall.com/news/fox-friends-barely-spend-very-less-time-on-donald-trump-vetoing-jeffrey-epstein-files-transparency-act/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Fri, 18 Dec 2026 06:23:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.cJepb8E4kKaMMubP_1b8tQ&pid=News",
+   "summary_short": "Fox & Friends gives Donald Trump’s Epstein veto just 82 seconds of airtime during its four-hour morning broadcast before moving on.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "broadcast",
+    "donald",
+    "epstein",
+    "four-hour",
+    "friends"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
    "id": "1fbe9a5c6cff4db763519021866fc9fb",
@@ -114,6 +507,34 @@
    "first_seen": "2026-12-18T08:31:58+00:00"
   },
   {
+   "id": "4226b231af81c94acdc2fd4a506da7b8",
+   "title": "DC sues over Trump administration efforts to ease approval process for president’s projects",
+   "link": "https://www.bostonherald.com/2026/12/18/dc-trump-administration-lawsuit/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Boston Herald",
+   "published": "Fri, 18 Dec 2026 04:11:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0M7DdxT2uqp7AlVBwJycxQ&pid=News",
+   "summary_short": "Norm Eisen, co-founder of Democracy Defenders Fund, which is representing plaintiffs in several cases involving Trump projects, said the meeting and the commiss",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "projects",
+    "trump",
+    "administration",
+    "approval",
+    "ease"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
    "id": "d5325765aed4e6240f3b90b96699796a",
    "title": "Trump’s 11th-hour veto gives his biggest Republican foe the last laugh",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRXU3WmVLekk5cHI1djZ6dlk0bjFvMEktYThsYXljRzBCTmlDSFJhT3ppb1hPWkxVd3g4LWFOUHpIU29KZkZVblRBQXpobU9PMk1UZFp6UzBaWFQzRUJVMUVDbUpqOGF5VkN4RkpLc1dlNDNGZ3otcElxMkpPVk4xeWRzNTlUY3ZzSnVJZnlSU1BuNDU4dWM2ckp1UzRlSDJUSFVjYkNSelhUMUxFUmV0Ykt0bkN3dWhj?oc=5",
@@ -140,6 +561,62 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.15,
    "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "32607c482af5aa2261bf5067cfa10f0f",
+   "title": "Republicans don’t fear Trump anymore. Here’s 3 ways they showed it in just 1 day",
+   "link": "https://www.mlive.com/politics/2026/12/republicans-dont-fear-trump-anymore-heres-3-ways-they-showed-it-in-just-1-day.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive",
+   "published": "Fri, 18 Dec 2026 03:31:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.sCmxLZ0ACEgIef9SJ5YTaQ&pid=News",
+   "summary_short": "President Donald Trump suffered a string of embarrassing losses at the hands of his own party over the course of one day — a signal that Republicans no longer f",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "fear",
+    "republicans",
+    "trump",
+    "anymore",
+    "president"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.6,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "7bd08d441938b448f3b2e4f743c40b06",
+   "title": "Melania Trump’s G20 Highlights Have People Looking for Donald Trump",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/melania-trump-g20-highlights-people-111758608.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Fri, 18 Dec 2026 03:17:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.p99yIswyiWxPuN5OtcexQg&pid=News",
+   "summary_short": "Melania Trump has shared a collection of photos highlighting her activities during the recent G20 summit. However, the selection has drawn attention for another",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "melania",
+    "highlights",
+    "looking"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.107,
+   "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
    "id": "a7c2dcd6318ecea15f0bf874b6c890fd",
@@ -225,6 +702,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.08,
    "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "0920c33a7c3c9a28749e14a6c2fff54d",
+   "title": "Mark Carney’s Deadpan Dig At Donald Trump Gets The Audience Laughing",
+   "link": "https://www.msn.com/en-us/news/other/mark-carney-s-deadpan-dig-at-donald-trump-gets-the-audience-laughing/ar-AA2jQEiO",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Fri, 18 Dec 2026 01:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.4COzMfJZzGfosuGkZXKfqw&pid=News",
+   "summary_short": "Canada’s prime minister feigned forgetfulness to mock Donald Trump.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "audience",
+    "carney",
+    "deadpan"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.55,
+   "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
    "id": "9c114e160ab586f997edae80a3479ad7",
@@ -365,6 +870,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "1792589cf1ce1f36ff05cff591aca4f0",
+   "title": "Trump’s defeat over the Epstein files may signal a weakening grip on his own party",
+   "link": "https://www.denverpost.com/2026/12/18/trump-defeat-epstein-files/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Denver Post",
+   "published": "Thu, 17 Dec 2026 21:40:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Ljg0kszlF5pdN-mD0G-ocw&pid=News",
+   "summary_short": "The overwhelming congressional override of President Donald Trump’s attempt to block the release of additional Jeffrey Epstein files offered him an early taste ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "files",
+    "trump",
+    "defeat",
+    "grip"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
    "id": "685b467689f2450c2f8c7fde6ad3fdbf",
@@ -981,6 +1514,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.144,
    "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "b46b3913790eef6f8631e1e75357c65c",
+   "title": "Republicans humiliate Donald Trump over the Epstein Files",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8m07",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Nz29y2i6yracXtL2_mOdng&pid=News",
+   "summary_short": "Use BBC.com or the new BBC App to listen to BBC podcasts, Radio 4 and the World Service outside the UK.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "epstein",
+    "files",
+    "humiliate",
+    "republicans"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
    "id": "e18fdd63de2caeb7bb42f6dffaca0fe9",
@@ -2471,6 +3032,34 @@
    "first_seen": "2026-12-16T22:19:28+00:00"
   },
   {
+   "id": "84c51ff5eac0ed8561fd627297b46f72",
+   "title": "Trump administration opens new ICE facility for families, unaccompanied minors",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-opens-new-ice-facility-for-families-unaccompanied-minors/ar-AA2jJ7E9",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News on MSN",
+   "published": "Wed, 16 Dec 2026 15:47:43 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jXOlIazfXCEEwQ47xp152Q&pid=News",
+   "summary_short": "It is the nation's second ICE facility designed to handle families.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "facility",
+    "families",
+    "administration",
+    "minors",
+    "opens"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
    "id": "4cb35952c10055b022c7f42d0d6de5d5",
    "title": "Mamdani administration takes law-and-order tack in partnership with Trump justice officials",
    "link": "https://www.msn.com/en-us/news/other/mamdani-administration-takes-law-and-order-tack-in-partnership-with-trump-justice-officials/ar-AA2jIc8f",
@@ -2921,6 +3510,34 @@
    "first_seen": "2026-12-16T22:19:28+00:00"
   },
   {
+   "id": "07e11d867e2729475225f0f45c15f094",
+   "title": "Trump administration imposes sanctions on Bahamas drug-trafficking network",
+   "link": "https://www.miamiherald.com/news/nation-world/world/americas/article318587370.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Miami Herald",
+   "published": "Wed, 16 Dec 2026 11:55:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Dg-8duPRqyU3zIzhAgsNLw&pid=News",
+   "summary_short": "The sanctions involved people operating in The Bahamas, Jamaica, Turks and Caicos and Haiti to move South American cocaine into the United States.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bahamas",
+    "sanctions",
+    "administration",
+    "drug-trafficking",
+    "imposes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
    "id": "c9aa965806ff85bfbf3def13d6b7a312",
    "title": "Every pollster showing Donald Trump's approval rating at a record low",
    "link": "https://www.msn.com/en-us/news/other/every-pollster-showing-donald-trump-s-approval-rating-at-a-record-low/ar-AA2jHBjB",
@@ -3070,11 +3687,11 @@
    "source_name": "CNBC on MSN",
    "published": "Wed, 16 Dec 2026 09:34:24 GMT",
    "image": "http://www.bing.com/th?id=ONUT.jZQQUtPplBdh9WMt95Ck5g&pid=News",
-   "summary_short": "The ACA enrollment deadline was extended by a week due to identity verification snags.",
-   "why": "Administrative deadline adjustments assist citizens facing technical obstacles during sign-ups.",
-   "effect": "Americans have more time to navigate identity verification hurdles for Obamacare.",
+   "summary_short": "The Centers for Medicare and Medicaid Services pushed the Obamacare open enrollment deadline amid snags with new identity verification requirements.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
    "impact": "🟡 Medium",
-   "category": "Healthcare Policy",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],
