@@ -2,6 +2,455 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "ec3ed41deab0231bff261f3515f8e3ef",
+   "title": "Expert picks apart Trump’s defence of Epstein files veto",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Fri, 18 Dec 2026 07:54:49 +0000",
+   "image": "",
+   "summary_short": "An expert analyzes and critiques Donald Trump's defense of his veto on the Epstein files.",
+   "why": "Analyzes executive overreach and transparency controversies surrounding a high-profile political figure.",
+   "effect": "Affects public perception of Donald Trump and the debate over government transparency.",
+   "impact": "🟡 Medium",
+   "category": "Political Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "apart",
+    "defence",
+    "epstein",
+    "expert",
+    "files"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "3125f4b833996a876d6ff4146ea9debf",
+   "title": "A day of Republican defiance exposes the limits of Trump's power",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjhWM3NZYktldU5kN1QzQlh2X05YSmhEcGlhTldXdWYxWmN1cUw1X0dVRlN4MWE4YVNQd3BzNDdYblZQS2tfT2RPcV9nbHBFQkJjODExZWliQWJnVkRXYTdfY21TX21NUkNtY1p4QlJqRDhFY1JxOXdvLWRTSnluV0ZkeHJ6SC1RZjF1ejk3cmxTeHROZ2VVZkkyeDJGck1yMmozYzdBVQ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Fri, 18 Dec 2026 06:43:30 GMT",
+   "image": "",
+   "summary_short": "Recent pushback from Republican lawmakers highlights growing resistance to Donald Trump's influence within his party.",
+   "why": "Intra-party pushback demonstrates fading control or friction within Trump's political base.",
+   "effect": "Affects Donald Trump, congressional Republicans, and upcoming legislative priorities.",
+   "impact": "🔴 High",
+   "category": "Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "defiance",
+    "exposes",
+    "limits",
+    "power",
+    "republican"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "1fbe9a5c6cff4db763519021866fc9fb",
+   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Fri, 18 Dec 2026 05:44:39 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+   "summary_short": "Congress successfully overrode Donald Trump's veto on the Epstein files bill despite his claims of protecting privacy.",
+   "why": "Congress overrode a presidential veto on sensitive government files, highlighting a major political clash.",
+   "effect": "Affects Donald Trump's political standing and government transparency policies.",
+   "impact": "🔴 High",
+   "category": "Political Veto",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "congress",
+    "epstein",
+    "files",
+    "hide"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "8a2eeaef5db7821a6a4fb07bd39b8f42",
+   "title": "Why did Uzbekistan and Kazakhstan join Trump's new trade route? | DW News",
+   "link": "https://www.youtube.com/shorts/biLWEGI6_jc",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-18T04:51:10+00:00",
+   "image": "https://i3.ytimg.com/vi/biLWEGI6_jc/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] Teaser: Armenia, Azerbaijan, Turkey, Kazakhstan and Uzbekistan have joined TRIPP, a US-backed trade route linking Central Asia to Europe tha",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "kazakhstan",
+    "route",
+    "uzbekistan",
+    "trade",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.212,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "d5325765aed4e6240f3b90b96699796a",
+   "title": "Trump’s 11th-hour veto gives his biggest Republican foe the last laugh",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRXU3WmVLekk5cHI1djZ6dlk0bjFvMEktYThsYXljRzBCTmlDSFJhT3ppb1hPWkxVd3g4LWFOUHpIU29KZkZVblRBQXpobU9PMk1UZFp6UzBaWFQzRUJVMUVDbUpqOGF5VkN4RkpLc1dlNDNGZ3otcElxMkpPVk4xeWRzNTlUY3ZzSnVJZnlSU1BuNDU4dWM2ckp1UzRlSDJUSFVjYkNSelhUMUxFUmV0Ykt0bkN3dWhj?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The Washington Post",
+   "published": "Fri, 18 Dec 2026 03:42:00 GMT",
+   "image": "",
+   "summary_short": "A late-stage veto by Donald Trump gives his primary Republican opponent political leverage.",
+   "why": "Highlights political conflict and legislative pushback against executive power.",
+   "effect": "Affects political relations between Donald Trump and his Republican rivals.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "gives",
+    "hour",
+    "laugh",
+    "republican",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "a7c2dcd6318ecea15f0bf874b6c890fd",
+   "title": "Why Trump can’t veto the new Epstein files bill again. #BBCNews",
+   "link": "https://www.youtube.com/shorts/7SRTrGGloRk",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-18T02:54:56+00:00",
+   "image": "https://i4.ytimg.com/vi/7SRTrGGloRk/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News]",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bbcnews",
+    "bill",
+    "epstein",
+    "files",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "b5382fbb80de94d3303d506a11dd1a32",
+   "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY05Oa245WE9oemw0MHJXYTAzQmJjUFdSa2pjX2tfR3N1UTU3dDdFQjZIalprRHZLRFR3OV8ycFFPQVNCQ0V1b0h0RHc0SmgyZGMzUzRfcEgwT0FKZUFyVkNHcVNoLVRZeFY5R1JuSEM3SE42Z1IyRzBFQmg0aGMwVnNsaHo?oc=5",
+   "sector": "Europe",
+   "source": "google_news",
+   "source_name": "Financial Times",
+   "published": "Fri, 18 Dec 2026 01:40:04 GMT",
+   "image": "",
+   "summary_short": "Donald Trump's political allies reportedly turned on each other as his grip on Washington politics slipped.",
+   "why": "Indicates internal political fracturing within the ruling administration.",
+   "effect": "Affects US political dynamics and Trump's legislative agenda by dividing his political allies.",
+   "impact": "🟡 Medium",
+   "category": "Political Turmoil",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "allies",
+    "grip",
+    "president",
+    "slips",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "cbb65d65b77a0ddbe7d5be9aa1da1b33",
+   "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+   "link": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "France 24",
+   "published": "Fri, 18 Dec 2026 01:12:50 GMT",
+   "image": "https://s.france24.com/media/display/a54cc35e-fa35-11f1-a97c-c96e65c7c051/w:1024/p:16x9/4c112f8df9529a5ae3c6a93a24f1ed1d3300722a.jpg",
+   "summary_short": "Zelensky accused US President Trump of taking Russia's side following a public clash over peace deal commitments.",
+   "why": "Strains diplomatic relations between Ukraine and the United States amid ongoing war.",
+   "effect": "Affects international coalition support for Ukraine and diplomatic negotiations with Washington.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "zelensky",
+    "russia",
+    "trump",
+    "accuses",
+    "chiefs"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.08,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "9c114e160ab586f997edae80a3479ad7",
+   "title": "Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files",
+   "link": "https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Thu, 17 Dec 2026 23:45:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.VyRBWTd--s9c7CgH99JgxA&pid=News",
+   "summary_short": "Late on Wednesday night, President Trump vetoed legislation that would have required the release of documents related to Jeffrey Epstein. The effort was short-l",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "late",
+    "night",
+    "trump",
+    "blasts"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.025,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "6b2e11ddf0e7944e00d7baa4f3862f7c",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "BBC",
+   "published": "Thu, 17 Dec 2026 23:22:33 GMT",
+   "image": "",
+   "summary_short": "Commerce Secretary Howard Lutnick defended himself in Senate testimony amid scrutiny over illegal Nvidia chip smuggling.",
+   "why": "US Commerce Secretary faces resignation calls over alleged chip smuggling control failures.",
+   "effect": "Affects Howard Lutnick, the US Commerce Department, Nvidia, and semiconductor regulations.",
+   "impact": "🔴 High",
+   "category": "Government Oversight",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "blame",
+    "calls",
+    "chip",
+    "faces",
+    "fiery"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "42251dbb8676c4e487ead5b64da5d47d",
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto | BBC News",
+   "link": "https://www.youtube.com/watch?v=RemQquWVaM8",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-17T23:15:28+00:00",
+   "image": "https://i3.ytimg.com/vi/RemQquWVaM8/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News] An overwhelming majority of both chambers of Congress have voted to override Donald Trump's veto of a bill aimed at forcing his administrat",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "epstein",
+    "veto",
+    "congress",
+    "files"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.134,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "9dc80e345973eff3fc4583e5540638d4",
+   "title": "Trump’s immigration crackdown is already reshaping America’s demography",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2xhb1Qza2xlRGR0eVhkZ2VwMTlDZ0JwVmY0R0p0cEZnSTdOaHVGZkpfYmxYYmpoUFV4RjJmX0lZQUoxY3VJYWl1b3Qybmh4RnNXSFlxMFQwSncxYUtDcUJZN21faG5ISTBvcWJOTUNCaWlxLUFMTUhqancxc2dtQXI4T2UydjY4OFdiUVZkZjAtQkRycG5ZSVVqeko0Tms?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "Politico",
+   "published": "Thu, 17 Dec 2026 22:48:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump's immigration crackdown is actively reshaping the demographic makeup of the United States.",
+   "why": "Shifts national demographics and immigration enforcement policies across the United States.",
+   "effect": "Affects immigrant communities, border states, and national population structures.",
+   "impact": "🔴 High",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "america",
+    "crackdown",
+    "demography",
+    "immigration",
+    "reshaping"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "f20e1d786111d7c3ccbdb17524ef6064",
+   "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
+   "link": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
+   "sector": "Health",
+   "source": "rss",
+   "source_name": "STAT",
+   "published": "Thu, 17 Dec 2026 21:53:42 +0000",
+   "image": "https://www.statnews.com/wp-content/uploads/2022/06/AdobeStock_395000478-1024x576.jpeg",
+   "summary_short": "The Trump administration is restricting 340B drug discount eligibility for clinics treating STDs and tuberculosis.",
+   "why": "Restricting 340B drug discount eligibility impacts funding and low-cost medicine access for infectious disease clinics.",
+   "effect": "Safety-net clinics and patients receiving treatment for STDs and tuberculosis face higher medication expenses.",
+   "impact": "🔴 High",
+   "category": "Healthcare Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "clinics",
+    "eligibility",
+    "serving",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "685b467689f2450c2f8c7fde6ad3fdbf",
+   "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+   "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Thu, 17 Dec 2026 21:15:30 GMT",
+   "image": "",
+   "summary_short": "Commerce Secretary Howard Lutnick faced intense questioning from a Senate committee investigating Nvidia chip smuggling.",
+   "why": "Scrutiny on Commerce Secretary Lutnick reveals regulatory vulnerabilities around critical tech exports.",
+   "effect": "Affects Commerce Secretary Howard Lutnick, US semiconductor policy, and congressional oversight.",
+   "impact": "🔴 High",
+   "category": "Political Hearing",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "howard",
+    "lutnick",
+    "senate",
+    "defense",
+    "going"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.3,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "10a7d8c0d1b670ef636e9850d4ff105c",
+   "title": "DC sues over Trump administration efforts to ease approval process for president’s projects",
+   "link": "https://apnews.com/article/washington-dc-lawsuit-trump-construction-projects-735d2daf7a99f2cc600d15e8cbdd1126",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Thu, 17 Dec 2026 19:41:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0bGOZYxTzUn0DaByHyjQLA&pid=News",
+   "summary_short": "The District of Columbia is challenging the Trump administration’s efforts to push through a series of construction project approvals outside the normal process",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "efforts",
+    "process",
+    "trump",
+    "approval"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.217,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "27dc5069c54b0acaaf6eceaa1ac17b64",
+   "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Thu, 17 Dec 2026 14:04:18 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7004x5253+188+0/resize/7004x5253!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2F42%2F4fb7be46477bb21ac706578a0162%2Fgettyimages-2309664444.jpg",
+   "summary_short": "Congress overwhelmingly overrode Trump's veto to pass the second Epstein bill into law.",
+   "why": "Demonstrates rare bipartisan legislative override of a presidential veto.",
+   "effect": "Affects federal law and executive authority as Congress successfully passes the Epstein bill.",
+   "impact": "🔴 High",
+   "category": "US Legislation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "veto",
+    "bill",
+    "congress",
+    "epstein",
+    "overrides"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.158,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
    "id": "c6f9bd1f8dbe660c96565ec022a84b9a",
    "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
    "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
@@ -140,6 +589,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.136,
    "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "4514354fe8137db3072ffbd42260115c",
+   "title": "Marjorie Taylor Greene calls GOP’s midterm loss a complete retribution against Donald Trump",
+   "link": "https://www.msn.com/en-us/news/other/marjorie-taylor-greene-calls-gop-s-midterm-loss-a-complete-retribution-against-donald-trump/vi-AA2jOX1h",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Thu, 17 Dec 2026 18:40:29 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.k-UMQ3bmwqtu0d8w_4ZURg&pid=News",
+   "summary_short": "Former congresswoman Marjorie Taylor Greene tells CNN’s Erica Hill that Republicans will no longer be in lockstep with Donald Trump’s commands after they “got t",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "greene",
+    "marjorie",
+    "taylor",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-18T08:31:58+00:00"
   },
   {
    "id": "1e5f36f4b34d62be7c5a61177e0ce598",
@@ -282,6 +759,34 @@
    "first_seen": "2026-12-17T19:11:45+00:00"
   },
   {
+   "id": "43484007596c6dc0a812b31b35795a8f",
+   "title": "Trump administration sued by Washington, D.C., over rush to construct",
+   "link": "https://www.ms.now/news/trump-administration-sued-by-washington-dc-over-rush-to-construct",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ms",
+   "published": "Thu, 17 Dec 2026 17:53:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ygz5jN7pU9h8Xi8IFB196A&pid=News",
+   "summary_short": "The district’s attorney general is asking a federal judge to block the administration’s effort to force approval votes on three key projects.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "construct",
+    "rush",
+    "sued",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.025,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
    "id": "f6c3ed76800527d8f06f0a769b608abd",
    "title": "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador",
    "link": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697?cmp=rss",
@@ -374,11 +879,11 @@
    "source_name": "STAT",
    "published": "Thu, 17 Dec 2026 16:54:29 +0000",
    "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307936763-1024x576.jpg",
-   "summary_short": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously t",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "HHS Secretary Robert F. Kennedy Jr. granted health department staff extra holiday leave, altering past administrative practices.",
+   "why": "Signals a leadership shift in internal federal personnel management at the Department of Health and Human Services.",
+   "effect": "HHS federal employees receive unexpected additional paid time off during the holiday season.",
+   "impact": "🟢 Low",
+   "category": "Government Operations",
    "topics": [
     "Donald Trump"
    ],
@@ -420,6 +925,118 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.1,
    "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "b587b08ed080728d47c093d4605c2f3a",
+   "title": "Tuberville lone Senate ‘no’ vote on overriding Trump’s veto of Epstein files bill",
+   "link": "https://www.msn.com/en-us/news/other/tuberville-lone-senate-no-vote-on-overriding-trumps-veto-of-epstein-files-bill/ar-AA2jOA7S",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Birmingham WBRC on MSN",
+   "published": "Thu, 17 Dec 2026 16:26:17 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.A_bxxbpZYlQlswa48hvvbg&pid=News",
+   "summary_short": "U.S. Sen. Tommy Tuberville was the only senator to vote against overriding President Donald Trump’s veto of a bill related to the release of Jeffrey Epstein fil",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "epstein",
+    "files",
+    "overriding",
+    "senate"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "7c81bc0888087faea0bf4dce42c78da1",
+   "title": "A strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
+   "link": "https://www.newsday.com/long-island/politics/trump-epstein-veto-embarrassment-nvidia-y08393",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsday",
+   "published": "Thu, 17 Dec 2026 16:07:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.EBHa50XQtam_yqpk-X7nxg&pid=News",
+   "summary_short": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "trump",
+    "veto",
+    "duck",
+    "influence"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.144,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "e18fdd63de2caeb7bb42f6dffaca0fe9",
+   "title": "\"I don't want to make any money\": Donald Trump trades sharp words with CNN anchor Kaitlan Collins over G-20 hotel question",
+   "link": "https://www.primetimer.com/news/i-dont-want-to-make-any-money-donald-trump-trades-sharp-words-with-cnn-anchor-kaitlan-collins-over-g-20-hotel-question",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Thu, 17 Dec 2026 15:44:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.LE5RUGrpQxq4-8orX7mjig&pid=News",
+   "summary_short": "Trump responded that he had “given up millions of dollars in salary.” Addressing the issue of corruption, he argued that people should instead focus on “the mon",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "money",
+    "trump",
+    "anchor",
+    "collins",
+    "donald"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "72b23094f01851b3579a94b940a97f5d",
+   "title": "Trump administration top economic diplomat Jacon Helberg stepping down: First to ABC",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-top-economic-diplomat-jacon-helberg-stepping-down-first-to-abc/ar-AA2jO6Sh",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News on MSN",
+   "published": "Thu, 17 Dec 2026 15:23:12 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.IrInpgNdHK9lumuTlbV-kQ&pid=News",
+   "summary_short": "The key adviser to Rubio on AI and trade issues will leave his role in January.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "diplomat",
+    "economic",
+    "helberg",
+    "jacon"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.159,
+   "first_seen": "2026-12-18T08:31:58+00:00"
   },
   {
    "id": "795738c456317f753763ba5318147a7e",
@@ -478,6 +1095,34 @@
    "first_seen": "2026-12-17T19:11:45+00:00"
   },
   {
+   "id": "d974b98f072b6564b6291ed86e603a58",
+   "title": "Jimmy Kimmel sarcastically thanks Donald Trump amid contract renewal, says credit where credit is due",
+   "link": "https://www.msn.com/en-us/entertainment/celebrities/jimmy-kimmel-sarcastically-thanks-donald-trump-amid-contract-renewal-says-credit-where-credit-is-due/ar-AA2jOhHr",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Thu, 17 Dec 2026 11:31:59 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.XphCOvB_azC6XRWm1F3abg&pid=News",
+   "summary_short": "Jimmy Kimmel sarcastically thanked Donald Trump as ABC renewed his late-night show through May 2028, extending his run into most of Trump's second term.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "credit",
+    "trump",
+    "donald",
+    "jimmy",
+    "kimmel"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.144,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
    "id": "a21b7220238c595c6ddf16efcc679c1f",
    "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
    "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
@@ -534,6 +1179,90 @@
    "first_seen": "2026-12-17T19:11:45+00:00"
   },
   {
+   "id": "de60c0e61ac9c2363909b45684c84412",
+   "title": "California sues Trump administration for billions in Medicaid payments withheld over fraud claims",
+   "link": "https://www.msn.com/en-us/news/other/california-sues-trump-administration-for-billions-in-medicaid-payments-withheld-over-fraud-claims/ar-AA2jO4KA",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Thu, 17 Dec 2026 10:35:14 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.KIbWnoa7uaK9vA-r036GvA&pid=News",
+   "summary_short": "California sued the Trump administration Thursday for billions of dollars in Medicaid reimbursements that were withheld as part of a White House-initiated crack",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "billions",
+    "california",
+    "fraud",
+    "medicaid"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "1efb4d4f3990d20338f337016f3b443d",
+   "title": "Lutnick Hews to Trump Administration’s Preference for AI ‘Self Regulation’",
+   "link": "https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony/card/Dc6MrQH35WdbNOGWFHKG",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Wall Street Journal",
+   "published": "Thu, 17 Dec 2026 10:15:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.9EyYBVwZskWUUWb0B2Mh1Q&pid=News",
+   "summary_short": "Thursday’s hearing is bringing the Trump administration’s preference for minimal regulation of Nvidia and other AI companies, as opposed to lawmakers who increa",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "preference",
+    "regulation",
+    "trump",
+    "hews"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.113,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "793c0b802844565ded2483b9e1ba125b",
+   "title": "Rahul Gandhi, Priyanka jab PM Modi over carpet moment with Trump at G20 summit",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNN1lER0xrbzdleEU0ZlhJZ3ZJYjVCZ1VnTHNGeDZRN2NPODhQUVJXb1VoVkNTZEp3UUJKdFFnZXp2Wk5sTWo3VmZjSDRBMll0OVh3NElZcV95THM5c3NnSGY5cjR0ZUF3MEtPX3ppOWZPLTM0Ti1Yc3pPR0V5Q29Wc1p6SVVya3BoZ3VsM0RhTHI4T3I5Rlhia3U4eXlzZzlBeTFEYzF1bkJaX29ySGRfSHhPOTY4Zk9KU0FjVmp1aVp1TkU2YnNtb2NNSGlHNFV6andYcDJ4enVmVEplM1k1bE5SNGVXSGx3Z0l0ck9PeWlRYjM5d254QmMxN0FBcnBPVnNhdC1hUmJCRnUxc3JVX3k1ekx2b1ZhRkRxZW9waVc5bTTSAagCQVVfeXFMT005SnEtSHg5YTdTS0R3NlpBcnZMb3p6NHpfcExieDhzRXNwVllWSWFzdFdsNWhrb2NsMExYaUdhS1lpSEdES1FSdDNsMl9kdGMtUkVqZFptVnIyX1h3QTlYd1VWSlppamJEYUJYcWJCWkFPS29GQnBwRE4zX3hHMGRMNUdoZkVkTmtYQTZ4ZGZhWXh4UGt6WENZbEZDdFJRci1BM1BCc19zNDFmRUtZVE5SVmp6NXYxaUV2T0xNcWV6b01ZOUw1Z1NTTjRzYWlvZ1dTYm1rNTVMV1RQbi1jRUEyd1hXWkhFYUZoNFo0dXIzVzZ2MG5fMFlIeFdGWFg4VUtFZkVBdnFicWNfbVg3V1dKVUtpV1B0U3F3eEVBUEtzdE9Scm5yM2Q?oc=5",
+   "sector": "India",
+   "source": "google_news",
+   "source_name": "India Today",
+   "published": "Thu, 17 Dec 2026 09:40:21 GMT",
+   "image": "",
+   "summary_short": "Opposition leaders Rahul and Priyanka Gandhi criticized PM Modi over a G20 summit moment with Trump.",
+   "why": "Opposition leaders criticize the prime minister's diplomatic optics during an international summit.",
+   "effect": "Affects domestic political sparring and opposition narrative building in India.",
+   "impact": "🟢 Low",
+   "category": "Political Criticism",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "carpet",
+    "gandhi",
+    "modi",
+    "moment",
+    "priyanka"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
    "id": "115d3edd3ddfc6c0060b53e7ff012c31",
    "title": "Republican-led House rebukes Donald Trump on Epstein files bill",
    "link": "https://www.usatoday.com/story/news/politics/2026/12/17/epstein-files-bill-trump-veto-override-vote/93275815007/",
@@ -588,6 +1317,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "1c2a0b5d08509a98bee461de57b44e49",
+   "title": "Republican-led House rebukes Donald Trump on Epstein files bill",
+   "link": "https://www.detroitnews.com/story/news/politics/2026/12/17/epstein-files-bill-trump-veto-override-vote/93278318007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Detroit News",
+   "published": "Thu, 17 Dec 2026 08:04:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Q0H5KiP80lqKlcbgfW8nrg&pid=News",
+   "summary_short": "The House of Representatives overwhelmingly voted to override President Donald Trump's veto of a bill intended to compel the Department of Justice to release mo",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "donald",
+    "files",
+    "house",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.175,
+   "first_seen": "2026-12-18T08:31:58+00:00"
   },
   {
    "id": "1a762dd1f1fed1a0c532e297cc2629d6",
@@ -1037,6 +1794,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.047,
    "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "d711e95374278bf01a7393be19ae27b2",
+   "title": "Contributor: A military-style war on Latin American cartels is doomed from the start",
+   "link": "https://www.msn.com/en-us/news/other/contributor-a-military-style-war-on-latin-american-cartels-is-doomed-from-the-start/ar-AA2jLnh7",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Thu, 17 Dec 2026 03:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.WcgNh-A59ljEnKNS_MtZyQ&pid=News",
+   "summary_short": "Mexico spent 20 years on this approach, resulting in escalating bloodshed and loss of respect for government. Trump's coalition should learn from that failure i",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "american",
+    "cartels",
+    "contributor",
+    "doomed",
+    "latin"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.139,
+   "first_seen": "2026-12-18T08:31:58+00:00"
   },
   {
    "id": "5af7ec8e67b7f4e24188c76b41643108",
@@ -2424,11 +3210,11 @@
    "source_name": "Associated Press News",
    "published": "Wed, 16 Dec 2026 08:03:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.Ccwzt-vMXK9G6oR0BTIxXA&pid=News",
-   "summary_short": "The Trump administration launched a tracker indicating that artificial intelligence is currently changing jobs rather than eliminating them.",
-   "why": "Addresses the societal and economic impact of emerging artificial intelligence technologies.",
-   "effect": "American workers and businesses navigating the integration of AI into the economy.",
+   "summary_short": "The Trump administration has launched an initiative to monitor how artificial intelligence is reshaping the U.S. economy.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
    "impact": "🟡 Medium",
-   "category": "AI Breakthrough",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],
@@ -3117,6 +3903,34 @@
    "first_seen": "2026-12-15T21:54:11+00:00"
   },
   {
+   "id": "d32e72a55cffb8678920ae70824af175",
+   "title": "White House Roasted With Sleepy Trump, 80, After G20 Brag",
+   "link": "https://www.msn.com/en-us/news/other/white-house-roasted-with-sleepy-trump-80-after-g20-brag/ar-AA2jDnc0",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Tue, 15 Dec 2026 19:36:03 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.3493d82df93860d7d5bf571cc8cb4a57&pid=News",
+   "summary_short": "The White House’s not-so-humble boast about President Donald Trump’s diplomatic acumen has been ripped by critics online. In a braggadocious post on X Tuesday m",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "house",
+    "white",
+    "trump",
+    "brag",
+    "roasted"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
    "id": "813f979a4dcb9c53c2d0c57d84efc72a",
    "title": "World leaders chart independent course at Trump's G20 summit",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
@@ -3491,11 +4305,11 @@
    "source_name": "Politico",
    "published": "Tue, 15 Dec 2026 13:49:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.7tEtIzFt938JybwYLvDrbA&pid=News",
-   "summary_short": "CMS extended the 2027 Affordable Care Act enrollment deadline to December 22.",
-   "why": "Extension of healthcare sign-up windows impacts public access to affordable insurance.",
-   "effect": "Consumers secure additional time to obtain coverage starting the following January.",
+   "summary_short": "The Centers for Medicare and Medicaid Services plans to extend the deadline for 2027 Affordable Care Act enrollment to Dec. 22 for coverage starting Jan. 1, acc",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
    "impact": "🟡 Medium",
-   "category": "Healthcare Policy",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],

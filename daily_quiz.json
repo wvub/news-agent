@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status\"?",
-      "answer": "Health",
+      "question": "Which sector does this story belong to: \"Nigeria: Why Nigeria Ranked Second On Global Conflict Index\"?",
+      "answer": "Africa",
       "options": [
         "Science",
-        "Europe",
-        "Health",
-        "Africa"
-      ],
-      "explanation": "Directly impacts national health policy and vaccination strategies to control ongoing outbreaks.",
-      "link": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a India headline today?",
-      "answer": "India-EU Free Trade Agreement, interim agreement with U.S., Canada trade pact: Highlights of PM Modi’s four-nation tour",
-      "options": [
-        "Will Ukraine War end if Zelensky resigns?",
-        "Restaurant in Japan bans Singaporeans over last-minute reservation cancellation, Asia News",
-        "India-EU Free Trade Agreement, interim agreement with U.S., Canada trade pact: Highlights of PM Modi’s four-nation tour",
-        "Russia says it is on board with Trump's Christmas ceasefire plan"
-      ],
-      "explanation": "It significantly alters international trade partnerships and economic agreements for India.",
-      "link": "https://www.thehindu.com/news/national/india-canada-trade-pact-interim-deal-with-us-key-takeaways-from-pm-modi-4-nation-tour/article71816765.ece",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy mark\"?",
-      "answer": "Markets",
-      "options": [
-        "Entertainment",
-        "Markets",
-        "Health",
+        "Africa",
+        "World",
         "Europe"
       ],
-      "explanation": "Involves billions of dollars in foreign direct investment, shaping Asian energy markets.",
-      "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+      "explanation": "Analyzes the underlying systemic causes making Nigeria a severe global conflict zone.",
+      "link": "https://allafrica.com/stories/202612180145.html",
       "difficulty": "easy"
     },
     {
       "question": "Which of these was a Middle East headline today?",
-      "answer": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+      "answer": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "options": [
-        "“They have the Epstein Yips”: Donald Trump says he’s “exonerated” and claims he doesn’t want victims to be “political pawns” as he vetoes Epstein bill",
-        "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-        "Here’s what happened in crypto today",
-        "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law"
+        "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+        "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
+        "A reset of diplomatic ties between the EU and the AES?",
+        "The secret to a longer life may involve less protein, not fewer calories"
       ],
-      "explanation": "Stalls a major piece of transparency legislation concerning high-profile figures and government accountability.",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5",
+      "explanation": "US Commerce Secretary faces resignation calls over alleged chip smuggling control failures.",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths\"?",
+      "question": "Which sector does this story belong to: \"Board of Peace and Cairo sign deal to train new Gaza police force in Egypt\"?",
+      "answer": "Middle East",
+      "options": [
+        "Middle East",
+        "Africa",
+        "Asia",
+        "Tech/AI"
+      ],
+      "explanation": "Training a non-Hamas civilian police force is essential for transition of governance in Gaza.",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a World headline today?",
+      "answer": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "options": [
+        "Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files",
+        "agentcall",
+        "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "Oklahoma AG Drummond sues Trump administration over federal sports betting rule"
+      ],
+      "explanation": "Disrupts critical transport links and highlights ongoing infrastructure targeting in the Russia-Ukraine war.",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"STAT+: Trump administration will restrict 340B eligibility for clinics serving people with\"?",
       "answer": "Health",
       "options": [
-        "World",
-        "Health",
-        "Africa",
-        "Markets"
+        "Markets",
+        "Entertainment",
+        "Europe",
+        "Health"
       ],
-      "explanation": "Provides substantial philanthropic funding to combat severe global health crises.",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2F0Z1lKWE5UelpCbXl4eGpMR3VNYTlFVlcxZ0lJenE5c0xIWm9lcGk5U0k5Q3NKaTE3OF9oQ0Q2UW0ydzRpTzFRZXR2UGZXV1pFb2dtcl9IWTdFWWlnSVJTUEdzcWNiQ1k5UEdyNlhlRE1UcmFCcHcwd01qU3BpUVJ1MjdhajRoTXg0Xy1JMDF3dG00VkVSNmt4bmZUZmItOWtiZldlTVNCZlo1cWhGT1ZsTzAzSV9lUXhsTURDdXhzbzgwZmNHamdLUjVJZllHN3JMR0p1cw?oc=5",
+      "explanation": "Restricting 340B drug discount eligibility impacts funding and low-cost medicine access for infectious disease clinics.",
+      "link": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
       "difficulty": "easy"
     }
   ],
