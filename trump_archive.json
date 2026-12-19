@@ -2,6 +2,62 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "6bf7098127b2db9be4ebea72a79f8ecb",
+   "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Sat, 19 Dec 2026 13:49:50 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/84cfb995-f229-4fcf-8f72-8f96ede8bb96_e04e0fd3.jpg?itok=qjr8FY1Q&v=1797687740",
+   "summary_short": "Chinese Foreign Minister Wang Yi called for joint AI guard rails at the inaugural meeting of a Beijing-led body.",
+   "why": "Involves global technology governance and geopolitical rivalry over AI development.",
+   "effect": "China-led body seeks to influence international artificial intelligence standards and guardrails.",
+   "impact": "🟡 Medium",
+   "category": "AI Development",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "body",
+    "joint",
+    "plenary",
+    "session",
+    "wang"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.168,
+   "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
+   "id": "502a07a778f08f705fb5c5dc7e10ddb4",
+   "title": "Trump aims to cement lax methane rules for oil and gas",
+   "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "Ars Technica",
+   "published": "Sat, 19 Dec 2026 12:15:32 +0000",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+   "summary_short": "The Trump administration aims to finalize lax methane emission rules for oil and gas infrastructure.",
+   "why": "Environmental policy changes impact oil and gas emissions regulations.",
+   "effect": "Affects energy companies, environmental regulators, and climate change efforts.",
+   "impact": "🟡 Medium",
+   "category": "Environmental Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "aims",
+    "cement",
+    "methane",
+    "rules",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
    "id": "5bdbeac563621607527686a53eef9140",
    "title": "Trump administration moves to deport 4,400 Somali refugees",
    "link": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
@@ -56,6 +112,231 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.125,
    "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "f205781ae0ad4aa3be23af8d6e93af8b",
+   "title": "'You are a corrupt person': President Donald Trump confronts journalist Kaitlan Collins after she questions him about voter concerns over corruption and his personal earnings ...",
+   "link": "https://www.wonderwall.com/politics/donald-trump-journalist-kaitlan-collins-corruption-personal-earnings/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Sat, 19 Dec 2026 06:05:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.qeYWaEXU9T8WblNAKCp34w&pid=News",
+   "summary_short": "President Donald Trump confronted CNN reporter Kaitlan Collins during a Florida press conference.",
+   "why": "Demonstrates ongoing tensions between Trump and media figures.",
+   "effect": "Journalist Kaitlan Collins is publicly confronted by the US President.",
+   "impact": "🟢 Low",
+   "category": "Media Confrontation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "collins",
+    "corrupt",
+    "kaitlan",
+    "person",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.333,
+   "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
+   "id": "6bba67ad3aaa2c9a25bf33f21618ef89",
+   "title": "New poll reveals how voters really feel about Trump’s foreign policy",
+   "link": "https://www.msn.com/en-us/news/other/new-poll-reveals-how-voters-really-feel-about-trump-s-foreign-policy/ar-AA2jVJZ3",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NJ.com, True New Jersey (English) - News on MSN",
+   "published": "Sat, 19 Dec 2026 06:00:25 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.y7JBgznA9V41dZ96lbpBWQ&pid=News",
+   "summary_short": "A new poll indicates most Americans disagree with Donald Trump's approach toward Russia, China, and Iran.",
+   "why": "Reflects public opinion on major international relations.",
+   "effect": "US voters express disapproval of Trump's foreign policy approaches.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "poll",
+    "trump",
+    "feel",
+    "foreign",
+    "policy"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.058,
+   "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
+   "id": "37afe2095bb4a06def2aa19d21350214",
+   "title": "Trump officials approve $6B arms sale to Israel over Democratic objections",
+   "link": "https://www.washingtonpost.com/politics/2026/12/19/trump-officials-approve-6b-arms-sale-israel-over-democratic-objections/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post",
+   "published": "Sat, 19 Dec 2026 06:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.8SIcCaaln1eibwfYGxzkfQ&pid=News",
+   "summary_short": "The Trump administration approved a $6 billion arms sale to Israel despite Democratic objections.",
+   "why": "Involves multi-billion-dollar military sales amid active conflict.",
+   "effect": "Israel receives approved arms sales despite congressional opposition.",
+   "impact": "🔴 High",
+   "category": "Military Aid",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democratic",
+    "israel",
+    "approve",
+    "arms",
+    "military"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
+   "id": "8524f840b9ab47b91f7d0f138de6d3a9",
+   "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
+   "link": "https://www.foxnews.com/politics/trump-scores-deal-5th-largest-us-trade-partner-stop-sharp-price-spikes-2027",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Sat, 19 Dec 2026 06:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.G2OG7u9wBbf6rnPlNerO8w&pid=News",
+   "summary_short": "Donald Trump and Vietnam announced a trade deal at the G20 summit to eliminate export tariffs.",
+   "why": "Affects international trade and consumer price stability.",
+   "effect": "Vietnam and the US agree to tariff cuts on exports.",
+   "impact": "🔴 High",
+   "category": "Trade Agreement",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "deal",
+    "trade",
+    "trump",
+    "largest",
+    "partner"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
+   "id": "315b63575c2d7dea78d508d2d56bc872",
+   "title": "Trump administration paves way to deport more than 4,000 Somali refugees",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-paves-way-to-deport-more-than-4000-somali-refugees/ar-AA2jVRna",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post on MSN",
+   "published": "Sat, 19 Dec 2026 05:57:12 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.VHOJxIlxGvUHpY4dwWSIAw&pid=News",
+   "summary_short": "The Trump administration has paved the way to deport more than 4,000 Somali refugees.",
+   "why": "Directly impacts thousands of refugees facing removal.",
+   "effect": "Over 4,000 Somali refugees face potential deportation from the US.",
+   "impact": "🔴 High",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "deport",
+    "paves",
+    "refugees",
+    "somali"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
+   "id": "aa9477593eee56736c8a7bf0981e2a37",
+   "title": "A cache of Trump gold coins sold for more than twice their value at auction",
+   "link": "https://www.msn.com/en-us/news/other/a-cache-of-trump-gold-coins-sold-for-more-than-twice-their-value-at-auction/ar-AA2jVa0o",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com on MSN",
+   "published": "Sat, 19 Dec 2026 05:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.1uP8fVpn6zCIygNd4kAhmA&pid=News",
+   "summary_short": "A collection of gold coins bearing Donald Trump's likeness sold for over double their value at auction.",
+   "why": "Reflects niche collectible market trends.",
+   "effect": "Collectors purchase branded memorabilia at high auction prices.",
+   "impact": "🟢 Low",
+   "category": "Collectible Auction",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "coins",
+    "auction",
+    "gold",
+    "trump",
+    "cache"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
+   "id": "aae8a72af88bb0ad3b7379a4f407f56d",
+   "title": "Trump administration tethers political and economic fortunes to Nvidia",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-tethers-political-and-economic-fortunes-to-nvidia/ar-AA2jV6vd",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Washington Examiner on MSN",
+   "published": "Sat, 19 Dec 2026 04:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.sp9xl_PxzyA9VVPPKA2SAA&pid=News",
+   "summary_short": "The Trump administration is closely linking its political and economic strategy with tech giant Nvidia.",
+   "why": "Tethers government policy closely to a major tech corporation.",
+   "effect": "The US administration aligns political fortunes with Nvidia's leadership.",
+   "impact": "🔴 High",
+   "category": "Corporate Governance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "economic",
+    "nvidia",
+    "political",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.08,
+   "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
+   "id": "9e68131c1044f5d9cd77404eeb5f8868",
+   "title": "Donald Trump’s Approval Rating Changes Direction With Non-MAGA Republicans",
+   "link": "https://www.newsweek.com/donald-trump-approval-rating-non-maga-republicans-12839336",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Sat, 19 Dec 2026 02:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Bw6NLdSzoAU7uOL7P6oqnQ&pid=News",
+   "summary_short": "Donald Trump's approval ratings are experiencing changes among non-MAGA Republican voters.",
+   "why": "Tracks political sentiment among specific voter blocks.",
+   "effect": "Donald Trump's support shifts among non-MAGA Republicans.",
+   "impact": "🟢 Low",
+   "category": "Political Polling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "approval",
+    "changes",
+    "direction",
+    "donald",
+    "non-maga"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T14:18:27+00:00"
   },
   {
    "id": "634d25db0263bd43e2616b54eb407782",
@@ -198,6 +479,34 @@
    "first_seen": "2026-12-19T08:03:40+00:00"
   },
   {
+   "id": "2789789a0934142abf689b7e44bac69c",
+   "title": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVI0blNCLWxkcFRQOFZtNjRpdmx5emFMci0xYnpaSEhmQ3hUN3E5dU5DWGF3bWFfQzNkZjNvNi1meTNnVzB6aVpzcmMxOU1HalBkTTNKa3NhdE1RMW5nOExxTXVHRVkyRHlnV2pMTG9VUFdockQ1ZGkxcjJneUFsZTVNa0YyUXZJaEpRUUZhbTVUU2M1aFJmZXBRalViSGF2M3Y2Rk5KNDdFeXlmdG9Udkpac1gxUQ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Bloomberg",
+   "published": "Fri, 18 Dec 2026 22:57:06 GMT",
+   "image": "",
+   "summary_short": "Donald Trump threatened to withdraw troops from South Korea due to ongoing trade deficit concerns.",
+   "why": "Threatening troop withdrawals over trade imbalances drastically shifts international alliance commitments and regional security architecture.",
+   "effect": "Affects US-Korea bilateral relations, regional security stability in East Asia, and global trade policy.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "deficit",
+    "korea",
+    "threatens",
+    "trade",
+    "troops"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
    "id": "0744744bfc0b3df8698362147f899742",
    "title": "Trump administration moves to send Israel $7 billion in arms, NY Times reports",
    "link": "https://www.msn.com/en-us/news/other/trump-administration-moves-to-send-israel-7-billion-in-arms-ny-times-reports/ar-AA2jUtDC",
@@ -281,6 +590,63 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.117,
    "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "b4af9bb08d9f6939020a2d015d423e9b",
+   "title": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC",
+   "link": "https://www.cnn.com/2026/12/19/politics/inside-the-security-scramble-triggered-by-rumors-of-an-iranian-dirty-bomb-in-dc",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN",
+   "published": "Fri, 18 Dec 2026 21:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.MW5Hk9MzmgKsGP5kwETXHQ&pid=News",
+   "summary_short": "National security officials scrambled to respond to ambiguous threats of an Iranian attack in Washington D.C.",
+   "why": "Involves national security threats against the capital and high-level government response protocols.",
+   "effect": "Puts federal security apparatus on high alert to protect officials and infrastructure.",
+   "impact": "🔴 High",
+   "category": "National Security",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "security",
+    "administration",
+    "attack",
+    "inside",
+    "iranian"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.056,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "cd0caf28c18b6620774ad4d71981a2ea",
+   "title": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement",
+   "link": "https://www.ms.now/news/nvidia-letter-new-details-trump-administrations-role-jensen-huang-reinstatement",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ms",
+   "published": "Fri, 18 Dec 2026 18:57:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.XApgH8-ObbMQx1r1shIunQ&pid=News",
+   "summary_short": "New documents detail the Trump administration's involvement in reinstating Nvidia's CEO.",
+   "why": "Reveals internal government intervention in corporate leadership.",
+   "effect": "Nvidia board received assurances regarding Jensen Huang's reinstatement.",
+   "impact": "🟡 Medium",
+   "category": "Corporate Governance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "nvidia",
+    "administration",
+    "details",
+    "emerge",
+    "national"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-19T14:18:27+00:00"
   },
   {
    "id": "2edad9e6d37522ad8a89636d75ab9fca",
@@ -420,35 +786,6 @@
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
-   "first_seen": "2026-12-19T08:03:40+00:00"
-  },
-  {
-   "id": "b4af9bb08d9f6939020a2d015d423e9b",
-   "title": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC",
-   "link": "https://www.cnn.com/2026/12/19/politics/inside-the-security-scramble-triggered-by-rumors-of-an-iranian-dirty-bomb-in-dc",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "CNN",
-   "published": "Fri, 18 Dec 2026 16:00:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.MW5Hk9MzmgKsGP5kwETXHQ&pid=News",
-   "summary_short": "National security officials scrambled to respond to ambiguous threats of an Iranian attack in Washington D.C.",
-   "why": "Involves national security threats against the capital and high-level government response protocols.",
-   "effect": "Puts federal security apparatus on high alert to protect officials and infrastructure.",
-   "impact": "🔴 High",
-   "category": "National Security",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "security",
-    "administration",
-    "attack",
-    "inside",
-    "iranian"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.056,
    "first_seen": "2026-12-19T08:03:40+00:00"
   },
   {
@@ -2305,6 +2642,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.016,
    "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "2b58c261f9c4e20f0b561e4c72f21162",
+   "title": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay",
+   "link": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post",
+   "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.TiDlUNx4gq7keKnREkHQ8A&pid=News",
+   "summary_short": "A U.S. judge prohibited the Trump administration from detaining immigrants at Guantánamo Bay, ruling the policy unlawful.",
+   "why": "Protects migrant rights and prevents controversial offshore detention practices.",
+   "effect": "Immigrants are protected from unlawful offshore detention at Guantánamo Bay.",
+   "impact": "🔴 High",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "immigrants",
+    "judge",
+    "trump",
+    "forbids"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T14:18:27+00:00"
   },
   {
    "id": "e18fdd63de2caeb7bb42f6dffaca0fe9",
@@ -4533,12 +4898,12 @@
    "source": "rss",
    "source_name": "Boston Herald",
    "published": "Wed, 16 Dec 2026 08:45:00 GMT",
-   "image": "",
-   "summary_short": "President Trump told Chinese President Xi Jinping that the U.S. might export more computing chips to China.",
-   "why": "It affects global semiconductor trade and U.S.-China technology relations.",
-   "effect": "Global tech markets and chip manufacturers as trade restrictions potentially ease.",
-   "impact": "🔴 High",
-   "category": "Tech Trade",
+   "image": "http://www.bing.com/th?id=ONUT.LiSmBAVrMDEieQaV4Fsc9Q&pid=News",
+   "summary_short": "Chinese President Xi Jinping stated that Trump agreed to export more computing chips to China.",
+   "why": "Involves high-tech trade policies between global superpowers.",
+   "effect": "China may receive increased US computing chip exports.",
+   "impact": "🟡 Medium",
+   "category": "Technology Trade",
    "topics": [
     "Donald Trump"
    ],
@@ -4550,7 +4915,7 @@
     "export"
    ],
    "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.225,
+   "sentiment_score": 0.312,
    "first_seen": "2026-12-16T22:19:28+00:00"
   },
   {
@@ -4562,11 +4927,11 @@
    "source_name": "UPI",
    "published": "Wed, 16 Dec 2026 08:26:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.ODWcMkuvlsumgaWaXkwbMA&pid=News",
-   "summary_short": "The Trump administration extended the healthcare marketplace enrollment deadline to Dec. 22.",
-   "why": "Healthcare enrollment deadline extensions directly affect millions seeking medical insurance.",
-   "effect": "Uninsured Americans gain extra time to enroll in healthcare marketplace coverage.",
+   "summary_short": "The administration extended the Obamacare marketplace coverage enrollment deadline to December 22.",
+   "why": "Allows more citizens to secure healthcare marketplace coverage before the deadline.",
+   "effect": "Uninsured or seeking individuals get extra time to enroll in healthcare.",
    "impact": "🟡 Medium",
-   "category": "Healthcare Policy",
+   "category": "Healthcare",
    "topics": [
     "Donald Trump"
    ],
