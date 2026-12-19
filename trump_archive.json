@@ -2,6 +2,90 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "5cb7901eea2e9c2ca1c10e21394ed422",
+   "title": "Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "Bloomberg",
+   "published": "Sat, 19 Dec 2026 17:20:22 GMT",
+   "image": "",
+   "summary_short": "Hosts discuss major weekend headlines, including Trump's Asia policy and legal updates.",
+   "why": "Provides important political and security context on weekend global headlines.",
+   "effect": "Informs the public and analysts about evolving geopolitical and domestic policies.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arrives",
+    "asia",
+    "director",
+    "dunes-day",
+    "intelligence"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-19T18:32:57+00:00"
+  },
+  {
+   "id": "0baa253f036c3438f6ec8ebdb32db8c1",
+   "title": "How everyday struggles drove Americans to call for change",
+   "link": "https://www.youtube.com/shorts/jH-qD4hWSS0",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-19T16:31:37+00:00",
+   "image": "https://i3.ytimg.com/vi/jH-qD4hWSS0/hqdefault.jpg",
+   "summary_short": "Voters handed Democrats major victories in midterm elections following protests over administration policies.",
+   "why": "Demonstrates a major political shift in American governance.",
+   "effect": "US voters and political parties shifting control of Congress amid widespread discontent.",
+   "impact": "🔴 High",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "americans",
+    "call",
+    "change",
+    "drove",
+    "everyday"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.013,
+   "first_seen": "2026-12-19T18:32:57+00:00"
+  },
+  {
+   "id": "c8697a0a6930ddd78f87bf5bf6391dfd",
+   "title": "US considers sanctions on Unrwa ahead of Eisenkot visit, Israeli media reports",
+   "link": "https://www.middleeasteye.net/news/trump-dismantle-unrwa-ahead-eisenkot-talks-israeli-media-reports",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Sat, 19 Dec 2026 15:44:10 +0000",
+   "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/A%20Palestinian%20man%20carries%20a%20girl%20on%20his%20shoulders%20during%20a%20demonstration%20against%20plans%20to%20dismantle%20UNRWA%20and%20cut%20its%20services%20and%20staff%20in%20Gaza%20City%2C%2029%20November%202026%20%28Bashar%20Taleb%20AFP%29.jpg.jpg?itok=N-4jUttn",
+   "summary_short": "The US is considering sanctions on UNRWA to challenge the recognition of Palestinian refugees.",
+   "why": "Potential US policy shift regarding Palestinian refugees and UNRWA funding.",
+   "effect": "UNRWA and Palestinian refugees face potential US sanctions and altered status recognition.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "unrwa",
+    "considers",
+    "eisenkot",
+    "israeli",
+    "media"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T18:32:57+00:00"
+  },
+  {
    "id": "6bf7098127b2db9be4ebea72a79f8ecb",
    "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
    "link": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
@@ -56,6 +140,203 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.05,
    "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
+   "id": "0a83a09f5ccc594f5ef98b3f191f2983",
+   "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQVY0OVpDOW4wS1JuOXFzNHhrNU01Vm1lZlNSZWJuYXBUbFZ0eFM3V2pJejdHeUV1TWNza0xHZnlWSDduTEhXMHRpc0pfSWhpUFZOM3NfQmZxSnVaYkpMT1RMQUFpZWg2RDladFd2LUF2QWF0LTNYdkhvT1lWWTFPMklTWG8?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Axios",
+   "published": "Sat, 19 Dec 2026 11:54:22 GMT",
+   "image": "",
+   "summary_short": "Seventeen US states are shrinking amid a strict immigration crackdown by the Trump administration.",
+   "why": "Indicates significant demographic or population shifts due to federal policy.",
+   "effect": "Seventeen US states experience population shrinkage amid strict immigration enforcement.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "crackdown",
+    "immigration",
+    "shrink",
+    "since",
+    "states"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-19T18:32:57+00:00"
+  },
+  {
+   "id": "54e2756c50c4a17d6d22da83bc2901a7",
+   "title": "Melania Trump Fires Back at Thomas Massie Over Epstein Files Claims",
+   "link": "https://www.msn.com/en-us/news/other/melania-trump-fires-back-at-thomas-massie-over-epstein-files-claims/ar-AA2jWOrC",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "TMZ on MSN",
+   "published": "Sat, 19 Dec 2026 10:17:23 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.bdpdEKXUNKKuWLyAxpSItg&pid=News",
+   "summary_short": "Melania Trump responded sharply to claims made by a representative regarding the Epstein files.",
+   "why": "Continues public squabbling over unreleased government documents.",
+   "effect": "The First Family and congressional representatives engaged in political disputes.",
+   "impact": "🟢 Low",
+   "category": "Political Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "claims",
+    "epstein",
+    "files",
+    "fires",
+    "massie"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T18:32:57+00:00"
+  },
+  {
+   "id": "9f43c3189761cfe79731bc1a758748b0",
+   "title": "Trump administration clears way to begin deporting thousands of Somali refugees",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-clears-way-to-begin-deporting-thousands-of-somali-refugees/ar-AA2jUksb",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Sat, 19 Dec 2026 10:06:04 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.pHXy_hX7ZWt8kDvthJL0Iw&pid=News",
+   "summary_short": "The administration authorized the deportation of thousands of Somali refugees.",
+   "why": "Directly impacts thousands of refugees facing forced removal.",
+   "effect": "Somali refugees in the United States facing impending deportation proceedings.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "begin",
+    "deporting",
+    "refugees",
+    "somali"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T18:32:57+00:00"
+  },
+  {
+   "id": "82f7b3f2820ea888e2432b863c163628",
+   "title": "Melania Trump claps back after lawmaker accuses Epstein files of having ‘something embarrassing’ about her",
+   "link": "https://nypost.com/2026/12/19/us-news/melania-trump-claps-back-after-lawmaker-accuses-epstein-files-of-having-something-embarassing-about-her/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "New York Post",
+   "published": "Sat, 19 Dec 2026 09:32:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.NYCv5xX3poygjXHhuSLJPQ&pid=News",
+   "summary_short": "Melania Trump demanded an apology from a lawmaker over claims made regarding Epstein files.",
+   "why": "Involves public disputes between the First Family and lawmakers.",
+   "effect": "Lawmakers and the White House clashing over document transparency claims.",
+   "impact": "🟢 Low",
+   "category": "Political Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "embarrassing",
+    "epstein",
+    "files",
+    "melania",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T18:32:57+00:00"
+  },
+  {
+   "id": "555914ef700ae7397bd2e5af05fa774c",
+   "title": "Trump administration’s latest challenge to California’s coastal oversight amounts to ‘unprecedented’ threat, officials say",
+   "link": "https://www.pressdemocrat.com/2026/12/19/trump-administration-california-coast-sonoma-county/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Press Democrat",
+   "published": "Sat, 19 Dec 2026 09:08:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.NGvob2mNSS7krsgoUgyN_A&pid=News",
+   "summary_short": "The Trump administration is challenging California's coastal oversight to unlock offshore waters for oil and gas production.",
+   "why": "Threatens California's coastal protections and environmental oversight to increase offshore oil and gas production.",
+   "effect": "California residents and coastal ecosystems facing increased drilling risks.",
+   "impact": "🟡 Medium",
+   "category": "Environmental Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "challenge",
+    "coastal",
+    "trump",
+    "amounts"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.39,
+   "first_seen": "2026-12-19T18:32:57+00:00"
+  },
+  {
+   "id": "6dea84c30391f3060b22b200173a18b4",
+   "title": "Ex-Trump Lawyer Says President 'Really Is Spiraling' About Epstein Files",
+   "link": "https://www.yahoo.com/news/politics/articles/ex-trump-lawyer-says-president-170253112.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Sat, 19 Dec 2026 09:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.sOqKKzlHMhVv-q8QP4YQLQ&pid=News",
+   "summary_short": "A former presidential lawyer warned about the administration's unpredictable behavior amid scandals.",
+   "why": "Highlights ongoing political scandals surrounding the administration.",
+   "effect": "Political analysts and the administration managing public relations fallout.",
+   "impact": "🟢 Low",
+   "category": "Political Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "ex-trump",
+    "files",
+    "lawyer",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.044,
+   "first_seen": "2026-12-19T18:32:57+00:00"
+  },
+  {
+   "id": "71b3ae801522e34f597d44d03164bc0b",
+   "title": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-moves-to-send-israel-nearly-7-billion-in-arms-officials-say/ar-AA2jVSf8",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Reuters on MSN",
+   "published": "Sat, 19 Dec 2026 07:52:28 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FEOGzWprrOoc_VvHdRy68g&pid=News",
+   "summary_short": "The administration advanced nearly $7 billion in weapons shipments to Israel.",
+   "why": "Significantly scales up military aid in an active conflict zone.",
+   "effect": "The Israeli military receiving billions in new offensive arms despite domestic opposition.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "arms",
+    "billion",
+    "israel",
+    "nearly"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.233,
+   "first_seen": "2026-12-19T18:32:57+00:00"
   },
   {
    "id": "5bdbeac563621607527686a53eef9140",
@@ -449,6 +730,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.328,
    "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "3ed48084b037d61e0ce750f8c43bc2f0",
+   "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdWNW82aHJWWjVPU3RPbG1SNkRHYWVyeDBkenhvOEctRUI3czVCaHlnTjlMaWdFWjctNjk0dVp4SmJtYWp1ckE1QWFwNmVLNzNuTkd3cTlQTzZkc3FmakZwS0RQSzVoSXFQYnRpTHQ0eE9TNWFIbkNrbUVqYllrbjRmZ1VMdFpMU2JFaGJBM0pBZ0hMUHFlTUlWZlloa0ZFMURoQW4ydFBXR3RzZUE?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "PBS",
+   "published": "Fri, 18 Dec 2026 23:35:14 GMT",
+   "image": "",
+   "summary_short": "Pundits discuss the political fallout stemming from a controversial Epstein files veto by Trump.",
+   "why": "Political commentary on administration veto decisions.",
+   "effect": "Political analysts and politicians debate the fallout from a presidential veto.",
+   "impact": "🟢 Low",
+   "category": "Political Commentary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "brooks",
+    "capehart",
+    "consequences",
+    "epstein",
+    "files"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T18:32:57+00:00"
   },
   {
    "id": "0e8466f6bfe337e81853cc6ab9416371",
@@ -966,11 +1275,11 @@
    "source_name": "Wonderwall",
    "published": "Fri, 18 Dec 2026 13:26:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.59qR93JKzhMmfyN-JtsX1w&pid=News",
-   "summary_short": "Former Republican congresswoman Marjorie Taylor Greene questioned President Donald Trump's motives for vetoing legislation to release more Jeffrey Epstein files.",
-   "why": "Highlights growing intra-party friction within the Republican party regarding transparency and the Epstein files.",
-   "effect": "Damages political alignment within the GOP and increases scrutiny on executive transparency.",
-   "impact": "🟡 Medium",
-   "category": "Political Friction",
+   "summary_short": "Marjorie Taylor Greene questioned the president's veto of legislation releasing Epstein files.",
+   "why": "Reflects internal political friction within the Republican party.",
+   "effect": "Lawmakers and the presidential administration dealing with transparency controversies.",
+   "impact": "🟢 Low",
+   "category": "Political Controversy",
    "topics": [
     "Donald Trump"
    ],
@@ -1268,6 +1577,35 @@
    "first_seen": "2026-12-19T08:03:40+00:00"
   },
   {
+   "id": "7ff95057c3bbe8402001bdac3d9a19fa",
+   "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Fri, 18 Dec 2026 09:14:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7-73sY4T3O3jkV9-pqnFwA&pid=News",
+   "summary_short": "The State Department bypassed Congress to quickly advance nearly $7 billion in arms sales to Israel.",
+   "why": "Utilizes executive authority to bypass standard legislative review on multi-billion-dollar foreign arms sales.",
+   "effect": "Fast-tracks lethal military aid to Israel while circumventing congressional oversight.",
+   "impact": "🔴 High",
+   "category": "Arms Sales",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "congress",
+    "administration",
+    "advance",
+    "arms",
+    "billion"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.016,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
    "id": "16dd9f06e472f9e46635985f18979412",
    "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
    "link": "https://www.msn.com/en-us/news/other/ukraine-attacks-crimean-bridge-a-week-before-us-negotiated-holiday-ceasefire/ar-AA2jSb5y",
@@ -1305,9 +1643,9 @@
    "source_name": "LGBTQ Nation",
    "published": "Fri, 18 Dec 2026 07:55:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.9U-JD_AWurBQlgoWFwpTYA&pid=News",
-   "summary_short": "Callers on public broadcast programs voiced extreme accusations against Donald Trump regarding the Epstein files.",
-   "why": "Reflects viral public outrage and media discourse surrounding high-profile conspiracy topics.",
-   "effect": "Amplifies unverified public rhetoric on independent broadcast media.",
+   "summary_short": "C-SPAN callers voiced extreme allegations against the president during a broadcast.",
+   "why": "Reflects polarized public sentiment expressed via talk radio.",
+   "effect": "Broadcasters and listeners exposed to extreme public rhetoric against the president.",
    "impact": "🟢 Low",
    "category": "Public Discourse",
    "topics": [
@@ -1446,11 +1784,11 @@
    "source_name": "Wonderwall",
    "published": "Fri, 18 Dec 2026 06:23:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.cJepb8E4kKaMMubP_1b8tQ&pid=News",
-   "summary_short": "Fox & Friends gives Donald Trump’s Epstein veto just 82 seconds of airtime during its four-hour morning broadcast before moving on.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Fox & Friends dedicated minimal airtime to the president's controversial Epstein files veto.",
+   "why": "Demonstrates media bias in covering presidential controversies.",
+   "effect": "Media consumers and political observers noting selective news coverage.",
+   "impact": "🟢 Low",
+   "category": "Media Coverage",
    "topics": [
     "Donald Trump"
    ],
@@ -1670,11 +2008,11 @@
    "source_name": "Yahoo",
    "published": "Fri, 18 Dec 2026 03:17:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.p99yIswyiWxPuN5OtcexQg&pid=News",
-   "summary_short": "Melania Trump shared G20 summit photos that drew public notice for the notable absence of Donald Trump.",
-   "why": "Reflects public fascination and media focus on political spouses and high-profile summits.",
-   "effect": "Focuses public attention on presidential visibility and social media presence.",
+   "summary_short": "Melania Trump's G20 photo highlights drew public attention due to the absence of Donald Trump.",
+   "why": "Focuses on social media reactions to political figures' appearances.",
+   "effect": "Public observers noting the absence of the president in summit photo highlights.",
    "impact": "🟢 Low",
-   "category": "Media Buzz",
+   "category": "Public Relations",
    "topics": [
     "Donald Trump"
    ],
@@ -2615,35 +2953,6 @@
    "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
-   "id": "7ff95057c3bbe8402001bdac3d9a19fa",
-   "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
-   "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The New York Times",
-   "published": "Thu, 17 Dec 2026 16:00:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.7-73sY4T3O3jkV9-pqnFwA&pid=News",
-   "summary_short": "The State Department bypassed Congress to quickly advance nearly $7 billion in arms sales to Israel.",
-   "why": "Utilizes executive authority to bypass standard legislative review on multi-billion-dollar foreign arms sales.",
-   "effect": "Fast-tracks lethal military aid to Israel while circumventing congressional oversight.",
-   "impact": "🔴 High",
-   "category": "Arms Sales",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "congress",
-    "administration",
-    "advance",
-    "arms",
-    "billion"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.016,
-   "first_seen": "2026-12-19T08:03:40+00:00"
-  },
-  {
    "id": "2b58c261f9c4e20f0b561e4c72f21162",
    "title": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay",
    "link": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
@@ -3493,11 +3802,11 @@
    "source_name": "Los Angeles Times on MSN",
    "published": "Thu, 17 Dec 2026 03:02:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.WcgNh-A59ljEnKNS_MtZyQ&pid=News",
-   "summary_short": "Mexico spent 20 years on this approach, resulting in escalating bloodshed and loss of respect for government. Trump's coalition should learn from that failure i",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "A military-style war on Latin American cartels is argued to be doomed based on past Mexican failures.",
+   "why": "Proposes military intervention against drug cartels, risking increased bloodshed and failed foreign policy outcomes.",
+   "effect": "Latin American populations and governments facing potential military conflict and escalating cartel violence.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
    "topics": [
     "War",
     "Donald Trump"
