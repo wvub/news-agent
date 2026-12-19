@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Nigeria: Why Nigeria Ranked Second On Global Conflict Index\"?",
-      "answer": "Africa",
+      "question": "Which sector does this story belong to: \"Republicans defy Trump over the Epstein Files | BBC Americast\"?",
+      "answer": "World",
       "options": [
+        "Asia",
         "Science",
         "Africa",
+        "World"
+      ],
+      "explanation": "Rare legislative override of a presidential veto demonstrates significant political pushback.",
+      "link": "https://www.youtube.com/watch?v=dfWbOfLL5wc",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a America headline today?",
+      "answer": "Trump administration bypasses Congress to advance nearly $7B in arms to Israel",
+      "options": [
+        "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
+        "USMNT go for flash over substance with Roberto Martinez hire",
+        "Trump administration bypasses Congress to advance nearly $7B in arms to Israel",
+        "China Summons Harbin Leadership Over Sick-Pig Meat Scandal"
+      ],
+      "explanation": "Bypassing Congress on major arms sales sets a significant constitutional precedent.",
+      "link": "https://www.seattletimes.com/nation-world/nation-politics/trump-administration-bypasses-congress-to-advance-nearly-7b-in-arms-to-israel/",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Judge orders Trump administration to reinstate grants in blue states\"?",
+      "answer": "America",
+      "options": [
         "World",
-        "Europe"
-      ],
-      "explanation": "Analyzes the underlying systemic causes making Nigeria a severe global conflict zone.",
-      "link": "https://allafrica.com/stories/202612180145.html",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Middle East headline today?",
-      "answer": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "options": [
-        "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-        "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
-        "A reset of diplomatic ties between the EU and the AES?",
-        "The secret to a longer life may involve less protein, not fewer calories"
-      ],
-      "explanation": "US Commerce Secretary faces resignation calls over alleged chip smuggling control failures.",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Board of Peace and Cairo sign deal to train new Gaza police force in Egypt\"?",
-      "answer": "Middle East",
-      "options": [
-        "Middle East",
-        "Africa",
-        "Asia",
-        "Tech/AI"
-      ],
-      "explanation": "Training a non-Hamas civilian police force is essential for transition of governance in Gaza.",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a World headline today?",
-      "answer": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "options": [
-        "Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files",
-        "agentcall",
-        "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-        "Oklahoma AG Drummond sues Trump administration over federal sports betting rule"
-      ],
-      "explanation": "Disrupts critical transport links and highlights ongoing infrastructure targeting in the Russia-Ukraine war.",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"STAT+: Trump administration will restrict 340B eligibility for clinics serving people with\"?",
-      "answer": "Health",
-      "options": [
-        "Markets",
-        "Entertainment",
+        "America",
         "Europe",
-        "Health"
+        "India"
       ],
-      "explanation": "Restricting 340B drug discount eligibility impacts funding and low-cost medicine access for infectious disease clinics.",
-      "link": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
+      "explanation": "Affects billions in federal funding and challenges presidential executive authority over state grants.",
+      "link": "https://www.msn.com/en-us/news/other/judge-orders-trump-administration-to-reinstate-grants-in-blue-states/ar-AA2jUczh",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a India headline today?",
+      "answer": "'Pay for your own military': Trump threatens South Korea troop pullout, says to meet Kim in 2027",
+      "options": [
+        "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "Russia says it is on board with Trump's Christmas ceasefire plan",
+        "UN peacekeepers to phase out Lebanon withdrawal over next year",
+        "'Pay for your own military': Trump threatens South Korea troop pullout, says to meet Kim in 2027"
+      ],
+      "explanation": "Major geopolitical threat regarding US military alliances in East Asia.",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeGx6S2dVdUpiZVkycXQ0aDlYMFo5eG1hM1phdWZXa1pZREJQZkxTRXJRUVNZU3AzVXhMVkxhVW9TYWpYRXdKQUJ6c284MGR5VDdUTXpuTENtc0VuU1Q2eU9vbV93eXduNTZ5SWh0NHVEWXpHdTFPTzJ1d2RqRTd3UDVGd0dkVjM5NGI1Q2J2cE5fdDg3SVI0Y3ppR29EcEJYMGo5NnFkeUxMZldFZG9Makx6Z29HYkxEXzVmZTBMOFZIb1RMTml5WkV3WGozdGZXX0pWVGZfdnNaZU5NdG8yLU0wOWJTTVVGNFBPeUx4anRvS3RLaEE?oc=5",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Chile firefighters and forestry workers get long jail terms for starting deadly blazes\"?",
+      "answer": "America",
+      "options": [
+        "Sports",
+        "America",
+        "World",
+        "Markets"
+      ],
+      "explanation": "Brings accountability for catastrophic fires resulting in massive loss of life.",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
       "difficulty": "easy"
     }
   ],

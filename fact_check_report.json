@@ -1,15 +1,7 @@
 {
-  "generated_at": "2026-12-18T19:07:33+00:00",
-  "total_articles": 211,
-  "disputed_articles": 1,
+  "generated_at": "2026-12-19T08:03:42+00:00",
+  "total_articles": 219,
+  "disputed_articles": 0,
   "api_enabled": false,
-  "disputed_items": [
-    {
-      "title": "Opinion | Answering your questions about getting another measles vaccine",
-      "topic": "vaccine",
-      "source": "google_news",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFZGazRKT2lXVDVpTlo3T25sMUZjdDNqZnp4ZXZvM1FtNmppbVl2ajl6VmFGV1NJRnAzckxtX2puYzR4TDJxZjNVWGxvWjVOcV8xT0JsSV9VUl9OZWV6MElyXzg4RGdQLTVvSDZ1dkNtdkJDbnBWZ1hWY0pNTnZWdkdtV2tXRXJpT0FNUTdkYzlJbGdELW5uZV90LWNBSV9tclRQbElkb20?oc=5",
-      "fact_checks": []
-    }
-  ]
+  "disputed_items": []
 }

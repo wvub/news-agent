@@ -2,6 +2,287 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "5bdbeac563621607527686a53eef9140",
+   "title": "Trump administration moves to deport 4,400 Somali refugees",
+   "link": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-19T07:00:00Z",
+   "image": "",
+   "summary_short": "The Trump administration initiated efforts to deport thousands of Somali refugees.",
+   "why": "Directly impacts immigrant communities and US immigration policy enforcement.",
+   "effect": "Affects thousands of Somali refugees facing imminent deportation from the United States.",
+   "impact": "🔴 High",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "deport",
+    "refugees",
+    "administration",
+    "cards",
+    "green"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.033,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "7d028034b1743a83da16b47c4ce061bd",
+   "title": "Trump's Harvard Foreign Student Ban Remains Blocked As Court Dismisses Appeal",
+   "link": "https://www.ndtv.com/world-news/us-president-donald-trumps-harvard-university-foreign-student-ban-remains-blocked-as-court-dismisses-appeal-12486293#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Sat, 19 Dec 2026 12:25:49 +0530",
+   "image": "https://c.ndtvimg.com/2026-12/6d5to7ib1_trump-cuba_625x300_19_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+   "summary_short": "A US court dismissed an appeal, keeping the Trump administration's foreign student ban blocked.",
+   "why": "Legal battle over presidential immigration authority and international student access.",
+   "effect": "Foreign students and universities remain protected from the contested ban pending further legal review.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Law",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "appeal",
+    "blocked",
+    "court",
+    "dismisses"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "634d25db0263bd43e2616b54eb407782",
+   "title": "'Pay for your own military': Trump threatens South Korea troop pullout, says to meet Kim in 2027",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeGx6S2dVdUpiZVkycXQ0aDlYMFo5eG1hM1phdWZXa1pZREJQZkxTRXJRUVNZU3AzVXhMVkxhVW9TYWpYRXdKQUJ6c284MGR5VDdUTXpuTENtc0VuU1Q2eU9vbV93eXduNTZ5SWh0NHVEWXpHdTFPTzJ1d2RqRTd3UDVGd0dkVjM5NGI1Q2J2cE5fdDg3SVI0Y3ppR29EcEJYMGo5NnFkeUxMZldFZG9Makx6Z29HYkxEXzVmZTBMOFZIb1RMTml5WkV3WGozdGZXX0pWVGZfdnNaZU5NdG8yLU0wOWJTTVVGNFBPeUx4anRvS3RLaEE?oc=5",
+   "sector": "India",
+   "source": "google_news",
+   "source_name": "The Times of India",
+   "published": "Sat, 19 Dec 2026 01:48:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump threatened a South Korean troop pullout and announced plans to meet Kim Jong Un in 2027.",
+   "why": "Major geopolitical threat regarding US military alliances in East Asia.",
+   "effect": "South Korea faces pressure over defense costs while diplomatic relations with North Korea are reconsidered.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "korea",
+    "meet",
+    "military",
+    "pullout",
+    "south"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "05062f1ac3b67ad5696e98cff05e2817",
+   "title": "Why Donald Trump wants to scrap Daylight Saving Time | The Global Story",
+   "link": "https://www.youtube.com/watch?v=ZBSjuW46_Ic",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-19T01:30:33+00:00",
+   "image": "https://i3.ytimg.com/vi/ZBSjuW46_Ic/hqdefault.jpg",
+   "summary_short": "President Trump supports congressional efforts to make Daylight Saving Time permanent and abolish biannual clock changes.",
+   "why": "Proposed legislative change affects daily schedules across the United States.",
+   "effect": "Affects US citizens and businesses by permanently establishing Daylight Saving Time.",
+   "impact": "🟢 Low",
+   "category": "Policy Proposal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "daylight",
+    "saving",
+    "donald",
+    "trump",
+    "clocks"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.09,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "5dfecabdfd91baa6e7a783628a2eda1a",
+   "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVdwdG5WNTdnWlRjX0FGQklkM3dlbDRZN3JHU0owOHJidlBNYlhxODFsbU1RU1ZPQTlWZU5YTW8xb3VWX3JwT0hKWnducVpnLW5jaEtTcUhaVWRZZVFUa2dZUExoMUk0SkFvRldzRVBRa1cxdk4xV1ZmYmZRclViZWtmQUFHc0FUNzR0ZjNSaGMxd05ZdzY5MjQ1RVY5ZHhsWkNLamZraGFIaXNGTmh1Z3p2c0FteEI2T2pZVW9fSQ?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "NBC News",
+   "published": "Sat, 19 Dec 2026 00:56:00 GMT",
+   "image": "",
+   "summary_short": "Nvidia released new details regarding White House pressure to reinstate CEO Jensen Huang.",
+   "why": "Involves corporate governance and allegations of political pressure at the highest levels.",
+   "effect": "Nvidia and the White House face scrutiny over executive lobbying and pressure campaigns.",
+   "impact": "🟡 Medium",
+   "category": "Corporate Governance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "campaign",
+    "details",
+    "house",
+    "huang",
+    "jensen"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.079,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "507d42d11665456977b19f7937d78479",
+   "title": "Republicans defy Trump over the Epstein Files | BBC Americast",
+   "link": "https://www.youtube.com/watch?v=dfWbOfLL5wc",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-19T00:45:14+00:00",
+   "image": "https://i1.ytimg.com/vi/dfWbOfLL5wc/hqdefault.jpg",
+   "summary_short": "Congress overwhelmingly overrides President Trump's veto to force the release of more Epstein files.",
+   "why": "Rare legislative override of a presidential veto demonstrates significant political pushback.",
+   "effect": "Affects presidential authority and US transparency by releasing restricted Epstein files.",
+   "impact": "🔴 High",
+   "category": "Political Conflict",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "files",
+    "trump",
+    "congress",
+    "president"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.328,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "0e8466f6bfe337e81853cc6ab9416371",
+   "title": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uUmd0VllNa0hxT014cDVhVFJ4SFdkQ3BLMzNtdEZFeHR3WVFCM2lWSDhFZkVRMkNwaGlUVXRmcGZFU2d0Ty00R01ZVVpTR3dQMHRlM1N2NkpJR3dTdkhIRU5MTWNVMEZFMC1vdjNST21wQ3pIMWNoZV9qeEFES3c?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "CNN",
+   "published": "Fri, 18 Dec 2026 23:33:58 GMT",
+   "image": "",
+   "summary_short": "Scott Bessent reportedly visited Mar-a-Lago and grew frustrated after being blamed in an Nvidia scandal by Howard Lutnick.",
+   "why": "Political and financial gossip involving political figures and corporate scandals.",
+   "effect": "Political insiders and corporate stakeholders witness heightened tensions.",
+   "impact": "🟢 Low",
+   "category": "Political Drama",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bessent",
+    "blames",
+    "lutnick",
+    "mar-a-lago",
+    "nvidia"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "0744744bfc0b3df8698362147f899742",
+   "title": "Trump administration moves to send Israel $7 billion in arms, NY Times reports",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-moves-to-send-israel-7-billion-in-arms-ny-times-reports/ar-AA2jUtDC",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Reuters on MSN",
+   "published": "Fri, 18 Dec 2026 22:25:54 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FEOGzWprrOoc_VvHdRy68g&pid=News",
+   "summary_short": "The Trump administration advanced nearly $7 billion in arms sales to Israel amidst congressional opposition.",
+   "why": "Involves billions of dollars in international military aid and ongoing Middle East conflicts.",
+   "effect": "Supplies offensive weaponry to Israel despite domestic political opposition from congressional Democrats.",
+   "impact": "🔴 High",
+   "category": "Military Aid",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "billion",
+    "israel",
+    "trump",
+    "arms"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.118,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "4152ce1685b6d4a7a4314edd7380e89a",
+   "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+   "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Fri, 18 Dec 2026 21:26:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.WjmW2w4OZSVEFoUqmYSTcw&pid=News",
+   "summary_short": "A federal judge ordered the Trump administration to restore billions in energy grants withheld from blue states.",
+   "why": "Involves billions in federal funding and challenges politically motivated executive spending cuts.",
+   "effect": "Restores critical green energy and infrastructure grants to opposition-led states.",
+   "impact": "🔴 High",
+   "category": "Federal Funding",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "grants",
+    "states",
+    "trump",
+    "administration",
+    "billions"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "7577d8a1d7fc4213c393763c1a488d86",
+   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "sector": "Crypto",
+   "source": "rss",
+   "source_name": "Cointelegraph",
+   "published": "Fri, 18 Dec 2026 21:09:22 +0000",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg",
+   "summary_short": "Texas implemented new power grid fees targeting high-energy operations like Bitcoin miners and AI facilities.",
+   "why": "Balances strain on local power grids while impacting high-consumption digital infrastructure industries.",
+   "effect": "Affects Texas power consumers, Bitcoin miners, and AI data center operators facing higher electricity costs.",
+   "impact": "🟡 Medium",
+   "category": "Energy Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bitcoin",
+    "power",
+    "adopts",
+    "centers",
+    "data"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.117,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
    "id": "2edad9e6d37522ad8a89636d75ab9fca",
    "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
    "link": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
@@ -86,6 +367,91 @@
    "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
+   "id": "35f9985dd623a6c5072d6dd55ab9b909",
+   "title": "Nvidia board offers Congress new details on why Huang was rehired",
+   "link": "https://www.msn.com/en-us/news/other/nvidia-board-offers-congress-new-details-on-why-huang-was-rehired/ar-AA2jUpzS",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Fri, 18 Dec 2026 17:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.e353f1ad1af2d18876e8f7fa3b8146a9&pid=News",
+   "summary_short": "Nvidia's board briefed Trump administration officials regarding CEO Jensen Huang's resignation and reinstatement.",
+   "why": "Sheds light on high-level corporate governance and communication with government officials.",
+   "effect": "Provides transparency into executive leadership changes at a major technology company.",
+   "impact": "🟢 Low",
+   "category": "Corporate Governance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "board",
+    "huang",
+    "nvidia",
+    "congress",
+    "details"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.079,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "262180e26bb3f6271360d65eaaaf9e17",
+   "title": "Judge orders Trump administration to reinstate grants in blue states",
+   "link": "https://www.msn.com/en-us/news/other/judge-orders-trump-administration-to-reinstate-grants-in-blue-states/ar-AA2jUczh",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News on MSN",
+   "published": "Fri, 18 Dec 2026 17:09:41 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.mwXw86TbQAdvDIq1nJeB_g&pid=News",
+   "summary_short": "A federal judge ordered the Trump administration to reinstate over $7 billion in grants for blue states.",
+   "why": "Affects billions in federal funding and challenges presidential executive authority over state grants.",
+   "effect": "State governments in blue states receive reinstated funding for targeted projects, impacting local infrastructure.",
+   "impact": "🔴 High",
+   "category": "Judicial Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "grants",
+    "judge",
+    "reinstate",
+    "states"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "b4af9bb08d9f6939020a2d015d423e9b",
+   "title": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC",
+   "link": "https://www.cnn.com/2026/12/19/politics/inside-the-security-scramble-triggered-by-rumors-of-an-iranian-dirty-bomb-in-dc",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN",
+   "published": "Fri, 18 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.MW5Hk9MzmgKsGP5kwETXHQ&pid=News",
+   "summary_short": "National security officials scrambled to respond to ambiguous threats of an Iranian attack in Washington D.C.",
+   "why": "Involves national security threats against the capital and high-level government response protocols.",
+   "effect": "Puts federal security apparatus on high alert to protect officials and infrastructure.",
+   "impact": "🔴 High",
+   "category": "National Security",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "security",
+    "administration",
+    "attack",
+    "inside",
+    "iranian"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.056,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
    "id": "47adc298eafc0f4abbce3eb5ba5b5580",
    "title": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM0w3d1I4aVFOQWUyeTlRay1Kcm1SUEJnUEFJMUhrNWVia0hrREdWd2RuMlRJV2ZFYWwyWG9mdThnMlpRMGFZSVVDWXNMYmFoZGR2NUFHNjgyMzFWX25Fbk56MFFuazNybF83RGxkbkp4YWgtUVFHUUVvS1JSb2pyNTgtcm5ScDBIakpGSUlsbGVtQXZCQVF4M2dDaWF1RVV2c0xLbjM2b0JkZHI0R3F3TDU0S2I4QQ?oc=5",
@@ -142,6 +508,34 @@
    "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
+   "id": "b5c61b0a9fd3bc0cbd74f63a9f79965f",
+   "title": "Trump administration loses appeal over Harvard international student ban as court rules case is moot",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-loses-appeal-over-harvard-international-student-ban-as-court-rules-case-is-moot/ar-AA2jTe3g",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "MassLive on MSN",
+   "published": "Fri, 18 Dec 2026 15:17:26 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.618fc028b58932d4084111e467b469b8&pid=News",
+   "summary_short": "A federal appeals court dismissed the Trump administration's international student ban appeal as moot.",
+   "why": "Affects higher education policies and international student immigration rights.",
+   "effect": "Invalidates an expired administrative ban affecting foreign students at Harvard University.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "appeal",
+    "case",
+    "court",
+    "harvard"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.035,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
    "id": "0a31c3a16ea10661394ca56f00f4b3ad",
    "title": "'We need a shield for our operations in the EU': International Criminal Court judge Guillou",
    "link": "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
@@ -168,6 +562,175 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.022,
    "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "026046d29942478635f86d27ddfb85c1",
+   "title": "Trump administration moved to send $7 billion in arms to Israel, NY Times reports",
+   "link": "https://www.newsobserver.com/news/nation-world/world/article318633870.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The News & Observer",
+   "published": "Fri, 18 Dec 2026 14:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Rt86tzB7zV6cTYjasBIpxg&pid=News",
+   "summary_short": "The Trump administration advanced nearly $7 billion in offensive weapons to Israel despite congressional opposition.",
+   "why": "Involves multi-billion dollar military aid to Israel amid congressional opposition.",
+   "effect": "Israel receives $7 billion in offensive weapons, bolstering its military capabilities despite domestic political pushback.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "billion",
+    "israel",
+    "moved",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.118,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "031c47a168470e909986cbc2941f75e5",
+   "title": "Trump Administration Sued Over Lake Ontario Name Change",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-sued-over-lake-ontario-name-change/ar-AA2jTsy2",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Fri, 18 Dec 2026 13:29:16 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.YDFUg5aeHqoTkVEJVSbzeQ&pid=News",
+   "summary_short": "Attorneys filed a lawsuit against the Trump administration over a controversial administrative name change for Lake Ontario.",
+   "why": "Involves local cultural heritage and geographic naming rights.",
+   "effect": "Challenges federal administrative decisions regarding regional landmarks.",
+   "impact": "🟢 Low",
+   "category": "Environmental Law",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "lake",
+    "ontario",
+    "administration",
+    "change",
+    "name"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "bb738120a1c982fd0259db465501d5fc",
+   "title": "Former Republican congresswoman Marjorie Taylor Greene questions President Donald Trump's motives for vetoing legislation to release more Jeffrey Epstein files: 'I have begun ...",
+   "link": "https://www.wonderwall.com/politics/former-republican-congresswoman-marjorie-taylor-greene-questions-president-donald-trump-motives-vetoing-legislation-release-more-jeffrey-epstein-files/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Fri, 18 Dec 2026 13:26:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.59qR93JKzhMmfyN-JtsX1w&pid=News",
+   "summary_short": "Former Republican congresswoman Marjorie Taylor Greene questioned President Donald Trump's motives for vetoing legislation to release more Jeffrey Epstein files.",
+   "why": "Highlights growing intra-party friction within the Republican party regarding transparency and the Epstein files.",
+   "effect": "Damages political alignment within the GOP and increases scrutiny on executive transparency.",
+   "impact": "🟡 Medium",
+   "category": "Political Friction",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "epstein",
+    "files",
+    "greene",
+    "jeffrey"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.333,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "6b7f8647037356f40932921f9befb97f",
+   "title": "Trump administration gears up for a legal fight over new Epstein files law",
+   "link": "https://apnews.com/article/trump-epstein-bill-unconstitutional-challenge-a0be60f3deac7462210d17fae47f2cb0",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Fri, 18 Dec 2026 12:07:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.adbwBL8fLWmAakgDYr0tvg&pid=News",
+   "summary_short": "The Trump administration is preparing a constitutional legal challenge against a new law releasing Epstein files.",
+   "why": "Sets up a constitutional showdown between the executive branch and transparency legislation.",
+   "effect": "Engages federal courts in deciding the limits of presidential power regarding document releases.",
+   "impact": "🟡 Medium",
+   "category": "Legal Battle",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "epstein",
+    "files",
+    "legal",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.259,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "4942d6942441b271312adea58184e312",
+   "title": "As the year comes to an end, what is Donald Trump's approval rating?",
+   "link": "https://www.msn.com/en-us/news/other/as-the-year-comes-to-an-end-what-is-donald-trumps-approval-rating/ar-AA2jT08U",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Palm Beach Post on MSN",
+   "published": "Fri, 18 Dec 2026 11:10:11 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Rf-z0lBBucUUh005m2QDJQ&pid=News",
+   "summary_short": "At the close of 2026, President Trump faces low approval ratings driven by veto battles and economic concerns.",
+   "why": "Reflects public sentiment on presidential performance amid ongoing legislative battles.",
+   "effect": "Affects political standing and legislative leverage for the US administration.",
+   "impact": "🟡 Medium",
+   "category": "Political Approval",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "approval",
+    "trump",
+    "comes",
+    "donald",
+    "rating"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "b6435e79a6f1b76bedd9a4263df19932",
+   "title": "Donald Trump's former White House Press Secretary Karoline Leavitt among 11 officials House Democrats plan to investigate over Situation Room meetings about Epstein files: 'We ...",
+   "link": "https://www.wonderwall.com/politics/donald-trump-former-white-house-press-secretary-karoline-leavitt-11-officials-house-democrats-investigate-situation-room-meetings-epstein-files-just-getting-started-congressman-robert-garcia/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Fri, 18 Dec 2026 10:56:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.zskrULr7DyjPa8UBuKUnRg&pid=News",
+   "summary_short": "House Democrats plan to investigate 11 Trump administration officials over Situation Room meetings concerning Epstein files.",
+   "why": "Escalates legislative oversight and investigation into executive branch actions regarding confidential meetings.",
+   "effect": "Puts multiple Trump administration officials under direct congressional investigation.",
+   "impact": "🟡 Medium",
+   "category": "Congressional Investigation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "house",
+    "democrats",
+    "epstein",
+    "files",
+    "investigate"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.042,
+   "first_seen": "2026-12-19T08:03:40+00:00"
   },
   {
    "id": "697a64edbd9d8fde01549c1a72b5dc37",
@@ -282,6 +845,35 @@
    "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
+   "id": "3986b3e2eb126f5eb8cb7988c68a17c7",
+   "title": "Trump administration bypasses Congress to advance nearly $7B in arms to Israel",
+   "link": "https://www.seattletimes.com/nation-world/nation-politics/trump-administration-bypasses-congress-to-advance-nearly-7b-in-arms-to-israel/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Seattle Times",
+   "published": "Fri, 18 Dec 2026 09:57:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jxTHy9fYAxPdHGQJ5lSz1A&pid=News",
+   "summary_short": "The State Department pushed through offensive weapons sales to Israel, leaving Congress little time to intervene.",
+   "why": "Bypassing Congress on major arms sales sets a significant constitutional precedent.",
+   "effect": "Accelerates weapons delivery to Israel while circumventing legislative oversight and debate.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "congress",
+    "administration",
+    "advance",
+    "arms",
+    "bypasses"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.016,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
    "id": "e3cad084ce5d26ca48a84a1da3cf3d3e",
    "title": "Years After Hillary Clinton’s Bruising Defeat to Donald Trump, She’s Now Posting Hideous AI Slop Just Like Him",
    "link": "https://www.msn.com/en-us/news/other/years-after-hillary-clinton-s-bruising-defeat-to-donald-trump-she-s-now-posting-hideous-ai-slop-just-like-him/ar-AA2jSAue",
@@ -310,6 +902,35 @@
    "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
+   "id": "65a6d8169d68c3ef0b399a7924a775cf",
+   "title": "US Military Plans to Remove Cuba’s Leadership Draw Scrutiny as Threats of New War Escalate",
+   "link": "https://www.military.com/us-military-plans-to-remove-cuba-leadership-draw-scrutiny-threats-new-war-escalate",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Military.com",
+   "published": "Fri, 18 Dec 2026 09:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wokv3o1_P5S5Uo6RkIpHGQ&pid=News",
+   "summary_short": "Reports of US military plans targeting Cuba's leadership draw scrutiny and escalate fears of new conflict.",
+   "why": "Speculation on regime change plans against Cuba risks major international fallout.",
+   "effect": "Escalates geopolitical tensions and raises fears of migration and humanitarian crises.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "plans",
+    "cuba",
+    "draw",
+    "escalate",
+    "leadership"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.012,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
    "id": "16dd9f06e472f9e46635985f18979412",
    "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
    "link": "https://www.msn.com/en-us/news/other/ukraine-attacks-crimean-bridge-a-week-before-us-negotiated-holiday-ceasefire/ar-AA2jSb5y",
@@ -318,11 +939,11 @@
    "source_name": "Reuters on MSN",
    "published": "Fri, 18 Dec 2026 08:46:48 GMT",
    "image": "http://www.bing.com/th?id=ONUT.zt_bBDVNCamREjOKdZjszA&pid=News",
-   "summary_short": "MOSCOW, Dec 18 (Reuters) - Ukraine attacked a Russian bridge to annexed Crimea on Friday, targeting a flagship project of President Vladimir Putin less than a w",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "Ukraine attacked the Crimean Bridge just a week before a planned US-negotiated holiday ceasefire.",
+   "why": "A strategic strike on critical infrastructure just before a negotiated truce tests peace efforts.",
+   "effect": "Damages Russian pride and infrastructure, potentially complicating impending holiday ceasefire negotiations.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Military Conflict",
    "topics": [
     "War",
     "Donald Trump"
@@ -337,6 +958,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.083,
    "first_seen": "2026-12-18T19:06:30+00:00"
+  },
+  {
+   "id": "b6edb3ffc0f28f2c55a7631ab265da55",
+   "title": "“Donald J Trump is a pedophile”: People are calling into CSPAN & calling Trump a pedophile",
+   "link": "https://www.lgbtqnation.com/2026/12/quick-hit-donald-j-is-a-people-are-calling-into-cspan-calling-a/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "LGBTQ Nation",
+   "published": "Fri, 18 Dec 2026 07:55:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.9U-JD_AWurBQlgoWFwpTYA&pid=News",
+   "summary_short": "Callers on public broadcast programs voiced extreme accusations against Donald Trump regarding the Epstein files.",
+   "why": "Reflects viral public outrage and media discourse surrounding high-profile conspiracy topics.",
+   "effect": "Amplifies unverified public rhetoric on independent broadcast media.",
+   "impact": "🟢 Low",
+   "category": "Public Discourse",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "calling",
+    "pedophile",
+    "donald",
+    "cspan"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.286,
+   "first_seen": "2026-12-19T08:03:40+00:00"
   },
   {
    "id": "ec3ed41deab0231bff261f3515f8e3ef",
@@ -365,6 +1014,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-18T08:31:58+00:00"
+  },
+  {
+   "id": "35b7b7c7c1244d1ad4655b3434d36e5b",
+   "title": "Zelenskyy: Putin has three opportunities to agree to a ceasefire and make it permanent",
+   "link": "https://www.msn.com/en-us/news/other/zelenskyy-putin-has-three-opportunities-to-agree-to-a-ceasefire-and-make-it-permanent/ar-AA2jSd6A",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Ukrainska Pravda on MSN",
+   "published": "Fri, 18 Dec 2026 06:50:00 GMT",
+   "image": "",
+   "summary_short": "Zelenskyy stated Putin has three opportunities to agree to a permanent ceasefire through US-mediated talks.",
+   "why": "Outlines specific diplomatic milestones required for a permanent end to the war.",
+   "effect": "Pressures Russia to engage in US-mediated talks and accept security guarantees.",
+   "impact": "🔴 High",
+   "category": "Peace Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agree",
+    "ceasefire",
+    "opportunities",
+    "three",
+    "zelenskyy"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T08:03:40+00:00"
   },
   {
    "id": "3125f4b833996a876d6ff4146ea9debf",
@@ -535,6 +1213,34 @@
    "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
+   "id": "69b6f4a21cd3c79c45e4063fda02be97",
+   "title": "DC sues over Trump administration efforts to ease approval process for president’s projects",
+   "link": "https://www.ocregister.com/2026/12/18/dc-trump-administration-lawsuit/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Orange County Register",
+   "published": "Fri, 18 Dec 2026 04:11:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.fmPGY_mU6Pa_2Yugb3Xhjg&pid=News",
+   "summary_short": "Washington D.C. sued the Trump administration over efforts to fast-track approvals for presidential projects.",
+   "why": "Challenges executive overreach regarding local urban planning and federal real estate projects.",
+   "effect": "Initiates legal action by local municipal leaders to block fast-tracked presidential development initiatives.",
+   "impact": "🟡 Medium",
+   "category": "Urban Development",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "projects",
+    "trump",
+    "administration",
+    "approval",
+    "ease"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
    "id": "d5325765aed4e6240f3b90b96699796a",
    "title": "Trump’s 11th-hour veto gives his biggest Republican foe the last laugh",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRXU3WmVLekk5cHI1djZ6dlk0bjFvMEktYThsYXljRzBCTmlDSFJhT3ppb1hPWkxVd3g4LWFOUHpIU29KZkZVblRBQXpobU9PMk1UZFp6UzBaWFQzRUJVMUVDbUpqOGF5VkN4RkpLc1dlNDNGZ3otcElxMkpPVk4xeWRzNTlUY3ZzSnVJZnlSU1BuNDU4dWM2ckp1UzRlSDJUSFVjYkNSelhUMUxFUmV0Ykt0bkN3dWhj?oc=5",
@@ -591,6 +1297,34 @@
    "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
+   "id": "61a01a0be28b68d96d2e09a38d61b3bf",
+   "title": "Melania Trump’s Own Words About Epstein Came Back to Haunt Donald Trump",
+   "link": "https://www.realitytea.com/2026/12/18/melania-trump-epstein-words-veto-appeal/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Reality Tea",
+   "published": "Fri, 18 Dec 2026 03:20:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.HIg_JFLIfzmQJLgCKw_X1Q&pid=News",
+   "summary_short": "Rep. Thomas Massie cited Melania Trump’s past words to challenge Donald Trump’s veto after a congressional override.",
+   "why": "Leverages family statements to challenge presidential decisions, intensifying political battles over transparency.",
+   "effect": "Adds personal dimensions to political challenges against Donald Trump's veto.",
+   "impact": "🟡 Medium",
+   "category": "Political Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "epstein",
+    "melania",
+    "words"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.4,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
    "id": "7bd08d441938b448f3b2e4f743c40b06",
    "title": "Melania Trump’s G20 Highlights Have People Looking for Donald Trump",
    "link": "https://www.yahoo.com/entertainment/celebrity/articles/melania-trump-g20-highlights-people-111758608.html",
@@ -599,11 +1333,11 @@
    "source_name": "Yahoo",
    "published": "Fri, 18 Dec 2026 03:17:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.p99yIswyiWxPuN5OtcexQg&pid=News",
-   "summary_short": "Melania Trump has shared a collection of photos highlighting her activities during the recent G20 summit. However, the selection has drawn attention for another",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Melania Trump shared G20 summit photos that drew public notice for the notable absence of Donald Trump.",
+   "why": "Reflects public fascination and media focus on political spouses and high-profile summits.",
+   "effect": "Focuses public attention on presidential visibility and social media presence.",
+   "impact": "🟢 Low",
+   "category": "Media Buzz",
    "topics": [
     "Donald Trump"
    ],
@@ -712,11 +1446,11 @@
    "source_name": "HuffPost on MSN",
    "published": "Fri, 18 Dec 2026 01:02:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.4COzMfJZzGfosuGkZXKfqw&pid=News",
-   "summary_short": "Canada’s prime minister feigned forgetfulness to mock Donald Trump.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Canada’s prime minister used deadpan humor to mock Donald Trump during a public appearance.",
+   "why": "Reflects international political dynamics and diplomatic friction.",
+   "effect": "Affects diplomatic relations and public perception of leadership through political satire.",
+   "impact": "🟢 Low",
+   "category": "Diplomatic Satire",
    "topics": [
     "Donald Trump"
    ],
@@ -1544,6 +2278,35 @@
    "first_seen": "2026-12-18T19:06:30+00:00"
   },
   {
+   "id": "7ff95057c3bbe8402001bdac3d9a19fa",
+   "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7-73sY4T3O3jkV9-pqnFwA&pid=News",
+   "summary_short": "The State Department bypassed Congress to quickly advance nearly $7 billion in arms sales to Israel.",
+   "why": "Utilizes executive authority to bypass standard legislative review on multi-billion-dollar foreign arms sales.",
+   "effect": "Fast-tracks lethal military aid to Israel while circumventing congressional oversight.",
+   "impact": "🔴 High",
+   "category": "Arms Sales",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "congress",
+    "administration",
+    "advance",
+    "arms",
+    "billion"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.016,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
    "id": "e18fdd63de2caeb7bb42f6dffaca0fe9",
    "title": "\"I don't want to make any money\": Donald Trump trades sharp words with CNN anchor Kaitlan Collins over G-20 hotel question",
    "link": "https://www.primetimer.com/news/i-dont-want-to-make-any-money-donald-trump-trades-sharp-words-with-cnn-anchor-kaitlan-collins-over-g-20-hotel-question",
@@ -1860,11 +2623,11 @@
    "source_name": "Yahoo",
    "published": "Thu, 17 Dec 2026 08:27:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.nnaPsmdrVtPDgi8A-8B2Hw&pid=News",
-   "summary_short": "Rep. Jim McGovern has criticized President Donald Trump over his decision to veto legislation concerning the Jeffrey Epstein files. The Massachusetts Democrat b",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "Rep. Jim McGovern harshly criticized Donald Trump for vetoing legislation concerning the Jeffrey Epstein files.",
+   "why": "Demonstrates harsh partisan rhetoric over a major legislative transparency dispute.",
+   "effect": "Deepens political polarization between congressional Democrats and the executive branch.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Political Dispute",
    "topics": [
     "Donald Trump"
    ],
@@ -1888,11 +2651,11 @@
    "source_name": "The Detroit News",
    "published": "Thu, 17 Dec 2026 08:04:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.Q0H5KiP80lqKlcbgfW8nrg&pid=News",
-   "summary_short": "The House of Representatives overwhelmingly voted to override President Donald Trump's veto of a bill intended to compel the Department of Justice to release mo",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "The House of Representatives overwhelmingly voted to override Donald Trump's veto of the Epstein files bill.",
+   "why": "Represents a rare and significant legislative check on executive power through a veto override.",
+   "effect": "Compels the Department of Justice to comply with transparency laws despite presidential objections.",
+   "impact": "🔴 High",
+   "category": "Legislative Override",
    "topics": [
     "Donald Trump"
    ],
@@ -2422,11 +3185,11 @@
    "source_name": "HuffPost",
    "published": "Thu, 17 Dec 2026 01:32:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.BaH80DibWvrXZuYVEBJt_Q&pid=News",
-   "summary_short": "Fox News’ Brian Kilmeade on Wednesday called out what he described as Donald Trump’s “deference” to Russian President Vladimir Putin. The “Fox & Friends” anchor",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Fox News anchor Brian Kilmeade criticized Donald Trump's perceived deference to Russian President Vladimir Putin.",
+   "why": "Highlights media commentary on foreign policy stances from conservative media outlets.",
+   "effect": "Affects public debate over US-Russia relations and presidential foreign policy approaches.",
+   "impact": "🟢 Low",
+   "category": "Media Criticism",
    "topics": [
     "Donald Trump"
    ],
@@ -2506,11 +3269,11 @@
    "source_name": "PRIMETIMER",
    "published": "Wed, 16 Dec 2026 23:34:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.FW-bXzSDEE5L0ngDE9OZ6w&pid=News",
-   "summary_short": "President Trump vetoed an Epstein bill, claiming exoneration and criticizing victims as political pawns.",
-   "why": "Presidential vetoes on high-profile accountability bills impact public trust and justice.",
-   "effect": "Epstein victims and lawmakers are blocked from suing the DOJ over compliance failures.",
+   "summary_short": "President Trump defended his veto of the Epstein transparency bill, claiming he is exonerated and protecting victims.",
+   "why": "Addresses high-stakes transparency legislation and legal accountability for government agencies.",
+   "effect": "Prevents immediate public release of sensitive files and sparks intense legislative battles.",
    "impact": "🔴 High",
-   "category": "Political Controversy",
+   "category": "Executive Veto",
    "topics": [
     "Donald Trump"
    ],
@@ -3406,11 +4169,11 @@
    "source_name": "Newsweek",
    "published": "Wed, 16 Dec 2026 12:29:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.YrIqrU0qyku-FP4fMYgSNQ&pid=News",
-   "summary_short": "Marquette is not the only pollster showing Trump’s approval rating at a record low. At least three others showed his recent approval rating in December to be lo",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "Multiple pollsters show Donald Trump’s approval rating dropping to record lows in December.",
+   "why": "Measures national sentiment and political standing for a sitting US president.",
+   "effect": "Influences political strategy and perceived voter confidence ahead of upcoming political cycles.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Polling Data",
    "topics": [
     "Donald Trump"
    ],
@@ -6385,11 +7148,11 @@
    "source_name": "Fox News",
    "published": "Mon, 14 Dec 2026 11:40:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.LV6IjUdVrJGtutbuylfvug&pid=News",
-   "summary_short": "President Donald Trump announced a holiday ceasefire in the Russia-Ukraine war, drawing varied international reactions.",
-   "why": "It involves high-level international diplomacy and affects the trajectory of the ongoing Russia-Ukraine war.",
-   "effect": "Global leaders react with mixed praise and skepticism to the holiday ceasefire brokered by the U.S. administration.",
+   "summary_short": "President Trump announced a traditional Christmas ceasefire in the Russia-Ukraine war.",
+   "why": "High-profile diplomatic intervention by the US president creates global reactions.",
+   "effect": "Establishes a brief holiday truce that receives mixed international reactions.",
    "impact": "🔴 High",
-   "category": "International Diplomacy",
+   "category": "Peace Diplomacy",
    "topics": [
     "War",
     "Donald Trump"
@@ -6443,11 +7206,11 @@
    "source_name": "CBS News on MSN",
    "published": "Mon, 14 Dec 2026 11:22:00 GMT",
    "image": "http://www.bing.com/th?id=ORMS.2de55818eb9a16e40382e59ddb2a295b&pid=News",
-   "summary_short": "Russia declared a holiday ceasefire Monday, which Ukraine looks set to accept as President Trump pushes to end the conflict.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Russia declared a holiday ceasefire, which Ukraine is expected to accept amid US pressure.",
+   "why": "Aligns warring parties for a holiday pause under international pressure.",
+   "effect": "Brings temporary relief to Russian and Ukrainian troops and civilians over the holidays.",
+   "impact": "🔴 High",
+   "category": "Peace Diplomacy",
    "topics": [
     "War",
     "Donald Trump"
@@ -6925,11 +7688,11 @@
    "source_name": "Politico",
    "published": "Mon, 14 Dec 2026 07:50:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.DKmjTaJU5ru0jOtcWAcJWA&pid=News",
-   "summary_short": "U.S. President Donald Trump announced a holiday ceasefire in Ukraine following a phone call with Russian President Vladimir Putin.",
-   "why": "It affects ongoing military conflict and international diplomacy between major global powers.",
-   "effect": "Civilians and soldiers in Russia and Ukraine may experience temporary relief from active combat.",
+   "summary_short": "Russia agreed to Donald Trump's Christmas ceasefire plan following a phone call with Vladimir Putin.",
+   "why": "Direct diplomatic coordination between US and Russian leaders yields a holiday truce.",
+   "effect": "Opens a diplomatic window for reduced hostilities between Russia and Ukraine.",
    "impact": "🔴 High",
-   "category": "Geopolitical Conflict",
+   "category": "Peace Diplomacy",
    "topics": [
     "War",
     "Donald Trump"
@@ -7151,11 +7914,11 @@
    "source_name": "The US Sun",
    "published": "Mon, 14 Dec 2026 02:55:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.RLc42yohHsAi9EgTVG43Ww&pid=News",
-   "summary_short": "VLADIMIR Putin has declared a “complete” ceasefire with Ukraine over Christmas and New Year. The order comes just days after the Kremlin rejected European deman",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Putin claimed Russia will observe a Trump-backed Christmas ceasefire following previous refusals.",
+   "why": "Secures Russian compliance with a US-backed holiday truce despite prior rejections.",
+   "effect": "Ensures a temporary halt in fighting between Russia and Ukraine over the holiday season.",
+   "impact": "🔴 High",
+   "category": "Peace Diplomacy",
    "topics": [
     "War",
     "Donald Trump"
