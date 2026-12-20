@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Republicans defy Trump over the Epstein Files | BBC Americast\"?",
+      "question": "Which sector does this story belong to: \"FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustra\"?",
+      "answer": "Tech/AI",
+      "options": [
+        "Sports",
+        "Tech/AI",
+        "Europe",
+        "Health"
+      ],
+      "explanation": "Raises aviation safety concerns regarding the rapid implementation of automated AI systems.",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a World headline today?",
+      "answer": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+      "options": [
+        "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+        "Arsenal vs Man United: Tiger Beer takes match-day events to Enugu, Owerri",
+        "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+        "Are Russian generals lying to Putin about advances in Ukraine? | DW News"
+      ],
+      "explanation": "Links foreign intelligence operations to a deadly industrial explosion in Serbia.",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU1lmRU5rSWxBQ2dnbHNiQ0wwaHRGMlo5TkhkN0w4YjRZN29Bck9KS01XdVVGSERrdVBsVmVRSkJLbVFhRUk1QXZ1SjI5T3J0aV80SHhtQUw3MGwtVmVLZU9oV053UTI3WC1mYXNfOFhwNDhMMm9xNm5PX2hEMDNUakpMdG9CcmZhcmpUeHVLbjXSAZYBQVVfeXFMT1N5akZ4enp4Q3pjT0FhU3RMeGpBdk5PRzZIQ0p6UHo4emp1cDREYm9TS01FTk5JSUZabkNHYWdKMG44ODNGaUxZeVoycGh4ZWUtNzdXWWZ5OFlHZXhSY2xfakRHMFd4LS1KQ3pseHhuYzhmTzNzT3hGYlcyXzk1cUhaWmU3SkxRR3VRT0c0TGI5REdEVndn?oc=5",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Spies, hacks and existential threats: A year of AI chaos | BBC News\"?",
       "answer": "World",
       "options": [
-        "Asia",
-        "Science",
-        "Africa",
+        "India",
+        "Markets",
+        "Entertainment",
         "World"
       ],
-      "explanation": "Rare legislative override of a presidential veto demonstrates significant political pushback.",
-      "link": "https://www.youtube.com/watch?v=dfWbOfLL5wc",
+      "explanation": "Highlights rapid advancements and risks associated with AI.",
+      "link": "https://www.youtube.com/watch?v=xFG7gZWL8tA",
       "difficulty": "easy"
     },
     {
       "question": "Which of these was a America headline today?",
-      "answer": "Trump administration bypasses Congress to advance nearly $7B in arms to Israel",
+      "answer": "Trump administration paves way to deport more than 4,000 Somali refugees",
       "options": [
-        "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
-        "USMNT go for flash over substance with Roberto Martinez hire",
-        "Trump administration bypasses Congress to advance nearly $7B in arms to Israel",
-        "China Summons Harbin Leadership Over Sick-Pig Meat Scandal"
+        "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+        "US Congressman joins Democrats opposing $7bn Israel arms sale",
+        "Trump administration paves way to deport more than 4,000 Somali refugees",
+        "Berlin marks tenth anniversary of Christmas market attack | DW News"
       ],
-      "explanation": "Bypassing Congress on major arms sales sets a significant constitutional precedent.",
-      "link": "https://www.seattletimes.com/nation-world/nation-politics/trump-administration-bypasses-congress-to-advance-nearly-7b-in-arms-to-israel/",
+      "explanation": "Mass deportations disrupt thousands of lives and shift national immigration policy.",
+      "link": "https://www.msn.com/en-us/news/other/trump-administration-paves-way-to-deport-more-than-4-000-somali-refugees/ar-AA2jVRna",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Judge orders Trump administration to reinstate grants in blue states\"?",
-      "answer": "America",
+      "question": "Which sector does this story belong to: \"Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn vio\"?",
+      "answer": "World",
       "options": [
-        "World",
-        "America",
+        "Crypto",
         "Europe",
-        "India"
-      ],
-      "explanation": "Affects billions in federal funding and challenges presidential executive authority over state grants.",
-      "link": "https://www.msn.com/en-us/news/other/judge-orders-trump-administration-to-reinstate-grants-in-blue-states/ar-AA2jUczh",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a India headline today?",
-      "answer": "'Pay for your own military': Trump threatens South Korea troop pullout, says to meet Kim in 2027",
-      "options": [
-        "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "Russia says it is on board with Trump's Christmas ceasefire plan",
-        "UN peacekeepers to phase out Lebanon withdrawal over next year",
-        "'Pay for your own military': Trump threatens South Korea troop pullout, says to meet Kim in 2027"
-      ],
-      "explanation": "Major geopolitical threat regarding US military alliances in East Asia.",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeGx6S2dVdUpiZVkycXQ0aDlYMFo5eG1hM1phdWZXa1pZREJQZkxTRXJRUVNZU3AzVXhMVkxhVW9TYWpYRXdKQUJ6c284MGR5VDdUTXpuTENtc0VuU1Q2eU9vbV93eXduNTZ5SWh0NHVEWXpHdTFPTzJ1d2RqRTd3UDVGd0dkVjM5NGI1Q2J2cE5fdDg3SVI0Y3ppR29EcEJYMGo5NnFkeUxMZldFZG9Makx6Z29HYkxEXzVmZTBMOFZIb1RMTml5WkV3WGozdGZXX0pWVGZfdnNaZU5NdG8yLU0wOWJTTVVGNFBPeUx4anRvS3RLaEE?oc=5",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Chile firefighters and forestry workers get long jail terms for starting deadly blazes\"?",
-      "answer": "America",
-      "options": [
-        "Sports",
-        "America",
         "World",
-        "Markets"
+        "Tech/AI"
       ],
-      "explanation": "Brings accountability for catastrophic fires resulting in massive loss of life.",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "explanation": "Deepens political division and instability within Israel's leadership structure.",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
       "difficulty": "easy"
     }
   ],

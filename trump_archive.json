@@ -2,6 +2,146 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "1edc8c43cd366944f0dd553f1a75af79",
+   "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlltNjd1bG53T0JSRG9EbFJkRl9yQ3RSSzJhVVJqZUdlQlBERUtfa1lPUlNGTEhhV0dSa1FkTExpOFVqSHNqaWNmVndGR3J0RHFLRktzR2JKNXFnaGRQR202SkhRSXVKUUhwX1Z4U3ZnaHZtSVFBZmVXdU0zLU5HVm5DS1FZYmZ3aWxVUERlVmxxLUMzM20wYmNFbzVIeG5ONGww?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Sun, 20 Dec 2026 05:02:00 GMT",
+   "image": "",
+   "summary_short": "JD Vance faced jeers from the crowd during his speech at a conservative gathering.",
+   "why": "Reflects internal divisions among conservatives.",
+   "effect": "Affects JD Vance's reception at public events.",
+   "impact": "🟢 Low",
+   "category": "Political Event",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "conference",
+    "conservative",
+    "jeered",
+    "speech",
+    "vance"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
+   "id": "3e6e89bd7c4d896a5460951b140866fd",
+   "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
+   "link": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
+   "sector": "Entertainment",
+   "source": "rss",
+   "source_name": "Variety",
+   "published": "Sun, 20 Dec 2026 04:53:38 +0000",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Saturday-Night-Live-Pete-Davidson.jpg",
+   "summary_short": "Pete Davidson returned to SNL to portray Commerce Secretary Howard Lutnick, mocking political figures.",
+   "why": "Political satire involving a high-ranking government official and political figures.",
+   "effect": "Viewers are exposed to political commentary and satire regarding current government officials.",
+   "impact": "🟡 Medium",
+   "category": "Political Satire",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "davidson",
+    "howard",
+    "lutnick",
+    "pete",
+    "commerce"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.093,
+   "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
+   "id": "61ee03d72e23ba48dfefc75e8065ac15",
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0a0NacVlTdGVvOVpUSUpZX3BET2pwc0F1dmRPcTBUeTl5cTFQLXU4VXVta2VmcV9IdVZUUDFKNFpmT2Y2R0lpRmNGcUZRbklaSHZickY1NzdPYlk?oc=5",
+   "sector": "Europe",
+   "source": "google_news",
+   "source_name": "BBC",
+   "published": "Sun, 20 Dec 2026 04:15:07 GMT",
+   "image": "",
+   "summary_short": "JD Vance was booed and heckled by audience members during a speech at a conservative conference.",
+   "why": "Political tension within conservative circles involving JD Vance.",
+   "effect": "Affects conservative political discourse and Vance's public image.",
+   "impact": "🟢 Low",
+   "category": "Political Discontent",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "booed",
+    "calls",
+    "conference",
+    "conservative",
+    "hecklers"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
+   "id": "04c26d91e5a94ead18e0cc941941c266",
+   "title": "SNL's Michael Che nails Donald Trump with brutal stroke joke",
+   "link": "https://www.msn.com/en-us/news/other/snl-s-michael-che-nails-donald-trump-with-brutal-stroke-joke/ar-AA2jXxT9",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Sat, 19 Dec 2026 22:07:18 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jW5WETA6VMafAUVpeDkYpQ&pid=News",
+   "summary_short": "SNL co-anchor Michael Che joked about President Trump's health during a weekend update segment.",
+   "why": "Late-night comedy sketches influence public perception of political figures.",
+   "effect": "President Trump is mocked on national television regarding health speculation.",
+   "impact": "🟢 Low",
+   "category": "Political Satire",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "michael",
+    "brutal",
+    "joke"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.08,
+   "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
+   "id": "603d4cdac2cfc325222dd1461650938e",
+   "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Sat, 19 Dec 2026 16:00:36 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3741x3174+1017+0/resize/3741x3174!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3a%2Ff6435b0540d894ac4be1080fe5bf%2Fap26349831766153.jpg",
+   "summary_short": "Secretary of State Marco Rubio ordered the deportation of thousands of Somali refugees, labeling them a threat.",
+   "why": "Affects thousands of refugees facing imminent deportation.",
+   "effect": "Affects over 4,400 Somali nationals targeted for deportation by the U.S. government.",
+   "impact": "🔴 High",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "somali",
+    "refugees",
+    "rubio",
+    "threat",
+    "deport"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.188,
+   "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
    "id": "5cb7901eea2e9c2ca1c10e21394ed422",
    "title": "Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives",
    "link": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
@@ -58,6 +198,34 @@
    "first_seen": "2026-12-19T18:32:57+00:00"
   },
   {
+   "id": "f0969d4cb19f53e2fd066606e8c15db1",
+   "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
+   "link": "https://www.bostonglobe.com/2026/12/20/nation/senate-more-than-100-trump-nominees-republican-majority-acts/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Boston Globe",
+   "published": "Sat, 19 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.x5dJbjeLmTFvfkRThEFxxA&pid=News",
+   "summary_short": "The US Senate confirmed over 100 Trump nominees to key federal and regulatory posts.",
+   "why": "Senate confirmation of numerous nominees shapes federal regulatory and legal bodies.",
+   "effect": "Key agencies and federal prosecutor offices receive new leadership under Republican appointments.",
+   "impact": "🟡 Medium",
+   "category": "Government Appointments",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "nominees",
+    "acts",
+    "confirms",
+    "final",
+    "majority"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.17,
+   "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
    "id": "c8697a0a6930ddd78f87bf5bf6391dfd",
    "title": "US considers sanctions on Unrwa ahead of Eisenkot visit, Israeli media reports",
    "link": "https://www.middleeasteye.net/news/trump-dismantle-unrwa-ahead-eisenkot-talks-israeli-media-reports",
@@ -86,6 +254,62 @@
    "first_seen": "2026-12-19T18:32:57+00:00"
   },
   {
+   "id": "4f6976d87cebe12fe7069c3a3eb3ba6e",
+   "title": "Conservative commentator Ben Shapiro criticizes President Donald Trump’s decision to veto the Jeffrey Epstein transparency bill after Congress voted to override his veto ...",
+   "link": "https://www.aol.com/articles/conservative-commentator-ben-shapiro-criticizes-230700000.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AOL",
+   "published": "Sat, 19 Dec 2026 15:10:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.d4x8NDd2-sMZgXAMlSIBcw&pid=News",
+   "summary_short": "Conservative commentator Ben Shapiro criticized President Trump's veto of the Epstein transparency bill.",
+   "why": "Congressional veto override and conservative backlash challenge presidential authority on transparency.",
+   "effect": "President Trump faces heavy political fallout and criticism from conservative allies.",
+   "impact": "🟡 Medium",
+   "category": "Political Scandal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "veto",
+    "conservative",
+    "decision",
+    "donald",
+    "epstein"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.167,
+   "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
+   "id": "5ee9ecd9054f6ec6ee2ea56a8dfac0f7",
+   "title": "Judge Orders Trump Administration to Restore Over $1 Billion in Federal Grants",
+   "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Sat, 19 Dec 2026 14:55:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.WjmW2w4OZSVEFoUqmYSTcw&pid=News",
+   "summary_short": "A judge ordered the Trump administration to restore over $1 billion in federal grants previously withheld from states.",
+   "why": "Judicial ruling forces executive branch to reverse politically motivated funding cuts.",
+   "effect": "State governments recover over $1 billion in federal energy and infrastructure grants.",
+   "impact": "🟡 Medium",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "billion",
+    "grants",
+    "trump",
+    "administration",
+    "federal"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
    "id": "6bf7098127b2db9be4ebea72a79f8ecb",
    "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
    "link": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
@@ -112,6 +336,34 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.168,
    "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
+   "id": "601b465a9ea1f3a3818cb2946e621195",
+   "title": "Trump administration’s latest challenge to California’s coastal oversight amounts to ‘unprecedented’ threat, officials say",
+   "link": "https://www.mercurynews.com/2026/12/19/trump-administration-california-coast-sonoma-county/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Mercury News",
+   "published": "Sat, 19 Dec 2026 13:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Bf5aQM7EpuUUmFTiEl2hzA&pid=News",
+   "summary_short": "The Trump administration's challenge to California's coastal oversight aims to expand offshore oil and gas production.",
+   "why": "Threatens long-standing environmental protections and opens protected state waters to energy exploration.",
+   "effect": "California coastal management agencies face federal pressure regarding oil and gas drilling rights.",
+   "impact": "🟡 Medium",
+   "category": "Environmental Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "challenge",
+    "coastal",
+    "trump",
+    "amounts"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.39,
+   "first_seen": "2026-12-20T08:21:54+00:00"
   },
   {
    "id": "502a07a778f08f705fb5c5dc7e10ddb4",
@@ -170,6 +422,34 @@
    "first_seen": "2026-12-19T18:32:57+00:00"
   },
   {
+   "id": "9f43c3189761cfe79731bc1a758748b0",
+   "title": "Trump administration clears way to begin deporting thousands of Somali refugees",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-clears-way-to-begin-deporting-thousands-of-somali-refugees/ar-AA2jUksb",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Sat, 19 Dec 2026 10:31:41 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.pHXy_hX7ZWt8kDvthJL0Iw&pid=News",
+   "summary_short": "The administration authorized the deportation of thousands of Somali refugees.",
+   "why": "Directly impacts thousands of refugees facing forced removal.",
+   "effect": "Somali refugees in the United States facing impending deportation proceedings.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "begin",
+    "deporting",
+    "refugees",
+    "somali"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-19T18:32:57+00:00"
+  },
+  {
    "id": "54e2756c50c4a17d6d22da83bc2901a7",
    "title": "Melania Trump Fires Back at Thomas Massie Over Epstein Files Claims",
    "link": "https://www.msn.com/en-us/news/other/melania-trump-fires-back-at-thomas-massie-over-epstein-files-claims/ar-AA2jWOrC",
@@ -192,34 +472,6 @@
     "files",
     "fires",
     "massie"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-19T18:32:57+00:00"
-  },
-  {
-   "id": "9f43c3189761cfe79731bc1a758748b0",
-   "title": "Trump administration clears way to begin deporting thousands of Somali refugees",
-   "link": "https://www.msn.com/en-us/news/other/trump-administration-clears-way-to-begin-deporting-thousands-of-somali-refugees/ar-AA2jUksb",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "CNN on MSN",
-   "published": "Sat, 19 Dec 2026 10:06:04 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.pHXy_hX7ZWt8kDvthJL0Iw&pid=News",
-   "summary_short": "The administration authorized the deportation of thousands of Somali refugees.",
-   "why": "Directly impacts thousands of refugees facing forced removal.",
-   "effect": "Somali refugees in the United States facing impending deportation proceedings.",
-   "impact": "🟡 Medium",
-   "category": "Immigration Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "begin",
-    "deporting",
-    "refugees",
-    "somali"
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
@@ -308,6 +560,63 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.044,
    "first_seen": "2026-12-19T18:32:57+00:00"
+  },
+  {
+   "id": "c774698c54ab0013d41984a4478a7444",
+   "title": "Trump Administration Moves To Send Israel Nearly $7 Billion In Arms, Officials Say",
+   "link": "https://www.huffpost.com/entry/trump-administration-moves-send-israel-nearly-7-billion-arms_n_6b26ad4be4b01f37956b631c",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost",
+   "published": "Sat, 19 Dec 2026 08:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.JObb_P9t4fvuNH88PXRE-g&pid=News",
+   "summary_short": "The Trump administration moved to send nearly $7 billion in arms to Israel ahead of a prime ministerial meeting.",
+   "why": "Multi-billion dollar arms sale significantly impacts Middle East military dynamics and US-Israel relations.",
+   "effect": "Israel receives nearly $7 billion in arms amid high-level diplomatic meetings.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "arms",
+    "israel",
+    "trump",
+    "administration",
+    "billion"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.118,
+   "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
+   "id": "9958d7be702b5ea19a27c137275fb2a3",
+   "title": "President Donald Trump touts his polling numbers despite surveys showing low approval ratings, claiming he recently received some of the strongest polling results of his ...",
+   "link": "https://www.wonderwall.com/politics/president-donald-trump-polling-numbers-low-approval-ratings-strongest-polling-results-political-career/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Sat, 19 Dec 2026 08:03:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.EnW59uRLWbsqpxKivyTARg&pid=News",
+   "summary_short": "President Trump claimed strong polling numbers despite widespread surveys showing low approval ratings.",
+   "why": "Highlights ongoing disputes over political public opinion and presidential approval ratings.",
+   "effect": "Public discourse focuses on conflicting polling data surrounding the president.",
+   "impact": "🟢 Low",
+   "category": "Political Polls",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "polling",
+    "despite",
+    "numbers",
+    "showing",
+    "strongest"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.031,
+   "first_seen": "2026-12-20T08:21:54+00:00"
   },
   {
    "id": "71b3ae801522e34f597d44d03164bc0b",
@@ -534,6 +843,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.125,
    "first_seen": "2026-12-19T14:18:27+00:00"
+  },
+  {
+   "id": "3e85b84902b505d4afa9d64ea0c7601b",
+   "title": "Trump administration paves way to deport more than 4,000 Somali refugees",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-paves-way-to-deport-more-than-4-000-somali-refugees/ar-AA2jVRna",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post on MSN",
+   "published": "Sat, 19 Dec 2026 05:57:12 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.VHOJxIlxGvUHpY4dwWSIAw&pid=News",
+   "summary_short": "The State Department is preparing to deport over 4,000 Somali refugees without specifying a timeline.",
+   "why": "Mass deportations disrupt thousands of lives and shift national immigration policy.",
+   "effect": "Somali refugees face forced removal, impacting local communities and foreign relations.",
+   "impact": "🔴 High",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "deport",
+    "paves",
+    "refugees",
+    "somali"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-20T08:21:54+00:00"
   },
   {
    "id": "aa9477593eee56736c8a7bf0981e2a37",
@@ -1050,10 +1387,10 @@
    "source_name": "CBS News on MSN",
    "published": "Fri, 18 Dec 2026 17:43:00 GMT",
    "image": "http://www.bing.com/th?id=ORMS.e353f1ad1af2d18876e8f7fa3b8146a9&pid=News",
-   "summary_short": "Nvidia's board briefed Trump administration officials regarding CEO Jensen Huang's resignation and reinstatement.",
-   "why": "Sheds light on high-level corporate governance and communication with government officials.",
-   "effect": "Provides transparency into executive leadership changes at a major technology company.",
-   "impact": "🟢 Low",
+   "summary_short": "Nvidia's board briefed Congress on discussions with Trump officials preceding CEO Jensen Huang's reinstatement.",
+   "why": "Highlights the intersection of corporate governance and federal government influence in major tech leadership.",
+   "effect": "Nvidia and its leadership are scrutinized over communications with federal officials during CEO transitions.",
+   "impact": "🟡 Medium",
    "category": "Corporate Governance",
    "topics": [
     "Donald Trump"
@@ -1180,6 +1517,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.035,
    "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "5aee5eb48355452bc69b37cd1c9cd952",
+   "title": "Nvidia board reveals it consulted top Trump administration officials before deciding to reinstate Jensen Huang as CEO",
+   "link": "https://www.cnn.com/2026/12/18/politics/nvidia-board-letter-congress",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN",
+   "published": "Fri, 18 Dec 2026 15:16:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.uUTxz_GiEX2nF-D54v0WeQ&pid=News",
+   "summary_short": "Nvidia disclosed to Congress that it consulted Trump administration officials before rehiring CEO Jensen Huang.",
+   "why": "Demonstrates high-level coordination between major tech corporations and the federal government.",
+   "effect": "Lawmakers and the public gain insight into government influence on private sector executive decisions.",
+   "impact": "🟡 Medium",
+   "category": "Corporate Governance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "board",
+    "consulted",
+    "huang",
+    "jensen"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-20T08:21:54+00:00"
   },
   {
    "id": "0a31c3a16ea10661394ca56f00f4b3ad",
@@ -1574,35 +1939,6 @@
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.012,
-   "first_seen": "2026-12-19T08:03:40+00:00"
-  },
-  {
-   "id": "7ff95057c3bbe8402001bdac3d9a19fa",
-   "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
-   "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The New York Times",
-   "published": "Fri, 18 Dec 2026 09:14:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.7-73sY4T3O3jkV9-pqnFwA&pid=News",
-   "summary_short": "The State Department bypassed Congress to quickly advance nearly $7 billion in arms sales to Israel.",
-   "why": "Utilizes executive authority to bypass standard legislative review on multi-billion-dollar foreign arms sales.",
-   "effect": "Fast-tracks lethal military aid to Israel while circumventing congressional oversight.",
-   "impact": "🔴 High",
-   "category": "Arms Sales",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "congress",
-    "administration",
-    "advance",
-    "arms",
-    "billion"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.016,
    "first_seen": "2026-12-19T08:03:40+00:00"
   },
   {
@@ -2925,6 +3261,35 @@
    "first_seen": "2026-12-18T08:31:58+00:00"
   },
   {
+   "id": "7ff95057c3bbe8402001bdac3d9a19fa",
+   "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7-73sY4T3O3jkV9-pqnFwA&pid=News",
+   "summary_short": "The State Department bypassed Congress to quickly advance nearly $7 billion in arms sales to Israel.",
+   "why": "Utilizes executive authority to bypass standard legislative review on multi-billion-dollar foreign arms sales.",
+   "effect": "Fast-tracks lethal military aid to Israel while circumventing congressional oversight.",
+   "impact": "🔴 High",
+   "category": "Arms Sales",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "congress",
+    "administration",
+    "advance",
+    "arms",
+    "billion"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.016,
+   "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
    "id": "b46b3913790eef6f8631e1e75357c65c",
    "title": "Republicans humiliate Donald Trump over the Epstein Files",
    "link": "https://www.bbc.co.uk/sounds/play/w3ct8m07",
@@ -3101,11 +3466,11 @@
    "source_name": "Fox News on MSN",
    "published": "Thu, 17 Dec 2026 11:31:59 GMT",
    "image": "http://www.bing.com/th?id=ONUT.XphCOvB_azC6XRWm1F3abg&pid=News",
-   "summary_short": "Jimmy Kimmel sarcastically thanked Donald Trump as ABC renewed his late-night show through May 2028, extending his run into most of Trump's second term.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Jimmy Kimmel sarcastically thanked Donald Trump after ABC renewed his late-night show.",
+   "why": "Late-night talk show host's contract renewal intertwined with political humor.",
+   "effect": "Jimmy Kimmel continues his late-night show through 2028.",
+   "impact": "🟢 Low",
+   "category": "Entertainment",
    "topics": [
     "Donald Trump"
    ],
@@ -3325,11 +3690,11 @@
    "source_name": "The Detroit News",
    "published": "Thu, 17 Dec 2026 08:04:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.Q0H5KiP80lqKlcbgfW8nrg&pid=News",
-   "summary_short": "The House of Representatives overwhelmingly voted to override Donald Trump's veto of the Epstein files bill.",
-   "why": "Represents a rare and significant legislative check on executive power through a veto override.",
-   "effect": "Compels the Department of Justice to comply with transparency laws despite presidential objections.",
-   "impact": "🔴 High",
-   "category": "Legislative Override",
+   "summary_short": "The Republican-led House overwhelmingly voted to override Trump's veto on the Epstein files bill.",
+   "why": "Congress successfully overrides a presidential veto, asserting legislative check on executive power.",
+   "effect": "The Department of Justice is compelled to release more files related to Jeffrey Epstein.",
+   "impact": "🟡 Medium",
+   "category": "Legislative Action",
    "topics": [
     "Donald Trump"
    ],
@@ -3483,6 +3848,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.375,
    "first_seen": "2026-12-17T19:11:45+00:00"
+  },
+  {
+   "id": "09b9890c75b1613cc691f6fb4d04ea87",
+   "title": "Donald Trump takes center stage at Golf Channel Games, then makes an early exit",
+   "link": "https://golfweek.usatoday.com/story/sports/golf/2026/12/17/donald-trump-flips-the-coin-watches-golf-biggest-stars-at-golf-channel-games/93276638007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Golfweek",
+   "published": "Thu, 17 Dec 2026 06:16:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.QWdCfpw2cAKkLWYO8gaN-g&pid=News",
+   "summary_short": "Donald Trump attended a Golf Channel event featuring top golfers before making an early exit.",
+   "why": "High-profile public appearance by the US president at a major sporting event.",
+   "effect": "Golf fans and attendees witness the president's brief appearance at a tournament.",
+   "impact": "🟢 Low",
+   "category": "Public Appearance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "golf",
+    "trump",
+    "center",
+    "channel",
+    "donald"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.375,
+   "first_seen": "2026-12-20T08:21:54+00:00"
   },
   {
    "id": "9e66a9516a39fe823bb7cf300455f6be",
@@ -6772,34 +7165,6 @@
    "first_seen": "2026-12-15T21:54:11+00:00"
   },
   {
-   "id": "f06bafa1d041990af49a77957f149f28",
-   "title": "Is Donald Trump running for office in 2028? Old video resurfaces",
-   "link": "https://www.msn.com/en-us/news/other/is-donald-trump-running-for-office-in-2028-old-video-resurfaces/ar-AA2jwp3A",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "USA TODAY on MSN",
-   "published": "Tue, 15 Dec 2026 10:23:18 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.7DJJGTJxGhX69oeqTylY3Q&pid=News",
-   "summary_short": "President Donald Trump joked at the White House Correspondents' Dinner that he would run for fourth time in a video that is resurfacing on X. He can't.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "donald",
-    "trump",
-    "video",
-    "office",
-    "resurfaces"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.033,
-   "first_seen": "2026-12-14T17:43:07+00:00"
-  },
-  {
    "id": "8029aaa912f723a8bb07717ff17de381",
    "title": "Donald Trump faces revolt from key conservative allies over FISA",
    "link": "https://www.msn.com/en-us/news/other/donald-trump-faces-revolt-from-key-conservative-allies-over-fisa/ar-AA2jCAw8",
@@ -7928,6 +8293,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.136,
    "first_seen": "2026-12-16T22:19:28+00:00"
+  },
+  {
+   "id": "f06bafa1d041990af49a77957f149f28",
+   "title": "Is Donald Trump running for office in 2028? Old video resurfaces",
+   "link": "https://www.msn.com/en-us/news/other/is-donald-trump-running-for-office-in-2028-old-video-resurfaces/ar-AA2jwp3A",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "USA TODAY on MSN",
+   "published": "Mon, 14 Dec 2026 10:23:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7DJJGTJxGhX69oeqTylY3Q&pid=News",
+   "summary_short": "An old video resurfaced of Donald Trump joking about running for a fourth presidential term.",
+   "why": "Internet discussion sparked by resurfaced remarks about presidential term limits.",
+   "effect": "Social media users debate constitutional limits on presidential terms.",
+   "impact": "🟢 Low",
+   "category": "Political Rumors",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "video",
+    "office",
+    "resurfaces"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.033,
+   "first_seen": "2026-12-14T17:43:07+00:00"
   },
   {
    "id": "fd2aab38f5e1ccd69a03e2df4383a17e",
