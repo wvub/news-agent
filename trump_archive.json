@@ -2,6 +2,314 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "8eaa47782c1481f4e4ea28349c755752",
+   "title": "SNL brings in a ringer to lampoon Lutnick’s Senate testimony",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0hOMnNqR1UyUjlKTWI4dXBCWGNZbUtUeHBKSHVJSHVtTzdzUzFZelEyV0ttdmpRRGUtTGQ4VWNrZWtjMWZhQkQzYmpIcXFOOUVIWXEtSEdyb05GdGxZR1FfbDBxUnFNQWxYdDZYVGVRZTNRT2VtdFJNdzlmVlRwakxmYUg0Y0F2UGlVbDhkdWhRSnM1Ti1sdGdtMXEtYWZxZXpxUUJ0Z1VsSmtiN0dxVURnVmJtTFhsR1hN?oc=5",
+   "sector": "Entertainment",
+   "source": "google_news",
+   "source_name": "The Washington Post",
+   "published": "Sun, 20 Dec 2026 14:03:35 GMT",
+   "image": "",
+   "summary_short": "Saturday Night Live featured a special guest appearance to lampoon Howard Lutnick's recent Senate testimony.",
+   "why": "Shapes public perception of political figures and government nominees through satirical media commentary.",
+   "effect": "Political audiences and administration officials are subject to television satire regarding Senate testimonies.",
+   "impact": "🟡 Medium",
+   "category": "Political Satire",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "brings",
+    "lampoon",
+    "lutnick",
+    "ringer",
+    "senate"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "307bf1f585075dcc1b0807e2c115f9e3",
+   "title": "US border security chief vows to ramp up ICE arrests next year",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Sun, 20 Dec 2026 13:35:36 +0000",
+   "image": "",
+   "summary_short": "US border security chief Tom Homan pledged to ramp up ICE arrests and immigration crackdowns next year.",
+   "why": "Intensified immigration enforcement impacts millions of undocumented immigrants.",
+   "effect": "Affects migrants and immigrant communities through increased risk of detention and deportation.",
+   "impact": "🔴 High",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "border",
+    "arrests",
+    "chief",
+    "ramp",
+    "security"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "cc5d6411ddbb8c9402e9c4c2068eb0ed",
+   "title": "Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzJZb1d4XzJiRDZWc1NSajJfNVRDUDhnM2wySUx4VUptV1VmRHVSZEpFRjNCSUdURDZFbTBvRktWZ3NyLXkwSVF2OVRRQ21SRVJyS2Y2UG5YdHNHU2lPUWNaWDRoa1g0ektVODUzeGRxQ2Itb2VucXNzWDkxeG4yOTBQZnp1SVNFYVhyY1Nn?oc=5",
+   "sector": "Entertainment",
+   "source": "google_news",
+   "source_name": "CBS News",
+   "published": "Sun, 20 Dec 2026 12:43:00 GMT",
+   "image": "",
+   "summary_short": "Actor Timothée Chalamet used his Saturday Night Live appearance to publicly advocate for AI guardrails.",
+   "why": "Amplifies public discourse on artificial intelligence regulation and safety through mainstream celebrity advocacy.",
+   "effect": "Viewers and policymakers consider AI safety guardrails following high-profile television commentary.",
+   "impact": "🟡 Medium",
+   "category": "AI Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "calls",
+    "chalamet",
+    "guardrails",
+    "live",
+    "night"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "4f6feeedcd981fd229fe021b9bf9fc04",
+   "title": "Minnesota prosecution of Pretti killing likely to spark legal battle with Trump administration",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlJ5UnNEWnRKODdLTm90Q3RrbHFBT1k2UnA0TU4zbUdXakFHRWwxX1pQYzNudExLQUFmM3RDOTdFNTRuN3l1QzJibzFIQ2dqeHlvM1piWFNiMWt0cXEySFNZa2JDT0VaOG02cjQ5ZG5SVE84cXdMd3B4RFlrWVM2ZlR3M0FwcTd3NXoyaUJncTVGSEdKaVQ4VGd1Snd0em5Ub0NRYkx30gGrAUFVX3lxTE1sMk1wcWF5MHY3akFBUDBTUlRqSy1lRU9WblRuNXBJLUtxM2JMZUgwYkk1c1Vfd1RocEpmUDRjMzdNc0cwUTBnN2RGRjA0T2h2cHVnc2ZacGJUTkE2R256RjF3OUExOFVPemo4MzRxaUZ2NmUxczdyZ2pmR3ZWSFpWTXZKZTl0RVNzVVBnbExna3hEeVFseW51OVZDYXpPb2dLS1BuZzhaMHQzcw?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The Hill",
+   "published": "Sun, 20 Dec 2026 11:00:00 GMT",
+   "image": "",
+   "summary_short": "The Minnesota prosecution of the Pretti killing is expected to spark a legal battle with the Trump administration.",
+   "why": "It involves a clash of jurisdiction between state prosecution and federal authority.",
+   "effect": "Minnesota and the Trump administration face a looming legal battle.",
+   "impact": "🟡 Medium",
+   "category": "Legal Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "battle",
+    "killing",
+    "legal",
+    "likely"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "62eeba46feb44df70f56abbec53968f1",
+   "title": "What to know about Trump Accounts — and its $1,000 gift",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Sun, 20 Dec 2026 05:00:00 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2Fab%2F8f27a6524bfb9f0bc072a42420ae%2F3.jpeg",
+   "summary_short": "Some parents are leaving Trump Accounts unclaimed due to privacy concerns and political associations.",
+   "why": "It concerns individual parental decisions regarding government financial programs.",
+   "effect": "Parents hesitate to claim funds due to political associations and privacy worries.",
+   "impact": "🟢 Low",
+   "category": "Government Program",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accounts",
+    "trump",
+    "gift",
+    "know",
+    "association"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "a1089b42e088797d3b36203b222158dc",
+   "title": "Canada-Brazil-Mexico partnership puts very different players on 1 team",
+   "link": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Sun, 20 Dec 2026 04:00:00 EST",
+   "image": "https://i.cbc.ca/ais/a1cd9fc5-fb3b-45a1-b50f-2fd00bde16f9,1797635496181/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C163%2C7963%2C4479%29%3B",
+   "summary_short": "Canada, Mexico, and Brazil agreed to a new partnership designed to navigate pressure from the US.",
+   "why": "Canada, Mexico, and Brazil form a partnership to resist US economic pressure.",
+   "effect": "International diplomatic alignments shift as nations navigate trade relations with Washington.",
+   "impact": "🟡 Medium",
+   "category": "International Diplomacy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "partnership",
+    "brazil",
+    "canada-brazil-mexico",
+    "different",
+    "players"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.004,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "9da8e78a0b8189b46868e894674b9eba",
+   "title": "Meet Trump’s media crusader",
+   "link": "https://www.politico.com/newsletters/politico-magazine/2026/12/20/meet-trumps-crusader-against-the-media-01220737",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico",
+   "published": "Sun, 20 Dec 2026 06:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.a3EW82pcw_2AHGc1_bSQ6A&pid=News",
+   "summary_short": "Recent media coverage profiles figures surrounding Trump's administration and Israeli diplomacy.",
+   "why": "Profiles of media and diplomatic figures offer insight into administration influence.",
+   "effect": "Journalists and diplomats are highlighted in foreign policy media coverage.",
+   "impact": "🟢 Low",
+   "category": "Media Profile",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "crusader",
+    "media",
+    "meet",
+    "trump",
+    "ambassador"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "d43cc83ffe9d526e111fbc5a48d5acc8",
+   "title": "US Senate Republicans cap judge approvals race with Trump's appeals court nominee",
+   "link": "https://www.msn.com/en-us/news/other/us-senate-republicans-cap-judge-approvals-race-with-trumps-appeals-court-nominee/ar-AA2jYOcU",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Reuters on MSN",
+   "published": "Sun, 20 Dec 2026 06:05:04 GMT",
+   "image": "",
+   "summary_short": "US Senate Republicans approved another federal appeals court nominee from the Trump administration.",
+   "why": "Judicial appointments shape the ideological balance of federal courts for decades.",
+   "effect": "Federal courts and judicial nominees are affected by Senate confirmation pushes.",
+   "impact": "🟡 Medium",
+   "category": "Judicial Appointments",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "republicans",
+    "senate",
+    "trump",
+    "appeals",
+    "approvals"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "c29de12e7cc846d2ab0729e799610692",
+   "title": "Congress passes major college sports legislation",
+   "link": "https://www.msn.com/en-us/news/other/congress-passes-major-college-sports-legislation/ar-AA2jYThy",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Awful Announcing on MSN",
+   "published": "Sun, 20 Dec 2026 06:00:21 GMT",
+   "image": "",
+   "summary_short": "Congress officially passed the Protect College Sports Act to overhaul collegiate athletics.",
+   "why": "Federal law changes the economic and structural landscape of collegiate athletics.",
+   "effect": "Colleges and athletes must adapt to federally mandated compensation and international roster limits.",
+   "impact": "🟡 Medium",
+   "category": "Sports Legislation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "college",
+    "congress",
+    "sports",
+    "legislation",
+    "major"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.031,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "cdd965e8c0c5cddc3ef4286b15d6e768",
+   "title": "Melania Trump calls Thomas Massie's Epstein files claims \"lies\" and demands an apology",
+   "link": "https://www.primetimer.com/news/melania-trump-calls-thomas-massies-epstein-files-claims-lies-and-demands-an-apology",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Sun, 20 Dec 2026 05:54:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.qEuOO121m0LcJ2-6SQonSA&pid=News",
+   "summary_short": "Melania Trump demanded an apology from Representative Thomas Massie over claims regarding Epstein files.",
+   "why": "Public feuds involving political spouses attract media attention.",
+   "effect": "Melania Trump and Rep. Thomas Massie are involved in a public dispute over Epstein files claims.",
+   "impact": "🟢 Low",
+   "category": "Political Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "calls",
+    "claims",
+    "epstein",
+    "files",
+    "massie"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "ec4b092a69922602091132fab721e0b2",
+   "title": "Senate approves college sports overhaul, sending bill to Trump",
+   "link": "https://www.msn.com/en-us/news/other/senate-approves-college-sports-overhaul-sending-bill-to-trump/ar-AA2jYT3S",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com on MSN",
+   "published": "Sun, 20 Dec 2026 05:20:52 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.2c9c01841a743a3c284dc5beb789ec34&pid=News",
+   "summary_short": "The Senate approved a major college sports overhaul bill, sending the legislation to Trump.",
+   "why": "Federal legislation fundamentally alters college athletics and athlete compensation structures.",
+   "effect": "Student-athletes and universities are affected by new compensation caps and roster rules.",
+   "impact": "🟡 Medium",
+   "category": "Sports Legislation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "college",
+    "approves",
+    "bill",
+    "overhaul",
+    "senate"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
    "id": "1edc8c43cd366944f0dd553f1a75af79",
    "title": "JD Vance Is Jeered During Speech at Conservative Conference",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlltNjd1bG53T0JSRG9EbFJkRl9yQ3RSSzJhVVJqZUdlQlBERUtfa1lPUlNGTEhhV0dSa1FkTExpOFVqSHNqaWNmVndGR3J0RHFLRktzR2JKNXFnaGRQR202SkhRSXVKUUhwX1Z4U3ZnaHZtSVFBZmVXdU0zLU5HVm5DS1FZYmZ3aWxVUERlVmxxLUMzM20wYmNFbzVIeG5ONGww?oc=5",
@@ -58,6 +366,34 @@
    "first_seen": "2026-12-20T08:21:54+00:00"
   },
   {
+   "id": "be78eec600c2ff23dc08d789e8d9cb47",
+   "title": "Donald Trump hit with multi-million-dollar lawsuit from rock legend. Here’s why",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-hit-with-multi-million-dollar-lawsuit-from-rock-legend-heres-why/ar-AA2jYFLL",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive on MSN",
+   "published": "Sun, 20 Dec 2026 04:15:54 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.e87f92995f10886619889e1ed09103fb&pid=News",
+   "summary_short": "Donald Trump was hit with a multi-million-dollar lawsuit by a prominent musician.",
+   "why": "Legal disputes involving former presidents set legal and cultural precedents.",
+   "effect": "Donald Trump faces legal actions from a rock legend.",
+   "impact": "🟢 Low",
+   "category": "Legal Action",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "lawsuit",
+    "legend",
+    "multi-million-dollar",
+    "rock"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
    "id": "61ee03d72e23ba48dfefc75e8065ac15",
    "title": "Vance calls out hecklers as he's booed at conservative conference",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0a0NacVlTdGVvOVpUSUpZX3BET2pwc0F1dmRPcTBUeTl5cTFQLXU4VXVta2VmcV9IdVZUUDFKNFpmT2Y2R0lpRmNGcUZRbklaSHZickY1NzdPYlk?oc=5",
@@ -84,6 +420,119 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
+   "id": "06b1dbfa1a8a49650b2183b7c4668b0b",
+   "title": "10 best Trump Christmas gifts: The ultimate 2026 MAGA merch guide",
+   "link": "https://www.msn.com/en-us/news/other/10-best-trump-christmas-gifts-the-ultimate-2026-maga-merch-guide/ar-AA2jYCJN",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AL.com, True Alabama (English) - News on MSN",
+   "published": "Sun, 20 Dec 2026 03:01:54 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jW__iO6lrFY74qBEeOMvoQ&pid=News",
+   "summary_short": "A new holiday gift guide highlights various MAGA merchandise items available for supporters.",
+   "why": "Consumer merchandise guides reflect ongoing political branding trends.",
+   "effect": "Political supporters and consumers navigate holiday merchandise options.",
+   "impact": "🟢 Low",
+   "category": "Consumer Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "christmas",
+    "gifts",
+    "guide",
+    "maga"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "f17488dd1855315bd7800dd8da2f515a",
+   "title": "'There is tremendous hatred between the leaders': President Donald Trump announces a third Russia-Ukraine ceasefire covering December 24 through 26, saying Vladimir Putin ...",
+   "link": "https://www.wonderwall.com/politics/hatred-between-leaders-president-donald-trump-announces-third-russia-ukraine-ceasefire-covering-december-24-saying-vladimir-putin-agreed-christmas-truce-minutes-g20-speech/",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Sun, 20 Dec 2026 02:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.H4bmtsVAIxLs7xgOWg9q1g&pid=News",
+   "summary_short": "President Donald Trump announced a temporary Christmas ceasefire agreed upon by Vladimir Putin.",
+   "why": "Temporary holiday ceasefires provide brief relief in major interstate wars.",
+   "effect": "Russian and Ukrainian military forces observe a brief pause in hostilities.",
+   "impact": "🔴 High",
+   "category": "War Ceasefire",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "december",
+    "ceasefire",
+    "donald",
+    "putin",
+    "saying"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.167,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "317235e7cc6dc82fc23b07c9556f2016",
+   "title": "Donald Trump’s Approval Rating is Shifting With White Evangelicals",
+   "link": "https://www.newsweek.com/donald-trump-approval-rating-shift-white-evangelicals-12840136",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Sun, 20 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.dq3jfdA_ktz5_JA19KDdew&pid=News",
+   "summary_short": "Donald Trump's approval ratings among white evangelicals are shifting due to cost of living and foreign policy concerns.",
+   "why": "Shifts in key voter demographics influence upcoming national elections.",
+   "effect": "White evangelical voters and the Trump administration navigate changing political alignments.",
+   "impact": "🟡 Medium",
+   "category": "Political Polling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "approval",
+    "donald",
+    "evangelicals",
+    "rating",
+    "shifting"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.117,
+   "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "3c61f851127759817cbfbde513e1a9e0",
+   "title": "Map shows Donald Trump's approval rating in every state after 23 months",
+   "link": "https://www.msn.com/en-us/news/other/map-shows-donald-trumps-approval-rating-in-every-state-after-23-months/ar-AA2jYMAm",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Sun, 20 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Ts5AGKLv8FobppmnaIDG9A&pid=News",
+   "summary_short": "State-by-state mapping shows a decline in Donald Trump's approval ratings within traditional Republican strongholds.",
+   "why": "Polling trends across states affect future political leverage and party strategy.",
+   "effect": "Voters and political strategists analyze changing state-level support for Donald Trump.",
+   "impact": "🟡 Medium",
+   "category": "Political Polling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "approval",
+    "donald",
+    "rating",
+    "state",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-20T14:41:00+00:00"
   },
   {
    "id": "04c26d91e5a94ead18e0cc941941c266",
@@ -279,34 +728,6 @@
    ],
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.167,
-   "first_seen": "2026-12-20T08:21:54+00:00"
-  },
-  {
-   "id": "5ee9ecd9054f6ec6ee2ea56a8dfac0f7",
-   "title": "Judge Orders Trump Administration to Restore Over $1 Billion in Federal Grants",
-   "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The New York Times",
-   "published": "Sat, 19 Dec 2026 14:55:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.WjmW2w4OZSVEFoUqmYSTcw&pid=News",
-   "summary_short": "A judge ordered the Trump administration to restore over $1 billion in federal grants previously withheld from states.",
-   "why": "Judicial ruling forces executive branch to reverse politically motivated funding cuts.",
-   "effect": "State governments recover over $1 billion in federal energy and infrastructure grants.",
-   "impact": "🟡 Medium",
-   "category": "Legal Ruling",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "billion",
-    "grants",
-    "trump",
-    "administration",
-    "federal"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.3,
    "first_seen": "2026-12-20T08:21:54+00:00"
   },
   {
@@ -627,9 +1048,9 @@
    "source_name": "Reuters on MSN",
    "published": "Sat, 19 Dec 2026 07:52:28 GMT",
    "image": "http://www.bing.com/th?id=ONUT.FEOGzWprrOoc_VvHdRy68g&pid=News",
-   "summary_short": "The administration advanced nearly $7 billion in weapons shipments to Israel.",
-   "why": "Significantly scales up military aid in an active conflict zone.",
-   "effect": "The Israeli military receiving billions in new offensive arms despite domestic opposition.",
+   "summary_short": "The Trump administration advanced nearly $7 billion in arms sales to Israel despite congressional pushback.",
+   "why": "Multibillion-dollar arms deals directly impact ongoing Middle East conflicts and foreign policy.",
+   "effect": "Israel receives offensive weapons while facing congressional opposition in the U.S.",
    "impact": "🔴 High",
    "category": "Foreign Policy",
    "topics": [
@@ -1182,6 +1603,34 @@
    "first_seen": "2026-12-19T08:03:40+00:00"
   },
   {
+   "id": "5ee9ecd9054f6ec6ee2ea56a8dfac0f7",
+   "title": "Judge Orders Trump Administration to Restore Over $1 Billion in Federal Grants",
+   "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Fri, 18 Dec 2026 21:26:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.WjmW2w4OZSVEFoUqmYSTcw&pid=News",
+   "summary_short": "A judge ordered the Trump administration to restore over $1 billion in federal grants previously withheld from states.",
+   "why": "Judicial ruling forces executive branch to reverse politically motivated funding cuts.",
+   "effect": "State governments recover over $1 billion in federal energy and infrastructure grants.",
+   "impact": "🟡 Medium",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "billion",
+    "grants",
+    "trump",
+    "administration",
+    "federal"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
    "id": "4152ce1685b6d4a7a4314edd7380e89a",
    "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
    "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
@@ -1686,6 +2135,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.259,
    "first_seen": "2026-12-19T08:03:40+00:00"
+  },
+  {
+   "id": "b4e69b7f260b830efe9fcccf55e46c63",
+   "title": "U.S. designates neo-Nazi \"Maniac Murder Cult\" a terrorist group",
+   "link": "https://www.msn.com/en-us/news/other/us-designates-neo-nazi-maniac-murder-cult-a-terrorist-group/ar-AA2jT2lu",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Fri, 18 Dec 2026 11:24:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.895df2db44d41bb7909ddd9e20f5aa0e&pid=News",
+   "summary_short": "The U.S. government officially designated the neo-Nazi 'Maniac Murder Cult' as a terrorist organization.",
+   "why": "Terrorist designations grant federal law enforcement new powers to combat hate groups.",
+   "effect": "Extremist groups face asset freezes and federal prosecution under anti-terrorism laws.",
+   "impact": "🟡 Medium",
+   "category": "Counter Terrorism",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "group",
+    "cult",
+    "designates",
+    "maniac",
+    "murder"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-20T14:41:00+00:00"
   },
   {
    "id": "4942d6942441b271312adea58184e312",
