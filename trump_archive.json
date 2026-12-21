@@ -2,6 +2,342 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "118a9195d6137ebec9707e456fb742a9",
+   "title": "Most-read Daily Pulse briefings of 2026",
+   "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3376741/most-read-daily-pulse-briefings-2026",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Mon, 21 Dec 2026 09:00:07 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/792f2c5f-8764-4832-8f38-b6d831c1d62f_4126509d.jpg?itok=ZGAfMgBN&v=1797820196",
+   "summary_short": "A media outlet recapped its most-read daily briefings of the year, highlighting major geopolitical events.",
+   "why": "Media retrospective of popular briefings.",
+   "effect": "Affects readers reviewing top international political news stories of the year.",
+   "impact": "🟢 Low",
+   "category": "Media Review",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "daily",
+    "most-read",
+    "pulse",
+    "briefings",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.036,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "a46d37ef934bdb572df852c1812f6e70",
+   "title": "Opinion: Opinion | Trump's Epstein 'Cover-Up' Bid Is Fast Blowing Up In His Face Now",
+   "link": "https://www.ndtv.com/opinion/trump-just-lost-his-veto-on-epstein-files-is-he-in-trouble-now-12493253#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Mon, 21 Dec 2026 13:57:14 +0530",
+   "image": "https://c.ndtvimg.com/2026-12/mravx5etj_epstein-files-donald-trump_160x120_19_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+   "summary_short": "Republicans and Democrats overrode Trump's veto to compel the release of more Epstein files.",
+   "why": "Bipartisan legislative action overriding a presidential veto marks a major political and legal showdown.",
+   "effect": "Donald Trump faces intense political fallout as Congress forces the release of Epstein files.",
+   "impact": "🔴 High",
+   "category": "Political Scandal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "opinion",
+    "epstein",
+    "blowing",
+    "cover-up",
+    "face"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "7e8e943c1805cca901a85625a25139a1",
+   "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mQ0VwX0YyNFpJLVc5S1ZYcWwwbC1Zam5sU2c1UW9COHVSOEsyY0liaVNHTWNUYzBEbV8yNHlSMVRNb0loUjhsajhXWU84aVhJa0x2QmpRNFhQUHZaT0ptZE5ha0MwVlVJZFJWT0t1NnpJVHhUZlVz?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Mon, 21 Dec 2026 01:10:52 GMT",
+   "image": "",
+   "summary_short": "Trump officials celebrated recent decreases in immigrant populations and plan to accelerate further departures.",
+   "why": "Signals aggressive shifts in national immigration policy and enforcement.",
+   "effect": "Immigrant communities face increased pressure and fear of accelerated deportation measures.",
+   "impact": "🔴 High",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accelerating",
+    "celebrate",
+    "exodus",
+    "immigrant",
+    "officials"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "6ac9f192d0d892a7b79186a03510e0ca",
+   "title": "Trump administration hit with lawsuit over renaming Lake Ontario. Here’s what we know",
+   "link": "https://www.cnn.com/2026/12/21/us/lake-ontario-america-trump-lawsuit",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN",
+   "published": "Sun, 20 Dec 2026 23:59:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.BoN6GBbCOVDG-YV2QgYxfw&pid=News",
+   "summary_short": "A major American city is suing the Trump administration over the controversial renaming of Lake Ontario to Lake America.",
+   "why": "Involves legal action against federal executive actions regarding geographic renaming.",
+   "effect": "The Trump administration is challenged legally by a major city over the renaming of Lake Ontario.",
+   "impact": "🟢 Low",
+   "category": "Legal Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "lake",
+    "administration",
+    "ontario",
+    "trump",
+    "know"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "7a23baddf64ee8cf3918e26988526743",
+   "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
+   "link": "https://www.bostonglobe.com/2026/12/21/nation/trump-taiwan-chips-comments/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Boston Globe",
+   "published": "Sun, 20 Dec 2026 23:48:00 GMT",
+   "image": "",
+   "summary_short": "Trump's comments on Taiwanese chips raise questions about whether U.S. policy regarding Taiwan is shifting.",
+   "why": "Signals potential shifts in official US geopolitical stances on Taiwan and semiconductor manufacturing.",
+   "effect": "Taiwanese chipmakers and international tech supply chains questioning U.S. policy.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "chips",
+    "policy",
+    "questions",
+    "raise"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "7cec7d98d52fbbe076b52d2d6e758dcf",
+   "title": "Donald Trump Singles Out Three States For Data Center Development",
+   "link": "https://www.newsweek.com/donald-trump-singles-out-three-states-for-data-center-development-12844895",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Sun, 20 Dec 2026 23:40:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0PHurCYskoH6JfglGUj0sw&pid=News",
+   "summary_short": "President Donald Trump designated three specific states as prime locations for future data center development.",
+   "why": "Directs federal economic focus and technological infrastructure development toward specific states.",
+   "effect": "Alabama, Louisiana, and West Virginia are targeted for potential data center development booms.",
+   "impact": "🟡 Medium",
+   "category": "Tech Infrastructure",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "center",
+    "data",
+    "development",
+    "donald",
+    "states"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "8f337a696edd93120bab14467c578e73",
+   "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnh6WTI4V1N3c1Z3U1RnZ2tBZGc2MFNJRmFKVGVsQVRqYVhVNzhpaXFWZl9JVW4wU1ZXb2J2M1k1WF90MFBJWHdDUlRsVGNVR1BCSUhvS1piYmI4MEdNaTUwQ1AxMDBHelMxT2w1MlVZbkZRc1BPYW56THEtWmd2bnlWY0x1NkkxME0teV9NOUl4UTRIaVBnX08wbGI1R2hNUVZueXVPVQ?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The Guardian",
+   "published": "Sun, 20 Dec 2026 23:09:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump is facing a lawsuit after attempting to rename Lake Ontario to 'Lake America'.",
+   "why": "Legal challenges against executive overreach highlight ongoing political tensions involving Donald Trump.",
+   "effect": "The Trump administration faces judicial scrutiny over a controversial geographical renaming decision.",
+   "impact": "🟢 Low",
+   "category": "Legal Challenge",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "lake",
+    "america",
+    "ontario",
+    "pique",
+    "renaming"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.4,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "1c8984c0870085699aa28aa06efffc11",
+   "title": "Trump administration faces new lawsuit over renaming of Lake Ontario",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-faces-new-lawsuit-over-renaming-of-lake-ontario/vi-AA2k17ra",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Sun, 20 Dec 2026 22:09:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.yzqCswKBlOjwTzM9kwQ-jA&pid=News",
+   "summary_short": "Monroe County and Rochester sued the Trump administration over the renaming of Lake Ontario, alleging administrative violations.",
+   "why": "Local legal dispute regarding federal administrative procedures.",
+   "effect": "Local New York municipalities and the Trump administration facing court proceedings.",
+   "impact": "🟢 Low",
+   "category": "Legal Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "lawsuit",
+    "trump",
+    "faces",
+    "lake"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "b29faa7817303bc00f474e1166524363",
+   "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+   "link": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+   "sector": "Health",
+   "source": "rss",
+   "source_name": "STAT",
+   "published": "Sun, 20 Dec 2026 19:56:40 +0000",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307067333-1024x576.jpg",
+   "summary_short": "The U.S. Senate passed a major healthcare package and confirmed several Trump administration health nominees.",
+   "why": "Legislation and appointments directly impact national healthcare policies and millions of Americans.",
+   "effect": "US citizens and health agencies experience changes due to new policies and confirmed officials.",
+   "impact": "🔴 High",
+   "category": "Healthcare Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "health",
+    "package",
+    "appointees",
+    "confirms",
+    "congress"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.138,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "679673f57f739f41be01a057490fefa5",
+   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "sector": "Crypto",
+   "source": "rss",
+   "source_name": "Cointelegraph",
+   "published": "Sun, 20 Dec 2026 19:00:00 +0000",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png",
+   "summary_short": "A retrospective review of 2026 highlights crypto industry struggles, Bitcoin cycles, and political shifts.",
+   "why": "Summarizes key industry trends and regulatory impacts on the cryptocurrency market over the past year.",
+   "effect": "Crypto industry participants reviewing the events and challenges of the past year.",
+   "impact": "🟢 Low",
+   "category": "Crypto Review",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bitcoin",
+    "digest",
+    "hodler",
+    "apocalypse",
+    "cycle"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.013,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "df74b19f55ba4196a7680afe8ac052d0",
+   "title": "Trump admin. launching online tool for name changes after marriage",
+   "link": "https://www.msn.com/en-us/news/other/trump-admin-launching-online-tool-for-name-changes-after-marriage/ar-AA2k0I23",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Sun, 20 Dec 2026 16:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.c54877c76be3001c701dd141f7c0adac&pid=News",
+   "summary_short": "The federal government is launching an online tool for post-marriage name changes to eliminate in-person visits.",
+   "why": "Improves administrative efficiency for citizens updating marriage name changes.",
+   "effect": "American citizens streamlining administrative paperwork online.",
+   "impact": "🟢 Low",
+   "category": "Government Service",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "changes",
+    "name",
+    "online",
+    "admin",
+    "launching"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.017,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "a6f54e5b4988a65c18a4f1c04895a46f",
+   "title": "Donald Trump’s favourite genius",
+   "link": "https://www.economist.com/the-world-in-brief/2026/12/21/5b5eb036-cc88-4d5e-a102-1da674c7adc9",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Economist",
+   "published": "Sun, 20 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.DONh_pYU05SooOPI0rhGaw&pid=News",
+   "summary_short": "A brief overview highlighting global stories that matter.",
+   "why": "General interest teaser without substantial global policy impact.",
+   "effect": "Readers seeking global news summaries.",
+   "impact": "🟢 Low",
+   "category": "General News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "favourite",
+    "genius",
+    "trump",
+    "catch"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.167,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
    "id": "8eaa47782c1481f4e4ea28349c755752",
    "title": "SNL brings in a ringer to lampoon Lutnick’s Senate testimony",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0hOMnNqR1UyUjlKTWI4dXBCWGNZbUtUeHBKSHVJSHVtTzdzUzFZelEyV0ttdmpRRGUtTGQ4VWNrZWtjMWZhQkQzYmpIcXFOOUVIWXEtSEdyb05GdGxZR1FfbDBxUnFNQWxYdDZYVGVRZTNRT2VtdFJNdzlmVlRwakxmYUg0Y0F2UGlVbDhkdWhRSnM1Ti1sdGdtMXEtYWZxZXpxUUJ0Z1VsSmtiN0dxVURnVmJtTFhsR1hN?oc=5",
@@ -86,6 +422,34 @@
    "first_seen": "2026-12-20T14:41:00+00:00"
   },
   {
+   "id": "38c2dbbe05f48364b48779c07982f0d3",
+   "title": "Donald Trump Remains Silent On Melania’s Epstein Dispute As He Floods Truth Social With Posts About His Lavish Projects",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/donald-trump-remains-silent-melania-190000733.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Sun, 20 Dec 2026 11:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.fj8ixOcKkxCpAFaeDV935w&pid=News",
+   "summary_short": "While Melania Trump faced controversy regarding Jeffrey Epstein, Donald Trump posted about his personal projects online.",
+   "why": "Highlights political media distractions and personal controversies surrounding the US president's family.",
+   "effect": "Public attention is divided between Melania Trump's controversies and Donald Trump's social media posts.",
+   "impact": "🟢 Low",
+   "category": "Political Scandal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "epstein",
+    "melania",
+    "dispute"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.108,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
    "id": "4f6feeedcd981fd229fe021b9bf9fc04",
    "title": "Minnesota prosecution of Pretti killing likely to spark legal battle with Trump administration",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlJ5UnNEWnRKODdLTm90Q3RrbHFBT1k2UnA0TU4zbUdXakFHRWwxX1pQYzNudExLQUFmM3RDOTdFNTRuN3l1QzJibzFIQ2dqeHlvM1piWFNiMWt0cXEySFNZa2JDT0VaOG02cjQ5ZG5SVE84cXdMd3B4RFlrWVM2ZlR3M0FwcTd3NXoyaUJncTVGSEdKaVQ4VGd1Snd0em5Ub0NRYkx30gGrAUFVX3lxTE1sMk1wcWF5MHY3akFBUDBTUlRqSy1lRU9WblRuNXBJLUtxM2JMZUgwYkk1c1Vfd1RocEpmUDRjMzdNc0cwUTBnN2RGRjA0T2h2cHVnc2ZacGJUTkE2R256RjF3OUExOFVPemo4MzRxaUZ2NmUxczdyZ2pmR3ZWSFpWTXZKZTl0RVNzVVBnbExna3hEeVFseW51OVZDYXpPb2dLS1BuZzhaMHQzcw?oc=5",
@@ -112,6 +476,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.1,
    "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "0c0543cf9c32895bafc3e0d73ba6ad9d",
+   "title": "Melania Trump Called Out After Resurfaced Video Of Her Denying Ties To Jeffrey Epstein Goes Viral: 'She Was Literally In The Emails'",
+   "link": "https://www.msn.com/en-us/news/other/melania-trump-called-out-after-resurfaced-video-of-her-denying-ties-to-jeffrey-epstein-goes-viral-she-was-literally-in-the-emails/ar-AA2k12CH",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "SheFinds on MSN",
+   "published": "Sun, 20 Dec 2026 10:45:03 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.STgDXUurDPhZu1N5RevWjw&pid=News",
+   "summary_short": "Melania Trump faced renewed online scrutiny after a resurfaced video contradicted her past denials regarding Jeffrey Epstein.",
+   "why": "Stirrs public scrutiny and social media debate regarding past associations of the First Lady.",
+   "effect": "Melania Trump faces renewed public questioning over past statements concerning Jeffrey Epstein.",
+   "impact": "🟢 Low",
+   "category": "Media Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "jeffrey",
+    "melania",
+    "resurfaced",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T09:05:59+00:00"
   },
   {
    "id": "62eeba46feb44df70f56abbec53968f1",
@@ -142,6 +534,34 @@
    "first_seen": "2026-12-20T14:41:00+00:00"
   },
   {
+   "id": "4300ed61e4129e0429bcb3465599bc94",
+   "title": "Minnesota Gov.-elect Klobuchar vows to work with the Trump administration",
+   "link": "https://www.msn.com/en-us/news/other/minnesota-gov-elect-klobuchar-vows-to-work-with-the-trump-administration/ar-AA2jZAqn",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News on MSN",
+   "published": "Sun, 20 Dec 2026 09:45:48 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.azQuFPDw0yoc7dKpXEv8VA&pid=News",
+   "summary_short": "Minnesota Gov.-elect Klobuchar expressed willingness to work with the Trump administration when possible.",
+   "why": "Demonstrates bipartisan or pragmatic cooperation at the state-federal level.",
+   "effect": "Minnesota governance and federal administration relations.",
+   "impact": "🟢 Low",
+   "category": "Domestic Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "klobuchar",
+    "work",
+    "elect",
+    "minnesota"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
    "id": "a1089b42e088797d3b36203b222158dc",
    "title": "Canada-Brazil-Mexico partnership puts very different players on 1 team",
    "link": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437?cmp=rss",
@@ -168,6 +588,63 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.004,
    "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "eb6978382a1547fa3a14cab776bd5f97",
+   "title": "Rubio calls Cuba a 'failed state,' says Trump administration will push to 'accelerate' change",
+   "link": "https://www.msn.com/en-us/news/other/rubio-calls-cuba-a-failed-state-says-trump-administration-will-push-to-accelerate-change/ar-AA2jZCmb",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Sun, 20 Dec 2026 08:21:09 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.bMD-ww3aqTuHkqtqNCl26g&pid=News",
+   "summary_short": "Secretary of State Marco Rubio labeled Cuba a failed state and vowed the administration will push for accelerated change.",
+   "why": "Indicates a more aggressive U.S. diplomatic stance toward Latin American regime change.",
+   "effect": "The Cuban government and US-Cuba relations facing heightened pressure.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "state",
+    "accelerate",
+    "administration",
+    "calls",
+    "change"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.5,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "6cc7ef96d3cee703d57d662bc5ca828e",
+   "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
+   "link": "https://www.msn.com/en-us/news/other/pope-welcomes-christmas-ceasefire-in-ukraine-cuba-prisoner-release-in-pre-holiday-address/ar-AA2jZUl3",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Sun, 20 Dec 2026 08:11:40 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.QS2pFbdHPjOjUEo8VWkueg&pid=News",
+   "summary_short": "Pope Leo XIV welcomed a Trump-brokered Christmas ceasefire in Ukraine, hoping for lasting peace.",
+   "why": "Involves international peace efforts and high-stakes diplomatic ceasefires in active war zones.",
+   "effect": "Ukraine, Russia, and global populations affected by the conflict.",
+   "impact": "🔴 High",
+   "category": "Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "pope",
+    "ukraine",
+    "address",
+    "christmas"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T09:05:59+00:00"
   },
   {
    "id": "9da8e78a0b8189b46868e894674b9eba",
@@ -338,6 +815,34 @@
    "first_seen": "2026-12-20T08:21:54+00:00"
   },
   {
+   "id": "f843ff7402af73bc0e27bb62525719d4",
+   "title": "Donald Trump signs bill spearheaded by wife Melania overhauling 1999 law in historic win for FLOTUS",
+   "link": "https://www.the-sun.com/news/17474373/melania-trump-fostering-the-future-act/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The US Sun",
+   "published": "Sun, 20 Dec 2026 05:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.mAm62lRj-ItMgJpDFXf1eQ&pid=News",
+   "summary_short": "President Trump signed the Fostering the Future Act, a bill spearheaded by First Lady Melania Trump.",
+   "why": "Modifies federal legislation regarding the foster care system under the First Lady's initiative.",
+   "effect": "Young people in the US foster care system benefit from overhauled federal regulations and support.",
+   "impact": "🟢 Low",
+   "category": "Legislative Win",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "donald",
+    "melania",
+    "spearheaded",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.23,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
    "id": "3e6e89bd7c4d896a5460951b140866fd",
    "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
    "link": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
@@ -392,6 +897,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.25,
    "first_seen": "2026-12-20T14:41:00+00:00"
+  },
+  {
+   "id": "b2df241fce301e16d6337487add668d6",
+   "title": "Donald Trump hit with multi-million-dollar lawsuit from rock legend. Here's why",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-hit-with-multi-million-dollar-lawsuit-from-rock-legend-heres-why/ar-AA2jZeXv",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NJ.com on MSN",
+   "published": "Sun, 20 Dec 2026 04:15:54 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7ddk0yvnNG191CPkjJBfZA&pid=News",
+   "summary_short": "Donald Trump was hit with a multi-million-dollar lawsuit filed by a notable rock musician.",
+   "why": "Engages a prominent public figure in private civil litigation involving intellectual property or personal disputes.",
+   "effect": "Donald Trump faces financial and legal pressure from a high-profile musician.",
+   "impact": "🟢 Low",
+   "category": "Legal Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "lawsuit",
+    "legend",
+    "multi-million-dollar",
+    "rock"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-21T09:05:59+00:00"
   },
   {
    "id": "61ee03d72e23ba48dfefc75e8065ac15",
@@ -535,6 +1068,34 @@
    "first_seen": "2026-12-20T14:41:00+00:00"
   },
   {
+   "id": "36658029213df2a390e96a35d97b9a87",
+   "title": "Donald Trump’s approval rating is shifting with white evangelicals",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-s-approval-rating-is-shifting-with-white-evangelicals/ar-AA2jYRC8",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Sun, 20 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.8d86b767d895c732c9a488a1073ee542&pid=News",
+   "summary_short": "Rising living costs and foreign policy disagreements are shifting Donald Trump's approval ratings among white evangelicals.",
+   "why": "Demonstrates shifting voter alignment and political vulnerability among a core presidential demographic.",
+   "effect": "The Trump administration faces cooling support among white evangelical voters due to economic and foreign policy concerns.",
+   "impact": "🟡 Medium",
+   "category": "Political Support",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "approval",
+    "donald",
+    "evangelicals",
+    "rating",
+    "shifting"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.117,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
    "id": "04c26d91e5a94ead18e0cc941941c266",
    "title": "SNL's Michael Che nails Donald Trump with brutal stroke joke",
    "link": "https://www.msn.com/en-us/news/other/snl-s-michael-che-nails-donald-trump-with-brutal-stroke-joke/ar-AA2jXxT9",
@@ -673,6 +1234,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.17,
    "first_seen": "2026-12-20T08:21:54+00:00"
+  },
+  {
+   "id": "d339293bdcf58e03471b7e563fc4cb0b",
+   "title": "TRUMP SUMMIT: Eisenkot Seeks To Rebuild Trust With Washington, Formulate Joint Strategy Against Iran",
+   "link": "https://www.theyeshivaworld.com/news/israel-news/2639479/trump-summit-eisenkot-seeks-to-rebuild-trust-with-washington-formulate-joint-strategy-against-iran.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Yeshiva World",
+   "published": "Sat, 19 Dec 2026 16:00:00 GMT",
+   "image": "",
+   "summary_short": "Israeli Prime Minister Gadi Eisenkot seeks to rebuild trust and form a joint anti-Iran strategy with President Trump ahead of their Florida meeting.",
+   "why": "Crucial for shaping US-Israel relations and regional strategy regarding Iran.",
+   "effect": "U.S. and Israeli leadership, coordinating joint Middle East policies.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Alliance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "trump",
+    "formulate",
+    "iran",
+    "joint"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.193,
+   "first_seen": "2026-12-21T09:05:59+00:00"
   },
   {
    "id": "c8697a0a6930ddd78f87bf5bf6391dfd",
@@ -1716,6 +2305,34 @@
    "first_seen": "2026-12-19T08:03:40+00:00"
   },
   {
+   "id": "e77e2b888c809cf694fbbd33e3c78d41",
+   "title": "Melania Trump Publicly Humiliates Husband Donald By Shooting Down His UN Ambassador Offer After Bragging About Her",
+   "link": "https://theblast.com/902795/melania-trump-humiliates-donald-ambassador-offer/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast",
+   "published": "Fri, 18 Dec 2026 19:45:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.IFoGuffHSJo3DS8Wd8Uj6Q&pid=News",
+   "summary_short": "Melania Trump reportedly declined a UN ambassador offer from Donald Trump after bragging about her independence.",
+   "why": "A personal family matter with no significant political policy consequences.",
+   "effect": "Melania and Donald Trump, drawing public media attention.",
+   "impact": "🟢 Low",
+   "category": "Political Gossip",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "melania",
+    "offer",
+    "ambassador"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.086,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
    "id": "cd0caf28c18b6620774ad4d71981a2ea",
    "title": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement",
    "link": "https://www.ms.now/news/nvidia-letter-new-details-trump-administrations-role-jensen-huang-reinstatement",
@@ -1724,9 +2341,9 @@
    "source_name": "ms",
    "published": "Fri, 18 Dec 2026 18:57:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.XApgH8-ObbMQx1r1shIunQ&pid=News",
-   "summary_short": "New documents detail the Trump administration's involvement in reinstating Nvidia's CEO.",
-   "why": "Reveals internal government intervention in corporate leadership.",
-   "effect": "Nvidia board received assurances regarding Jensen Huang's reinstatement.",
+   "summary_short": "Letters reveal Vice President JD Vance's adviser assured Nvidia that Jensen Huang's reinstatement posed no security risk.",
+   "why": "Highlights direct executive branch influence over corporate leadership and national security tech sectors.",
+   "effect": "Nvidia and corporate governance influenced by administration officials.",
    "impact": "🟡 Medium",
    "category": "Corporate Governance",
    "topics": [
@@ -2709,11 +3326,11 @@
    "source_name": "Orange County Register",
    "published": "Fri, 18 Dec 2026 04:11:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.fmPGY_mU6Pa_2Yugb3Xhjg&pid=News",
-   "summary_short": "Washington D.C. sued the Trump administration over efforts to fast-track approvals for presidential projects.",
-   "why": "Challenges executive overreach regarding local urban planning and federal real estate projects.",
-   "effect": "Initiates legal action by local municipal leaders to block fast-tracked presidential development initiatives.",
-   "impact": "🟡 Medium",
-   "category": "Urban Development",
+   "summary_short": "DC filed a lawsuit challenging Trump administration efforts to fast-track approvals for presidential projects.",
+   "why": "Local legal challenge against executive overreach in presidential projects.",
+   "effect": "Washington D.C. plaintiffs and Trump administration project planning.",
+   "impact": "🟢 Low",
+   "category": "Legal Dispute",
    "topics": [
     "Donald Trump"
    ],
