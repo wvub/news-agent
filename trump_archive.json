@@ -2,6 +2,708 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "d3bc8b62f888d0629b580d77b12fccea",
+   "title": "Musk and SpaceX begin distributing US$2.8 billion in shares to millions of US children",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378907/musk-and-spacex-begin-distributing-us28-billion-shares-millions-us-children",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Mon, 21 Dec 2026 22:07:13 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/8d99f4b5-aaca-444b-b804-fa05784fba20_9b3327e7.jpg?itok=0wdW-j3i&v=1797890642",
+   "summary_short": "Elon Musk and SpaceX began distributing 2.8 billion dollars in shares to millions of US children under a Trump-backed tax and spending law.",
+   "why": "Distributes billions in investments directly to millions of American children's accounts.",
+   "effect": "Millions of US children and families benefit from distributed SpaceX shares.",
+   "impact": "🔴 High",
+   "category": "Financial Wealth",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "musk",
+    "shares",
+    "spacex",
+    "billion",
+    "children"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.14,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "843c4336c7a7395251d480a82ed70c68",
+   "title": "Where will Trump’s Tripp route in Central Asia’s South Caucasus take China?",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378885/where-will-trumps-tripp-route-central-asias-south-caucasus-take-china",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Mon, 21 Dec 2026 22:00:08 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/7deedd4b-728a-4082-9d5b-908b809ea80d_6486dd64.jpg?itok=ZDhGKzom&v=1797858009",
+   "summary_short": "Leaders of Turkey, Kazakhstan, and Uzbekistan backed a South Caucasus trade corridor during G20 talks, raising questions about China's regional standing.",
+   "why": "Involves major international trade corridors and strategic geopolitical positioning affecting China and Central Asia.",
+   "effect": "Asian trade routes and geopolitical relations influenced by new infrastructure pacts.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "asia",
+    "caucasus",
+    "central",
+    "route"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.042,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "a63b6ec3b315575ade355d6ed6b9c819",
+   "title": "US Congress passes bill to ban prediction market bets on war, death",
+   "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "sector": "Crypto",
+   "source": "rss",
+   "source_name": "Cointelegraph",
+   "published": "Mon, 21 Dec 2026 21:40:33 +0000",
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.png",
+   "summary_short": "Congress passed a bipartisan bill banning prediction market bets on war and death, sending it to President Trump's desk.",
+   "why": "Establishes legal restrictions on speculative financial wagers involving human conflict and tragedy.",
+   "effect": "Prediction markets and gaming platforms must remove bets related to war and death.",
+   "impact": "🟡 Medium",
+   "category": "Legislation",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bets",
+    "death",
+    "bill",
+    "congress",
+    "market"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "c12b0075a0e873faa1bf9af167cdb23e",
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Mon, 21 Dec 2026 21:04:44 GMT",
+   "image": "",
+   "summary_short": "Holders of Trump Accounts began receiving their initial distributions of SpaceX shares ahead of schedule.",
+   "why": "Expedited distribution of massive financial assets directly impacts account holders.",
+   "effect": "Trump Account holders receiving their first wave of SpaceX share distributions earlier than anticipated.",
+   "impact": "🟡 Medium",
+   "category": "Financial Markets",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "shares",
+    "spacex",
+    "trump",
+    "accounts",
+    "earlier"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "a696744f06a1050df908f2d4612b9459",
+   "title": "Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaGVEdlVWV25RVWc0YWlPd3pRa2Y5eFZLZ3Z3WHlpblFRYzBXNGlBRkwxSnFEaWd5RG5pUEtGN0c0U3ZhU3MtWWtzdV9zVlFyVHF0cHNNT25BamJyMGFMTFVWT0RnYzNmLWJVX2wyOEhSRG93U1F4eFJoUG54TUJMS3dESTJ5ZHdfV3h4ZUpKR1ZoeVo3VExlblliTjAyTEFJZ0k1YTYzM3N1YnJvNGcyenY0YjllMlZ3Z010R19fWW94aU16X2pVdWMwM2pEeE94aTNj?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The Washington Post",
+   "published": "Mon, 21 Dec 2026 20:53:50 GMT",
+   "image": "",
+   "summary_short": "An arrested former Olympian is preparing to sue the Trump administration following an incident.",
+   "why": "Sets up a potential legal challenge against the executive branch by an individual.",
+   "effect": "Affects the former Olympian and the Trump administration through impending litigation.",
+   "impact": "🟢 Low",
+   "category": "Legal Action",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "arrested",
+    "ex-olympian",
+    "pool",
+    "prepares"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "f6ba8e7a0e0f2a802041d610226dc70b",
+   "title": "The lawsuits are starting. When could we see more Epstein files?",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Mon, 21 Dec 2026 15:23:58 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3491x2328+0+0/resize/3491x2328!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F71%2F8dd824014b439f34c603b966d201%2Fgettyimages-2275151946.jpg",
+   "summary_short": "Congress enacted a transparency law over a presidential veto, though immediate file releases remain uncertain.",
+   "why": "Involves high-profile government transparency and potential future legal fallout regarding Jeffrey Epstein.",
+   "effect": "Affects public knowledge and the Justice Department following a congressional veto override.",
+   "impact": "🟡 Medium",
+   "category": "Legal & Government",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "files",
+    "lawsuits",
+    "starting",
+    "congress"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.138,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "4b8aeae53099fe105cf6474d62a32f71",
+   "title": "A new chapter in US-Israel relations? | The Global Story",
+   "link": "https://www.youtube.com/watch?v=Szmrp2XVpto",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-21T20:01:40+00:00",
+   "image": "https://i4.ytimg.com/vi/Szmrp2XVpto/hqdefault.jpg",
+   "summary_short": "Israel's new Prime Minister is heading to Florida for his first official meeting with Donald Trump.",
+   "why": "Shapes the future diplomatic and strategic alliance between the US and Israel.",
+   "effect": "Affects US-Israeli diplomatic relations as the new Israeli PM meets Donald Trump.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "chapter",
+    "close",
+    "eisenkot",
+    "global"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.145,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "f024b2e03fba09e88584aa2578aa7d4e",
+   "title": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "Bloomberg",
+   "published": "Mon, 21 Dec 2026 19:58:44 GMT",
+   "image": "",
+   "summary_short": "Elon Musk and SpaceX began distributing shares to US children through Trump Accounts in a massive multi-billion gift.",
+   "why": "A multi-billion dollar charitable distribution initiative directly benefits thousands of U.S. children.",
+   "effect": "American children receiving shares in SpaceX through newly established Trump Accounts.",
+   "impact": "🔴 High",
+   "category": "Corporate Philanthropy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "billion",
+    "spacex",
+    "trump",
+    "account",
+    "gift"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.533,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "e244efc2e21ffd7874c22a79d7f0c632",
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "CNBC",
+   "published": "Mon, 21 Dec 2026 19:15:23 GMT",
+   "image": "",
+   "summary_short": "The House passed AI export control bills and sent them to President Trump amid controversy.",
+   "why": "Shapes international technology trade and national security regulations regarding artificial intelligence.",
+   "effect": "Affects tech companies like Nvidia and US-international trade relations regarding AI exports.",
+   "impact": "🔴 High",
+   "category": "Tech Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bills",
+    "control",
+    "export",
+    "fallout",
+    "house"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "e696493177849370627af328f75d469a",
+   "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUhERDlBNkVnU1gxdHNOMjNwN2JaQVdINU5WMjYwWWE3S0VWY05oZW5iUG5xS3NBOHItR1pQVVlvc0NlalRGWU0zbFhIeEJsdkk5ak16dUlac0QyMk5tWE1ySDFGMy1BNUQ3WnpjWlZ5MFcwMmZlZU04ekFaY1hpeVo0c2V0cTY1TnpnUDFJZ2pzZ1R5YVVUaGdJMA?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Mon, 21 Dec 2026 15:11:18 GMT",
+   "image": "",
+   "summary_short": "The Trump administration has proposed a new policy to provide financial payments to married stay-at-home parents.",
+   "why": "A significant federal policy shift impacts family finances and tax structures.",
+   "effect": "Married stay-at-home parents in the US potentially receiving direct financial support.",
+   "impact": "🟡 Medium",
+   "category": "Family Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "married",
+    "parents",
+    "paying",
+    "proposes"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "56d57b4ea3e08e3550fdabb2ee83adee",
+   "title": "Trump sued over 'Lake America' name change by upstate NY governments",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVBWOTJvVUVkMUZnWWpmYzVXdDhQOFNIR2tWY1ZjeVM4OEVCU0Z5RUtqbzg4N3VuWmdXQ1owUFRmQVpnWS1ObGdxV1pxYmNqQ1A1TVpOLVRwU2ZvTHRWQlYtbnVRVmFyOWh6aV9aeXhES3ZpVHRURE9GbW5GYXYxTVdmWHdhUjFUS2YyUDRoVkhxbkZSdldhRFdTNXNLV3N6WGhETEhn?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "USA Today",
+   "published": "Mon, 21 Dec 2026 14:46:00 GMT",
+   "image": "",
+   "summary_short": "Upstate New York governments filed a lawsuit against Donald Trump over a controversial geographic name change.",
+   "why": "Local government legal challenge against a federal geographic naming dispute.",
+   "effect": "Donald Trump facing a lawsuit filed by upstate New York local governments over a geographic name change.",
+   "impact": "🟢 Low",
+   "category": "Legal Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "america",
+    "change",
+    "governments",
+    "lake",
+    "name"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "d7d808987667d0addfe6d21832c2592c",
+   "title": "Congress clears AI chip export bill, sending it to Trump’s desk",
+   "link": "https://www.msn.com/en-us/news/other/congress-clears-ai-chip-export-bill-sending-it-to-trump-s-desk/ar-AA2k4UBS",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News on MSN",
+   "published": "Mon, 21 Dec 2026 13:34:35 GMT",
+   "image": "",
+   "summary_short": "Congress approved an export control package on AI chips, sending it for Donald Trump's signature.",
+   "why": "Establishes major new technology export controls affecting international trade.",
+   "effect": "Affects US tech companies, foreign trade partners, and the global AI chip market.",
+   "impact": "🟡 Medium",
+   "category": "Tech Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "desk",
+    "export",
+    "sending",
+    "trump",
+    "bill"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "2d98e695a130003840b17148a4992857",
+   "title": "Trump accounts give American children a tremendous advantage, President Trump says",
+   "link": "https://www.msn.com/en-us/news/other/trump-accounts-give-american-children-a-tremendous-advantage-president-trump-says/vi-AA2k4ijj",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Mon, 21 Dec 2026 12:29:01 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.h_VbzuQPQVB2fCnblrynQA&pid=News",
+   "summary_short": "President Donald Trump highlighted the financial benefits of the Trump accounts initiative for children.",
+   "why": "Introduces a long-term wealth-building initiative for American children.",
+   "effect": "Affects American families and future youth financial assets.",
+   "impact": "🟡 Medium",
+   "category": "Economic Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "accounts",
+    "american",
+    "children",
+    "give"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.067,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "994a09f6d7cfe7725900fda048e521bf",
+   "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
+   "link": "https://apnews.com/article/national-parks-trump-reorganization-b78c2912872d4a1838ca0a24fcf25375",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Mon, 21 Dec 2026 12:29:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FtWVmoJJPBhaxGibyy7trA&pid=News",
+   "summary_short": "The Trump administration is reorganizing the National Park Service and Fish and Wildlife Service following staff cuts.",
+   "why": "Reorganizes key federal environmental and conservation agencies.",
+   "effect": "Affects the National Park Service, Fish and Wildlife Service, and federal employees.",
+   "impact": "🟡 Medium",
+   "category": "Government Restructuring",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "service",
+    "administration",
+    "national",
+    "trump",
+    "wildlife"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "e73e3f41efe8517c57ca75dceabb393c",
+   "title": "Melania Trump fires back at GOP congressman in rare attack",
+   "link": "https://www.msn.com/en-us/news/other/melania-trump-fires-back-at-gop-congressman-in-rare-attack/ar-AA2k4HFd",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive on MSN",
+   "published": "Mon, 21 Dec 2026 12:03:59 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.c2146357cd4382799cc727c09de42b25&pid=News",
+   "summary_short": "First Lady Melania Trump issued a rare public attack against a GOP congressman.",
+   "why": "Involves minor public friction between political figures.",
+   "effect": "Affects public relations for the First Lady and the targeted congressman.",
+   "impact": "🟢 Low",
+   "category": "Political Drama",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "attack",
+    "congressman",
+    "fires",
+    "melania",
+    "rare"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.183,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "65d0857a91b206425f9ce5ef3e544ef4",
+   "title": "Trump admin. would give some stay-at-home parents subsidies",
+   "link": "https://www.msn.com/en-us/news/other/trump-admin-would-give-some-stay-at-home-parents-subsidies/ar-AA2k4siu",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Mon, 21 Dec 2026 12:00:43 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.0a541e8b6cf5031e2c3b61b9bb64bfc7&pid=News",
+   "summary_short": "HHS proposed subsidies for stay-at-home families while cutting off childcare benefits for some immigrant families.",
+   "why": "Alters federal welfare eligibility and family subsidies.",
+   "effect": "Affects stay-at-home families and certain immigrant populations losing childcare benefits.",
+   "impact": "🟡 Medium",
+   "category": "Federal Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "give",
+    "stay-at-home",
+    "admin",
+    "families",
+    "parents"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "33a89f98076cf041b8d52727bb7d9574",
+   "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+   "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Mon, 21 Dec 2026 07:00:25 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg",
+   "summary_short": "Trump's remarks describing Taiwan chips as made in China have raised questions about U.S. policy and sparked pushback from Taipei.",
+   "why": "Comments from leaders affect diplomatic relations and sovereignty debates regarding Taiwan and China.",
+   "effect": "Taiwan's government and international observers must navigate shifting geopolitical stances from U.S. leadership.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "taiwan",
+    "china",
+    "calls",
+    "chips",
+    "policy"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.062,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "24cce90e9d028db91acf2d1d38bfbbaf",
+   "title": "Trump administration proposes child-care money for stay-at-home parents",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-proposes-child-care-money-for-stay-at-home-parents/ar-AA2k4Hrw",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Wall Street Journal on MSN",
+   "published": "Mon, 21 Dec 2026 11:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.S9Mzm5KOW__nrwQzdzMvvQ&pid=News",
+   "summary_short": "The Trump administration proposed redirecting childcare funds to support stay-at-home parents.",
+   "why": "Restructures federal assistance for working versus stay-at-home parents.",
+   "effect": "Affects low-income families and parents opting out of the workforce.",
+   "impact": "🟡 Medium",
+   "category": "Social Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "parents",
+    "administration",
+    "child-care",
+    "money",
+    "proposes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "97bf3582d2b7e94fd3ab8611b4d18fe1",
+   "title": "Donald Trump loses another White House spokesman following former Press Secretary Karoline Leavitt’s departure as turnover continues under new Chief of Staff Stephen Miller ...",
+   "link": "https://www.aol.com/articles/donald-trump-loses-another-white-184331000.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AOL",
+   "published": "Mon, 21 Dec 2026 11:11:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.GAghZFVgYl9npJ0WrZ8cJA&pid=News",
+   "summary_short": "White House spokesman Davis Ingle has departed, continuing staff turnover under Chief of Staff Stephen Miller.",
+   "why": "White House staff departures are routine administrative changes.",
+   "effect": "Affects the White House communications team operations.",
+   "impact": "🟢 Low",
+   "category": "Political Staffing",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "staff",
+    "chief",
+    "continues",
+    "departure",
+    "donald"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.004,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "a9ec3a90c4fe6f0272f8cda525aa9708",
+   "title": "Trump administration wants to pay some parents to stay at home with their children",
+   "link": "https://apnews.com/article/trump-rfk-parents-children-stay-at-home-cc65ab91d5a98112304d3a59cb67aa22",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Mon, 21 Dec 2026 10:35:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.INHfO5CajcBf3vVF2NWdvQ&pid=News",
+   "summary_short": "The Trump administration proposed a new policy to pay federal subsidies to some stay-at-home parents.",
+   "why": "Proposes a significant shift in federal family support and childcare policy.",
+   "effect": "Affects parents, low-income families, and federal childcare program recipients.",
+   "impact": "🟡 Medium",
+   "category": "Social Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "parents",
+    "administration",
+    "children",
+    "home",
+    "stay"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "b781b2893cc27a17534fa9dc3013fca0",
+   "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Mon, 21 Dec 2026 04:51:22 -0500",
+   "image": "",
+   "summary_short": "Three people survived a U.S. military strike on a boat in the Eastern Pacific as part of an anti-narcotics campaign.",
+   "why": "Involves military operations, counter-narcotics strikes, and resultant casualties in international waters.",
+   "effect": "Several individuals were killed or survived U.S. military strikes targeting alleged narcoterrorists.",
+   "impact": "🟡 Medium",
+   "category": "Military Operation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eastern",
+    "pacific",
+    "strike",
+    "boat",
+    "survive"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.058,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "d240397a272df966cd1e399c33352e48",
+   "title": "Donald Trump faces warnings of a third impeachment as allies fear his intervention in Nvidia CEO Jensen Huang’s reinstatement could backfire",
+   "link": "https://www.wonderwall.com/politics/donald-trump-nvidia-third-impeachment-jensen-huang/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Mon, 21 Dec 2026 09:40:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.pAHs_ChoIGtYqeMAJZRFBA&pid=News",
+   "summary_short": "Donald Trump faces impeachment warnings from allies over his intervention in Nvidia CEO Jensen Huang's reinstatement.",
+   "why": "Involves potential presidential impeachment threats over major corporate leadership intervention.",
+   "effect": "Affects Donald Trump's political standing and Nvidia's leadership stability.",
+   "impact": "🔴 High",
+   "category": "Political Scandal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "huang",
+    "impeachment",
+    "intervention",
+    "jensen"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "418f8e5e526fdb0babd3542b23bc2f69",
+   "title": "Trump Administration Expands Megaspeed Crackdown Amid Nvidia Scrutiny",
+   "link": "https://www.newsweek.com/trump-administration-expands-megaspeed-crackdown-amid-nvidia-scrutiny-12846580",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Mon, 21 Dec 2026 09:29:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nXiM_NDjjeHP03m-we5qgw&pid=News",
+   "summary_short": "The Commerce Department expanded trade crackdowns following criticism over delayed blacklist actions.",
+   "why": "Involves international trade enforcement and corporate compliance.",
+   "effect": "Affects the Commerce Department, international trade, and targeted corporations like Megaspeed.",
+   "impact": "🟡 Medium",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "megaspeed",
+    "administration",
+    "crackdown",
+    "expands",
+    "nvidia"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "791bc2024cc16cc9e753cf21806b9ab7",
+   "title": "Donald Trump risks being stuck with Pete Hegseth and Howard Lutnick as Republicans fear Democrats will block Cabinet replacements",
+   "link": "https://www.wonderwall.com/politics/donald-trump-pete-hegseth-howard-lutnick-senate-confirmation/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Mon, 21 Dec 2026 09:10:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.BkDK3jtoyGxUEX5i0Rg40g&pid=News",
+   "summary_short": "Republican senators warned Donald Trump that losing Senate control could block key cabinet replacements.",
+   "why": "Exposes legislative hurdles that could disrupt the incoming administration's cabinet appointments.",
+   "effect": "Affects Donald Trump's administration plans and Senate confirmation strategies.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "hegseth",
+    "howard",
+    "lutnick",
+    "pete"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "5742881f7dc26e5d25df7aed05809ab5",
+   "title": "Donald Trump’s Iran War Faces a New Reality as Marco Rubio Shares Hormuz Update",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-iran-war-faces-170810343.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 21 Dec 2026 09:07:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.eRwY4kLmrKJGeT64ocQsjg&pid=News",
+   "summary_short": "Secretary of State Marco Rubio provided an update on the US war with Iran and the Strait of Hormuz.",
+   "why": "Directly impacts international conflict and global oil security.",
+   "effect": "Affects US relations with Iran and global security in the Strait of Hormuz.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "rubio",
+    "hormuz",
+    "iran",
+    "marco",
+    "donald"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
    "id": "118a9195d6137ebec9707e456fb742a9",
    "title": "Most-read Daily Pulse briefings of 2026",
    "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3376741/most-read-daily-pulse-briefings-2026",
@@ -28,6 +730,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.036,
    "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "07b37602992d150f28ffad0061af1b84",
+   "title": "Donald Trump Has a New Message for Republicans Who Crossed Him",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-message-republicans-crossed-165046795.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 21 Dec 2026 08:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.O4O7xgOHZpuI8QgSHcmYCw&pid=News",
+   "summary_short": "Donald Trump posted an AI-generated image of a graveyard targeting Republican senators who opposed him.",
+   "why": "Social media posts by the president reflect ongoing intra-party political friction.",
+   "effect": "Affects relations between Donald Trump and dissenting Republican lawmakers.",
+   "impact": "🟢 Low",
+   "category": "Political Rivalry",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "crossed",
+    "message",
+    "republicans"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-21T22:10:57+00:00"
   },
   {
    "id": "a46d37ef934bdb572df852c1812f6e70",
@@ -58,6 +788,62 @@
    "first_seen": "2026-12-21T09:05:59+00:00"
   },
   {
+   "id": "7cec7d98d52fbbe076b52d2d6e758dcf",
+   "title": "Donald Trump Singles Out Three States for Data Center Development",
+   "link": "https://www.newsweek.com/donald-trump-singles-out-three-states-for-data-center-development-12844895",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Mon, 21 Dec 2026 06:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0PHurCYskoH6JfglGUj0sw&pid=News",
+   "summary_short": "President Donald Trump designated three specific states as prime locations for future data center development.",
+   "why": "Directs federal economic focus and technological infrastructure development toward specific states.",
+   "effect": "Alabama, Louisiana, and West Virginia are targeted for potential data center development booms.",
+   "impact": "🟡 Medium",
+   "category": "Tech Infrastructure",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "center",
+    "data",
+    "development",
+    "donald",
+    "states"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "e3220028ce4de59090c4b3db4716a313",
+   "title": "CNN’s Harry Enten Flags A Very Troubling New Trend For Donald Trump",
+   "link": "https://www.msn.com/en-us/news/other/cnn-s-harry-enten-flags-a-very-troubling-new-trend-for-donald-trump/ar-AA2k22x1",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Mon, 21 Dec 2026 02:16:07 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.xKTmy-v5DvQvHiLyUF-aKw&pid=News",
+   "summary_short": "CNN analysts note a new trend showing a Republican opening to push back against Donald Trump.",
+   "why": "Identifies emerging political vulnerabilities for Donald Trump within his own party.",
+   "effect": "Affects Republican political dynamics and Donald Trump's standing among conservative voters.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "enten",
+    "flags",
+    "harry"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.131,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
    "id": "7e8e943c1805cca901a85625a25139a1",
    "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mQ0VwX0YyNFpJLVc5S1ZYcWwwbC1Zam5sU2c1UW9COHVSOEsyY0liaVNHTWNUYzBEbV8yNHlSMVRNb0loUjhsajhXWU84aVhJa0x2QmpRNFhQUHZaT0ptZE5ha0MwVlVJZFJWT0t1NnpJVHhUZlVz?oc=5",
@@ -84,6 +870,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "9f06188814a33d354d46dee07fc2be9c",
+   "title": "Trump Administration Pressures Europe on Migration in Unusual Questionnaire",
+   "link": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Mon, 21 Dec 2026 00:45:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0Z9Pr8G3SUFJGtFOoDPJMQ&pid=News",
+   "summary_short": "A US embassy questionnaire pressured European Union officials regarding their migration crackdown efforts.",
+   "why": "Diplomatic pressure regarding migration policies in Europe.",
+   "effect": "Affects diplomatic relations between the US and European Union nations.",
+   "impact": "🟢 Low",
+   "category": "Diplomatic Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "migration",
+    "administration",
+    "europe",
+    "pressures",
+    "questionnaire"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.045,
+   "first_seen": "2026-12-21T22:10:57+00:00"
   },
   {
    "id": "6ac9f192d0d892a7b79186a03510e0ca",
@@ -139,34 +953,6 @@
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
-   "first_seen": "2026-12-21T09:05:59+00:00"
-  },
-  {
-   "id": "7cec7d98d52fbbe076b52d2d6e758dcf",
-   "title": "Donald Trump Singles Out Three States For Data Center Development",
-   "link": "https://www.newsweek.com/donald-trump-singles-out-three-states-for-data-center-development-12844895",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Newsweek",
-   "published": "Sun, 20 Dec 2026 23:40:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.0PHurCYskoH6JfglGUj0sw&pid=News",
-   "summary_short": "President Donald Trump designated three specific states as prime locations for future data center development.",
-   "why": "Directs federal economic focus and technological infrastructure development toward specific states.",
-   "effect": "Alabama, Louisiana, and West Virginia are targeted for potential data center development booms.",
-   "impact": "🟡 Medium",
-   "category": "Tech Infrastructure",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "center",
-    "data",
-    "development",
-    "donald",
-    "states"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.1,
    "first_seen": "2026-12-21T09:05:59+00:00"
   },
   {
@@ -1580,9 +2366,9 @@
    "source_name": "HuffPost",
    "published": "Sat, 19 Dec 2026 08:30:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.JObb_P9t4fvuNH88PXRE-g&pid=News",
-   "summary_short": "The Trump administration moved to send nearly $7 billion in arms to Israel ahead of a prime ministerial meeting.",
-   "why": "Multi-billion dollar arms sale significantly impacts Middle East military dynamics and US-Israel relations.",
-   "effect": "Israel receives nearly $7 billion in arms amid high-level diplomatic meetings.",
+   "summary_short": "The Trump administration notified Congress of plans to send nearly $7 billion in arms to Israel.",
+   "why": "Involves massive military aid to an ally during active regional conflicts.",
+   "effect": "Affects US-Israel relations and military capabilities in the Middle East.",
    "impact": "🔴 High",
    "category": "Foreign Policy",
    "topics": [
@@ -1947,9 +2733,9 @@
    "source_name": "Newsweek",
    "published": "Sat, 19 Dec 2026 02:01:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.Bw6NLdSzoAU7uOL7P6oqnQ&pid=News",
-   "summary_short": "Donald Trump's approval ratings are experiencing changes among non-MAGA Republican voters.",
-   "why": "Tracks political sentiment among specific voter blocks.",
-   "effect": "Donald Trump's support shifts among non-MAGA Republicans.",
+   "summary_short": "Polling data indicates shifts in Donald Trump's approval ratings among non-MAGA Republicans.",
+   "why": "Reflects fluctuating voter sentiment within specific political factions.",
+   "effect": "Affects Republican party strategy and Donald Trump's political coalition.",
    "impact": "🟢 Low",
    "category": "Political Polling",
    "topics": [
