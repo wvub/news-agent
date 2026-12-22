@@ -2,6 +2,515 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "8e0137edb08140e6d3b7dacfd9e253be",
+   "title": "SCMP Plus’ year in review 2026",
+   "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3378798/scmp-plus-year-review-2026",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Tue, 22 Dec 2026 09:00:11 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/0b05721c-8216-4fe8-a02a-2a1ab1e25d66_954e581a.jpg?itok=Ir4x4Wte&v=1797825130",
+   "summary_short": "A year-in-review highlights historic trilateral meetings and ongoing efforts to manage global economic fallout.",
+   "why": "Summarizes major global diplomatic summits and economic events shaping international relations.",
+   "effect": "Global policymakers and international relations between the US, China, and Russia.",
+   "impact": "🔴 High",
+   "category": "Global Diplomacy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chinese",
+    "plus",
+    "review",
+    "scmp",
+    "bubbling"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.033,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "f5cadf7395069c6594cf3ef9f634ff48",
+   "title": "Trump meets new Israeli PM — and may find more agreement with him than Netanyahu",
+   "link": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-9.7471139?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Tue, 22 Dec 2026 04:00:00 EST",
+   "image": "https://i.cbc.ca/ais/d322d880-e1f1-473e-ba9e-6ee93d7f12e2,1797902574561/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2596%2C1460%29%3B",
+   "summary_short": "Trump meets new Israeli Prime Minister Gadi Eisenkot, who may align closely with U.S. plans.",
+   "why": "It shapes Middle East diplomacy and U.S.-Israel relations.",
+   "effect": "Affects U.S. and Israeli policy alignment on regional security.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "israeli",
+    "netanyahu",
+    "agreement",
+    "eisenkot",
+    "find"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.256,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "e7fdd20bb5a7080e8e8c7df32babe79d",
+   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Tue, 22 Dec 2026 02:19:02 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7987x5325+0+0/resize/7987x5325!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F26%2Fc3530c7e41aab913e718761d4398%2Fap26355750394839.jpg",
+   "summary_short": "President Donald Trump announced the distribution of SpaceX shares to children's accounts.",
+   "why": "Involves prominent corporate assets distributed via a presidential initiative.",
+   "effect": "Children receiving accounts with SpaceX shares backed by Donald Trump and Elon Musk.",
+   "impact": "🟡 Medium",
+   "category": "Economic Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "spacex",
+    "trump",
+    "accounts",
+    "arrive",
+    "children"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "5297017c66b0e4a23b936f3b22746148",
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Tue, 22 Dec 2026 04:04:18 GMT",
+   "image": "",
+   "summary_short": "President Trump criticized Democrats after the Senate failed to advance a defense bill seeking strike limits.",
+   "why": "Highlights legislative standoffs over presidential war powers and Middle East policy.",
+   "effect": "Lawmakers and the executive branch clash over military authority regarding Iran.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "defense",
+    "democrats",
+    "iran",
+    "senate"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "a696744f06a1050df908f2d4612b9459",
+   "title": "Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaGVEdlVWV25RVWc0YWlPd3pRa2Y5eFZLZ3Z3WHlpblFRYzBXNGlBRkwxSnFEaWd5RG5pUEtGN0c0U3ZhU3MtWWtzdV9zVlFyVHF0cHNNT25BamJyMGFMTFVWT0RnYzNmLWJVX2wyOEhSRG93U1F4eFJoUG54TUJMS3dESTJ5ZHdfV3h4ZUpKR1ZoeVo3VExlblliTjAyTEFJZ0k1YTYzM3N1YnJvNGcyenY0YjllMlZ3Z010R19fWW94aU16X2pVdWMwM2pEeE94aTNj?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The Washington Post",
+   "published": "Tue, 22 Dec 2026 03:53:34 GMT",
+   "image": "",
+   "summary_short": "An arrested former Olympian is preparing to sue the Trump administration following an incident.",
+   "why": "Sets up a potential legal challenge against the executive branch by an individual.",
+   "effect": "Affects the former Olympian and the Trump administration through impending litigation.",
+   "impact": "🟢 Low",
+   "category": "Legal Action",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "arrested",
+    "ex-olympian",
+    "pool",
+    "prepares"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "3c81a72322790fdd58f811bde58fbe5a",
+   "title": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWdlWExxUFdDbWp4Z2tJMmw3eW4zbmF6SjFlNGRwY2V4Z3MxYjRyeldhMGpzUGNVX2RUMVZLckp6ZUZ6ZmV2UkJ2ZVBKN3AxSjhpY2xLQ3lNLTg4X1NDVjBtMFBXWjRjcGQ1b2E2M1AxOW94RThvVXpHTlJsVGtMa3hvY0hJSnZqd1JQV0I0UEhZYmxBcHF0S0tPTkd5ekI0V0RwZ1Rn?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "AP News",
+   "published": "Tue, 22 Dec 2026 03:45:00 GMT",
+   "image": "",
+   "summary_short": "Israel's new prime minister discussed a Gaza peace plan ahead of an upcoming meeting with US President Trump.",
+   "why": "Shapes the diplomatic trajectory of the Israel-Gaza conflict and US-Israeli relations.",
+   "effect": "Israeli and American leadership collaborate on upcoming peace plans and diplomatic strategy.",
+   "impact": "🔴 High",
+   "category": "Middle East Peace",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "discusses",
+    "gaza",
+    "israel",
+    "meeting",
+    "minister"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "8bf2dfc4b220b0d5600e7ebbaf43fc3b",
+   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbW1TQ1NzNmpqRUR6d2hmdVZIakpHZmVINmdUMzV5dEdLUFM4WHhtTXpQVFZTUE1hVUowQWlSaHdmdDZUcDJjblZsSWVUMDB4MFRFNW1oRFM1QmM?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "BBC",
+   "published": "Tue, 22 Dec 2026 03:30:59 GMT",
+   "image": "",
+   "summary_short": "SpaceX allocated millions of shares to Elon Musk's children.",
+   "why": "Private financial transfers within high-profile families lack broad systemic impact.",
+   "effect": "Elon Musk's children receive substantial stock shares in SpaceX.",
+   "impact": "🟢 Low",
+   "category": "Business",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accounts",
+    "elon",
+    "gives",
+    "kids",
+    "millions"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "a09b1630088a81716aea26bafac4e842",
+   "title": "Trump administration moves to sell Red Cross headquarters to president’s library foundation: Report",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzEyTzI2anhTYTV3ZW9tWFN6QnhJZENQMWE2cUt3MEZRYVlPRnB2b21tb2xtb0FzeDE1MEd3Rmo5RnJ6MTBxa3BvRUkwSDFWX0J1bUpNNmMwaW5lczlpNnRNZ3BqQ05HQ0ZJYjVuZVpxTkpzYjZHa3Z5X1NkVlFYX050LUdyWk5Va1BIc9IBkgFBVV95cUxPVjNQbnFRLTRSSFZpZUtleXJXWDlIa2x6QlpidzRoSjRqU05YdWRIRVl1YWIwNE12MXhIY2FBTG1qMXptRXZyaVUtZWFCNFJIcGZ6SUlGWklHODZtSW5qN2tCa0JqT01ZTnl2RHJzdUdjQVdkbW5QY1k1VEkwMGhXSjBaY1JFckEwc3plZ1FUOFhnQQ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The Hill",
+   "published": "Tue, 22 Dec 2026 02:48:00 GMT",
+   "image": "",
+   "summary_short": "The Trump administration moved to sell the Red Cross headquarters to the president's library foundation.",
+   "why": "It involves federal real estate transactions tied to a president.",
+   "effect": "Affects the American Red Cross and the Trump presidential library foundation.",
+   "impact": "🟡 Medium",
+   "category": "Government Property",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cross",
+    "foundation",
+    "headquarters",
+    "library"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "2a8171d9baad4699dee57cad3686dc5c",
+   "title": "Why JD Vance is badly positioned for a 2028 presidential run | DW News",
+   "link": "https://www.youtube.com/watch?v=bwTMYe2DinE",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-22T02:00:34+00:00",
+   "image": "https://i3.ytimg.com/vi/bwTMYe2DinE/hqdefault.jpg",
+   "summary_short": "Analysts examine US Vice-President JD Vance's political standing and challenges for a potential 2028 presidential run.",
+   "why": "Discusses potential future leadership of American conservative politics.",
+   "effect": "JD Vance faces political hurdles ahead of a prospective 2028 presidential bid.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "vance",
+    "badly",
+    "divided",
+    "positioned",
+    "presidential"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.092,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "64746ff990b14cdbb856943e5891cfdf",
+   "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcnJsa2ZEemFXN1oyMVF3M2VyUThxUkJqdG1Cem1KdUFCaFZTZU9RbnZFTGctbmhEbDJmNUw2WGhtTXZuZm1CS0NzemlfMGRBWU4yS0pBTE56QzAybUpIUzRiblRYMEhZYUxFeEpDQWMyb0U5NmowMlFVYWNmdVRBU3dDRnZSdEtSOEE?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Tue, 22 Dec 2026 01:26:43 GMT",
+   "image": "",
+   "summary_short": "President Trump watched John McEntee's Turning Point speech and subsequently called him.",
+   "why": "Involves political interactions and commentary without broad immediate economic or policy consequences.",
+   "effect": "Political figures involved gain public visibility and alignment.",
+   "impact": "🟢 Low",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "called",
+    "john",
+    "mcentee",
+    "point",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "1d598f7fa9c100a25c71375b8dd23d09",
+   "title": "Israeli strikes in Gaza kill at least seven, health officials say | BBC News",
+   "link": "https://www.youtube.com/watch?v=4bToPScwQqY",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-22T01:14:02+00:00",
+   "image": "https://i1.ytimg.com/vi/4bToPScwQqY/hqdefault.jpg",
+   "summary_short": "Israeli strikes in Gaza kill at least seven people as regional leadership meets with US-led diplomats.",
+   "why": "Ongoing civilian casualties amid high-stakes international diplomacy.",
+   "effect": "Palestinians killed in Gaza as regional and US-led peace talks proceed.",
+   "impact": "🔴 High",
+   "category": "Armed Conflict",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "strikes",
+    "gaza",
+    "israeli",
+    "health",
+    "least"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.027,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "abdba92d9031ff37196528ea47acfcfa",
+   "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2dMZ18tdS1mLUZOaXJPV1Q2WVl1N2xyVURkRndDdUJaSzZGTF82dTViM3BUYU5tTGVFTlJMZ3RjZDVFazRTU29UaUxsZ3MxQVJRdGZSdnBJeHN5ZG9rXzBrNmpfX1N4OV9zRlQtQ2h1VmxaX2RrZTFuMVRLdE1jNHdEcnlodmtRcnc?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Mon, 21 Dec 2026 23:38:07 GMT",
+   "image": "",
+   "summary_short": "Trump's foreign policy approach at year-end is marked by stalemates with Iran, China, and allies.",
+   "why": "Summarizes ongoing geopolitical friction points affecting global diplomatic and economic relations.",
+   "effect": "International allies, adversaries, and US foreign policy direction experience ongoing friction.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "allies",
+    "china",
+    "foreign",
+    "iran",
+    "policy"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.362,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "8867c8beca63884fe28357a28c4b0dba",
+   "title": "How an ex-quarterback went from Trump’s body man to 2028 Maga heir",
+   "link": "https://www.yahoo.com/news/politics/articles/ex-quarterback-went-trump-body-073013332.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 21 Dec 2026 23:31:00 GMT",
+   "image": "",
+   "summary_short": "A profile details how a former quarterback and Trump aide emerged as a notable political figure.",
+   "why": "Profile of a political aide offers insight into potential future political factions.",
+   "effect": "Former Trump aide John McEntee gains attention as a potential future political figure.",
+   "impact": "🟢 Low",
+   "category": "Political Profile",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "heir",
+    "maga",
+    "trump",
+    "body",
+    "ex-quarterback"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "fd3e424d64e423e6370a10027f4c311a",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "The Verge",
+   "published": "2026-12-21T18:05:26-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary_short": "Congress sent bipartisan chip export control bills to President Trump following security scandals at Nvidia.",
+   "why": "Enacts major legislative restrictions on high-tech exports due to national security concerns.",
+   "effect": "US chipmakers and foreign competitors face rigid new oversight on artificial intelligence hardware.",
+   "impact": "🔴 High",
+   "category": "Tech Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chip",
+    "congress",
+    "nvidia",
+    "scandal",
+    "crack"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.052,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "70621370271579235ce4c61b2e6323cd",
+   "title": "Cuba defiant in face of US intervention threats | DW News",
+   "link": "https://www.youtube.com/watch?v=tCY5CDO6sNo",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-21T22:55:09+00:00",
+   "image": "https://i1.ytimg.com/vi/tCY5CDO6sNo/hqdefault.jpg",
+   "summary_short": "Cuba warns the US of fierce resistance against any potential military intervention by the Trump administration.",
+   "why": "Raises risk of direct military conflict between the US and Cuba.",
+   "effect": "Cuba prepares for potential US intervention, threatening stiff resistance.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "intervention",
+    "face",
+    "threats",
+    "cancian"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.117,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "022821c6551676efafb308e162859e68",
+   "title": "Congress approves warrantless surveillance — but swears change is coming",
+   "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "The Verge",
+   "published": "2026-12-21T17:37:01-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary_short": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a co",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "congress",
+    "surveillance",
+    "approves",
+    "change",
+    "coming"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.057,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "40e6f31e4944e0c9665818f6124009af",
+   "title": "Ted Cruz gets roasted for awkward praise of Donald Trump",
+   "link": "https://www.msn.com/en-us/news/other/ted-cruz-gets-roasted-for-awkward-praise-of-donald-trump/ar-AA2k5Rpg",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Mon, 21 Dec 2026 22:11:02 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Ca0N37JGznfBZy4dlLSRBw&pid=News",
+   "summary_short": "Senator Ted Cruz faced online backlash for praising President Donald Trump during a Mar-a-Lago roundtable.",
+   "why": "It is an instance of online mockery directed at a prominent US senator.",
+   "effect": "Senator Ted Cruz faces social media criticism over his praise of President Trump.",
+   "impact": "🟢 Low",
+   "category": "Political Commentary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cruz",
+    "donald",
+    "trump",
+    "awkward",
+    "gets"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.6,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "22937d8dbbb6ed05e29ee3157fdad5b3",
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Mon, 21 Dec 2026 22:08:11 GMT",
+   "image": "",
+   "summary_short": "The House passed AI export control bills targeting China amid ongoing Nvidia scrutiny.",
+   "why": "Drastically restricts advanced technology trade between the US and China.",
+   "effect": "Semiconductor companies and Chinese tech firms face strict new regulatory barriers.",
+   "impact": "🔴 High",
+   "category": "Tech Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "nvidia",
+    "scandal",
+    "bills",
+    "control",
+    "export"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.122,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
    "id": "d3bc8b62f888d0629b580d77b12fccea",
    "title": "Musk and SpaceX begin distributing US$2.8 billion in shares to millions of US children",
    "link": "https://www.scmp.com/news/world/united-states-canada/article/3378907/musk-and-spacex-begin-distributing-us28-billion-shares-millions-us-children",
@@ -115,32 +624,33 @@
    "first_seen": "2026-12-21T22:10:57+00:00"
   },
   {
-   "id": "a696744f06a1050df908f2d4612b9459",
-   "title": "Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaGVEdlVWV25RVWc0YWlPd3pRa2Y5eFZLZ3Z3WHlpblFRYzBXNGlBRkwxSnFEaWd5RG5pUEtGN0c0U3ZhU3MtWWtzdV9zVlFyVHF0cHNNT25BamJyMGFMTFVWT0RnYzNmLWJVX2wyOEhSRG93U1F4eFJoUG54TUJMS3dESTJ5ZHdfV3h4ZUpKR1ZoeVo3VExlblliTjAyTEFJZ0k1YTYzM3N1YnJvNGcyenY0YjllMlZ3Z010R19fWW94aU16X2pVdWMwM2pEeE94aTNj?oc=5",
+   "id": "dbb48e00ff7be28e515f0768cc73a930",
+   "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+   "link": "https://apnews.com/article/trump-eisenkot-israel-iran-gaza-syria-661aee895953eaab69243c6b619f54e3",
    "sector": "America",
-   "source": "google_news",
-   "source_name": "The Washington Post",
-   "published": "Mon, 21 Dec 2026 20:53:50 GMT",
-   "image": "",
-   "summary_short": "An arrested former Olympian is preparing to sue the Trump administration following an incident.",
-   "why": "Sets up a potential legal challenge against the executive branch by an individual.",
-   "effect": "Affects the former Olympian and the Trump administration through impending litigation.",
-   "impact": "🟢 Low",
-   "category": "Legal Action",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Mon, 21 Dec 2026 21:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.qeaaLCg8455LsV7STayBxA&pid=News",
+   "summary_short": "President Donald Trump is scheduled to hold his first face-to-face meeting with Israeli Prime Minister Gadi Eisenkot.",
+   "why": "High-level diplomatic talks between the US and Israel shape Middle East policy.",
+   "effect": "US and Israeli leadership coordinate strategy regarding Iran, Gaza, and Syria.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Diplomacy",
    "topics": [
+    "War",
     "Donald Trump"
    ],
    "keywords": [
-    "administration",
-    "arrested",
-    "ex-olympian",
-    "pool",
-    "prepares"
+    "eisenkot",
+    "trump",
+    "discuss",
+    "face",
+    "face-to-face"
    ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-21T22:10:57+00:00"
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.212,
+   "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
    "id": "f6ba8e7a0e0f2a802041d610226dc70b",
@@ -169,6 +679,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.138,
    "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "510344a36743379499a4af5775af2d18",
+   "title": "Trump administration signs deal to sell Red Cross headquarters to president's library foundation",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-signs-deal-to-sell-red-cross-headquarters-to-presidents-library-foundation/ar-AA2k57ZP",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post on MSN",
+   "published": "Mon, 21 Dec 2026 20:14:57 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7LTu0g3QOhrPA0UhDmzIGw&pid=News",
+   "summary_short": "The Trump administration agreed to sell the Red Cross headquarters property to the president's library foundation.",
+   "why": "Involves the transfer of historic real estate near the White House to a presidential foundation.",
+   "effect": "The Red Cross headquarters property is slated for sale to President Trump's library foundation.",
+   "impact": "🟡 Medium",
+   "category": "Government Property",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "foundation",
+    "administration",
+    "cross",
+    "deal",
+    "headquarters"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.09,
+   "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
    "id": "4b8aeae53099fe105cf6474d62a32f71",
@@ -255,6 +793,118 @@
    "first_seen": "2026-12-21T22:10:57+00:00"
   },
   {
+   "id": "eb1e8f23c888d3f99d240db505a60388",
+   "title": "Donald Trump sports wispy new look at winter White House",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-sports-wispy-new-look-at-winter-white-house/ar-AA2k5qeQ",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Mon, 21 Dec 2026 18:03:33 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.oL2rtzucES2ikaAkVd5zlA&pid=News",
+   "summary_short": "President Donald Trump's hairstyle drew attention during his stay at his Florida estate.",
+   "why": "It concerns minor public observations of a political figure's personal appearance.",
+   "effect": "President Donald Trump's appearance draws media commentary.",
+   "impact": "🟢 Low",
+   "category": "Political Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "house",
+    "look",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "5f72da5efa5f6baed879e46b90d1b24b",
+   "title": "Former Olympian moves to sue Trump administration over reflecting pool case",
+   "link": "https://www.msn.com/en-us/news/other/former-olympian-moves-to-sue-trump-administration-over-reflecting-pool-case/ar-AA2k56jK",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "UPI on MSN",
+   "published": "Mon, 21 Dec 2026 17:52:36 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jnPGCSEQZLlmWLnjqCI4uw&pid=News",
+   "summary_short": "A former Olympian is moving forward with a lawsuit against the Trump administration over a reflecting pool case.",
+   "why": "Legal action by an individual against a government administration has narrow legal scope.",
+   "effect": "Former Olympian David Hearn pursues legal action related to a reflecting pool incident.",
+   "impact": "🟢 Low",
+   "category": "Legal Action",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "pool",
+    "reflecting",
+    "trump",
+    "case"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "2a8a17fbe0c7b27200c1cd6373925940",
+   "title": "Red Cross surprised by Trump administration plans to sell its historic headquarters building",
+   "link": "https://www.politico.com/news/2026/12/21/red-cross-trump-headquarters-building-01223727",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico",
+   "published": "Mon, 21 Dec 2026 17:11:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.t4lFJPoki_lxWiWaEwL49Q&pid=News",
+   "summary_short": "The American Red Cross stated it was blindsided by plans to sell its historic headquarters to Trump's foundation.",
+   "why": "The American Red Cross was caught off guard by a major property transaction involving its headquarters.",
+   "effect": "The Red Cross organization expresses surprise over the planned sale of its historic building.",
+   "impact": "🟡 Medium",
+   "category": "Organization News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cross",
+    "headquarters",
+    "historic",
+    "sell",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.022,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "600ca27c40e14443ec3a552c4eea11ad",
+   "title": "Trump administration cuts funding for New York’s adult daycare program, alleging ‘rampant’ healthcare fraud",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-cuts-funding-for-new-york-s-adult-daycare-program-alleging-rampant-healthcare-fraud/ar-AA2k5pOo",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Washington Examiner on MSN",
+   "published": "Mon, 21 Dec 2026 16:59:24 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.miAnh3_Pp6NTXcrWAOhOrw&pid=News",
+   "summary_short": "The Trump administration slashed funding for a New York adult daycare program, citing rampant fraud.",
+   "why": "Federal funding cuts to specific state programs impact local healthcare and senior services.",
+   "effect": "New York's adult daycare program loses federal funding due to alleged healthcare fraud.",
+   "impact": "🟡 Medium",
+   "category": "Healthcare Funding",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "adult",
+    "daycare",
+    "funding",
+    "program",
+    "york"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.118,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
    "id": "e696493177849370627af328f75d469a",
    "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUhERDlBNkVnU1gxdHNOMjNwN2JaQVdINU5WMjYwWWE3S0VWY05oZW5iUG5xS3NBOHItR1pQVVlvc0NlalRGWU0zbFhIeEJsdkk5ak16dUlac0QyMk5tWE1ySDFGMy1BNUQ3WnpjWlZ5MFcwMmZlZU04ekFaY1hpeVo0c2V0cTY1TnpnUDFJZ2pzZ1R5YVVUaGdJMA?oc=5",
@@ -281,6 +931,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.25,
    "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "3833ed80006704e0ec2702682084306e",
+   "title": "Report: Trump administration agrees to sell Red Cross HQ to president’s library foundation",
+   "link": "https://www.miamiherald.com/news/nation-world/national/article318676513.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Miami Herald",
+   "published": "Mon, 21 Dec 2026 14:55:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nZx4xOWAKLHSDbuvKWHJAQ&pid=News",
+   "summary_short": "The administration agreed to sell a city block housing the Red Cross headquarters to Trump's library foundation.",
+   "why": "Real estate transaction near the White House involves a presidential foundation and federal assets.",
+   "effect": "President Trump's library foundation acquires a prime city block property near the White House.",
+   "impact": "🟡 Medium",
+   "category": "Real Estate",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cross",
+    "foundation",
+    "library",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.017,
+   "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
    "id": "56d57b4ea3e08e3550fdabb2ee83adee",
@@ -311,6 +989,90 @@
    "first_seen": "2026-12-21T22:10:57+00:00"
   },
   {
+   "id": "06f280e37476e2f6cdca7939740297f5",
+   "title": "Trump administration offering to pay stay-at-home parents in new proposal",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-offering-to-pay-stay-at-home-parents-in-new-proposal/ar-AA2k4G6t",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News on MSN",
+   "published": "Mon, 21 Dec 2026 14:41:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.35abb41ecb228c57bee4a36048b8f2d1&pid=News",
+   "summary_short": "The Trump administration proposed a new plan to offer annual financial subsidies to stay-at-home parents.",
+   "why": "A federal childcare subsidy proposal directly affects millions of families and government spending.",
+   "effect": "Stay-at-home parents could potentially receive annual federal financial assistance under the new plan.",
+   "impact": "🔴 High",
+   "category": "Family Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "parents",
+    "proposal",
+    "administration",
+    "offering",
+    "stay-at-home"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.118,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "b9cb7cc538d5aa346e4a2d44745ec623",
+   "title": "Trump administration wants to pay some parents to stay at home with their children",
+   "link": "https://www.ocregister.com/2026/12/21/pay-stay-at-home-parents-us-government/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Orange County Register",
+   "published": "Mon, 21 Dec 2026 14:36:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.snDIetjmmGv3BQK7yaouCw&pid=News",
+   "summary_short": "The Department of Health and Human Services proposed reallocating funds to pay some stay-at-home parents.",
+   "why": "Shifting funds from low-income childcare subsidies to stay-at-home parents affects social welfare programs.",
+   "effect": "Low-income working families and stay-at-home parents are impacted by proposed federal fund reallocations.",
+   "impact": "🔴 High",
+   "category": "Social Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "children",
+    "home",
+    "parents",
+    "stay"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "b17e1630f8101bc855cdf9c79dd6db1f",
+   "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
+   "link": "https://www.mercurynews.com/2026/12/21/trump-national-parks/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Mercury News",
+   "published": "Mon, 21 Dec 2026 14:07:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.WCLyrU6obqRznlh7oEjm2g&pid=News",
+   "summary_short": "The Trump administration restructured the National Park Service and Fish and Wildlife Service following staff cuts.",
+   "why": "Sweeping federal agency reorganizations impact public lands, wildlife management, and federal employees.",
+   "effect": "National Park Service and Fish and Wildlife Service undergo major structural changes and staff cuts.",
+   "impact": "🟡 Medium",
+   "category": "Government Overhaul",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "service",
+    "administration",
+    "cuts",
+    "deep",
+    "national"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
    "id": "d7d808987667d0addfe6d21832c2592c",
    "title": "Congress clears AI chip export bill, sending it to Trump’s desk",
    "link": "https://www.msn.com/en-us/news/other/congress-clears-ai-chip-export-bill-sending-it-to-trump-s-desk/ar-AA2k4UBS",
@@ -337,6 +1099,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "dc1d35a95204493ae62626febd508654",
+   "title": "Donald Trump’s Close Aide Natalie Harp Draws ‘A Little Odd’ Remark From Conservative Activist As Her Scrutiny Continues",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-s-close-aide-natalie-harp-draws-a-little-odd-remark-from-conservative-activist-as-her-scrutiny-continues/ar-AA2k4Fez",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Mon, 21 Dec 2026 12:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.bb1113ae29aa5ad4286ba0fde65f6801&pid=News",
+   "summary_short": "A close aide to Donald Trump attracted fresh scrutiny and commentary from a conservative activist.",
+   "why": "It focuses on personal relationships within a political inner circle rather than policy.",
+   "effect": "President Trump's aide Natalie Harp receives renewed public scrutiny.",
+   "impact": "🟢 Low",
+   "category": "Political Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "close",
+    "continues",
+    "donald",
+    "harp",
+    "natalie"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.018,
+   "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
    "id": "2d98e695a130003840b17148a4992857",
@@ -533,6 +1323,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.004,
    "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "1f2c18285ddb8e1b08af9f070162a965",
+   "title": "Donald Trump loses another White House spokesman following former Press Secretary Karoline Leavitt's departure as turnover continues under new Chief of Staff Stephen Miller ...",
+   "link": "https://www.wonderwall.com/politics/donald-trump-loses-another-white-house-spokesman-after-press-secretary-karoline-leavitt-departure-staff-turnover-continues-under-chief-staff-stephen-miller-chapter-close-davis-ingle/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Mon, 21 Dec 2026 10:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ZuZ5JZQtZBWLmwkc7wAP5A&pid=News",
+   "summary_short": "White House spokesman Davis Ingle resigned following previous departures amid administration staff restructuring.",
+   "why": "Staff turnover in the White House press office impacts administration communications.",
+   "effect": "White House communications team undergoes another departure under Chief of Staff Stephen Miller.",
+   "impact": "🟢 Low",
+   "category": "Political Administration",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "continues",
+    "departure",
+    "following",
+    "house",
+    "karoline"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.023,
+   "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
    "id": "a9ec3a90c4fe6f0272f8cda525aa9708",
@@ -786,6 +1604,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.3,
    "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "d3a88b871a94e54b2d575db0a01c062b",
+   "title": "Trump administration wants to pay some parents to stay home with kids",
+   "link": "https://www.deseret.com/politics/2026/12/21/trump-administration-wants-to-pay-parents-to-stay-home-with-their-kids/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Deseret News",
+   "published": "Mon, 21 Dec 2026 07:02:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.r-FWOSiT39emYLx7lx8X5Q&pid=News",
+   "summary_short": "The administration proposed providing financial assistance to eligible families with a stay-at-home parent.",
+   "why": "National family assistance policy affects household economics and childcare support structures.",
+   "effect": "Eligible married couples with one working spouse and one stay-at-home parent could receive financial aid.",
+   "impact": "🔴 High",
+   "category": "Family Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "home",
+    "kids",
+    "parents",
+    "stay"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.133,
+   "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
    "id": "7cec7d98d52fbbe076b52d2d6e758dcf",

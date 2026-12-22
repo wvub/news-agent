@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Ship ablaze at Yemeni port after reported Saudi-led strike\"?",
+      "question": "Which sector does this story belong to: \"US Congress passes AI chip export restrictions in wake of Nvidia scandal\"?",
       "answer": "World",
       "options": [
-        "India",
-        "Sports",
-        "Entertainment",
-        "World"
-      ],
-      "explanation": "Middle East shipping attacks escalate maritime risks and regional military tensions.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Health headline today?",
-      "answer": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
-      "options": [
-        "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-        "Korea Box Office: ‘Avengers: Doomsday’ Captures 75% Market Share Ahead of ‘Dune: Part Three’",
-        "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
-        "Donald Trump’s approval rating is shifting with white evangelicals"
-      ],
-      "explanation": "Legislation and appointments directly impact national healthcare policies and millions of Americans.",
-      "link": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Hunger and child malnutrition worsening in Haiti, aid worker warns\"?",
-      "answer": "World",
-      "options": [
-        "Middle East",
+        "Health",
         "Markets",
         "World",
         "Science"
       ],
-      "explanation": "Worsening child malnutrition and hunger in Haiti highlight a deepening humanitarian disaster amid gang violence.",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+      "explanation": "Restricts global AI trade and technology sharing, provoking countermeasures from major powers.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "difficulty": "easy"
     },
     {
       "question": "Which of these was a World headline today?",
-      "answer": "How Yemen conflict reignited in 2026 and drew in regional powers",
+      "answer": "Israeli strikes in Gaza kill at least seven, health officials say | BBC News",
       "options": [
-        "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-        "Honeybee semen contains a secret weapon against a deadly parasite",
-        "How Yemen conflict reignited in 2026 and drew in regional powers",
-        "Equatorial Guinea president's son freed after repaying money for plane sale"
+        "Boston College men’s hockey team suspended for two weeks following report of fall hazing incident",
+        "Less diligence, smaller stakes — how VC has changed in the last decade",
+        "Israeli strikes in Gaza kill at least seven, health officials say | BBC News",
+        "Indonesians promised jobs in Russia ended up fighting in Ukraine | DW News"
       ],
-      "explanation": "Escalates humanitarian suffering and destabilizes geopolitical security in the Middle East.",
-      "link": "https://www.youtube.com/watch?v=ARmxQNXryW8",
+      "explanation": "Ongoing civilian casualties amid high-stakes international diplomacy.",
+      "link": "https://www.youtube.com/watch?v=4bToPScwQqY",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Ukraine strikes key Crimean bridge again | DW News\"?",
-      "answer": "Europe",
+      "question": "Which sector does this story belong to: \"Iraq's Kataib Hezbollah accuses US, Israel of killing four of its members\"?",
+      "answer": "Middle East",
       "options": [
-        "Markets",
-        "Middle East",
-        "Europe",
-        "Tech/AI"
+        "World",
+        "America",
+        "Tech/AI",
+        "Middle East"
       ],
-      "explanation": "Disrupts critical supply lines and infrastructure during an ongoing major international armed conflict.",
-      "link": "https://www.youtube.com/shorts/q_FvtrBpt7A",
+      "explanation": "Escalates regional tensions and risks direct military confrontation involving US forces in Iraq.",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Europe headline today?",
+      "answer": "Cuba defiant in face of US intervention threats | DW News",
+      "options": [
+        "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
+        "Cuba defiant in face of US intervention threats | DW News",
+        "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "BitGo wins $100M ruling against Galaxy Digital over failed merger"
+      ],
+      "explanation": "Raises risk of direct military conflict between the US and Cuba.",
+      "link": "https://www.youtube.com/watch?v=tCY5CDO6sNo",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Trump Administration Moves To Send Israel Nearly $7 Billion In Arms, Officials Say\"?",
+      "answer": "America",
+      "options": [
+        "Africa",
+        "Sports",
+        "America",
+        "Europe"
+      ],
+      "explanation": "Involves massive military aid to an ally during active regional conflicts.",
+      "link": "https://www.huffpost.com/entry/trump-administration-moves-send-israel-nearly-7-billion-arms_n_6b26ad4be4b01f37956b631c",
       "difficulty": "easy"
     }
   ],
