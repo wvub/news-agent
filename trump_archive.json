@@ -2,6 +2,595 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "ac06010193bc64e02435725d72e8b257",
+   "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Tue, 22 Dec 2026 20:01:27 +0000",
+   "image": "",
+   "summary_short": "Israeli Prime Minister Eisenkot meets Donald Trump in Florida, bypassing the White House for their first official talks.",
+   "why": "Diplomatic meetings involving foreign leaders and US figures shape international alliances and Middle East policy.",
+   "effect": "Israel's political leadership and US foreign policy direction are impacted by this direct dialogue.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "meet",
+    "trump",
+    "foreign",
+    "israel"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.102,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "67570d3a947792da584899504fa2b430",
+   "title": "Jerusalem Daily: French FM visits Gaza crossing",
+   "link": "https://www.youtube.com/shorts/6nSmPNAHJJI",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-22T19:38:49+00:00",
+   "image": "https://i3.ytimg.com/vi/6nSmPNAHJJI/hqdefault.jpg",
+   "summary_short": "[YouTube · Al Jazeera] France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter as Israel continues to rest",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "gaza",
+    "crossing",
+    "daily",
+    "french",
+    "jazeera"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.004,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "3ceee1ff3fe99fa87a2b685dda452e35",
+   "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "NBC News",
+   "published": "Tue, 22 Dec 2026 19:10:58 GMT",
+   "image": "",
+   "summary_short": "Donald Trump announced plans to sell the D.C. Red Cross headquarters to his presidential library foundation.",
+   "why": "Involves presidential real estate transactions and ethics concerns regarding a former US president.",
+   "effect": "Federal property governance and the Trump presidential library foundation are directly involved.",
+   "impact": "🟡 Medium",
+   "category": "Political Ethics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cross",
+    "foundation",
+    "headquarters",
+    "library"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "9b1eeb8a7f27b2847a79e9603b688463",
+   "title": "Israeli PM Eisenkot and President Trump to hold first talks | DW News",
+   "link": "https://www.youtube.com/watch?v=eWlsUGMtrX0",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-22T19:00:34+00:00",
+   "image": "https://i2.ytimg.com/vi/eWlsUGMtrX0/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] Israel's new prime minister, Gadi Eisenkot, is set to hold his first face-to-face talks with US President Donald Trump. The meeting comes at",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "hold",
+    "president",
+    "talks",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.153,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "c3857620ed39f820fafb4ef5b2ac59bc",
+   "title": "Trump says government signed deal to sell Red Cross headquarters to his library foundation",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFJwZzhRUDJFdFkyWW9hMHFSVlFCN3pMWThwbGxxZFRkNVFRLV9maEc2bmtPMzY5N1lRZy05T1cwdTdFSXZ3RW5QRk9IcDVrNUxVQm4xT211RlBrX1NZZGNJLWx2eGJlWFFHb0NkUmhWSThJX2hSSUhiSGVHR3dMTA?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "CBS News",
+   "published": "Tue, 22 Dec 2026 18:48:25 GMT",
+   "image": "",
+   "summary_short": "Donald Trump announced a government deal to sell Red Cross headquarters to his library foundation.",
+   "why": "Raises ethics and governance questions regarding government real estate transactions and presidential library foundations.",
+   "effect": "Public trust and government asset management standards are impacted by the announced sale.",
+   "impact": "🟡 Medium",
+   "category": "Political Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cross",
+    "deal",
+    "foundation",
+    "government",
+    "headquarters"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "bb1cc296054df7635bb941b6e3d551b7",
+   "title": "Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda | BBC News",
+   "link": "https://www.youtube.com/watch?v=EWx1POarkRA",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-22T18:47:23+00:00",
+   "image": "https://i2.ytimg.com/vi/EWx1POarkRA/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News] Israel's new Prime Minister Gadi Eisenkot is in Florida on Tuesday to meet US President Donald Trump for the first time since taking power ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "trump",
+    "agenda",
+    "iran",
+    "meet"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.133,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "b59738a5a7dd4c1c1dbd9c9992f97dcd",
+   "title": "Trump to size up Eisenkot and his staying power at their first meeting",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kV3NyMjR2UG5hWVRCTDVDSl9EYzBvX1F5MzNjWjBwSDRNVUdWR3VGYjRtOWt2NDdwcXV2RTA5WVBYYmtOWHBpLUhDWk5YcTRpcm1Vb3ZYX0tlZk9yaWV4MHZGSWNPa09weHU4YU5qLWlqaWs?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "Axios",
+   "published": "Tue, 22 Dec 2026 17:55:26 GMT",
+   "image": "",
+   "summary_short": "Donald Trump evaluates Israeli Prime Minister Eisenkot and his political durability during their initial meeting.",
+   "why": "US-Israel diplomatic relations and leadership assessments influence ongoing geopolitical strategies.",
+   "effect": "Influences political positioning for both Donald Trump and the Israeli Prime Minister.",
+   "impact": "🟡 Medium",
+   "category": "Political Diplomacy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "meeting",
+    "power",
+    "size",
+    "staying"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "c44a4cdcd0fb391db8ec317ce4475620",
+   "title": "Trump says Red Cross building to become part of White House complex",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Tue, 22 Dec 2026 17:42:26 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/7fa9dff8-f2af-4ed3-ac83-be69140fe87f_efdbfba2.jpg?itok=P8y3T5Uj&v=1797961333",
+   "summary_short": "Donald Trump announced the sale of the Red Cross building to his foundation for a library.",
+   "why": "Involves presidential real estate transactions and public asset management in Washington.",
+   "effect": "US government property management and Donald Trump's post-presidential foundation.",
+   "impact": "🟡 Medium",
+   "category": "Government Property",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cross",
+    "trump",
+    "administration",
+    "american",
+    "building"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.027,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "48d59748c3b5c92bdc4408f7b6dcc35c",
+   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNmNaS0NHYnFkUUZQOTJRV1ZZSWZuMVVJUjB1R2VXWUpyM0hLR3UzYUlBTWY2dWpKMXpfSjBQTFc0ajhkYzQ4SmJ4a0hfaWN6MlBUemYtUE1rUDBXR3h3V0RhR2RjM0dDNWlGQzhqRXlRWEtzRmUwMEFNMktSNm1ucndVX1BTQloyU2Jtclh4MVQ5dWlmbVVjT3BwVFkzS1RETnRYMWVDM1pkOWNfaGFPdmJNV3RaQnZRYTJTR3NpWlRNUQ?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "Ars Technica",
+   "published": "Tue, 22 Dec 2026 17:20:26 GMT",
+   "image": "",
+   "summary_short": "Congress implemented measures making it difficult for the administration to maintain its trade truce with China.",
+   "why": "Congressional actions complicate international trade relations and economic policy regarding China.",
+   "effect": "President Trump and international trade stability face new legislative hurdles from Congress.",
+   "impact": "🔴 High",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "congress",
+    "harder",
+    "keep",
+    "trade"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "53c9fbf8a7ffe5ab10a7e65abe73664d",
+   "title": "Trump bets old laws can contain new AI threats",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFdQZVEwdXZzb3g5ZzZ2TEVvWkQzUTEwaEpXNkZ0Z3Q3SDJaamxxNnFVeEQ0WEQ0TzJqSWVnZVVFSTQ3Y2l6cHJkVjNaaEtkbVRBa0RuNThNdEpjYkN6dG13ZnYza2ZWXzlpNUpQNmJ5Y0R5ckJ0ZmJZM3pOOHIxSg?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "Axios",
+   "published": "Tue, 22 Dec 2026 17:12:01 GMT",
+   "image": "",
+   "summary_short": "Donald Trump's administration relies on traditional legal frameworks to regulate advanced artificial intelligence risks.",
+   "why": "Regulatory approach to artificial intelligence impacts future technology governance and industry standards.",
+   "effect": "Tech companies and policymakers navigate the application of existing laws to emerging AI threats.",
+   "impact": "🟡 Medium",
+   "category": "AI Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bets",
+    "contain",
+    "laws",
+    "threats",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.118,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "216a0f4071006cd4ed48eeef4e441654",
+   "title": "STAT+: Money, access, power: The MEHA summit",
+   "link": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
+   "sector": "Health",
+   "source": "rss",
+   "source_name": "STAT",
+   "published": "Tue, 22 Dec 2026 16:14:29 +0000",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2310429771-1024x576.jpg",
+   "summary_short": "Health stakeholders gathered at a summit to gain influence with RFK Jr. and political leaders.",
+   "why": "Influences health policy discussions involving key political figures.",
+   "effect": "Affects political lobbyists and health policy makers seeking influence.",
+   "impact": "🟡 Medium",
+   "category": "Health Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "stat",
+    "summit",
+    "access",
+    "meha",
+    "money"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.35,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "59d841e44c58baabf513ab3b88cf9961",
+   "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+   "link": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+   "sector": "Health",
+   "source": "rss",
+   "source_name": "STAT",
+   "published": "Tue, 22 Dec 2026 15:52:19 +0000",
+   "image": "https://www.statnews.com/wp-content/uploads/2025/01/STAT-News_ONPOINT-HARLEM_06-1024x576.jpg",
+   "summary_short": "The Justice Department sued a Rhode Island supervised drug consumption site.",
+   "why": "Sets legal precedents for federal authority over harm reduction programs.",
+   "effect": "Affects addiction treatment advocates and supervised consumption sites facing federal lawsuits.",
+   "impact": "🟡 Medium",
+   "category": "Legal Action",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "consumption",
+    "drug",
+    "supervised",
+    "department",
+    "island"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "4b17d928dfa46566876efcf1baea54f4",
+   "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Tue, 22 Dec 2026 10:48:40 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8216x5477+0+0/resize/8216x5477!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F6c%2F1ce4a8eb44bd9479416ebbf20ecf%2Fgettyimages-2310384988.jpg",
+   "summary_short": "Congressional Democrats vowed to block Donald Trump's controversial plan to sell the Red Cross headquarters.",
+   "why": "Incoming congressional leadership challenges a presidential real estate transfer on legality grounds.",
+   "effect": "Democratic lawmakers and the Trump administration prepare for legislative battles over federal property sales.",
+   "impact": "🟡 Medium",
+   "category": "Political Conflict",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "cross",
+    "foundation",
+    "plan",
+    "sell"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.167,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "9b7b11097203056fd98c8021e6f88574",
+   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Tue, 22 Dec 2026 14:07:48 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+   "summary_short": "Israel's new Prime Minister Eisenkot is scheduled to meet Donald Trump in Florida to discuss Iran.",
+   "why": "Shapes bilateral relations and strategic coordination between Israel and the US regarding Iran.",
+   "effect": "Leaders of Israel and the US align on Middle East security policies, directly impacting regional stability.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "agenda",
+    "eisenkot",
+    "high",
+    "iran"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.171,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "759493778b82154fd9ca27043658282c",
+   "title": "Trump urges parents to claim children's accounts as SpaceX gifts stock",
+   "link": "https://www.foxnews.com/video/6410052037112",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Tue, 22 Dec 2026 11:51:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.RBYUW5huNnodaB3BzzLJwg&pid=News",
+   "summary_short": "President Donald Trump urges parents to claim their children's Trump accounts as SpaceX deposits two shares of stock into millions of accounts.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accounts",
+    "trump",
+    "children",
+    "claim",
+    "parents"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "c533d85ac29ad1c5d9421d1da4bb4076",
+   "title": "‘Hasn’t this administration declared victory several times?’ MAGA network host challenges Donald Trump ally over president’s shifting claims about Iran war",
+   "link": "https://www.wonderwall.com/politics/andrew-clyde-president-donald-trump-iran-war-victory-claims/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Tue, 22 Dec 2026 11:25:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.L2Cfm6eRVexjOiWvdydtsA&pid=News",
+   "summary_short": "Donald Trump's latest Iran victory claim was questioned by a MAGA host who pressed Andrew Clyde over the administration's shifting message.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "donald",
+    "host",
+    "iran",
+    "maga"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "946db70aaa99f03b3bfb6908e8749fd8",
+   "title": "Trump, 80, Launches Unhinged Rant Trying to Rewrite History",
+   "link": "https://www.msn.com/en-us/news/news/trump-80-launches-unhinged-rant-trying-to-rewrite-history/ar-AA2k9mhA",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Tue, 22 Dec 2026 11:15:29 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.JJpynZWMqG4L-HnMpRsDPQ&pid=News",
+   "summary_short": "Donald Trump unleashed an unhinged rant on Truth Social on Tuesday in which he attacked the media, insisted the U.S. obtained Greenland, tried to rewrite histor",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "history",
+    "rant",
+    "rewrite",
+    "trump",
+    "unhinged"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.017,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "2023f7d9411168c33da53ed9ce78f352",
+   "title": "Trump taps Jarrod Agen to be the new White House communications director",
+   "link": "https://www.msn.com/en-us/news/other/trump-taps-jarrod-agen-to-be-the-new-white-house-communications-director/ar-AA2k9me8",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico on MSN",
+   "published": "Tue, 22 Dec 2026 11:15:16 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Rc_i2A3B4fuqAVepS-0lvg&pid=News",
+   "summary_short": "He will take over the top communications job from outgoing director Steven Cheung.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "communications",
+    "director",
+    "agen",
+    "house",
+    "jarrod"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.212,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "0388dce32738895b7bc945aba400d598",
+   "title": "Appeals court dismisses Trump administration’s challenge to Alaska Senate election",
+   "link": "https://www.baltimoresun.com/2026/12/22/appeals-court-dismisses-trump-administrations-challenge-to-alaska-senate-election/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Baltimore Sun",
+   "published": "Tue, 22 Dec 2026 11:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ElqodH33fvttCLOZHRz_AA&pid=News",
+   "summary_short": "The Ninth U.S. Circuit Court of Appeals has dismissed the Trump administration’s appeal asking it to block certification of former Democratic Rep. Mary Peltola’",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "alaska",
+    "appeals",
+    "court",
+    "senate"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "e7c2c954848e6b9ff9b1b7c54e716c95",
+   "title": "Bond market WARNS the Fed, Trump calls for lower interest rates",
+   "link": "https://www.msn.com/en-us/news/other/bond-market-warns-the-fed-trump-calls-for-lower-interest-rates/vi-AA2k8HFT",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Tue, 22 Dec 2026 11:01:50 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.2iVSn6j6XUUeS--DJ0hAZA&pid=News",
+   "summary_short": "President Donald Trump pushes the Federal Reserve to lower interest rates to accelerate economic growth. Speaking about the U.S. economy growing at almost 4.4%,",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "rates",
+    "trump",
+    "interest",
+    "lower",
+    "bond"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "5fe936d47a407bb9de737f1c878f2e88",
+   "title": "Trump defends government deal with library that critics call ‘incredibly corrupt’",
+   "link": "https://www.msn.com/en-us/news/other/trump-defends-government-deal-with-library-that-critics-call-incredibly-corrupt/ar-AA2k8Aga",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com on MSN",
+   "published": "Tue, 22 Dec 2026 10:00:33 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.2805241c51466323a1846c79664fb268&pid=News",
+   "summary_short": "The deal sells the Red Cross headquarters to the president's library and museum at a deep discount.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "deal",
+    "library",
+    "call",
+    "corrupt",
+    "critics"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
    "id": "8e0137edb08140e6d3b7dacfd9e253be",
    "title": "SCMP Plus’ year in review 2026",
    "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3378798/scmp-plus-year-review-2026",
@@ -59,6 +648,62 @@
    "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
+   "id": "d6602b5718ebc7f54b54bc9e65e78a36",
+   "title": "Trump administration says it will sell Red Cross headquarters in DC after report the sale is to the president’s library foundation",
+   "link": "https://www.msn.com/en-us/news/news/trump-administration-says-it-will-sell-red-cross-headquarters-in-dc-after-report-the-sale-is-to-the-president-s-library-foundation/ar-AA2k90Ow",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News on MSN",
+   "published": "Tue, 22 Dec 2026 08:43:08 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.8hHqrGFeJ6jSaKF2guGQpA&pid=News",
+   "summary_short": "The Trump administration confirmed Tuesday that it has agreed to sell a square block of historic government buildings near the White House for $25 million follo",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "sale",
+    "sell",
+    "trump",
+    "cross"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.071,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "41ca241feebb1a741e1a4188d4840838",
+   "title": "'Will not stand': Democrats vow to fight Donald Trump's Red Cross building takeover",
+   "link": "https://www.msn.com/en-us/news/other/will-not-stand-democrats-vow-to-fight-donald-trump-s-red-cross-building-takeover/ar-AA2k8sqh",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Tue, 22 Dec 2026 08:31:20 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.vNuW3MZjOtfLdgv0r2V9bQ&pid=News",
+   "summary_short": "The Trump administration reportedly plans to sell the Red Cross headquarters to the Trump library for a fraction of its actual value.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "cross",
+    "building",
+    "democrats",
+    "donald"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
    "id": "e7fdd20bb5a7080e8e8c7df32babe79d",
    "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
    "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
@@ -85,6 +730,118 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "0d6aa5f35ced7785e93643a73a0254f9",
+   "title": "Trump says administration agreed to sell Red Cross HQ to his library for $25 million",
+   "link": "https://www.inquirer.com/politics/nation/red-cross-headquarters-trump-administration-meeting-20261222.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Philadelphia Inquirer",
+   "published": "Tue, 22 Dec 2026 07:16:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.lMtoNV4BSlZDvLCXnYIWaw&pid=News",
+   "summary_short": "Cliff Holtz, president and CEO of the organization, said that the Red Cross had not been consulted and that he saw no legal basis for the sale of the three-buil",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cross",
+    "administration",
+    "agreed",
+    "library",
+    "million"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.038,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "0fc375f6316e072924d1153b527d470a",
+   "title": "SpaceX, Elon Musk add stock to Trump Accounts. Who qualifies in AL",
+   "link": "https://www.detroitnews.com/story/money/2026/12/22/trump-accounts-get-spacex-stock-what-alabama-parents-should-know/93345287007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Detroit News",
+   "published": "Tue, 22 Dec 2026 06:39:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.rtpKE0neaBUNKZRG_9PNrw&pid=News",
+   "summary_short": "Millions of children's Trump Accounts are getting a stock boost from Elon Musk and SpaceX. Find out who qualifies and how to claim an account.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accounts",
+    "elon",
+    "musk",
+    "qualifies",
+    "spacex"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "702eafb2819462aa65d7cda69b6facc0",
+   "title": "Outgoing GOP senator gives blunt advice to Trump: ‘I bit my tongue’",
+   "link": "https://www.al.com/politics/2026/12/outgoing-gop-senator-gives-blunt-advice-to-trump-i-bit-my-tongue.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com",
+   "published": "Tue, 22 Dec 2026 05:03:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.zr9hiA_wTcRE18F-57cISw&pid=News",
+   "summary_short": "Sen. Joni Ernst (R-Iowa) has some advice for Republicans and President Donald Trump in one of her final interviews while in Congress. Ernst, who is retiring, di",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "advice",
+    "trump",
+    "blunt",
+    "ernst",
+    "gives"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "622b859065cc4ea0a66ab20cbe67303c",
+   "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+   "link": "https://www.pressdemocrat.com/2026/12/22/appeals-court-trump-administration-lawsuit-alaska-senate/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Press Democrat",
+   "published": "Tue, 22 Dec 2026 04:17:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.4vlPCitw0PY36Jq6443gyQ&pid=News",
+   "summary_short": "JUNEAU, Alaska (AP) — A federal appeals court has dismissed a Trump administration lawsuit that sought to halt certification of Democrat Mary Peltola’s win in A",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "alaska",
+    "administration",
+    "appeals",
+    "court",
+    "lawsuit"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.8,
+   "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
    "id": "5297017c66b0e4a23b936f3b22746148",
@@ -199,6 +956,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "d101cf4d4097986dfc3638aec61f4ea0",
+   "title": "Zelenskyy announces upcoming call with Trump and is hopeful regarding ceasefire",
+   "link": "https://www.msn.com/en-us/news/other/zelenskyy-announces-upcoming-call-with-trump-and-is-hopeful-regarding-ceasefire/ar-AA2k8aSj",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Ukrainska Pravda on MSN",
+   "published": "Tue, 22 Dec 2026 03:11:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.x3NMyDuYYWeqcyqm-l0XHA&pid=News",
+   "summary_short": "President Volodymyr Zelenskyy has said he will speak with Donald Trump on 23 December about a multi-stage Christmas and New Year ceasefire and air defence.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "trump",
+    "zelenskyy",
+    "announces",
+    "call"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
    "id": "a09b1630088a81716aea26bafac4e842",
@@ -765,6 +1551,34 @@
    "first_seen": "2026-12-21T22:10:57+00:00"
   },
   {
+   "id": "eb2966bbb5e845020c3cf23ab2b1c76f",
+   "title": "Trump administration agrees to sell Red Cross buildings to president's library in $25M deal sparking backlash",
+   "link": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News",
+   "published": "Mon, 21 Dec 2026 19:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nvCvXGm8CN06RpS1rEqgqA&pid=News",
+   "summary_short": "The GSA has agreed to sell a city block containing the historic headquarters of the American Red Cross to President Donald Trump’s presidential library foundati",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cross",
+    "library",
+    "president",
+    "sell",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
    "id": "e244efc2e21ffd7874c22a79d7f0c632",
    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
@@ -849,6 +1663,34 @@
    "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
+   "id": "03b227760609ebe81c437d37e721dee1",
+   "title": "Trump administration proposes subsidy for married stay-at-home parents",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-proposes-subsidy-for-married-stay-at-home-parents/ar-AA2k4qRt",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Mon, 21 Dec 2026 17:15:16 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.y2dSgD6JnoLfwQPNP_ElVw&pid=News",
+   "summary_short": "The Trump administration plans to make families with a stay-at-home parent newly eligible for a $9,000-per-child government subsidy – a controversial initiative",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "stay-at-home",
+    "subsidy",
+    "trump",
+    "married"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.312,
+   "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
    "id": "2a8a17fbe0c7b27200c1cd6373925940",
    "title": "Red Cross surprised by Trump administration plans to sell its historic headquarters building",
    "link": "https://www.politico.com/news/2026/12/21/red-cross-trump-headquarters-building-01223727",
@@ -903,6 +1745,35 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.118,
    "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "2b708d7446f6953ea919a7a31a62e768",
+   "title": "Melania Trump’s Adviser Advocates for Her to Receive Nobel Peace Prize in 2027 After Localized Ukraine War Ceasefire",
+   "link": "https://www.msn.com/en-ca/news/other/melania-trump-s-adviser-advocates-for-her-to-receive-nobel-peace-prize-in-2027-after-localized-ukraine-war-ceasefire/ar-AA2k4Jf4",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "People on MSN",
+   "published": "Mon, 21 Dec 2026 16:07:03 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.kopq9RzbUwhZPb99wPrmGg&pid=News",
+   "summary_short": "“The first lady is obviously very consequential when it comes to diplomacy, specifically when it relates to issues of peace,” said Marc Beckman ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "peace",
+    "adviser",
+    "advocates",
+    "ceasefire",
+    "localized"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.225,
+   "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
    "id": "e696493177849370627af328f75d469a",
@@ -1353,34 +2224,6 @@
    "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
-   "id": "a9ec3a90c4fe6f0272f8cda525aa9708",
-   "title": "Trump administration wants to pay some parents to stay at home with their children",
-   "link": "https://apnews.com/article/trump-rfk-parents-children-stay-at-home-cc65ab91d5a98112304d3a59cb67aa22",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Associated Press News",
-   "published": "Mon, 21 Dec 2026 10:35:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.INHfO5CajcBf3vVF2NWdvQ&pid=News",
-   "summary_short": "The Trump administration proposed a new policy to pay federal subsidies to some stay-at-home parents.",
-   "why": "Proposes a significant shift in federal family support and childcare policy.",
-   "effect": "Affects parents, low-income families, and federal childcare program recipients.",
-   "impact": "🟡 Medium",
-   "category": "Social Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "parents",
-    "administration",
-    "children",
-    "home",
-    "stay"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.3,
-   "first_seen": "2026-12-21T22:10:57+00:00"
-  },
-  {
    "id": "b781b2893cc27a17534fa9dc3013fca0",
    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
    "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
@@ -1606,6 +2449,34 @@
    "first_seen": "2026-12-21T09:05:59+00:00"
   },
   {
+   "id": "a9ec3a90c4fe6f0272f8cda525aa9708",
+   "title": "Trump administration wants to pay some parents to stay at home with their children",
+   "link": "https://apnews.com/article/trump-rfk-parents-children-stay-at-home-cc65ab91d5a98112304d3a59cb67aa22",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Mon, 21 Dec 2026 07:24:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.62xQ3uLK_O880kFdrWfjeA&pid=News",
+   "summary_short": "WASHINGTON (AP) — The Trump administration wants to allow married couples with one stay-at-home parent to collect childcare assistance, proposing to overhaul a ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "trump",
+    "wants",
+    "children",
+    "home"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
    "id": "d3a88b871a94e54b2d575db0a01c062b",
    "title": "Trump administration wants to pay some parents to stay home with kids",
    "link": "https://www.deseret.com/politics/2026/12/21/trump-administration-wants-to-pay-parents-to-stay-home-with-their-kids/",
@@ -1660,6 +2531,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.1,
    "first_seen": "2026-12-21T09:05:59+00:00"
+  },
+  {
+   "id": "314ec7cebb075eb7d8febb4c64153c7e",
+   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+   "link": "https://www.pressdemocrat.com/2026/12/21/trump-accounts-spacex-stock/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Press Democrat",
+   "published": "Mon, 21 Dec 2026 05:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.gdGULYQroCAFcl8gXAmAzg&pid=News",
+   "summary_short": "WASHINGTON (AP) — Two shares of SpaceX stock arrived Monday in the Trump Accounts of millions of American children, President Donald Trump announced at Mar-a-La",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "spacex",
+    "trump",
+    "accounts",
+    "children",
+    "millions"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
    "id": "e3220028ce4de59090c4b3db4716a313",

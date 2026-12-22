@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-22T09:08:56+00:00",
-  "total_articles": 216,
-  "disputed_articles": 0,
+  "generated_at": "2026-12-22T20:34:08+00:00",
+  "total_articles": 218,
+  "disputed_articles": 3,
   "api_enabled": false,
-  "disputed_items": []
+  "disputed_items": [
+    {
+      "title": "CDC releases a measles-response plan, but it's short on specifics",
+      "topic": "vaccination",
+      "source": "rss",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+      "fact_checks": []
+    },
+    {
+      "title": "Moderna is this year’s top stock. Here’s what next for its personalized cancer vaccine.",
+      "topic": "vaccine",
+      "source": "rss",
+      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "fact_checks": []
+    },
+    {
+      "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+      "topic": "vaccines",
+      "source": "rss",
+      "link": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+      "fact_checks": []
+    }
+  ]
 }
