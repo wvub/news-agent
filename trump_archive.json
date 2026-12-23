@@ -2,6 +2,433 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "7f40fcd1a2ed25923c1e3479b2eeff41",
+   "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts",
+   "link": "https://www.youtube.com/shorts/PQ86CoW2_60",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-23T07:53:00+00:00",
+   "image": "https://i1.ytimg.com/vi/PQ86CoW2_60/hqdefault.jpg",
+   "summary_short": "[YouTube · Al Jazeera] Israel’s new PM Gadi Eisenkot had his first meeting with US President Donald Trump in Florida, where the two appeared to be aligned on st",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "iran",
+    "meeting",
+    "trump",
+    "aljazeera"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.106,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "cf1da5d01894ec973c7e9d29dfdd4918",
+   "title": "Trump and Israel's Eisenkot discuss Iran, Gaza and future US military aid",
+   "link": "https://www.youtube.com/shorts/pONcCgOccNo",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-23T07:09:57+00:00",
+   "image": "https://i1.ytimg.com/vi/pONcCgOccNo/hqdefault.jpg",
+   "summary_short": "[YouTube · Al Jazeera] US President Donald Trump has met new Israeli PM Gadi Eisenkot at Mar‑a‑Lago to discuss Iran, Gaza and future US backing for Israel. Trum",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "gaza",
+    "iran",
+    "israel",
+    "trump",
+    "discuss"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.027,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "7ac01e37971ea278a16ab15af73845af",
+   "title": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
+   "link": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/",
+   "sector": "Entertainment",
+   "source": "rss",
+   "source_name": "Variety",
+   "published": "Wed, 23 Dec 2026 06:34:32 +0000",
+   "image": "https://variety.com/wp-content/uploads/2026/12/The-U.S.-Hosts-The-G20-Leaders-Summit-In-Doral-Florida-CinemaCon-2015-CinemaCon-And-Warner-Bros.-Pictures-Present-The-Legend-Of-Cinema-Luncheon-A-Salute-To-Clint-Eastwood-1000.jpg",
+   "summary_short": "Donald Trump paid tribute to Clint Eastwood by sharing a clip of his 2012 convention speech.",
+   "why": "A political figure reacts to the death of a prominent cultural icon.",
+   "effect": "Followers of Donald Trump and cinema fans observe the social media tribute.",
+   "impact": "🟢 Low",
+   "category": "Celebrity Tribute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eastwood",
+    "chair",
+    "clint",
+    "donald",
+    "empty"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.152,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "a0aa3c167e37fc628d880d072bc82d5e",
+   "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTdWNGhJYjFkZnRHUm9LUldfY2Q3QlZMajlkUmZoRnNudHJJWGI1eEt1QUZXOTdOMzFsVHZ3ZTcyVmlub3BHS05UcGxvczZwNVlGc09LQi1jT0JaaTI5ejZfS2RfUWd2NzJYVEQtRktBckhuZEI2SW5yUVFSLTdBbmttamRNUnhC?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "The New York Times",
+   "published": "Wed, 23 Dec 2026 06:16:00 GMT",
+   "image": "",
+   "summary_short": "Following a meeting with Israel's leader, Trump warned Iran to behave while denying immediate plans for military action.",
+   "why": "Signals US stance on Middle Eastern security and regional deterrence.",
+   "effect": "Affects Iran's diplomatic calculus and Israel's security planning.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "behave",
+    "eisenkot",
+    "iran",
+    "israel",
+    "meeting"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "f0b081353e0a3a81520a0e73e1d424d4",
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Wed, 23 Dec 2026 06:15:28 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "summary_short": "New Israeli Prime Minister Eisenkot met with Trump, who confirmed no immediate military plans against Iran.",
+   "why": "Highlights international alliances and strategic decisions regarding Iran.",
+   "effect": "Affects US-Israel relations and regional stability in the Middle East.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "meeting",
+    "trump",
+    "action",
+    "eisenkot",
+    "immediate"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.231,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "1f01cbd713f4f2b00a26815668855497",
+   "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 23 Dec 2026 01:11:14 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg",
+   "summary_short": "Trump stated after meeting Israeli Prime Minister Gadi Eisenkot that there is no immediate plan for military action against Iran.",
+   "why": "Reduces immediate geopolitical tensions and war risks in the Middle East.",
+   "effect": "Affects regional stability and US-Iran diplomatic or military posture.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "action",
+    "eisenkot",
+    "iran",
+    "trump",
+    "immediate"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.082,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "8d190eb5f82ccf4ebf286ce0525ac9b6",
+   "title": "New Israeli PM Eisenkot meets Trump for the first time | BBC News",
+   "link": "https://www.youtube.com/watch?v=L2BOJRhae_o",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-23T03:14:54+00:00",
+   "image": "https://i1.ytimg.com/vi/L2BOJRhae_o/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News] President Donald Trump says the US and Israel have no immediate plans to restart the war with Iran, after the president's first face-to-fac",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "israel",
+    "israeli",
+    "president",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.155,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "a21266a7f38ea32b1570885b34f646af",
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Wed, 23 Dec 2026 03:11:07 GMT",
+   "image": "",
+   "summary_short": "Trump stated there is no immediate plan for new military action against Iran following discussions with Israeli officials.",
+   "why": "Reduces immediate fears of a major military escalation in the Middle East.",
+   "effect": "Global oil markets and international security, by calming investor and geopolitical anxieties.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "trump",
+    "action",
+    "immediate",
+    "military"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.105,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "01d11d4d684ef1f480af0b5f18dd765a",
+   "title": "Trump confirms deal to sell historic American Red Cross HQ to his library foundation | BBC News",
+   "link": "https://www.youtube.com/watch?v=8Jlg24GBWPQ",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-23T01:20:20+00:00",
+   "image": "https://i1.ytimg.com/vi/8Jlg24GBWPQ/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News] US President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the T",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "foundation",
+    "sell",
+    "american",
+    "cross"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.047,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "3626187f430a026d6c94420f5b805d43",
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Wed, 23 Dec 2026 01:08:35 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+   "summary_short": "Trump confirmed a deal to sell a historic property near the White House to his library foundation, drawing criticism over valuation.",
+   "why": "Involves presidential property transactions and ethics concerns surrounding government assets.",
+   "effect": "Affects public trust in the administration and presidential library foundation operations.",
+   "impact": "🟡 Medium",
+   "category": "Political Ethics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "confirms",
+    "deal",
+    "foundation",
+    "historic"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.02,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "03799beaee4168e353bfc7b169d4b624",
+   "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVc1VnFTbEM4VHlGUzZuNnZvalN2Wk9yR25nLXBGWkJ6a2hSa05IYXFuSTdyQkRXQlBJQWNtUk5wUWU1WTdxLTVvMkZDWHIwM2Zjd19odHBiQzZ4dW1LQ1c4Mm84S2RhRGd6Mk9meHhEclpFUldLSkJOVkZmSjJJdEJENjRPaFlBd2d4cDFMR0tUSjJWaWZGUUx6YTVFUdIBpAFBVV95cUxNWjg0RThDSTN0MUx6SDZTN2Fadnk0ZzRKZjFpRTVyR3NiRE5pS3J4M1hPLVBZMXk3bS14NndyaDZCMkc4V3V4UFVnVTk5b0RfdVB1dDlSWnYyODl1cjNKYTQtMlVJVVFXTGF5M0szNmFTVzZoUHZ1V0F1ZnJCbUFjS1hfbzFYcDB3V0pmenFJa2F2cGZhRjJtbzEyUTFqMWJNa01tSw?oc=5",
+   "sector": "India",
+   "source": "google_news",
+   "source_name": "The Hindu",
+   "published": "Wed, 23 Dec 2026 00:58:44 GMT",
+   "image": "",
+   "summary_short": "Trump met with Israeli PM Eisenkot, stating there are no immediate plans for military action against Iran.",
+   "why": "International security policy update impacting global stability.",
+   "effect": "Affects geopolitical relations between the US, Israel, and Iran.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "action",
+    "eisenkot",
+    "immediate",
+    "iran",
+    "israel"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.045,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "e352aec77c2e1c68e20b7a4fa6d2d949",
+   "title": "Savannah Chrisley Telling Donald Trump ‘I Actually Love You’ at Mar-a-Lago Raises Eyebrows",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/savannah-chrisley-telling-donald-trump-080935890.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Wed, 23 Dec 2026 00:09:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.shWaSo4mI0MIPieaadoDZg&pid=News",
+   "summary_short": "A presidential event about children’s investment accounts became celebrity news on December 21, when Savannah Chrisley openly shared her affection for Donald Tr",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chrisley",
+    "donald",
+    "mar-a-lago",
+    "savannah",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "ccd6a81925eae0ba04aff92165a0680e",
+   "title": "Trump downplays immediate Cuba operation",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Politico",
+   "published": "Tue, 22 Dec 2026 23:50:00 GMT",
+   "image": "",
+   "summary_short": "Trump downplayed the likelihood of an immediate military or political operation targeting Cuba.",
+   "why": "Signals a cautious foreign policy approach toward Cuba.",
+   "effect": "U.S.-Cuba diplomatic relations and regional stability, by lowering immediate tensions.",
+   "impact": "🟢 Low",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "downplays",
+    "immediate",
+    "operation",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "07a3dceae911d2261c25df87de060cc0",
+   "title": "Israel's Eisenkot meets Trump for first talks",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-meets-trump-first-talks",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Tue, 22 Dec 2026 22:40:57 +0000",
+   "image": "",
+   "summary_short": "Israel's Prime Minister Gadi Eisenkot held his first talks with US President Donald Trump.",
+   "why": "Sets the strategic diplomatic tone between the US and Israel's new leader.",
+   "effect": "Both nations align on regional security strategies regarding Iran.",
+   "impact": "🔴 High",
+   "category": "International Diplomacy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "trump",
+    "israel",
+    "talks",
+    "meets"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.187,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "9ca82d3a4b3b1122aaa74e4457b55cd8",
+   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Tue, 22 Dec 2026 22:17:03 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
+   "summary_short": "New Israeli Prime Minister Eisenkot met with Donald Trump in Florida to discuss Iran.",
+   "why": "Establishes diplomatic ties and strategic alignment between new Israeli leadership and the US.",
+   "effect": "Israeli and US administrations coordinate foreign policy, heavily focusing on Iran.",
+   "impact": "🔴 High",
+   "category": "International Diplomacy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "agenda",
+    "eisenkot",
+    "high",
+    "iran"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.171,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
    "id": "ac06010193bc64e02435725d72e8b257",
    "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
@@ -255,6 +682,34 @@
    "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
+   "id": "96aa6fa113c9c9e87fab6e28d7a96acf",
+   "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb3FfNTZfN2g4ZlNLN1NOdXRkd1NaQmQ4TXZVVFA1OHlfczN4ZW9qX0V2M2hLUWZCbDZnUlJNbndzZ1IyYWZkMUtENXRNQ3NYNkxteTdVbm5tWmFrVGZaaENvOHhTWkFxUDFNMHlQUVFPc201WG9ZaVJkOHFtOGRjLUl2ZEgxa3liVGZ0RFU0cUdXaXhYanc4VHh0S2pmSVQwU1RZYWlPcmhKOWVqaW0yUkFQMkxMb0xjLTFoX2FjV1hydlcwbVJJUXQxVnpPQkx1YWdERA?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "PBS",
+   "published": "Tue, 22 Dec 2026 17:18:34 GMT",
+   "image": "",
+   "summary_short": "Trump announced his library foundation is purchasing the Red Cross headquarters for a White House expansion.",
+   "why": "Involves real estate acquisition for a presidential expansion project.",
+   "effect": "The White House and the American Red Cross, altering local infrastructure plans.",
+   "impact": "🟢 Low",
+   "category": "White House",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "buying",
+    "cross",
+    "expansion",
+    "foundation",
+    "headquarters"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
    "id": "53c9fbf8a7ffe5ab10a7e65abe73664d",
    "title": "Trump bets old laws can contain new AI threats",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFdQZVEwdXZzb3g5ZzZ2TEVvWkQzUTEwaEpXNkZ0Z3Q3SDJaamxxNnFVeEQ0WEQ0TzJqSWVnZVVFSTQ3Y2l6cHJkVjNaaEtkbVRBa0RuNThNdEpjYkN6dG13ZnYza2ZWXzlpNUpQNmJ5Y0R5ckJ0ZmJZM3pOOHIxSg?oc=5",
@@ -281,6 +736,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.118,
    "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "493f788979ee0b152251386fcd6dd3e2",
+   "title": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees",
+   "link": "https://www.dailynews.com/2026/12/22/us-somalis/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Daily News",
+   "published": "Tue, 22 Dec 2026 16:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.MwEwH9c-5V7uEQh_bPjG_w&pid=News",
+   "summary_short": "BOSTON (AP) — Several refugee organizations filed a lawsuit late Tuesday challenging plans by the Trump administration to deport thousands of Somali refugees.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "challenging",
+    "deport",
+    "lawsuit",
+    "refugees"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.175,
+   "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
    "id": "216a0f4071006cd4ed48eeef4e441654",
@@ -395,6 +878,90 @@
    "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
+   "id": "7655b7ea8542d06e4cf979b9ee64a5cf",
+   "title": "Donald Trump Declares ‘I Only Win’ As He Lashes Out At Critics While Revisiting Republican Election Setbacks",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-declares-i-only-win-as-he-lashes-out-at-critics-while-revisiting-republican-election-setbacks/ar-AA2k8Ik4",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Tue, 22 Dec 2026 13:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.fMwSUyY7-YdTU_iwZ6sulA&pid=News",
+   "summary_short": "Donald Trump isn’t letting last month’s election losses have the final word! The President took another swipe at his media […] ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "election",
+    "trump",
+    "critics",
+    "declares"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "fe53c338a3db7721042fd8569db8ceb3",
+   "title": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
+   "link": "https://www.cbc.ca/news/world/white-house-red-cross-building-sale-9.7471311?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Tue, 22 Dec 2026 07:37:29 EST",
+   "image": "https://i.cbc.ca/ais/cc9dc7bf-1471-4bbc-a9eb-d22015f9befc,1797939342383/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C352%2C4746%2C2669%29%3B",
+   "summary_short": "Democrats are outraged by the Trump administration's plan to sell the Red Cross building for a library.",
+   "why": "Concerns public asset sales and presidential library funding transparency.",
+   "effect": "Democrats and critics question the legality and ethics of the Red Cross building sale.",
+   "impact": "🟡 Medium",
+   "category": "Political Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cross",
+    "library",
+    "sell",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.129,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "a5e588e0d5786a2a6de309e853fc9a38",
+   "title": "Donald Trump Sparks Fresh Health Fears After 'Dozy Don' Appears to Fall Asleep During Televised Event",
+   "link": "https://radaronline.com/p/donald-trump-appears-to-fall-asleep-during-televised-event/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Radar Online",
+   "published": "Tue, 22 Dec 2026 12:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0HyQEggNvI1YucSaBLQm3g&pid=News",
+   "summary_short": "Donald Trump has been caught on camera appearing to doze off yet again during an event at Mar-A-Lago, sparking fresh fears for the president's health.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "event",
+    "fears",
+    "fresh",
+    "health"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
    "id": "759493778b82154fd9ca27043658282c",
    "title": "Trump urges parents to claim children's accounts as SpaceX gifts stock",
    "link": "https://www.foxnews.com/video/6410052037112",
@@ -421,6 +988,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "74293a5f245d0275032974db8768beac",
+   "title": "Sid Rosenberg rips into JD Vance and Donald Trump Jr.",
+   "link": "https://www.msn.com/en-us/news/other/sid-rosenberg-rips-into-jd-vance-and-donald-trump-jr/ar-AA2k9tTp",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Tue, 22 Dec 2026 11:41:59 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.EF5L6oEtZPgtoXSs0OFs2Q&pid=News",
+   "summary_short": "President Donald Trump’s male MAGA crush dealt a crushing blow to his own vice president and his eldest son. Sid Rosenberg, the conservative radio host Trump is",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "rosenberg",
+    "president",
+    "rips"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
    "id": "c533d85ac29ad1c5d9421d1da4bb4076",
@@ -563,6 +1158,34 @@
    "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
+   "id": "daa03876628c5623fdf2cc98df986c42",
+   "title": "Trump administration yanks $340 million from Denver’s South Platte restoration — sending the money to Florida",
+   "link": "https://www.denverpost.com/2026/12/22/trump-south-platte-river-funding-rescinded/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Denver Post",
+   "published": "Tue, 22 Dec 2026 10:25:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.6YcXTgZlrE6lnCUSbNCikw&pid=News",
+   "summary_short": "The Trump administration has taken back hundreds of millions of dollars earmarked for Denver’s South Platte River and reallocated the money to a project in Flor",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "denver",
+    "florida",
+    "money",
+    "platte"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
    "id": "5fe936d47a407bb9de737f1c878f2e88",
    "title": "Trump defends government deal with library that critics call ‘incredibly corrupt’",
    "link": "https://www.msn.com/en-us/news/other/trump-defends-government-deal-with-library-that-critics-call-incredibly-corrupt/ar-AA2k8Aga",
@@ -589,6 +1212,34 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.125,
    "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "201a50046c32abdad03a8033889aa45d",
+   "title": "Donald Trump’s Administration’s Proposed $9,000 Benefit For Stay-At-Home Parents Comes With Exceptions",
+   "link": "https://www.msn.com/en-us/money/government-support-and-welfare/donald-trump-s-administration-s-proposed-9-000-benefit-for-stay-at-home-parents-comes-with-exceptions/ar-AA2k8LJa",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Tue, 22 Dec 2026 09:15:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.JlmiHJpFhSWLJNDaxALTTw&pid=News",
+   "summary_short": "Donald Trump’s administration is proposing a new financial incentive that could put as much as $9,000 per child into the […] ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "donald",
+    "trump",
+    "benefit",
+    "comes"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.112,
+   "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
    "id": "8e0137edb08140e6d3b7dacfd9e253be",
@@ -704,6 +1355,34 @@
    "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
+   "id": "43e71cf7d601e05fb4743b4c54e0440a",
+   "title": "'Will not stand': Democrats vow to fight Donald Trump's Red Cross building takeover",
+   "link": "https://www.msn.com/en-us/news/other/will-not-stand-democrats-vow-to-fight-donald-trumps-red-cross-building-takeover/ar-AA2k8sqh",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Tue, 22 Dec 2026 08:31:20 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.vNuW3MZjOtfLdgv0r2V9bQ&pid=News",
+   "summary_short": "The Trump administration reportedly plans to sell the Red Cross headquarters to the Trump library for a fraction of its actual value.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "cross",
+    "building",
+    "democrats",
+    "donald"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
    "id": "e7fdd20bb5a7080e8e8c7df32babe79d",
    "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
    "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
@@ -760,6 +1439,35 @@
    "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
+   "id": "a2c502171704116b67e1f9c75a944dcc",
+   "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Guardian",
+   "published": "Tue, 22 Dec 2026 06:51:00 GMT",
+   "image": "",
+   "summary_short": "Thousands have been killed since Trump administration and Israel launched war on Iran in February ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "call",
+    "congress",
+    "democrats",
+    "handling"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
    "id": "0fc375f6316e072924d1153b527d470a",
    "title": "SpaceX, Elon Musk add stock to Trump Accounts. Who qualifies in AL",
    "link": "https://www.detroitnews.com/story/money/2026/12/22/trump-accounts-get-spacex-stock-what-alabama-parents-should-know/93345287007/",
@@ -786,6 +1494,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "c203d83517825f96eef7637544e0d03b",
+   "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+   "link": "https://www.ocregister.com/2026/12/22/appeals-court-trump-administration-lawsuit-alaska-senate/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Orange County Register",
+   "published": "Tue, 22 Dec 2026 06:29:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.OReDmolMhP4at18C5bVLlQ&pid=News",
+   "summary_short": "JUNEAU, Alaska (AP) — A federal appeals court has dismissed a Trump administration lawsuit that sought to halt certification of Democrat Mary Peltola’s win in A",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "alaska",
+    "administration",
+    "appeals",
+    "court",
+    "lawsuit"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.8,
+   "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
    "id": "702eafb2819462aa65d7cda69b6facc0",
@@ -842,6 +1578,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.8,
    "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "3233d27cc127c8514858764137babe11",
+   "title": "President Donald Trump due to meet with new Israeli leader in Florida, and other Mideast news",
+   "link": "https://www.chicagotribune.com/2026/12/22/donald-trump-gadi-eisenkot-mideast-news/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Chicago Tribune",
+   "published": "Tue, 22 Dec 2026 04:13:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT._WAyhYFwPvT4yWAAQb_SFg&pid=News",
+   "summary_short": "Israel’s new prime minister, Gadi Eisenkot, will meet with President Donald Trump for the first time in Florida on Tuesday, in a short visit to discuss security",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "florida",
+    "meet",
+    "president",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.045,
+   "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
    "id": "5297017c66b0e4a23b936f3b22746148",
@@ -1013,6 +1777,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "3e7d7f08cdd137a00feea1866356a2fc",
+   "title": "Trump’s Devoted Aide Natalie Harp Reportedly Showing No Signs Of Taking A Christmas Break Despite $45,000 ‘Cash Gift For The Holidays’",
+   "link": "https://www.msn.com/en-us/news/other/trump-s-devoted-aide-natalie-harp-reportedly-showing-no-signs-of-taking-a-christmas-break-despite-45000-cash-gift-for-the-holidays/ar-AA2k7ekr",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Tue, 22 Dec 2026 02:45:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.27353d2e24c3a02cd7f908838e6ef707&pid=News",
+   "summary_short": "Will Donald Trump‘s loyal aide Natalie Harp be getting some time to herself this Christmas? The president’s executive assistant was […] ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "aide",
+    "christmas",
+    "harp",
+    "natalie",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.333,
+   "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
    "id": "2a8171d9baad4699dee57cad3686dc5c",
@@ -1663,6 +2455,34 @@
    "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
+   "id": "9392465894bd9d5d354ad8a3c84dbd18",
+   "title": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash",
+   "link": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News",
+   "published": "Mon, 21 Dec 2026 17:41:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nvCvXGm8CN06RpS1rEqgqA&pid=News",
+   "summary_short": "The GSA has agreed to sell a city block containing the historic headquarters of the American Red Cross to President Donald Trump’s presidential library foundati",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cross",
+    "library",
+    "president",
+    "sell",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
    "id": "03b227760609ebe81c437d37e721dee1",
    "title": "Trump administration proposes subsidy for married stay-at-home parents",
    "link": "https://www.msn.com/en-us/news/other/trump-administration-proposes-subsidy-for-married-stay-at-home-parents/ar-AA2k4qRt",
@@ -2196,6 +3016,34 @@
    "first_seen": "2026-12-21T22:10:57+00:00"
   },
   {
+   "id": "45aa63f91a1895811c0b7adfa8a963a6",
+   "title": "Trump administration wants to pay some parents to stay at home with their children",
+   "link": "https://www.chicagotribune.com/2026/12/21/trump-pay-parents-stay-home/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Chicago Tribune",
+   "published": "Mon, 21 Dec 2026 10:56:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.oXO-DiJqbKLhNQ1cezEJmw&pid=News",
+   "summary_short": "The Trump administration wants to allow married couples with one stay-at-home parent to collect childcare assistance, proposing to overhaul a program that has l",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "parents",
+    "trump",
+    "wants",
+    "children"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
    "id": "1f2c18285ddb8e1b08af9f070162a965",
    "title": "Donald Trump loses another White House spokesman following former Press Secretary Karoline Leavitt's departure as turnover continues under new Chief of Staff Stephen Miller ...",
    "link": "https://www.wonderwall.com/politics/donald-trump-loses-another-white-house-spokesman-after-press-secretary-karoline-leavitt-departure-staff-turnover-continues-under-chief-staff-stephen-miller-chapter-close-davis-ingle/",
@@ -2316,11 +3164,11 @@
    "source_name": "Wonderwall",
    "published": "Mon, 21 Dec 2026 09:10:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.BkDK3jtoyGxUEX5i0Rg40g&pid=News",
-   "summary_short": "Republican senators warned Donald Trump that losing Senate control could block key cabinet replacements.",
-   "why": "Exposes legislative hurdles that could disrupt the incoming administration's cabinet appointments.",
-   "effect": "Affects Donald Trump's administration plans and Senate confirmation strategies.",
+   "summary_short": "Republican senators warned Donald Trump that losing Senate control could prevent him from replacing Pete Hegseth and Howard Lutnick.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
    "impact": "🟡 Medium",
-   "category": "US Politics",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],
@@ -2475,6 +3323,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.15,
    "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "f54f198dc6fcbcc936c2fef5fdead546",
+   "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
+   "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Mon, 21 Dec 2026 07:12:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ZSYVIeg1eNYMMEbJ3LbKXQ&pid=News",
+   "summary_short": "The rules, a priority for Vice President JD Vance, will use a fund for low-income working parents. They will also cut off American children with immigrant paren",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "parents",
+    "administration",
+    "married",
+    "paying",
+    "proposes"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
    "id": "d3a88b871a94e54b2d575db0a01c062b",
@@ -2821,11 +3697,11 @@
    "source_name": "CBS News on MSN",
    "published": "Sun, 20 Dec 2026 16:27:00 GMT",
    "image": "http://www.bing.com/th?id=ORMS.c54877c76be3001c701dd141f7c0adac&pid=News",
-   "summary_short": "The federal government is launching an online tool for post-marriage name changes to eliminate in-person visits.",
-   "why": "Improves administrative efficiency for citizens updating marriage name changes.",
-   "effect": "American citizens streamlining administrative paperwork online.",
-   "impact": "🟢 Low",
-   "category": "Government Service",
+   "summary_short": "The federal government on Monday will launch an online starting point for name changes with the goal of ending in-person visits to the Social Security office.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],
@@ -3578,12 +4454,12 @@
    "source": "rss",
    "source_name": "Newsweek on MSN",
    "published": "Sun, 20 Dec 2026 02:00:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.Ts5AGKLv8FobppmnaIDG9A&pid=News",
-   "summary_short": "State-by-state mapping shows a decline in Donald Trump's approval ratings within traditional Republican strongholds.",
-   "why": "Polling trends across states affect future political leverage and party strategy.",
-   "effect": "Voters and political strategists analyze changing state-level support for Donald Trump.",
+   "image": "http://www.bing.com/th?id=ORMS.895406e74934a5cedc78ef4da1e2952b&pid=News",
+   "summary_short": "The president's support has fallen in Republican strongholds, raising questions about his influence heading into 2028.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
    "impact": "🟡 Medium",
-   "category": "Political Polling",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],

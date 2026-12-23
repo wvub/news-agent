@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"US Congress passes AI chip export restrictions in wake of Nvidia scandal\"?",
-      "answer": "World",
+      "question": "Which sector does this story belong to: \"Source of Mers virus cases in China remains unexplained\"?",
+      "answer": "Asia",
       "options": [
-        "Health",
-        "Markets",
-        "World",
-        "Science"
+        "Asia",
+        "Tech/AI",
+        "Sports",
+        "Crypto"
       ],
-      "explanation": "Restricts global AI trade and technology sharing, provoking countermeasures from major powers.",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "explanation": "Unexplained virus outbreaks pose global health security risks if not properly contained.",
+      "link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
       "difficulty": "easy"
     },
     {
       "question": "Which of these was a World headline today?",
-      "answer": "Israeli strikes in Gaza kill at least seven, health officials say | BBC News",
+      "answer": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "options": [
-        "Boston College men’s hockey team suspended for two weeks following report of fall hazing incident",
-        "Less diligence, smaller stakes — how VC has changed in the last decade",
-        "Israeli strikes in Gaza kill at least seven, health officials say | BBC News",
-        "Indonesians promised jobs in Russia ended up fighting in Ukraine | DW News"
+        "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+        "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "Nike Weighed Cutting Ties With LeBron James Over Rival Youth Basketball League",
+        "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96"
       ],
-      "explanation": "Ongoing civilian casualties amid high-stakes international diplomacy.",
-      "link": "https://www.youtube.com/watch?v=4bToPScwQqY",
+      "explanation": "Highlights international alliances and strategic decisions regarding Iran.",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Iraq's Kataib Hezbollah accuses US, Israel of killing four of its members\"?",
-      "answer": "Middle East",
+      "question": "Which sector does this story belong to: \"Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96\"?",
+      "answer": "Entertainment",
       "options": [
-        "World",
-        "America",
+        "Sports",
+        "Europe",
         "Tech/AI",
-        "Middle East"
+        "Entertainment"
       ],
-      "explanation": "Escalates regional tensions and risks direct military confrontation involving US forces in Iraq.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members",
+      "explanation": "The death of a legendary, globally renowned actor and director marks the end of an era.",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Europe headline today?",
-      "answer": "Cuba defiant in face of US intervention threats | DW News",
+      "question": "Which of these was a America headline today?",
+      "answer": "Trump administration offering to pay stay-at-home parents in new proposal",
       "options": [
-        "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
-        "Cuba defiant in face of US intervention threats | DW News",
-        "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "BitGo wins $100M ruling against Galaxy Digital over failed merger"
+        "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
+        "Here’s what happened in crypto today",
+        "Trump administration offering to pay stay-at-home parents in new proposal",
+        "NCAA Clears Path for Arizona’s RJ Godfrey to Play"
       ],
-      "explanation": "Raises risk of direct military conflict between the US and Cuba.",
-      "link": "https://www.youtube.com/watch?v=tCY5CDO6sNo",
+      "explanation": "A federal childcare subsidy proposal directly affects millions of families and government spending.",
+      "link": "https://www.msn.com/en-us/news/other/trump-administration-offering-to-pay-stay-at-home-parents-in-new-proposal/ar-AA2k4G6t",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Trump Administration Moves To Send Israel Nearly $7 Billion In Arms, Officials Say\"?",
-      "answer": "America",
+      "question": "Which sector does this story belong to: \"As famine looms, the people of the world's youngest nation are losing hope\"?",
+      "answer": "World",
       "options": [
-        "Africa",
-        "Sports",
-        "America",
-        "Europe"
+        "World",
+        "Science",
+        "Markets",
+        "Middle East"
       ],
-      "explanation": "Involves massive military aid to an ally during active regional conflicts.",
-      "link": "https://www.huffpost.com/entry/trump-administration-moves-send-israel-nearly-7-billion-arms_n_6b26ad4be4b01f37956b631c",
+      "explanation": "Severe humanitarian crisis threatens millions with starvation and loss of essential healthcare.",
+      "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
       "difficulty": "easy"
     }
   ],
