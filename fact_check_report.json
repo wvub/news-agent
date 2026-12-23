@@ -1,21 +1,35 @@
 {
-  "generated_at": "2026-12-23T09:01:23+00:00",
-  "total_articles": 219,
-  "disputed_articles": 2,
+  "generated_at": "2026-12-23T20:05:01+00:00",
+  "total_articles": 224,
+  "disputed_articles": 4,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "CDC releases a measles-response plan, but it's short on specifics",
-      "topic": "vaccination",
+      "title": "Camp dels Ninots reveals how European ecosystems changed during a period of global warming 4.5 million years ago",
+      "topic": "global warming",
       "source": "rss",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+      "link": "https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html",
       "fact_checks": []
     },
     {
-      "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
-      "topic": "vaccines",
+      "title": "New vaccine tested in mice may prevent stomach cancer",
+      "topic": "vaccine",
       "source": "rss",
-      "link": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+      "link": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
+      "fact_checks": []
+    },
+    {
+      "title": "Your kid's photo could become an AI deepfake | DW News",
+      "topic": "deepfake",
+      "source": "youtube",
+      "link": "https://www.youtube.com/shorts/G9GIacONo0U",
+      "fact_checks": []
+    },
+    {
+      "title": "Fact check: Viral AI Christmas ho-ho-hoaxes | DW News",
+      "topic": "fact check",
+      "source": "youtube",
+      "link": "https://www.youtube.com/shorts/1mSMSVTzjcU",
       "fact_checks": []
     }
   ]

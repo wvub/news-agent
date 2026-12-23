@@ -2,6 +2,597 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "93c876f3a669095b489e33f7ae9a028d",
+   "title": "Trump says Eisenkot is ‘like Netanyahu’ on Iran",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-eisenkot-netanyahu-iran",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Wed, 23 Dec 2026 19:55:36 +0000",
+   "image": "https://www.middleeasteye.net/sites/default/files/AFP__20261223__E39P4EG__v3__HighRes__NewIsraeliPmEisenkotToMeetTrump.jpg",
+   "summary_short": "Donald Trump compared Gadi Eisenkot to Netanyahu regarding Iran.",
+   "why": "Involves major geopolitical leaders discussing Iran policy.",
+   "effect": "Middle Eastern stability and US-Iran diplomatic posture.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "eisenkot",
+    "trump",
+    "netanyahu",
+    "adding"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "3786779918c0dd664d6ba75dee15b962",
+   "title": "Trump lauds Clint Eastwood's conservative politics after actor's death",
+   "link": "https://www.channelnewsasia.com/world/trump-lauds-clint-eastwoods-conservative-politics-after-actors-death-6734811",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "CNA",
+   "published": "Thu, 24 Dec 2026 03:33:14 +0800",
+   "image": "https://dam.mediacorp.sg/image/upload/s--nXlMSCeK--/c_crop,h_1125,w_1999,x_1,y_94/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/ap22031641300301.jpg?itok=At-3qvUQ",
+   "summary_short": "Donald Trump praised the late actor Clint Eastwood for his conservative politics and rejection of political correctness.",
+   "why": "Celebrity commentary and political opinions have minimal lasting policy impact.",
+   "effect": "Public discourse on political correctness is highlighted through high-profile commentary.",
+   "impact": "🟢 Low",
+   "category": "Politics & Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "actor",
+    "trump",
+    "clint",
+    "conservative",
+    "death"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "2e2541f2e365e85ffd4dbdddb3251aa6",
+   "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "Axios",
+   "published": "Wed, 23 Dec 2026 19:19:17 GMT",
+   "image": "",
+   "summary_short": "President Zelensky states he warned Donald Trump hours before a massive Russian military attack.",
+   "why": "Direct communication between international leaders highlights high-stakes wartime intelligence sharing.",
+   "effect": "Ukraine and U.S. relations and awareness of Russian military aggression are highlighted.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "attack",
+    "exclusive",
+    "hours",
+    "massive",
+    "russian"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "f5e9931f6c3fb39f8acb801c0bd066a5",
+   "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "WSJ",
+   "published": "Wed, 23 Dec 2026 19:12:00 GMT",
+   "image": "",
+   "summary_short": "The Nasdaq slipped following hot inflation readings and political uncertainty over a chip bill.",
+   "why": "Influences investor sentiment and tech stock valuations.",
+   "effect": "Nasdaq investors and technology sector stocks.",
+   "impact": "🟡 Medium",
+   "category": "Market Crash",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "casts",
+    "chip",
+    "inflation",
+    "market"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "134a96db536fa8e35fbe45da94ca9779",
+   "title": "Federal judge pauses Trump administration’s plan to deport Somali refugees",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTU1qZXNuQVZKZEVldzRPcWhJWWZwTlV6ZW9jck5DU0xRVnNjeGNGYk5UQ2N4amxibGQ2OGZWODk4TldGRXBOYlpydjNTcllHZnFva3o3el9QTTkweFNTVGZVY0xnanNvWVB1bnJpVnRTOWRMYldEaVRiRXVFMFY1T1R0X2Q2em9idWpyWFpfMERjemtsMUl30gGcAUFVX3lxTFBZaGZXTVkzdUNlSFlxS2xCQzR5V0lmR0FEV1ZMNlRtQ2xlS1hGOGVnQmVCZ0NGUlA2MjdEeVdDV1lxRXJsaVRhYkpmeWhWOUlGbmphLUFUN2RfV0VkVEdlbXFrVkU0Vjl1NUt0aDQyQzR1YndkQm12MDZITm1kdUhIc094R18wWVMzek5kcXZHbll4YllXSl8yT1NfWQ?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The Hill",
+   "published": "Wed, 23 Dec 2026 18:40:00 GMT",
+   "image": "",
+   "summary_short": "A federal judge has issued a temporary pause on the Trump administration's plan to deport Somali refugees.",
+   "why": "Temporarily halts a controversial immigration policy affecting Somali refugees in the US.",
+   "effect": "Somali refugees avoid immediate deportation while legal challenges against the administration proceed.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "deport",
+    "federal",
+    "judge",
+    "pauses"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "65befde4b00cfb35420f67ddaa2934e4",
+   "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "AP News",
+   "published": "Wed, 23 Dec 2026 17:59:00 GMT",
+   "image": "",
+   "summary_short": "UAE investors are pulling their stakes from a crypto firm linked to the Trump family.",
+   "why": "Shifts in venture capital backing for politically linked digital assets.",
+   "effect": "The Trump family-linked crypto firm and UAE investors.",
+   "impact": "🟢 Low",
+   "category": "Crypto Investment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "crypto",
+    "family-linked",
+    "firm",
+    "investors",
+    "pulling"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "2d3620b0404853f90b881d703a1a2c41",
+   "title": "Trump praises Clint Eastwood for ‘spewing Conservative thought’ in second tribute post to Oscar winner",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSThOVkNMMElmRDNUelNsd25mTXZaZVhfbGFjZHhDOVpDTWNNV0tqa0FIVjhJUk5ZSXpRR21IODh5MUI3am4wTTlHUC1PT1d2RVMzZnAxSUtMYTViM3VaRlNmNjdaYk1NdGU1WlBFQU55dzNQdUo0blpacXNCSUJ5VzZxTVByd1hRenBnSUZmV1lMZU9fVnBac3phcXR5RFFyUVoxOUdqcW5MU1dKaDZhNnR2ZjYyODA0X3RYcjVqbkY?oc=5",
+   "sector": "Entertainment",
+   "source": "google_news",
+   "source_name": "The Independent",
+   "published": "Wed, 23 Dec 2026 17:00:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump praised Clint Eastwood in a social media post for supporting conservative viewpoints.",
+   "why": "Reflects political commentary on cultural figures.",
+   "effect": "Affects public perception of Clint Eastwood and Donald Trump's media messaging.",
+   "impact": "🟢 Low",
+   "category": "Political Commentary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "clint",
+    "conservative",
+    "eastwood",
+    "oscar",
+    "post"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "cb7f0be4b4f411e6de9e318c415febdd",
+   "title": "Mute beside Trump, voluble in Hebrew soon after: Eisenkot’s baffling, costly misjudgment",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY1BrbUN4cmJhZXFON2RaVmRSWkhwY1VWdERpZFFiMDZGbElkcEk1U1JPZXRqejd5SEZPWllTMGdKcmpqOExtTGZWbXlZRTVBamRVVUdwUTFvYnd0bHVqVnpwdnhXR2NaMmV5WVBiam1nVlRReURsQndfemJ3Y2JTbzZ0TkJqSXRHV2pPQmxvaENndkhWUFdDazlMNnItUFNUazZFaWIzOGNzVUVfNENHVmdMNnNJQdIBuwFBVV95cUxQY0FuVE1FYTlMS2xrMXZQSDJsTV84OW1jNHdlbF9nVkV6RzhuUHBmWF9tWm5BN1ZLWEpBVm5JMG9FWi1TV3dIRnpUdm8tcTNJNHA3dHZWZ0d1cVF0d2Y1ZDFRYkE4YXNUWm9rM05FdXVDT0R4cmtad2xIZ2NQOFJaaEVCaDJLeURSYl92cF9scG5CSE52TEJfVzVBRE5ReFF0aXNGb1ZWXy04b2UwSkRXeHlTbmZsTk1zY0pN?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "The Times of Israel",
+   "published": "Wed, 23 Dec 2026 15:44:38 GMT",
+   "image": "",
+   "summary_short": "Gadi Eisenkot faces criticism and analysis over his contrasting public statements in English and Hebrew.",
+   "why": "Political missteps and communication strategies by officials impact diplomatic perceptions.",
+   "effect": "Gadi Eisenkot faces scrutiny over his public communication strategy following a meeting.",
+   "impact": "🟢 Low",
+   "category": "Political Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "baffling",
+    "beside",
+    "costly",
+    "eisenkot",
+    "hebrew"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "f0b081353e0a3a81520a0e73e1d424d4",
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Wed, 23 Dec 2026 15:26:37 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "summary_short": "New Israeli Prime Minister Eisenkot met with Trump, who confirmed no immediate military plans against Iran.",
+   "why": "Highlights international alliances and strategic decisions regarding Iran.",
+   "effect": "Affects US-Israel relations and regional stability in the Middle East.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "meeting",
+    "trump",
+    "action",
+    "eisenkot",
+    "immediate"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.231,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "db663be540e3e18bbf32b1c7a7aa0b70",
+   "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 23 Dec 2026 10:15:40 -0500",
+   "image": "",
+   "summary_short": "Investigative reporter Julie K. Brown discusses the Epstein Files Transparency Act II and new scrutiny facing political figures.",
+   "why": "Revives high-profile political and criminal scrutiny surrounding Jeffrey Epstein and political figures.",
+   "effect": "Public awareness and political scrutiny regarding past sex trafficking networks and leadership are heightened.",
+   "impact": "🟡 Medium",
+   "category": "Political Scandal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "broke",
+    "discusses",
+    "files",
+    "reporter"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.029,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "62f2ab13142b42872b002a34f47602ba",
+   "title": "Can Israel's new PM Eisenkot match Netanyahu's influence over Trump? | DW News",
+   "link": "https://www.youtube.com/watch?v=UOXc_3qoV0o",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-23T13:45:50+00:00",
+   "image": "https://i2.ytimg.com/vi/UOXc_3qoV0o/hqdefault.jpg",
+   "summary_short": "Israel's new Prime Minister Gadi Eisenkot meets Donald Trump, raising questions about future bilateral relations and regional policies.",
+   "why": "US-Israel relations, billions in military aid, and Middle East policy could shift under new leadership.",
+   "effect": "Affects diplomatic ties between the US and Israel as a new prime minister meets Donald Trump.",
+   "impact": "🔴 High",
+   "category": "Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "trump",
+    "dwnews",
+    "israel",
+    "netanyahu"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.159,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "3367f8f79dbc9a7436951953072f0b6f",
+   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 23 Dec 2026 07:14:37 -0500",
+   "image": "",
+   "summary_short": "Trump and Eisenkot signal a cautious approach toward Iran as a winter storm complicates holiday travel.",
+   "why": "Shifts in U.S.-Israel policy regarding Iran and potential holiday travel disruptions affect millions.",
+   "effect": "Travelers face severe delays while geopolitical dynamics in the Middle East evolve.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "travel",
+    "trump",
+    "approach",
+    "expect"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.099,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "2f6ad4689706bffc133cf7c60c997dda",
+   "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+   "link": "https://www.twincities.com/2026/12/23/judge-halts-somali-refugee-deportations/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Pioneer Press",
+   "published": "Wed, 23 Dec 2026 11:48:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.tqAVpBrTAfylDhm8h7Y4pg&pid=News",
+   "summary_short": "A federal judge blocked the Trump administration's attempt to terminate Temporary Protected Status for Somali refugees. The ruling halts the planned deportations of thousands of long-term residents.",
+   "why": "It prevents the immediate deportation of thousands of Somali refugees holding Temporary Protected Status.",
+   "effect": "Affects Somali TPS holders facing deportation and tests presidential executive authority over immigration.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "deport",
+    "federal",
+    "halts",
+    "judge"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "23187aff4fdea8a4f4b3a389ecfb5961",
+   "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+   "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+   "sector": "Crypto",
+   "source": "rss",
+   "source_name": "Decrypt",
+   "published": "Wed, 23 Dec 2026 11:38:12 +0000",
+   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/11/world-liberty-financial-wlfi-trump-decrypt-style-gID_7.jpg",
+   "summary_short": "An Emirati royal transferred a large stake in a Trump-backed crypto project to a Democratic-linked trust.",
+   "why": "Involves high-profile political figures and significant financial transactions in crypto ventures.",
+   "effect": "World Liberty Financial and political stakeholders scrutinized over financial disclosures.",
+   "impact": "🟡 Medium",
+   "category": "Political Scandal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "stake",
+    "away",
+    "emirati",
+    "financial",
+    "gives"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "59a37d01f3e5e015b8b32188670edc95",
+   "title": "Dems offer rare praise of Musk’s generous Christmastime gift to children’s Trump accounts",
+   "link": "https://www.foxnews.com/politics/dems-offer-rare-praise-musks-generous-christmastime-gift-childrens-trump-accounts",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Wed, 23 Dec 2026 11:38:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Y0p2QFxGgEVDLOYo2En-yw&pid=News",
+   "summary_short": "Elon Musk's stock donation drives record claims for Trump accounts, earning rare praise from Democrats.",
+   "why": "High-profile financial gift creates massive engagement and unexpected bipartisan agreement.",
+   "effect": "Affects children's accounts and public relations for both Elon Musk and Donald Trump.",
+   "impact": "🟡 Medium",
+   "category": "Political Philanthropy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accounts",
+    "musk",
+    "praise",
+    "rare",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "4fe3919363129259c0eacd95567b1093",
+   "title": "Was Clint Eastwood a Trump supporter? He called 2012 RNC speech 'silly'",
+   "link": "https://www.usatoday.com/story/news/politics/2026/12/23/donald-trump-clint-eastwood/93359287007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "USA TODAY",
+   "published": "Wed, 23 Dec 2026 11:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jKEuv2UtO1XT5JuKYobsqw&pid=News",
+   "summary_short": "Following Clint Eastwood's death at 96, Donald Trump shared archival footage of the actor's past political speeches.",
+   "why": "Celebrity obituary and political legacy discourse.",
+   "effect": "Affects public discourse surrounding the late actor Clint Eastwood and political alignments.",
+   "impact": "🟢 Low",
+   "category": "Celebrity Death",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eastwood",
+    "clint",
+    "trump",
+    "called",
+    "silly"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.5,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "3e92798e586aa1e32d04ecceaf4b31e1",
+   "title": "\"Trump doesn't do strategy\" - John Bolton claims analysts and world leaders are wasting their time trying to figure out POTUS' strategy",
+   "link": "https://www.primetimer.com/news/trump-doesnt-do-strategy-john-bolton-claims-analysts-and-world-leaders-are-wasting-their-time-trying-to-figure-out-potus-strategy",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Wed, 23 Dec 2026 11:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ySwZdzIWmHTfpiPFKwyaTQ&pid=News",
+   "summary_short": "Former official John Bolton claims analysts waste time trying to find a strategic rationale in Donald Trump's actions.",
+   "why": "External analysis of presidential decision-making by a former official.",
+   "effect": "Affects diplomatic and political analysis regarding how foreign leaders interpret US leadership.",
+   "impact": "🟢 Low",
+   "category": "Political Analysis",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "strategy",
+    "bolton",
+    "john",
+    "trump",
+    "analysts"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "55eabc77eba1da5f9ec634a7080196a6",
+   "title": "Trump Slammed For ‘Zero Respect’ Clint Eastwood Tribute After Posting Clip Critics Say Was ‘Last Thing’ Icon Wanted Seen",
+   "link": "https://theblast.com/904948/trump-zero-respect-clint-eastwood-tribute/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast",
+   "published": "Wed, 23 Dec 2026 10:15:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.6dU5bdfC9n1nx2L-xKF3fg&pid=News",
+   "summary_short": "Donald Trump faces public backlash for sharing a controversial video clip as a tribute to Clint Eastwood.",
+   "why": "Media controversy over a political figure's tribute choice.",
+   "effect": "Affects public perception of Donald Trump following criticism over his social media post.",
+   "impact": "🟢 Low",
+   "category": "Political Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "clint",
+    "clip",
+    "eastwood",
+    "tribute",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.35,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "0b9cdab8892b46a8dedc5ade3dd11f0a",
+   "title": "Donald Trump turns Clint Eastwood’s death into a political jab at Barack Obama as actor’s past endorsement of Mike Bloomberg resurfaces",
+   "link": "https://www.wonderwall.com/politics/donald-trump-clint-eastwood-death-barack-obama-political-jab/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Wed, 23 Dec 2026 09:57:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.flvAdH0x0rjuxpwh_pJCHg&pid=News",
+   "summary_short": "Donald Trump used Clint Eastwood's passing to post critical clips targeting former President Barack Obama.",
+   "why": "Political commentary capitalizing on a celebrity's death for partisan messaging.",
+   "effect": "Affects political discourse by reigniting past political debates involving public figures.",
+   "impact": "🟢 Low",
+   "category": "Political Commentary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "actor",
+    "barack",
+    "clint",
+    "death",
+    "donald"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "1bb247ef189c49296f7fc65353d63bd7",
+   "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 23 Dec 2026 04:41:29 -0500",
+   "image": "",
+   "summary_short": "Former U.S. ambassador Daniel Shapiro discusses the implications of Israeli Prime Minister Gadi Eisenkot's meeting with Trump.",
+   "why": "High-level diplomatic meetings shape future U.S.-Israel relations and Middle East strategies.",
+   "effect": "Policy analysts and diplomats evaluate the strategic outcomes of the Mar-a-Lago meeting.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ambassador",
+    "eisenkot",
+    "former",
+    "gadi",
+    "israel"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.045,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "80f6edd07a073ca9697b36735e9f018c",
+   "title": "Republican senator who voted to confirm Pete Hegseth calls the defense secretary a 'poor reflection' on Donald Trump, urges the president to replace him: 'He needs to make some ...",
+   "link": "https://www.wonderwall.com/politics/republican-senator-joni-ernst-voted-confirm-pete-hegseth-defense-secretary-poor-reflection-donald-trump-president-replace-needs-make-hard-decisions/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Wed, 23 Dec 2026 08:10:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.p2Bz04i2xOPiQtGZ2cB2rw&pid=News",
+   "summary_short": "Republican Senator Joni Ernst criticized Defense Secretary Pete Hegseth's leadership, urging Donald Trump to make a replacement.",
+   "why": "Questions the competence of a high-ranking cabinet member and highlights Republican friction.",
+   "effect": "Affects the political standing of Defense Secretary Pete Hegseth and his relationship with the Senate.",
+   "impact": "🟡 Medium",
+   "category": "Cabinet Scandal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "calls",
+    "confirm",
+    "defense",
+    "donald",
+    "hegseth"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.4,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
    "id": "7f40fcd1a2ed25923c1e3479b2eeff41",
    "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts",
    "link": "https://www.youtube.com/shorts/PQ86CoW2_60",
@@ -60,6 +651,62 @@
    "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
+   "id": "96fe4addfc458db7f39a19831ad387dc",
+   "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
+   "link": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Wed, 23 Dec 2026 07:08:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.9xcibcSzWvq2-LY4au1wGA&pid=News",
+   "summary_short": "The Senate confirms several Trump nominees ahead of a shift in congressional control taking effect in January.",
+   "why": "Crucial political shift as the Senate races to confirm remaining nominees before a change in power.",
+   "effect": "Affects the final administrative and judicial appointments of Donald Trump's presidency.",
+   "impact": "🔴 High",
+   "category": "Government Appointments",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "confirmed",
+    "nominees",
+    "senate",
+    "slew",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "eec86747877e54f4966941188b26a765",
+   "title": "Donald Trump’s MAGA Favorite Spots a Problem With JD Vance & Don Jr.’s Plan",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-maga-favorite-spots-150004538.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Wed, 23 Dec 2026 07:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.qD2UsJbAZTEdXQr8Q-_rvw&pid=News",
+   "summary_short": "A favored conservative radio host pointed out flaws in the political messaging of JD Vance and Donald Trump Jr.",
+   "why": "Highlights ideological critiques within right-wing political circles.",
+   "effect": "Affects the public standing of prominent MAGA figures like JD Vance and Donald Trump Jr.",
+   "impact": "🟢 Low",
+   "category": "Conservative Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "vance",
+    "favorite",
+    "maga"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
    "id": "7ac01e37971ea278a16ab15af73845af",
    "title": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
    "link": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/",
@@ -114,35 +761,6 @@
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
-   "first_seen": "2026-12-23T09:00:25+00:00"
-  },
-  {
-   "id": "f0b081353e0a3a81520a0e73e1d424d4",
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "sector": "World",
-   "source": "rss",
-   "source_name": "BBC",
-   "published": "Wed, 23 Dec 2026 06:15:28 GMT",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
-   "summary_short": "New Israeli Prime Minister Eisenkot met with Trump, who confirmed no immediate military plans against Iran.",
-   "why": "Highlights international alliances and strategic decisions regarding Iran.",
-   "effect": "Affects US-Israel relations and regional stability in the Middle East.",
-   "impact": "🔴 High",
-   "category": "Geopolitical Tension",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "meeting",
-    "trump",
-    "action",
-    "eisenkot",
-    "immediate"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.231,
    "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
@@ -850,6 +1468,34 @@
    "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
+   "id": "da1f8c0cb470127b1b4e03567a96f2c9",
+   "title": "Advocates file lawsuit challenging Trump administration's plan to deport Somali refugees",
+   "link": "https://www.msn.com/en-us/news/other/advocates-file-lawsuit-challenging-trump-administration-s-plan-to-deport-somali-refugees/ar-AA2k935s",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Tue, 22 Dec 2026 15:28:15 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.RuIVk0uMOo7-Ff6OyNBSWQ&pid=News",
+   "summary_short": "Advocates filed a lawsuit in Boston challenging the Trump administration's plan to deport Somali refugees lacking permanent residency. The suit follows a determination by the State Department regarding their legal status.",
+   "why": "Legal challenges seek to block deportation policies targeting thousands of non-permanent Somali residents.",
+   "effect": "Affects Somali immigrants, civil rights legal organizations, and federal immigration enforcement agencies.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Lawsuit",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "lawsuit",
+    "administration",
+    "advocates",
+    "challenging",
+    "deport"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
    "id": "9b7b11097203056fd98c8021e6f88574",
    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
@@ -998,11 +1644,11 @@
    "source_name": "The Daily Beast on MSN",
    "published": "Tue, 22 Dec 2026 11:41:59 GMT",
    "image": "http://www.bing.com/th?id=ONUT.EF5L6oEtZPgtoXSs0OFs2Q&pid=News",
-   "summary_short": "President Donald Trump’s male MAGA crush dealt a crushing blow to his own vice president and his eldest son. Sid Rosenberg, the conservative radio host Trump is",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Conservative radio host Sid Rosenberg publicly criticized JD Vance and Donald Trump Jr. over recent speeches.",
+   "why": "Internal political disputes among conservative media personalities and administration figures.",
+   "effect": "Affects internal political alignments within the MAGA movement.",
+   "impact": "🟢 Low",
+   "category": "Political Infighting",
    "topics": [
     "Donald Trump"
    ],
@@ -1166,11 +1812,11 @@
    "source_name": "The Denver Post",
    "published": "Tue, 22 Dec 2026 10:25:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.6YcXTgZlrE6lnCUSbNCikw&pid=News",
-   "summary_short": "The Trump administration has taken back hundreds of millions of dollars earmarked for Denver’s South Platte River and reallocated the money to a project in Flor",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "The Trump administration redirected $340 million previously allocated for Denver's South Platte River restoration to a project in Florida. Colorado federal lawmakers raised objections following the announcement.",
+   "why": "Reallocating $340 million halts a major municipal restoration project and impacts regional flood infrastructure.",
+   "effect": "Affects Denver infrastructure planners, local river ecosystems, and recipient projects in Florida.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Federal Spending",
    "topics": [
     "Donald Trump"
    ],
@@ -1447,11 +2093,11 @@
    "source_name": "The Guardian",
    "published": "Tue, 22 Dec 2026 06:51:00 GMT",
    "image": "",
-   "summary_short": "Thousands have been killed since Trump administration and Israel launched war on Iran in February ...",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "Congressional Democrats called on Pete Hegseth to testify regarding the administration's military campaign against Iran. The request follows reports of extensive casualties since operations commenced in February.",
+   "why": "Congressional oversight of a lethal military campaign could challenge executive war powers and leadership.",
+   "effect": "Affects Pete Hegseth, the Department of Defense, congressional committees, and Middle East operations.",
+   "impact": "🔴 High",
+   "category": "Congressional Oversight",
    "topics": [
     "War",
     "Donald Trump"
@@ -1504,11 +2150,11 @@
    "source_name": "Orange County Register",
    "published": "Tue, 22 Dec 2026 06:29:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.OReDmolMhP4at18C5bVLlQ&pid=News",
-   "summary_short": "JUNEAU, Alaska (AP) — A federal appeals court has dismissed a Trump administration lawsuit that sought to halt certification of Democrat Mary Peltola’s win in A",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "A federal appeals court dismissed a Trump administration lawsuit seeking to block certification of Democrat Mary Peltola's win in the Alaska U.S. Senate race. The ruling clears the path for her to take office.",
+   "why": "The decision cements the outcome of a contested U.S. Senate race and maintains the legislative balance.",
+   "effect": "Affects Mary Peltola, the Alaska electorate, and the partisan composition of the U.S. Senate.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Election Law",
    "topics": [
     "Donald Trump"
    ],
@@ -2267,10 +2913,10 @@
    "source_name": "The Washington Post on MSN",
    "published": "Mon, 21 Dec 2026 20:14:57 GMT",
    "image": "http://www.bing.com/th?id=ONUT.7LTu0g3QOhrPA0UhDmzIGw&pid=News",
-   "summary_short": "The Trump administration agreed to sell the Red Cross headquarters property to the president's library foundation.",
-   "why": "Involves the transfer of historic real estate near the White House to a presidential foundation.",
-   "effect": "The Red Cross headquarters property is slated for sale to President Trump's library foundation.",
-   "impact": "🟡 Medium",
+   "summary_short": "The Trump administration signed a contract selling the American Red Cross headquarters to Donald Trump's presidential library foundation for $25 million. The property occupies a full city block near the White House.",
+   "why": "The deal involves prime federal-adjacent real estate sold to a private presidential foundation.",
+   "effect": "Affects the Red Cross, the Trump presidential library foundation, and Washington D.C. urban property management.",
+   "impact": "🟢 Low",
    "category": "Government Property",
    "topics": [
     "Donald Trump"
@@ -2407,11 +3053,11 @@
    "source_name": "The Daily Beast on MSN",
    "published": "Mon, 21 Dec 2026 18:03:33 GMT",
    "image": "http://www.bing.com/th?id=ONUT.oL2rtzucES2ikaAkVd5zlA&pid=News",
-   "summary_short": "President Donald Trump's hairstyle drew attention during his stay at his Florida estate.",
-   "why": "It concerns minor public observations of a political figure's personal appearance.",
-   "effect": "President Donald Trump's appearance draws media commentary.",
+   "summary_short": "Media outlets comment on Donald Trump's changing hairstyle while spending the holidays in Florida.",
+   "why": "Trivial media focus on a prominent political figure's personal appearance.",
+   "effect": "Affects media coverage and public amusement regarding the president's appearance.",
    "impact": "🟢 Low",
-   "category": "Political Culture",
+   "category": "Media Gossip",
    "topics": [
     "Donald Trump"
    ],
@@ -2481,34 +3127,6 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-23T09:00:25+00:00"
-  },
-  {
-   "id": "03b227760609ebe81c437d37e721dee1",
-   "title": "Trump administration proposes subsidy for married stay-at-home parents",
-   "link": "https://www.msn.com/en-us/news/other/trump-administration-proposes-subsidy-for-married-stay-at-home-parents/ar-AA2k4qRt",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "CNN on MSN",
-   "published": "Mon, 21 Dec 2026 17:15:16 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.y2dSgD6JnoLfwQPNP_ElVw&pid=News",
-   "summary_short": "The Trump administration plans to make families with a stay-at-home parent newly eligible for a $9,000-per-child government subsidy – a controversial initiative",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "stay-at-home",
-    "subsidy",
-    "trump",
-    "married"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.312,
-   "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
    "id": "2a8a17fbe0c7b27200c1cd6373925940",
@@ -2706,6 +3324,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.118,
    "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "03b227760609ebe81c437d37e721dee1",
+   "title": "Trump administration proposes subsidy for married stay-at-home parents",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-proposes-subsidy-for-married-stay-at-home-parents/ar-AA2k4qRt",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Mon, 21 Dec 2026 14:38:20 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.801cfcbd15c6db70e2279353603b3dd0&pid=News",
+   "summary_short": "The Trump administration proposed a $9,000-per-child subsidy aimed at supporting married stay-at-home parents. The measure is part of a broader policy initiative championed by Vice President JD Vance.",
+   "why": "A proposed $9,000-per-child subsidy would reshape federal welfare, tax policy, and family economic structures.",
+   "effect": "Affects millions of American families with stay-at-home parents and federal childcare budget allocations.",
+   "impact": "🔴 High",
+   "category": "Family Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "stay-at-home",
+    "subsidy",
+    "trump",
+    "married"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.312,
+   "first_seen": "2026-12-22T20:33:31+00:00"
   },
   {
    "id": "b9cb7cc538d5aa346e4a2d44745ec623",
@@ -2912,11 +3558,11 @@
    "source_name": "CBS News on MSN",
    "published": "Mon, 21 Dec 2026 12:00:43 GMT",
    "image": "http://www.bing.com/th?id=ORMS.0a541e8b6cf5031e2c3b61b9bb64bfc7&pid=News",
-   "summary_short": "HHS proposed subsidies for stay-at-home families while cutting off childcare benefits for some immigrant families.",
-   "why": "Alters federal welfare eligibility and family subsidies.",
-   "effect": "Affects stay-at-home families and certain immigrant populations losing childcare benefits.",
-   "impact": "🟡 Medium",
-   "category": "Federal Policy",
+   "summary_short": "A proposed Health and Human Services rule would extend subsidies to stay-at-home parents while ending childcare benefits for certain immigrant families. The initiative shifts funding priorities within federal welfare programs.",
+   "why": "The rule reallocates childcare funds to stay-at-home parents while excluding immigrant families.",
+   "effect": "Affects stay-at-home households positively while reducing childcare assistance for immigrant families.",
+   "impact": "🔴 High",
+   "category": "Welfare Policy",
    "topics": [
     "Donald Trump"
    ],
@@ -3042,6 +3688,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.15,
    "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "370bd73b3978a8f733ec3dc754319add",
+   "title": "Trump administration wants to pay some parents to stay at home with their children",
+   "link": "https://www.msn.com/en-us/lifestyle/other/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/ar-AA2k4bRs",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Mon, 21 Dec 2026 10:56:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.qa07othAM6stpR04tovT3g&pid=News",
+   "summary_short": "The Trump administration introduced proposals to financially compensate parents who choose to remain at home with their children. The plan seeks to promote marriage and higher birth rates nationwide.",
+   "why": "It represents a major federal shift toward pronatalist policy aimed at altering national demographics.",
+   "effect": "Affects working parents, stay-at-home households, and public childcare expenditure frameworks.",
+   "impact": "🔴 High",
+   "category": "Social Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "children",
+    "home",
+    "parents",
+    "stay"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.233,
+   "first_seen": "2026-12-23T20:04:41+00:00"
   },
   {
    "id": "1f2c18285ddb8e1b08af9f070162a965",
@@ -3333,11 +4007,11 @@
    "source_name": "The New York Times",
    "published": "Mon, 21 Dec 2026 07:12:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.ZSYVIeg1eNYMMEbJ3LbKXQ&pid=News",
-   "summary_short": "The rules, a priority for Vice President JD Vance, will use a fund for low-income working parents. They will also cut off American children with immigrant paren",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
+   "summary_short": "The Trump administration proposed redirecting low-income childcare funds toward married stay-at-home parents while stripping benefits from citizen children with immigrant parents. The proposal aligns with priorities championed by Vice President JD Vance.",
+   "why": "Shifting low-income working funds to married households fundamentally alters federal safety-net distribution.",
+   "effect": "Affects low-income working parents, stay-at-home couples, and children of immigrant parents.",
+   "impact": "🔴 High",
+   "category": "Welfare Reform",
    "topics": [
     "Donald Trump"
    ],
