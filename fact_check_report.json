@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-24T09:00:03+00:00",
+  "generated_at": "2026-12-24T20:04:43+00:00",
   "total_articles": 228,
-  "disputed_articles": 2,
+  "disputed_articles": 0,
   "api_enabled": false,
-  "disputed_items": [
-    {
-      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-      "topic": "climate change",
-      "source": "rss",
-      "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-      "fact_checks": []
-    },
-    {
-      "title": "New vaccine tested in mice may prevent stomach cancer",
-      "topic": "vaccine",
-      "source": "rss",
-      "link": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
-      "fact_checks": []
-    }
-  ]
+  "disputed_items": []
 }

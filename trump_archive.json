@@ -2,6 +2,371 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "8b6a9418eef7f017c43549856da1858d",
+   "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+   "link": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Thu, 24 Dec 2026 19:17:56 +0000",
+   "image": "",
+   "summary_short": "Critics have expressed skepticism regarding the Trump administration's transparency on UFO disclosure standards.",
+   "why": "Raises questions about government transparency and political motivations behind intelligence disclosures.",
+   "effect": "Affects public trust in the Trump administration's handling of UFO reports.",
+   "impact": "🟢 Low",
+   "category": "Government Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "critics",
+    "trump",
+    "disclosure",
+    "distraction",
+    "doubt"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "ebaae82ed3d311b65510f84118976478",
+   "title": "Trump will sign sweeping export controls bill despite reservations",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "NBC News",
+   "published": "Thu, 24 Dec 2026 18:19:08 GMT",
+   "image": "",
+   "summary_short": "President Trump intends to sign a sweeping export controls bill despite previous reservations.",
+   "why": "New export controls impact global trade and technology supply chains.",
+   "effect": "Tech companies and international trade partners face strict new export regulations.",
+   "impact": "🔴 High",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "controls",
+    "despite",
+    "export",
+    "reservations"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "287b0f1f363ba75e8161bd621bc2da6c",
+   "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+   "link": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "France 24",
+   "published": "Thu, 24 Dec 2026 17:03:38 GMT",
+   "image": "https://s.france24.com/media/display/e1cfbe6e-ffc4-11f1-b4fa-c96e65c7c051/w:1024/p:16x9/AFP-20231218-HL-NGUYONNET-2242203-v1-HighRes-FranceDailyLifeSupermarketConsumpt.jpg",
+   "summary_short": "European producers slammed a US law signed by President Trump permitting American sales of protected food names.",
+   "why": "Trade dispute over protected food designations affecting international food markets.",
+   "effect": "European and American food producers, impacting global sales of specialty items.",
+   "impact": "🟡 Medium",
+   "category": "Trade Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "european",
+    "producers",
+    "food",
+    "names",
+    "brie"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "cb7af4d99b6c3d9be69ed8016b62bd26",
+   "title": "Judge dismisses challenge to planned Trump library in Miami",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVIzcXN2YjZRSjNRSkdWNDcwdTU3dVItcXNFaHZyOEY0NjBuNUZHUWFDVGtNVkRzT3o5cUJrdXgxQWtaVlh0aXo1aDNiOXU1elo2VUUxMHpUX1A4dV9TWUVxRFdMLUdNRlJOVGE2am8zN0VuUmw5ZlpOZlhKeVk2aFdiLW8xajF3eEZkTktIX1NweHpVZkHSAZsBQVVfeXFMT1BrVm42S1d4bEYxaWlJZlNxamJ5WE5FMnRQOEtneWFZMDg4S1pYS1dTazYyN21TVkRuRXNzeUNnLUJjYm1qOVcycGZIM2hMNlVyaXRNSVhDajlkNjJRYWZScVNmSFNtTFlZNWtRMkNSUTBxbmJKU3dDNWg3NTRwX3Q4cklnYUZnYlpoRXZuVVRub0thTUdHMzlBTjg?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The Hill",
+   "published": "Thu, 24 Dec 2026 14:25:00 GMT",
+   "image": "",
+   "summary_short": "A judge dismisses a legal challenge aimed at stopping the planned Trump library in Miami.",
+   "why": "Clears a legal hurdle for a localized construction project.",
+   "effect": "The planned Trump library project in Miami can proceed after a legal challenge fails.",
+   "impact": "🟢 Low",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "challenge",
+    "dismisses",
+    "judge",
+    "library",
+    "miami"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "d16a68ffa685829c3df415e35a07ee15",
+   "title": "Trump Backs Maduro’s Former Deputy as Venezuela Awaits Elections",
+   "link": "https://www.newsweek.com/trump-backs-maduros-former-deputy-as-venezuela-awaits-elections-12870954",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Thu, 24 Dec 2026 11:47:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.eldQWb_vRsCwckLzc0DVvA&pid=News",
+   "summary_short": "President Trump endorsed Maduro's former deputy as Venezuela awaits future democratic elections.",
+   "why": "Shapes U.S. diplomatic posture and foreign policy regarding Venezuelan leadership.",
+   "effect": "Influences political dynamics and voter expectations in Venezuela's upcoming elections.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "backs",
+    "trump",
+    "venezuela",
+    "awaits",
+    "deputy"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "7bf1da84162369824392930d6bdbdbc5",
+   "title": "Trump says this US institution is America’s ‘biggest problem’ — not China",
+   "link": "https://www.msn.com/en-us/news/other/trump-says-this-us-institution-is-america-s-biggest-problem-not-china/ar-AA2ki0jl",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AL.com, True Alabama (English) - News on MSN",
+   "published": "Thu, 24 Dec 2026 11:36:33 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.odI_07PIsqGX9mBQQMzUxA&pid=News",
+   "summary_short": "Donald Trump designated a key U.S. institution as America's biggest problem despite appointing its chairman.",
+   "why": "Involves institutional friction between the U.S. executive branch and major governance bodies.",
+   "effect": "Directly impacts relations between President Trump and federal institutions.",
+   "impact": "🔴 High",
+   "category": "Political Friction",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "america",
+    "china",
+    "institution",
+    "problem"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "7cab63ca630902fc245e43f43b8e59e2",
+   "title": "Entrepreneur pledges $1M match for first Trump Account deposits on Christmas Day",
+   "link": "https://www.msn.com/en-us/news/other/entrepreneur-pledges-1m-match-for-first-trump-account-deposits-on-christmas-day/ar-AA2khBjB",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox Business on MSN",
+   "published": "Thu, 24 Dec 2026 11:15:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.VX6g_ee3tZmitAG5mWWg_Q&pid=News",
+   "summary_short": "An entrepreneur has pledged a $1 million match for the first Trump Account deposits on Christmas Day, following stock gifts.",
+   "why": "It encourages investments in specific Trump financial accounts through matched donations.",
+   "effect": "Investors and participants in Trump Accounts receive financial matching incentives.",
+   "impact": "🟢 Low",
+   "category": "Financial Initiative",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "account",
+    "christmas",
+    "match",
+    "trump",
+    "deposits"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "91fe64ebe55a30e4a2ce2c240b7d69cf",
+   "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazItQ0ZmSlBHQ2JKLW5NLTQwMVpnYXMyUTkxMVJmN1lFQWJoUnZmMWhmaTVIYTZTZlNqa3JhZ01OV2htOTNTTnFGdm85Unl4LWY2VlZGcFZXbXRBaVpyVzFnMVZ5aTFQUjdNemhRZzI3TWs5WWxnM2VWbWIwZUlzdEJWdHXSAYoBQVVfeXFMTWF3QlpEUEtBTk80X05EaVRlalQzUVVmd19EdDVtS3M4MXdHenJRbnVZUXNwSDJjQzVrNGhSRlNqSEs4V1pBaUYyaFFncE54TExLZ1V6M0NwdUhJTElHbDhWTFZTRUN0MVZRdTRPRzhmdllfd3Fyakd3TE42eTlVXy10dWFNdWREVUJn?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The Hill",
+   "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+   "image": "",
+   "summary_short": "GOP aides predict Republicans will join Democrats to block a Trump-linked Red Cross deal.",
+   "why": "Indicates bipartisan congressional opposition to a specific executive initiative.",
+   "effect": "Legislators move to block a contentious Red Cross deal associated with the Trump administration.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "aides",
+    "blocking",
+    "cross",
+    "deal",
+    "democrats"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "5478cbcfd412d8f1b42dca1284920d3f",
+   "title": "Public health officials warn RFK Jr. could undermine CDC’s measles plan",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDBHazF3bmJqSTNhZERvSzk3emlCanV4TXQ4bGRIb2dUcS1La0lIaW8ya2RMYno5Y2RILWNlWjZCRkRiM3ZGSGpoNGZUN2tHbjMyVmpxT3oyRW9tYU52Z3NOakEyeDk4SjBZQ1o3Q0R6VG53a3YxZVo0WVBlc1gxOTVISFA1MXZqbkUwTXQyQkp6dw?oc=5",
+   "sector": "Health",
+   "source": "google_news",
+   "source_name": "The Hill",
+   "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+   "image": "",
+   "summary_short": "Public health officials express concern that RFK Jr. could undermine the CDC's measles eradication strategies.",
+   "why": "Threatens national public health policies and vaccination plans.",
+   "effect": "Public health agencies and communities face potential increases in preventable infectious diseases.",
+   "impact": "🔴 High",
+   "category": "Public Health",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "health",
+    "measles",
+    "officials",
+    "plan",
+    "public"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "9a3ec29004097e3967d840b74beee242",
+   "title": "Trump Ally John McEntee Gets 2028 Reality Check in New GOP Poll",
+   "link": "https://www.newsweek.com/trump-ally-john-mcentee-gets-2028-reality-check-in-new-gop-poll-12869863",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Thu, 24 Dec 2026 10:56:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.kSOum9_pqzD8oXJpjf6EwA&pid=News",
+   "summary_short": "A new poll indicates Republican voters favor other candidates over Trump ally John McEntee for 2028.",
+   "why": "It provides early polling insights into future Republican primary preferences.",
+   "effect": "Shifts voter perception regarding potential candidates for the 2028 presidential election.",
+   "impact": "🟢 Low",
+   "category": "Electoral Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "mcentee",
+    "poll",
+    "ally",
+    "check",
+    "gets"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.049,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "de29bfcf677a5281103914b19d5e401b",
+   "title": "Judge throws out lawsuit challenging Trump's planned presidential library tower in Miami",
+   "link": "https://www.msn.com/en-us/news/other/judge-throws-out-lawsuit-challenging-trumps-planned-presidential-library-tower-in-miami/ar-AA2khBgo",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Thu, 24 Dec 2026 10:48:42 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Oov2tU-EeTYJnLUavO5ocA&pid=News",
+   "summary_short": "A federal judge dismissed a lawsuit challenging the constitutionality of Florida's land donation for a Trump library tower.",
+   "why": "It resolves a local legal challenge regarding land use for a presidential project.",
+   "effect": "Allows the planned presidential library tower project in Miami to proceed without legal hurdles.",
+   "impact": "🟢 Low",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "judge",
+    "lawsuit",
+    "challenging",
+    "library",
+    "miami"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "f2facf1ca3a6cb6602382d23dac06ea4",
+   "title": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
+   "link": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Thu, 24 Dec 2026 10:38:00 GMT",
+   "image": "",
+   "summary_short": "President Trump stated that his administration will decide on potential military action against Cuba soon.",
+   "why": "It signals potential military escalation and geopolitical instability in the Caribbean.",
+   "effect": "Creates uncertainty for Cuba and impacts international diplomatic relations with the United States.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "military",
+    "action",
+    "figure",
+    "take"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.025,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "8ab362647c46527deac0b66b00da8205",
+   "title": "Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUQtWndXcG5kRjJRdnVpSy1SLS1Mcm9wVWFQcEYxb3ZDWGVhRkVZTmtGOVdIekROVWFqTnNLS3FfemFRSmV4NVNzU2NPQjc1Y0FNY2tjMWVEV3pEZm1FS3dHN3FMeFJ2M0tORWNLNlphLXhuLWkteURRdjFXWDBodDBJLXNSYjZ5NnFjN3FvMjlsUHNVYjNHRjFsRHZWNlZSdUMxcFQwTXloX2x5SDk4RThyV3JyaUFLckd6S1h0M0VsZ3E3SUHSAcsBQVVfeXFMUGJXd1VMVmxXR1BxQmVzWHY4azd6LWlTTGNNUVd1WlpnQnl2bW83a3Q2dGlIWHQzU2stUFhZeldoVVFhOWdWd2pFbGJ0elBvUzIzT09Dc1Rrc1hQZnVkdURpc1ZMNVFYbjdaNjZqQks4X0R3aVNBU044dkxWdFpmRlNFNFdTd2tkLUZxM25MeXZtQ3NQZkV5TFBNOXQ5dlFZOWxRTm9KRHVYdXVwd3Q2LWtlcFpqSGpIcjgxeUlwcnF4emd2MThIb3B6SEE?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "The Times of Israel",
+   "published": "Thu, 24 Dec 2026 09:36:21 GMT",
+   "image": "",
+   "summary_short": "Trump assigned specific regional responsibilities to Eisenkot while managing policies on Syria and Iran.",
+   "why": "Shapes US foreign policy and military strategy in the Middle East.",
+   "effect": "Directs Middle Eastern policy execution regarding Hamas, Syria, and Iran.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "checks",
+    "eisenkot",
+    "gives",
+    "hamas",
+    "holding"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
    "id": "3aa0c763c31eafd1d44d1717f2766ccb",
    "title": "China says US chip legislation 'severely damages' ties",
    "link": "https://www.channelnewsasia.com/east-asia/china-us-chip-legislation-severely-damages-ties-6735851",
@@ -30,6 +395,148 @@
    "first_seen": "2026-12-24T09:00:02+00:00"
   },
   {
+   "id": "70fada39ad7490310039e0785f2e3504",
+   "title": "How the Trump administration found a U.N. partner for its deportation campaign",
+   "link": "https://www.inquirer.com/news/nation-world/trump-administration-international-organization-for-migration-deportation-20261224.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Philadelphia Inquirer",
+   "published": "Thu, 24 Dec 2026 07:51:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT._6WyUUgSYMBwfedBOlcD_Q&pid=News",
+   "summary_short": "Reports indicate U.N. migration officials assisted the Trump administration's deportation efforts by pressuring migrants.",
+   "why": "It alters international migration protocols and affects the rights of deported individuals.",
+   "effect": "Impacts migrants who report facing pressure and threats from international migration officials.",
+   "impact": "🟡 Medium",
+   "category": "Deportation Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "campaign",
+    "deportation",
+    "found",
+    "partner"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.375,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "8840eacb9642d415fc614af7c4c6ece7",
+   "title": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
+   "link": "https://247wallst.com/investing/2026/12/24/obsolete-in-15-minutes-says-donald-trump-of-nvidias-blackwell-chips-the-stock-has-surged-15-in-a-week-as-he-pushes-back-on-a-chip-export-bill/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "24/7 Wall St.",
+   "published": "Thu, 24 Dec 2026 06:53:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.VPKzy_YVaSU81TzgQm6KRA&pid=News",
+   "summary_short": "NVIDIA's stock surged despite presidential criticism regarding the lifespan of its Blackwell chips.",
+   "why": "It directly impacts major tech stock valuations and US chip export policies.",
+   "effect": "Affects NVIDIA and tech investors amid debates over advanced hardware regulations.",
+   "impact": "🟡 Medium",
+   "category": "Tech Market",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chip",
+    "donald",
+    "export",
+    "nvidia",
+    "stock"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "1b537aad99dbd2602c0b37539c8b105b",
+   "title": "Trump Agrees to Sign Export Control Law Unanimously Passed by Congress: ‘I’m Not Going to Do a Veto’",
+   "link": "https://www.mediaite.com/politics/trump/trump-agrees-to-sign-export-control-law-unanimously-passed-by-congress-im-not-going-to-do-a-veto/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Mediaite",
+   "published": "Thu, 24 Dec 2026 06:42:00 GMT",
+   "image": "",
+   "summary_short": "President Trump confirmed he will sign a unanimously passed congressional export control law.",
+   "why": "It indicates bipartisan consensus on national security and export regulations.",
+   "effect": "Affects international trade and technology exports by enacting new controls passed by Congress.",
+   "impact": "🟡 Medium",
+   "category": "Legislation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "congress",
+    "control",
+    "export",
+    "passed",
+    "sign"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "2f88a523793fdd108ea0dbdce58cd965",
+   "title": "Turning Point USA Star Withers Into Gushing Trump Apologist After Calling Out War",
+   "link": "https://www.msn.com/en-us/news/other/turning-point-usa-star-withers-into-gushing-trump-apologist-after-calling-out-war/ar-AA2kgDZE",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Thu, 24 Dec 2026 06:31:21 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.KRmc__g54HBIxclouhHMtQ&pid=News",
+   "summary_short": "Critics noted a TPUSA figure's shift toward staunchly defending Trump after previously questioning war.",
+   "why": "It reflects shifts in public commentary among conservative media figures.",
+   "effect": "Influences public opinion and political discourse surrounding conservative media personalities.",
+   "impact": "🟢 Low",
+   "category": "Media Commentary",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "apologist",
+    "calling",
+    "gushing",
+    "point",
+    "star"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.3,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "fd387368aef891bd083b0f4b15b5be78",
+   "title": "Zelenskyy reports violations by the Russian side as Trump-brokered Ukraine ceasefire goes into effect",
+   "link": "https://www.msn.com/en-us/news/other/zelenskyy-reports-violations-by-the-russian-side-as-trump-brokered-ukraine-ceasefire-goes-into-effect/ar-AA2kh05h",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Thu, 24 Dec 2026 06:12:42 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.e_VcC8wA8AOfCakdTZHVkw&pid=News",
+   "summary_short": "President Zelenskyy reported multiple Russian violations as a Trump-brokered holiday ceasefire went into effect.",
+   "why": "It tests the viability of a high-profile international ceasefire agreement.",
+   "effect": "Impacts Ukrainian civilians and military personnel facing ongoing operational violations.",
+   "impact": "🔴 High",
+   "category": "Ceasefire Violation",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "russian",
+    "trump-brokered",
+    "violations",
+    "zelenskyy"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
    "id": "fa2cb78ae9732f626dfdc40b0a436b3f",
    "title": "US and China agree to extend trade truce by six months",
    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -56,6 +563,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "513a76b4cbdaf10b7cd37f32ca7bee9e",
+   "title": "Trump officials collide at Mar-a-Lago as 4-word threat delivered during dustup",
+   "link": "https://www.al.com/politics/2026/12/trump-officials-collide-at-mar-a-lago-as-4-word-threat-delivered-during-dustup.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com",
+   "published": "Thu, 24 Dec 2026 03:56:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.InYKjkUmO7EmDD90IqvezQ&pid=News",
+   "summary_short": "Trump's CIA director reportedly threatened a former acting intelligence director during a heated dispute.",
+   "why": "It highlights internal political friction and personal disputes within the administration.",
+   "effect": "Involves high-ranking officials in a heated verbal confrontation at Mar-a-Lago.",
+   "impact": "🟢 Low",
+   "category": "Political Conflict",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "mar-a-lago",
+    "trump",
+    "collide",
+    "delivered",
+    "director"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.067,
+   "first_seen": "2026-12-24T20:03:50+00:00"
   },
   {
    "id": "b5b47ef30e45572ce9a9eba4fc5d1fd1",
@@ -140,6 +675,91 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.205,
    "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "1d17bd48fed81fc3fa59af806970d40c",
+   "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "Bloomberg",
+   "published": "Thu, 24 Dec 2026 03:02:48 GMT",
+   "image": "",
+   "summary_short": "Rare-earth stocks rebounded after President Trump confirmed he will sign new advanced chip export curbs.",
+   "why": "Imposes restrictions on advanced chip exports, affecting global tech markets.",
+   "effect": "Rare-earth and tech stock investors react to impending trade curbs and China tensions.",
+   "impact": "🟡 Medium",
+   "category": "Market Trends",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chip",
+    "sign",
+    "stocks",
+    "trump",
+    "bill"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.209,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "8e4cb24e7394ec8b14f268a7bebf0b9d",
+   "title": "Poll of the day: has Donald Trump handled Ukraine and Russia well?",
+   "link": "https://www.msn.com/en-us/news/other/poll-of-the-day-has-donald-trump-handled-ukraine-and-russia-well/ar-AA2kgant",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Thu, 24 Dec 2026 02:54:49 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.KBRD-vBH3XsudQm961jC4Q&pid=News",
+   "summary_short": "A daily poll asks the public whether Donald Trump has handled the Ukraine and Russia situation well.",
+   "why": "It is a public opinion poll measuring sentiment on diplomatic involvement.",
+   "effect": "Readers express their opinions on Donald Trump's diplomatic efforts regarding Ukraine and Russia.",
+   "impact": "🟢 Low",
+   "category": "Public Opinion",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "poll",
+    "russia",
+    "trump",
+    "ukraine"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "e9d159142f801b029a6891526019ba56",
+   "title": "The Trump administration's long war against the ICC heats up",
+   "link": "https://www.msn.com/en-us/news/other/the-trump-administration-s-long-war-against-the-icc-heats-up/ar-AA2kfXrX",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post on MSN",
+   "published": "Thu, 24 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.5pQUuKMzhHLzmZnAZEFVMw&pid=News",
+   "summary_short": "The Trump administration intensified its long-standing opposition and diplomatic campaign against the ICC.",
+   "why": "It escalates geopolitical friction between the US government and international legal bodies.",
+   "effect": "Affects the operational standing and diplomatic relationships of the International Criminal Court.",
+   "impact": "🟡 Medium",
+   "category": "International Law",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "heats",
+    "long",
+    "beginning"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.15,
+   "first_seen": "2026-12-24T20:03:50+00:00"
   },
   {
    "id": "9a5810800dc4cd8a47564e6edf886186",
@@ -481,6 +1101,34 @@
    "first_seen": "2026-12-23T20:04:41+00:00"
   },
   {
+   "id": "8240322c5ba8fb775aa8f9948fd141d9",
+   "title": "Fox News cuts away from Donald Trump’s rambling Mar-a-Lago speech",
+   "link": "https://www.msn.com/en-us/news/other/fox-news-cuts-away-from-donald-trump-s-rambling-mar-a-lago-speech/ar-AA2keHCr",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Wed, 23 Dec 2026 19:19:07 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.orAUPn7fqZNifwKhx_YWBA&pid=News",
+   "summary_short": "Fox News abruptly cut away from Donald Trump's Mar-a-Lago speech after he veered into political grievances.",
+   "why": "Reflects media management and political speech broadcasting decisions.",
+   "effect": "Viewers missed the remainder of Donald Trump's Mar-a-Lago speech due to a network cutaway.",
+   "impact": "🟢 Low",
+   "category": "Media Broadcast",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "away",
+    "donald",
+    "speech",
+    "trump",
+    "cuts"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
    "id": "f5e9931f6c3fb39f8acb801c0bd066a5",
    "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5",
@@ -621,6 +1269,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "398da2482f3ee709d1376ba7e189c664",
+   "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+   "link": "https://www.ocregister.com/2026/12/23/trump-china-trade-truce/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Orange County Register",
+   "published": "Wed, 23 Dec 2026 16:05:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.IFPcSz2U_PqD3LZeFT91Eg&pid=News",
+   "summary_short": "The US and China agreed to extend their ongoing trade truce for an additional six months.",
+   "why": "It avoids escalating economic conflict between the world's two largest economies.",
+   "effect": "Provides stability for global markets and international trade relationships between the US and China.",
+   "impact": "🔴 High",
+   "category": "Trade Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "china",
+    "extend",
+    "trade"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T20:03:50+00:00"
   },
   {
    "id": "445a62cccefd0030b1e7358f9a82bd4b",
@@ -967,8 +1643,8 @@
    "sector": "America",
    "source": "rss",
    "source_name": "CBS News on MSN",
-   "published": "Wed, 23 Dec 2026 11:52:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.EUuFSLU5O1oWVTfANqkdSA&pid=News",
+   "published": "Wed, 23 Dec 2026 11:52:50 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.3104e1d13e741046c0559192abe978f7&pid=News",
    "summary_short": "A federal court temporarily halted the administration's initiative to deport thousands of Somali refugees.",
    "why": "Federal court pauses controversial immigration enforcement measures targeting a specific national group.",
    "effect": "Somali refugees are shielded from immediate government deportation actions pending further legal review.",
@@ -1071,6 +1747,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.3,
    "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "fd2465db4c19794043371c552deef8b7",
+   "title": "Advocates file lawsuit challenging Trump administration's plan to deport Somali refugees",
+   "link": "https://www.msn.com/en-us/news/other/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/ar-AA2k9RtS",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Wed, 23 Dec 2026 11:25:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.RuIVk0uMOo7-Ff6OyNBSWQ&pid=News",
+   "summary_short": "Advocates filed a lawsuit in Boston to block the Trump administration's plan to deport Somali refugees.",
+   "why": "It challenges federal immigration enforcement and the deportation of vulnerable populations.",
+   "effect": "Impacts Somali refugees facing potential deportation and shapes US immigration legal precedents.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Law",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "lawsuit",
+    "administration",
+    "advocates",
+    "challenging",
+    "deport"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-24T20:03:50+00:00"
   },
   {
    "id": "4fe3919363129259c0eacd95567b1093",
@@ -2516,11 +3220,11 @@
    "source_name": "The Denver Post",
    "published": "Tue, 22 Dec 2026 10:25:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.6YcXTgZlrE6lnCUSbNCikw&pid=News",
-   "summary_short": "The Trump administration redirected $340 million previously allocated for Denver's South Platte River restoration to a project in Florida. Colorado federal lawmakers raised objections following the announcement.",
-   "why": "Reallocating $340 million halts a major municipal restoration project and impacts regional flood infrastructure.",
-   "effect": "Affects Denver infrastructure planners, local river ecosystems, and recipient projects in Florida.",
+   "summary_short": "The Trump administration reallocated $340 million from a Denver river project to a project in Florida.",
+   "why": "It redirects substantial federal funding from local environmental projects to other states.",
+   "effect": "Deprives Denver of restoration funds while benefiting infrastructure projects in Florida.",
    "impact": "🟡 Medium",
-   "category": "Federal Spending",
+   "category": "Federal Budget",
    "topics": [
     "Donald Trump"
    ],
@@ -2985,34 +3689,6 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-22T09:08:52+00:00"
-  },
-  {
-   "id": "9392465894bd9d5d354ad8a3c84dbd18",
-   "title": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash",
-   "link": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "ABC News",
-   "published": "Tue, 22 Dec 2026 04:00:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.nvCvXGm8CN06RpS1rEqgqA&pid=News",
-   "summary_short": "A deal selling the historic Red Cross headquarters to Trump's library foundation for $25M sparks heavy backlash.",
-   "why": "Real estate transactions involving federal property and presidential libraries draw intense public and political backlash.",
-   "effect": "The General Services Administration and presidential foundation face intense scrutiny over the Red Cross headquarters deal.",
-   "impact": "🟡 Medium",
-   "category": "Political Ethics",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "cross",
-    "library",
-    "president",
-    "sell",
-    "trump"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
    "id": "a696744f06a1050df908f2d4612b9459",
@@ -3833,6 +4509,34 @@
    "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
+   "id": "9392465894bd9d5d354ad8a3c84dbd18",
+   "title": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash",
+   "link": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News",
+   "published": "Mon, 21 Dec 2026 17:41:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nvCvXGm8CN06RpS1rEqgqA&pid=News",
+   "summary_short": "A deal selling the historic Red Cross headquarters to Trump's library foundation for $25M sparks heavy backlash.",
+   "why": "Real estate transactions involving federal property and presidential libraries draw intense public and political backlash.",
+   "effect": "The General Services Administration and presidential foundation face intense scrutiny over the Red Cross headquarters deal.",
+   "impact": "🟡 Medium",
+   "category": "Political Ethics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cross",
+    "library",
+    "president",
+    "sell",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
    "id": "2a8a17fbe0c7b27200c1cd6373925940",
    "title": "Red Cross surprised by Trump administration plans to sell its historic headquarters building",
    "link": "https://www.politico.com/news/2026/12/21/red-cross-trump-headquarters-building-01223727",
@@ -4038,10 +4742,10 @@
    "source_name": "CNN on MSN",
    "published": "Mon, 21 Dec 2026 14:38:20 GMT",
    "image": "http://www.bing.com/th?id=ORMS.801cfcbd15c6db70e2279353603b3dd0&pid=News",
-   "summary_short": "The Trump administration proposed a $9,000-per-child subsidy aimed at supporting married stay-at-home parents. The measure is part of a broader policy initiative championed by Vice President JD Vance.",
-   "why": "A proposed $9,000-per-child subsidy would reshape federal welfare, tax policy, and family economic structures.",
-   "effect": "Affects millions of American families with stay-at-home parents and federal childcare budget allocations.",
-   "impact": "🔴 High",
+   "summary_short": "The administration proposed a $9,000-per-child government subsidy targeted at married stay-at-home parents.",
+   "why": "It introduces significant financial support structures for specific family demographics.",
+   "effect": "Provides married stay-at-home parents with new federal government subsidies per child.",
+   "impact": "🟡 Medium",
    "category": "Family Policy",
    "topics": [
     "Donald Trump"
@@ -4394,34 +5098,6 @@
    "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
-   "id": "370bd73b3978a8f733ec3dc754319add",
-   "title": "Trump administration wants to pay some parents to stay at home with their children",
-   "link": "https://www.msn.com/en-us/lifestyle/other/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/ar-AA2k4bRs",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Los Angeles Times on MSN",
-   "published": "Mon, 21 Dec 2026 10:56:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.qa07othAM6stpR04tovT3g&pid=News",
-   "summary_short": "The Trump administration introduced proposals to financially compensate parents who choose to remain at home with their children. The plan seeks to promote marriage and higher birth rates nationwide.",
-   "why": "It represents a major federal shift toward pronatalist policy aimed at altering national demographics.",
-   "effect": "Affects working parents, stay-at-home households, and public childcare expenditure frameworks.",
-   "impact": "🔴 High",
-   "category": "Social Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "children",
-    "home",
-    "parents",
-    "stay"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.233,
-   "first_seen": "2026-12-23T20:04:41+00:00"
-  },
-  {
    "id": "1f2c18285ddb8e1b08af9f070162a965",
    "title": "Donald Trump loses another White House spokesman following former Press Secretary Karoline Leavitt's departure as turnover continues under new Chief of Staff Stephen Miller ...",
    "link": "https://www.wonderwall.com/politics/donald-trump-loses-another-white-house-spokesman-after-press-secretary-karoline-leavitt-departure-staff-turnover-continues-under-chief-staff-stephen-miller-chapter-close-davis-ingle/",
@@ -4645,6 +5321,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.068,
    "first_seen": "2026-12-21T22:10:57+00:00"
+  },
+  {
+   "id": "370bd73b3978a8f733ec3dc754319add",
+   "title": "Trump administration wants to pay some parents to stay at home with their children",
+   "link": "https://www.msn.com/en-us/lifestyle/other/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/ar-AA2k4bRs",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Mon, 21 Dec 2026 08:39:55 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.qa07othAM6stpR04tovT3g&pid=News",
+   "summary_short": "The Trump administration introduced proposals to financially compensate parents who choose to remain at home with their children. The plan seeks to promote marriage and higher birth rates nationwide.",
+   "why": "It represents a major federal shift toward pronatalist policy aimed at altering national demographics.",
+   "effect": "Affects working parents, stay-at-home households, and public childcare expenditure frameworks.",
+   "impact": "🔴 High",
+   "category": "Social Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "children",
+    "home",
+    "parents",
+    "stay"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.233,
+   "first_seen": "2026-12-23T20:04:41+00:00"
   },
   {
    "id": "a46d37ef934bdb572df852c1812f6e70",
