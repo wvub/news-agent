@@ -2,6 +2,400 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "3aa0c763c31eafd1d44d1717f2766ccb",
+   "title": "China says US chip legislation 'severely damages' ties",
+   "link": "https://www.channelnewsasia.com/east-asia/china-us-chip-legislation-severely-damages-ties-6735851",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "CNA",
+   "published": "Thu, 24 Dec 2026 16:28:00 +0800",
+   "image": "https://dam.mediacorp.sg/image/upload/s--QSrp4dJZ--/c_crop,h_449,w_799,x_1,y_41/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-23T174852Z_2_LYNXMPEMBM1DZ_RTROPTP_3_USA-TRUMP-CHIPS.JPG?itok=sQTp8bPK",
+   "summary_short": "China stated that US chip legislation severely damages bilateral ties, amid ongoing debates over restricting advanced semiconductor sales.",
+   "why": "Deepens technological and trade tensions between the world's leading economic superpowers.",
+   "effect": "US and Chinese tech sectors, specifically semiconductor manufacturing and trade relations.",
+   "impact": "🔴 High",
+   "category": "Tech Trade War",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "chip",
+    "chips",
+    "damages",
+    "legislation"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.042,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "fa2cb78ae9732f626dfdc40b0a436b3f",
+   "title": "US and China agree to extend trade truce by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Thu, 24 Dec 2026 04:50:47 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "summary_short": "The US and China agreed to extend their trade truce by six months amidst Trump's chip restriction considerations.",
+   "why": "Global trade stability maintained temporarily amidst technological competition.",
+   "effect": "U.S. and Chinese trade relations temporarily stabilized despite underlying semiconductor tensions.",
+   "impact": "🔴 High",
+   "category": "Trade Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agree",
+    "china",
+    "extend",
+    "move",
+    "trade"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "b5b47ef30e45572ce9a9eba4fc5d1fd1",
+   "title": "Trump signs $1.4 trillion farm bill into law | #AJ shorts",
+   "link": "https://www.youtube.com/shorts/il4LKIhjdqE",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-24T03:42:48+00:00",
+   "image": "https://i2.ytimg.com/vi/il4LKIhjdqE/hqdefault.jpg",
+   "summary_short": "President Donald Trump signed a $1.4 trillion farm bill providing funding certainty through 2031.",
+   "why": "Allocates trillions of dollars affecting agricultural policy and food programs nationwide.",
+   "effect": "American farmers, ranchers, and food program beneficiaries receiving long-term funding stability.",
+   "impact": "🔴 High",
+   "category": "Legislation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "bill",
+    "farm",
+    "trillion",
+    "aljazeera"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.033,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "66a8668a7199dbdd7ea0706f8192efce",
+   "title": "US, China extend trade truce by six months amid AI chip tensions",
+   "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-24T03:37:00Z",
+   "image": "",
+   "summary_short": "The US and China extended their trade truce by six months, though tensions persist over advanced AI chip restrictions.",
+   "why": "Staves off immediate economic escalation while foundational technology disputes remain unresolved.",
+   "effect": "Global markets, US exporters, and Chinese technology industries affected by trade policy extensions.",
+   "impact": "🔴 High",
+   "category": "Trade Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trade",
+    "truce",
+    "china",
+    "chip",
+    "extend"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "4c9375ab490ece36e1c64a0681b2d4ee",
+   "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Thu, 24 Dec 2026 03:28:37 GMT",
+   "image": "",
+   "summary_short": "President Trump signed the first US farm bill since 2018 to assist growers struggling with high operating costs.",
+   "why": "Sets agricultural and food policy for the United States amid grower financial strain.",
+   "effect": "American farmers and agricultural growers operate under the newly signed farm bill.",
+   "impact": "🟡 Medium",
+   "category": "Agricultural Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "costs",
+    "farm",
+    "growers",
+    "high"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.205,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "9a5810800dc4cd8a47564e6edf886186",
+   "title": "Trump Accused Of Self-Dealing Over $25m Sale Of Historic Red Cross Headquarters",
+   "link": "https://www.arise.tv/trump-accused-of-self-dealing-over-25m-sale-of-historic-red-cross-headquarters/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Arise News",
+   "published": "Thu, 24 Dec 2026 00:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.aTkzS-XKjPQeS9Hxb4H6eA&pid=News",
+   "summary_short": "Donald Trump faces corruption accusations following a deal to sell the Red Cross headquarters to his library foundation.",
+   "why": "Allegations of self-dealing involving federal property raise ethical and legal questions for the administration.",
+   "effect": "The Trump administration faces intense scrutiny and accusations of corruption over the Red Cross real estate transaction.",
+   "impact": "🟡 Medium",
+   "category": "Political Ethics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cross",
+    "headquarters",
+    "trump",
+    "accused",
+    "historic"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "d687501f7a27325f8e822534c6e92fb6",
+   "title": "What was Ben Sasse diagnosed with? Former senator claps back at Trump's Truth Social post with the hashtag \"Not Dead Yet\"",
+   "link": "https://www.primetimer.com/news/what-was-ben-sasse-diagnosed-with-former-senator-claps-back-at-trumps-truth-social-post-with-the-hashtag-not-dead-yet",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Thu, 24 Dec 2026 00:25:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Uw_Fknqb2zQxREvfuVGjjg&pid=News",
+   "summary_short": "Ben Sasse responded sharply after Donald Trump posted an image featuring him on a tombstone.",
+   "why": "Public feud between Donald Trump and former senator Ben Sasse highlights ongoing political animosities.",
+   "effect": "Political observers note continued personal attacks involving former and current political figures.",
+   "impact": "🟢 Low",
+   "category": "Political Feud",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "sasse",
+    "trump",
+    "post",
+    "social",
+    "truth"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.028,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "5c78d947fca220417e5142ec42f071ec",
+   "title": "\"Lying liar\" - Martina Navratilova blasts Donald Trump Administration over deal to sell Red Cross headquarters",
+   "link": "https://www.sportskeeda.com/tennis/news-lying-liar-martina-navratilova-blasts-donald-trump-administration-deal-sell-red-cross-headquarters",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Sportskeeda",
+   "published": "Thu, 24 Dec 2026 00:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Chy5_wnV0JgPYXIydVW-LQ&pid=News",
+   "summary_short": "Martina Navratilova strongly criticized the Trump administration over the controversial Red Cross headquarters sale.",
+   "why": "Public criticism from prominent figures like Martina Navratilova amplifies ethical debates around real estate deals.",
+   "effect": "Public awareness of the Red Cross property sale increases amid sharp rebukes from athletes and critics.",
+   "impact": "🟡 Medium",
+   "category": "Political Ethics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cross",
+    "deal",
+    "headquarters",
+    "martina"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "752fa9690e0f81597e0a72030589385a",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Wed, 23 Dec 2026 22:12:49 GMT",
+   "image": "",
+   "summary_short": "The U.S. and China extended their trade truce as President Trump weighs strict AI chip export controls.",
+   "why": "Bilateral trade extensions prevent immediate economic shocks during ongoing technology disputes.",
+   "effect": "Global markets maintain stability while the US administration evaluates strict chip export legislation.",
+   "impact": "🔴 High",
+   "category": "Trade Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "chip",
+    "export",
+    "extend",
+    "trade"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "48766a7e27a3506112eaffebf8f558c1",
+   "title": "Is Trump planning to invade Cuba? What we know",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONWJ1a19Kb2JkdElCX3FzZDNwUDFrZEFXMWJDd05vOXFmX3pEaUV4S0JaeENtcmFVdDlNQ1g2YWJGY3ppYVFRck00V0xfUXF2ZDNTRWthMm40LVdsblpBLXBvSGw5QTRwRTIzZ0xlN2lTU0V0WDFRLXVWbjhQcl9iQ3F1eVVpdTVjd3JQbkUwUGTSAZYBQVVfeXFMTWYzYjNjZ0MzNnRXOXYwQzF4RUtRZGxwR1pOQmY0cnJCcjJNdWhvdm10SWdLaHFxMFN5RU03RE9HbWVkSU41a0d6RXVSZUwxQXdsYWt6djhxeXZKMmNBMS1KZXVoVk5UQ2U3bXRSSGVnT3F2dXR1S1hmYmlGUlQ5dUZReU50SXhvakU4c0cybF9nM2JPNVZ3?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Al Jazeera",
+   "published": "Wed, 23 Dec 2026 21:43:12 GMT",
+   "image": "",
+   "summary_short": "Analysts evaluate reports and speculation regarding potential US military plans toward Cuba.",
+   "why": "Speculation about military intervention raises major geopolitical and security alarms.",
+   "effect": "International observers and regional governments monitor US foreign policy toward Cuba closely.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "invade",
+    "know",
+    "planning",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "0cdab5fa4df18f7004b68382076cfb1e",
+   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+   "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "The Verge",
+   "published": "2026-12-23T16:40:44-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary_short": "SpaceX clarified that it intentionally slowed Starlink connections in Ukraine to prevent misuse during the conflict.",
+   "why": "Highlights corporate control over vital wartime communications infrastructure.",
+   "effect": "Affects Ukrainian military operations by limiting high-speed drone connectivity.",
+   "impact": "🟡 Medium",
+   "category": "Tech Infrastructure",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "spacex",
+    "starlink",
+    "ukraine",
+    "deliberately",
+    "misuse"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.06,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "9e2e248db03542367dbbf219a26fb11b",
+   "title": "US federal judge blocks Trump attempt to deport thousands of Somali refugees",
+   "link": "https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Wed, 23 Dec 2026 21:34:53 +0000",
+   "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261219__E2YW9UJ__v1__HighRes__UsPoliticsImmigration-2.jpg.jpg?itok=kymvoMvb",
+   "summary_short": "A US federal judge blocked a Trump administration attempt to deport thousands of Somali refugees.",
+   "why": "Judicial intervention halts a major deportation push affecting thousands of refugees.",
+   "effect": "Somali refugees receive temporary legal protection from immigration enforcement actions.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "federal",
+    "judge",
+    "trump",
+    "attempt",
+    "blocks"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "65befde4b00cfb35420f67ddaa2934e4",
+   "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "AP News",
+   "published": "Wed, 23 Dec 2026 21:00:00 GMT",
+   "image": "",
+   "summary_short": "UAE investors are pulling their stakes from a crypto firm linked to the Trump family.",
+   "why": "Shifts in venture capital backing for politically linked digital assets.",
+   "effect": "The Trump family-linked crypto firm and UAE investors.",
+   "impact": "🟢 Low",
+   "category": "Crypto Investment",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "crypto",
+    "family-linked",
+    "firm",
+    "investors",
+    "pulling"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "42f078df7d2902d59a47cf5c6d37840b",
+   "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "Axios",
+   "published": "Wed, 23 Dec 2026 20:12:30 GMT",
+   "image": "",
+   "summary_short": "Following a meeting with Eisenkot, Donald Trump stated that strikes against Iran are not urgent.",
+   "why": "Signals potential diplomatic approach toward Iran by the US administration.",
+   "effect": "Middle East geopolitical tensions may see delayed or recalculated US military interventions.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "axios",
+    "eisenkot",
+    "great",
+    "iran",
+    "meeting"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.8,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
    "id": "93c876f3a669095b489e33f7ae9a028d",
    "title": "Trump says Eisenkot is ‘like Netanyahu’ on Iran",
    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-eisenkot-netanyahu-iran",
@@ -143,32 +537,62 @@
    "first_seen": "2026-12-23T20:04:41+00:00"
   },
   {
-   "id": "65befde4b00cfb35420f67ddaa2934e4",
-   "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3?oc=5",
-   "sector": "Markets",
-   "source": "google_news",
-   "source_name": "AP News",
-   "published": "Wed, 23 Dec 2026 17:59:00 GMT",
-   "image": "",
-   "summary_short": "UAE investors are pulling their stakes from a crypto firm linked to the Trump family.",
-   "why": "Shifts in venture capital backing for politically linked digital assets.",
-   "effect": "The Trump family-linked crypto firm and UAE investors.",
-   "impact": "🟢 Low",
-   "category": "Crypto Investment",
+   "id": "314a24a697d7da2ff4e7053b07e90ee5",
+   "title": "Trump calls Christmas ceasefire between Ukraine and Russia a step towards peace",
+   "link": "https://www.yahoo.com/news/world/articles/trump-calls-christmas-ceasefire-between-014900782.html",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Wed, 23 Dec 2026 17:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.UkfrsaR1XurdoLyykwMKcA&pid=News",
+   "summary_short": "President Trump described the Christmas ceasefire as a significant step toward peace and urged both sides to honor it.",
+   "why": "Signals potential pathways for future peace talks.",
+   "effect": "Encourages both warring nations to respect the truce and consider further diplomatic engagement.",
+   "impact": "🟡 Medium",
+   "category": "Peace Talks",
    "topics": [
+    "War",
     "Donald Trump"
    ],
    "keywords": [
-    "crypto",
-    "family-linked",
-    "firm",
-    "investors",
-    "pulling"
+    "ceasefire",
+    "christmas",
+    "russia",
+    "trump",
+    "calls"
    ],
-   "sentiment_label": "Negative 😞",
-   "sentiment_score": -0.2,
-   "first_seen": "2026-12-23T20:04:41+00:00"
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "04ebde53f8452eef29f5e515020f075b",
+   "title": "Christmas Ukraine-Russia ceasefire now in effect, Trump says",
+   "link": "https://www.msn.com/en-us/news/other/christmas-ukraine-russia-ceasefire-now-in-effect-trump-says/ar-AA2kemPS",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Wed, 23 Dec 2026 17:42:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.32c9be64064c8e9904520b918c425b9f&pid=News",
+   "summary_short": "President Donald Trump announced that a Christmas ceasefire between Russia and Ukraine has officially taken effect.",
+   "why": "Highlights international diplomatic recognition of the brief truce.",
+   "effect": "Validates the temporary halt in fighting through American presidential announcement.",
+   "impact": "🟡 Medium",
+   "category": "Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "christmas",
+    "effect",
+    "trump",
+    "ukraine-russia"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
   },
   {
    "id": "2d3620b0404853f90b881d703a1a2c41",
@@ -199,6 +623,34 @@
    "first_seen": "2026-12-23T20:04:41+00:00"
   },
   {
+   "id": "445a62cccefd0030b1e7358f9a82bd4b",
+   "title": "‘We See Through All Your Tricks’: Donald And Melania Trump’s Christmas Portrait Draws Photoshop Accusations",
+   "link": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/see-tricks-donald-melania-trump-003000614.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Wed, 23 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.lQNTgU5fst9nvqCoiS8-aw&pid=News",
+   "summary_short": "Donald and Melania Trump's official White House Christmas portrait drew accusations of photoshop editing.",
+   "why": "Social media scrutiny over presidential holiday portraits sparks public amusement and debate.",
+   "effect": "Internet users and media outlets engage in discussions over alleged photo editing in White House portraits.",
+   "impact": "🟢 Low",
+   "category": "Culture & Media",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "christmas",
+    "donald",
+    "melania",
+    "portrait"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
    "id": "cb7f0be4b4f411e6de9e318c415febdd",
    "title": "Mute beside Trump, voluble in Hebrew soon after: Eisenkot’s baffling, costly misjudgment",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY1BrbUN4cmJhZXFON2RaVmRSWkhwY1VWdERpZFFiMDZGbElkcEk1U1JPZXRqejd5SEZPWllTMGdKcmpqOExtTGZWbXlZRTVBamRVVUdwUTFvYnd0bHVqVnpwdnhXR2NaMmV5WVBiam1nVlRReURsQndfemJ3Y2JTbzZ0TkJqSXRHV2pPQmxvaENndkhWUFdDazlMNnItUFNUazZFaWIzOGNzVUVfNENHVmdMNnNJQdIBuwFBVV95cUxQY0FuVE1FYTlMS2xrMXZQSDJsTV84OW1jNHdlbF9nVkV6RzhuUHBmWF9tWm5BN1ZLWEpBVm5JMG9FWi1TV3dIRnpUdm8tcTNJNHA3dHZWZ0d1cVF0d2Y1ZDFRYkE4YXNUWm9rM05FdXVDT0R4cmtad2xIZ2NQOFJaaEVCaDJLeURSYl92cF9scG5CSE52TEJfVzVBRE5ReFF0aXNGb1ZWXy04b2UwSkRXeHlTbmZsTk1zY0pN?oc=5",
@@ -225,6 +677,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "7124922f40bd73f42ce2649ee99b49c2",
+   "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
+   "link": "https://www.baltimoresun.com/2026/12/23/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6-months/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Baltimore Sun",
+   "published": "Wed, 23 Dec 2026 15:37:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.G-tjwpm94vWeH_4peq90Vw&pid=News",
+   "summary_short": "The U.S. and China agreed to extend their ongoing trade truce for another six months until July 2027.",
+   "why": "Extending the US-China trade truce prevents potential economic disruptions and tariffs.",
+   "effect": "Global markets and international businesses benefit from six more months of trade stability between the superpowers.",
+   "impact": "🔴 High",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "china",
+    "extend",
+    "trade"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
   },
   {
    "id": "f0b081353e0a3a81520a0e73e1d424d4",
@@ -256,6 +736,34 @@
    "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
+   "id": "fe13279d3c5f60bc21a3b7a3d91e94a8",
+   "title": "Does Donald Trump Actually Support XRP?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/does-donald-trump-actually-support-xrp/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "24/7 Wall St.",
+   "published": "Wed, 23 Dec 2026 15:23:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.EWYmK4uGkl9EkavbnI8CAQ&pid=News",
+   "summary_short": "Despite previous mentions, U.S. policy and executive orders clarify the administration's specific stance on XRP versus Bitcoin.",
+   "why": "Cryptocurrency investors seek clarity on federal reserve policy regarding digital assets like XRP and Bitcoin.",
+   "effect": "Crypto markets and digital currency holders monitor official executive orders for specific policy inclusions.",
+   "impact": "🟢 Low",
+   "category": "Cryptocurrency",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "actually",
+    "donald",
+    "support",
+    "announcement"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
    "id": "db663be540e3e18bbf32b1c7a7aa0b70",
    "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
@@ -282,6 +790,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.029,
    "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "e829d1d8c6eef5363ee5605fc8dccb3f",
+   "title": "Donald Trump is trying to provoke a third impeachment, Democrat warns",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-is-trying-to-provoke-a-third-impeachment-democrat-warns/ar-AA2kebWk",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Wed, 23 Dec 2026 14:56:14 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jzC8tAy7SAaVvOIS0kW5dA&pid=News",
+   "summary_short": "A Democratic lawmaker warns that Donald Trump may be deliberately provoking a third impeachment.",
+   "why": "Political warnings about potential presidential impeachments impact congressional stability and partisan dynamics.",
+   "effect": "Lawmakers and political strategists navigate heightened tensions surrounding congressional oversight and executive power.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "impeachment",
+    "third",
+    "trump",
+    "warns"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
   },
   {
    "id": "62f2ab13142b42872b002a34f47602ba",
@@ -313,6 +849,90 @@
    "first_seen": "2026-12-23T20:04:41+00:00"
   },
   {
+   "id": "b72d53cdec2d146d135814951b809da0",
+   "title": "How Donald and Melania Trump's Christmas photos have changed over time",
+   "link": "https://www.msn.com/en-us/entertainment/general/how-donald-and-melania-trump-s-christmas-photos-have-changed-over-time/ar-AA2ke3xI",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Wed, 23 Dec 2026 13:01:11 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.E_G74Ta6DLUNuLdZ6Zf_Jw&pid=News",
+   "summary_short": "A retrospective look at how Donald and Melania Trump's annual Christmas photos have evolved since 2017.",
+   "why": "Chronicles the evolution of presidential holiday imagery over several years.",
+   "effect": "Fashion and political watchers observe changes in traditional White House holiday presentations.",
+   "impact": "🟢 Low",
+   "category": "Lifestyle",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "christmas",
+    "donald",
+    "melania",
+    "photos",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "a9875dde8434c4344209afb9c33b43ba",
+   "title": "Judge temporarily blocks Trump administration plan to remove Somali refugees from US",
+   "link": "https://www.msn.com/en-us/news/other/judge-temporarily-blocks-trump-administration-plan-to-remove-somali-refugees-from-us/ar-AA2kefT2",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Wed, 23 Dec 2026 13:00:01 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.IR1l_fvwZ7n921kA1J4vfA&pid=News",
+   "summary_short": "A federal judge temporarily blocked the administration's plan to remove thousands of Somali refugees from the U.S.",
+   "why": "Judicial intervention halts a major federal deportation policy affecting thousands of refugees.",
+   "effect": "Somali refugees gain temporary legal protection against immediate detention and expulsion from the US.",
+   "impact": "🔴 High",
+   "category": "Immigration",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "judge",
+    "refugees",
+    "somali",
+    "temporarily"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "d6d32007eccd91ec10b875c6046785e0",
+   "title": "Judge temporarily halts Trump administration’s plan to expel Somali refugees",
+   "link": "https://www.washingtonpost.com/immigration/2026/12/23/judge-temporarily-halts-trump-administrations-plan-expel-somali-refugees/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post",
+   "published": "Wed, 23 Dec 2026 12:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.UvwixvJ8EQxD6b5BbC15rg&pid=News",
+   "summary_short": "A federal judge temporarily halted the administration's push to expel Somali refugees ahead of a February deadline.",
+   "why": "Court orders halt the Department of Homeland Security's strict deadlines for refugee expulsions.",
+   "effect": "Somali refugees receive a temporary reprieve from upcoming arrest and removal deadlines set by officials.",
+   "impact": "🔴 High",
+   "category": "Immigration",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "refugees",
+    "administration",
+    "expel",
+    "halts",
+    "judge"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
    "id": "3367f8f79dbc9a7436951953072f0b6f",
    "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
    "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
@@ -339,6 +959,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.099,
    "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "3e0f36eecfb48e9f5908d5d092655bbf",
+   "title": "Judge pauses Trump administration's plan to deport Somali refugees",
+   "link": "https://www.msn.com/en-us/news/other/judge-pauses-trump-administrations-plan-to-deport-somali-refugees/ar-AA2kdIYS",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Wed, 23 Dec 2026 11:52:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.EUuFSLU5O1oWVTfANqkdSA&pid=News",
+   "summary_short": "A federal court temporarily halted the administration's initiative to deport thousands of Somali refugees.",
+   "why": "Federal court pauses controversial immigration enforcement measures targeting a specific national group.",
+   "effect": "Somali refugees are shielded from immediate government deportation actions pending further legal review.",
+   "impact": "🔴 High",
+   "category": "Immigration",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "deport",
+    "judge",
+    "refugees",
+    "somali"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-24T09:00:02+00:00"
   },
   {
    "id": "2f6ad4689706bffc133cf7c60c997dda",
@@ -563,6 +1211,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.045,
    "first_seen": "2026-12-23T20:04:41+00:00"
+  },
+  {
+   "id": "70b4ec160a9421aa474a0ca361eb71a3",
+   "title": "Donald Trump’s aide Natalie Harp is reportedly staying by the president’s side through the holidays instead of taking a Christmas break from her White House job",
+   "link": "https://www.wonderwall.com/news/natalie-harp-sticks-with-donald-trump-through-christmas-instead-of-taking-time-off/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Wed, 23 Dec 2026 09:11:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nPkrO-bOOE2kiLVwsj-SPA&pid=News",
+   "summary_short": "Presidential aide Natalie Harp reportedly spent her Christmas working closely with Donald Trump at Mar-a-Lago.",
+   "why": "Details surrounding presidential aides offer a glimpse into inner-circle White House routines.",
+   "effect": "Political insiders note staff loyalty during holiday breaks at Mar-a-Lago.",
+   "impact": "🟢 Low",
+   "category": "White House Staff",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "aide",
+    "christmas",
+    "donald",
+    "harp"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
   },
   {
    "id": "80f6edd07a073ca9697b36735e9f018c",
@@ -791,6 +1467,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.082,
    "first_seen": "2026-12-23T09:00:25+00:00"
+  },
+  {
+   "id": "cf81660ee6f6e64335cc11db5ee28c8a",
+   "title": "Judge blocks Trump administration’s push to deport Somali refugees",
+   "link": "https://www.startribune.com/groups-sue-to-stop-trump-administrations-push-to-deport-somali-refugees/601953015",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Star Tribune",
+   "published": "Wed, 23 Dec 2026 03:31:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.V4uPcZaxSx00XBRcooxS5w&pid=News",
+   "summary_short": "A judge blocked the administration's deportation push after rights groups argued the policy targeted Somalis unfairly.",
+   "why": "Legal advocacy groups challenge federal immigration enforcement on grounds of national origin discrimination.",
+   "effect": "Immigrant rights organizations successfully secure judicial pauses against targeted deportations.",
+   "impact": "🔴 High",
+   "category": "Immigration",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "blocks",
+    "deport",
+    "judge",
+    "push"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-24T09:00:02+00:00"
   },
   {
    "id": "8d190eb5f82ccf4ebf286ce0525ac9b6",
@@ -2234,11 +2938,11 @@
    "source_name": "Chicago Tribune",
    "published": "Tue, 22 Dec 2026 04:13:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT._WAyhYFwPvT4yWAAQb_SFg&pid=News",
-   "summary_short": "Israel’s new prime minister, Gadi Eisenkot, will meet with President Donald Trump for the first time in Florida on Tuesday, in a short visit to discuss security",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "Israeli Prime Minister Gadi Eisenkot is scheduled to meet President Trump in Florida to discuss regional security.",
+   "why": "Diplomatic meetings between US and Israeli leadership impact Middle Eastern security strategies.",
+   "effect": "Israel's new prime minister and President Trump coordinate on regional security policies and Iran.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Foreign Policy",
    "topics": [
     "Donald Trump"
    ],
@@ -2281,6 +2985,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-22T09:08:52+00:00"
+  },
+  {
+   "id": "9392465894bd9d5d354ad8a3c84dbd18",
+   "title": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash",
+   "link": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ABC News",
+   "published": "Tue, 22 Dec 2026 04:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nvCvXGm8CN06RpS1rEqgqA&pid=News",
+   "summary_short": "A deal selling the historic Red Cross headquarters to Trump's library foundation for $25M sparks heavy backlash.",
+   "why": "Real estate transactions involving federal property and presidential libraries draw intense public and political backlash.",
+   "effect": "The General Services Administration and presidential foundation face intense scrutiny over the Red Cross headquarters deal.",
+   "impact": "🟡 Medium",
+   "category": "Political Ethics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cross",
+    "library",
+    "president",
+    "sell",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-23T09:00:25+00:00"
   },
   {
    "id": "a696744f06a1050df908f2d4612b9459",
@@ -3101,34 +3833,6 @@
    "first_seen": "2026-12-22T09:08:52+00:00"
   },
   {
-   "id": "9392465894bd9d5d354ad8a3c84dbd18",
-   "title": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash",
-   "link": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "ABC News",
-   "published": "Mon, 21 Dec 2026 17:41:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.nvCvXGm8CN06RpS1rEqgqA&pid=News",
-   "summary_short": "The GSA has agreed to sell a city block containing the historic headquarters of the American Red Cross to President Donald Trump’s presidential library foundati",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "cross",
-    "library",
-    "president",
-    "sell",
-    "trump"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-23T09:00:25+00:00"
-  },
-  {
    "id": "2a8a17fbe0c7b27200c1cd6373925940",
    "title": "Red Cross surprised by Trump administration plans to sell its historic headquarters building",
    "link": "https://www.politico.com/news/2026/12/21/red-cross-trump-headquarters-building-01223727",
@@ -3607,16 +4311,16 @@
   },
   {
    "id": "24cce90e9d028db91acf2d1d38bfbbaf",
-   "title": "Trump administration proposes child-care money for stay-at-home parents",
+   "title": "Trump Administration Proposes Child-Care Money for Stay-at-Home Parents",
    "link": "https://www.msn.com/en-us/news/other/trump-administration-proposes-child-care-money-for-stay-at-home-parents/ar-AA2k4Hrw",
    "sector": "America",
    "source": "rss",
    "source_name": "The Wall Street Journal on MSN",
    "published": "Mon, 21 Dec 2026 11:34:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.S9Mzm5KOW__nrwQzdzMvvQ&pid=News",
-   "summary_short": "The Trump administration proposed redirecting childcare funds to support stay-at-home parents.",
-   "why": "Restructures federal assistance for working versus stay-at-home parents.",
-   "effect": "Affects low-income families and parents opting out of the workforce.",
+   "image": "http://www.bing.com/th?id=ORMS.f50d34c59a15a38f27bf9d03b0f36d50&pid=News",
+   "summary_short": "The administration proposed redirecting child-care funds to support parents who choose to stay at home.",
+   "why": "Proposed changes to child-care funding could significantly impact low-income families and stay-at-home parents.",
+   "effect": "Parents and families evaluate new federal funding structures designed to support caregivers outside the workforce.",
    "impact": "🟡 Medium",
    "category": "Social Policy",
    "topics": [

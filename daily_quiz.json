@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Source of Mers virus cases in China remains unexplained\"?",
-      "answer": "Asia",
+      "question": "Which sector does this story belong to: \"Trump administration wants to pay some parents to stay at home with their children\"?",
+      "answer": "America",
       "options": [
-        "Asia",
-        "Tech/AI",
         "Sports",
+        "America",
+        "Entertainment",
         "Crypto"
       ],
-      "explanation": "Unexplained virus outbreaks pose global health security risks if not properly contained.",
-      "link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+      "explanation": "It represents a major federal shift toward pronatalist policy aimed at altering national demographics.",
+      "link": "https://www.msn.com/en-us/lifestyle/other/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/ar-AA2k4bRs",
       "difficulty": "easy"
     },
     {
       "question": "Which of these was a World headline today?",
-      "answer": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "answer": "Christmas ceasefire begins in Ukraine after deadly Russian barrage",
       "options": [
-        "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-        "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "Nike Weighed Cutting Ties With LeBron James Over Rival Youth Basketball League",
-        "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96"
+        "Prismfold",
+        "Neuberger Berman 'Optimistic' About US Inflation in 2027",
+        "Christmas ceasefire begins in Ukraine after deadly Russian barrage",
+        "Africa: All of Africa Today - December 24, 2026"
       ],
-      "explanation": "Highlights international alliances and strategic decisions regarding Iran.",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "explanation": "Provides brief humanitarian relief to an active war zone.",
+      "link": "https://www.msn.com/en-us/news/other/christmas-ceasefire-begins-in-ukraine-after-deadly-russian-barrage/ar-AA2kcKyt",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96\"?",
-      "answer": "Entertainment",
+      "question": "Which sector does this story belong to: \"Trump administration offering to pay stay-at-home parents in new proposal\"?",
+      "answer": "America",
       "options": [
-        "Sports",
-        "Europe",
-        "Tech/AI",
-        "Entertainment"
-      ],
-      "explanation": "The death of a legendary, globally renowned actor and director marks the end of an era.",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a America headline today?",
-      "answer": "Trump administration offering to pay stay-at-home parents in new proposal",
-      "options": [
-        "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
-        "Here’s what happened in crypto today",
-        "Trump administration offering to pay stay-at-home parents in new proposal",
-        "NCAA Clears Path for Arizona’s RJ Godfrey to Play"
+        "Africa",
+        "Asia",
+        "America",
+        "Sports"
       ],
       "explanation": "A federal childcare subsidy proposal directly affects millions of families and government spending.",
       "link": "https://www.msn.com/en-us/news/other/trump-administration-offering-to-pay-stay-at-home-parents-in-new-proposal/ar-AA2k4G6t",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a World headline today?",
+      "answer": "Voices of frustration in the ranks over the leadership of the Iran war",
+      "options": [
+        "Voices of frustration in the ranks over the leadership of the Iran war",
+        "Can Democrats turn Christian support into victory in 2028? | DW News",
+        "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
+        "Trump signs first US farm bill since 2018 as growers struggle with high costs"
+      ],
+      "explanation": "Dissent within military ranks highlights operational concerns and strategic confusion during an active conflict.",
+      "link": "https://www.ms.now/news/iran-war-us-service-members-frustrations",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"As famine looms, the people of the world's youngest nation are losing hope\"?",
+      "question": "Which sector does this story belong to: \"An hours-long Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine\"?",
       "answer": "World",
       "options": [
+        "Crypto",
         "World",
         "Science",
-        "Markets",
-        "Middle East"
+        "Africa"
       ],
-      "explanation": "Severe humanitarian crisis threatens millions with starvation and loss of essential healthcare.",
-      "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+      "explanation": "Massive missile and drone barrage resulted in numerous civilian casualties right before a truce.",
+      "link": "https://www.msn.com/en-us/news/other/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine/ar-AA2kdvf4",
       "difficulty": "easy"
     }
   ],

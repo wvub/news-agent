@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T20:05:01+00:00",
-  "total_articles": 224,
-  "disputed_articles": 4,
+  "generated_at": "2026-12-24T09:00:03+00:00",
+  "total_articles": 228,
+  "disputed_articles": 2,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "Camp dels Ninots reveals how European ecosystems changed during a period of global warming 4.5 million years ago",
-      "topic": "global warming",
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "topic": "climate change",
       "source": "rss",
-      "link": "https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html",
+      "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
       "fact_checks": []
     },
     {
@@ -16,20 +16,6 @@
       "topic": "vaccine",
       "source": "rss",
       "link": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
-      "fact_checks": []
-    },
-    {
-      "title": "Your kid's photo could become an AI deepfake | DW News",
-      "topic": "deepfake",
-      "source": "youtube",
-      "link": "https://www.youtube.com/shorts/G9GIacONo0U",
-      "fact_checks": []
-    },
-    {
-      "title": "Fact check: Viral AI Christmas ho-ho-hoaxes | DW News",
-      "topic": "fact check",
-      "source": "youtube",
-      "link": "https://www.youtube.com/shorts/1mSMSVTzjcU",
       "fact_checks": []
     }
   ]
