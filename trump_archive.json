@@ -2,6 +2,371 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "055b21b8d2142572aacab62f42aae8e6",
+   "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Fri, 25 Dec 2026 19:12:43 +0000",
+   "image": "",
+   "summary_short": "US President Trump used his Christmas message to rail against criminals and illegal immigration.",
+   "why": "Reflects ongoing domestic political messaging on immigration and crime.",
+   "effect": "U.S. political discourse is further polarized regarding immigration and crime statistics.",
+   "impact": "🟢 Low",
+   "category": "Domestic Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "christmas",
+    "criminals",
+    "immigration",
+    "merry",
+    "railing"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "203a44589bc564d618578a16aee0db97",
+   "title": "'Sickos': Trump Targets 'Illegal Immigrants' In Christmas Message",
+   "link": "https://www.ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Sat, 26 Dec 2026 00:27:55 +0530",
+   "image": "https://c.ndtvimg.com/2026-12/azik10fr4_trump-christmas-eve-afp_625x300_25_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+   "summary_short": "Trump targeted illegal immigrants in a Christmas message criticizing crime rates in Blue States.",
+   "why": "Continues hardline political rhetoric regarding U.S. immigration enforcement.",
+   "effect": "Immigrant communities and political opponents react to harsh characterizations by U.S. leadership.",
+   "impact": "🟢 Low",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "illegal",
+    "immigrants",
+    "trump",
+    "christmas",
+    "message"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.333,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "44974bf5654a6c5075b67871bc2252fc",
+   "title": "Trump Tells Troops He Prefers ‘Home Alone 2’ to the Original Because ‘I’m in It’",
+   "link": "https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/",
+   "sector": "Entertainment",
+   "source": "rss",
+   "source_name": "Variety",
+   "published": "Fri, 25 Dec 2026 18:02:34 +0000",
+   "image": "https://variety.com/wp-content/uploads/2026/12/2311439353.jpg",
+   "summary_short": "Donald Trump told a service member on Christmas Eve that he prefers 'Home Alone 2' because he appears in it.",
+   "why": "A lighthearted holiday remark by a political figure offers brief entertainment news.",
+   "effect": "Public audiences and media consumers receive commentary on political pop-culture preferences.",
+   "impact": "🟢 Low",
+   "category": "Pop Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "alone",
+    "christmas",
+    "home",
+    "original"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.562,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "f1f3f87f3672b7afa5b735bd666db999",
+   "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc1ZwZTBMN1k4eHRHUzNpTFkwTFFnQS02V2hKMGN5UVh3OXZRTENaVWZYVGZFR2N1S01Jbm4tay1rZmpNaThHQnRJbnBxcTQ2TWVRMU1TckprWVctblIxcnB4T1l6ZTVqQ2lUakdzdlU3ZGlPazBFUEhteVZudUl6WDhfaG5DdXFGcl9jeWF3d3RTUkJZRnFsVFhTUnlvbUFDaWhQaURZdzVMQXRtVVNJ0gG0AUFVX3lxTE4tS2V3dUgzRTlMUjZJdmFucFNYVWw5QmJiN1dVNVA2b1otX1lFSFl2dmVFaXhTMm1oaGx1TGVjTUU4b1RRc2hHdWMtNWZjN0NOZnlMYWtWc3pSYkZJS2ZlRVpuRTZVNEdVcDZtZUw5dWVKOVNJNEFfbkd3ZWhZQTc1SEc1MzBpekMzU0ZBN2tNWnpSbVpCVFM2eHhzOU5SOUtSbkJaT1ljeS1MeXhpdTB4UnVmXw?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Fox News",
+   "published": "Fri, 25 Dec 2026 16:48:28 GMT",
+   "image": "",
+   "summary_short": "Donald Trump shared a Christmas post criticizing blue state crime while proclaiming America's greatness.",
+   "why": "Political messaging highlighting partisan debates on crime during the holiday season.",
+   "effect": "Political supporters and critics engage with Donald Trump's holiday social media commentary.",
+   "impact": "🟢 Low",
+   "category": "Political Commentary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "america",
+    "blue",
+    "calling",
+    "christmas",
+    "crime"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.4,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "b314e74cbb93c808da88b875deefd85d",
+   "title": "China warns of global economic chaos over US chip law",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Fri, 25 Dec 2026 14:01:20 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+   "summary_short": "China warned of global economic chaos resulting from new U.S. chip restriction laws.",
+   "why": "Threatens global economic stability and international supply chains through potential trade wars.",
+   "effect": "Global markets and international trade partners face risks of severe economic disruption.",
+   "impact": "🔴 High",
+   "category": "Economic Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chaos",
+    "china",
+    "chip",
+    "economic",
+    "global"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "ba7436fc8f68171f26c8fc8cd5442066",
+   "title": "Trump Admin’s Religious Christmas Messages Put Church-State Divide in Focus",
+   "link": "https://www.newsweek.com/trump-admins-religious-christmas-messages-put-church-state-divide-in-focus-12873711",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Fri, 25 Dec 2026 11:04:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.HtuWzKVkSLpbfpSGOvEp_g&pid=News",
+   "summary_short": "An appeals court upheld restrictions preventing Cabinet members from distributing religious holiday messages to department employees.",
+   "why": "Judicial decisions enforce constitutional boundaries regarding state secularism and religious communications.",
+   "effect": "Federal agency leaders, government staff, and constitutional law precedent.",
+   "impact": "🟡 Medium",
+   "category": "Constitutional Law",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "messages",
+    "religious",
+    "admin",
+    "christmas",
+    "church-state"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "e270dc7bf53a60332de864ea2ffdfa51",
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Fri, 25 Dec 2026 05:56:42 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
+   "summary_short": "President Trump announced plans to sign legislation restricting China's access to advanced U.S. computing chips.",
+   "why": "Restricts advanced technology transfer and escalates geopolitical tensions between superpowers.",
+   "effect": "China's tech sector faces restricted access to U.S. computing chips, impacting global trade.",
+   "impact": "🔴 High",
+   "category": "Tech Trade War",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chips",
+    "access",
+    "bill",
+    "china",
+    "computing"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.4,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "e4809b237ffccbfb5dfef560eb627606",
+   "title": "Trump Touts Crime Decline in Christmas Message",
+   "link": "https://www.msn.com/en-us/news/other/trump-touts-crime-decline-in-christmas-message/ar-AA2kkkiB",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsmax on MSN",
+   "published": "Fri, 25 Dec 2026 10:52:14 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.HWpMj3ggJ4SsALFM24IEaA&pid=News",
+   "summary_short": "President Trump highlighted declining crime rates as a central topic in his Christmas message.",
+   "why": "Presidential messaging highlighting public safety data shapes public perception on crime control.",
+   "effect": "The American public and policy analysts monitoring national crime statistics.",
+   "impact": "🟢 Low",
+   "category": "Political Rhetoric",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "christmas",
+    "crime",
+    "decline",
+    "message",
+    "touts"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "27b081891674ba11e9ae37e123af5ad1",
+   "title": "Trump has spent two years weakening Cuba’s government. Now what?",
+   "link": "https://www.usatoday.com/story/news/politics/2026/12/25/trump-has-spent-two-years-weakening-cubas-government-now-what/93378054007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "USA TODAY",
+   "published": "Fri, 25 Dec 2026 10:09:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.3ZaVA26PkCrKIJSfb2myjA&pid=News",
+   "summary_short": "President Trump signals potential next foreign policy actions targeting Cuba following conflicts with Iran.",
+   "why": "Foreign policy aggressive posture toward foreign regimes impacts international stability and diplomacy.",
+   "effect": "Cuba's government, Caribbean regional stability, and U.S. foreign policy relations.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "government",
+    "spent",
+    "weakening"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.075,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "828fec6509673d6a15ee277cf7b9ee52",
+   "title": "Donald J. Trump",
+   "link": "https://www.thedailybeast.com/topic/donald-j-trump",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast",
+   "published": "Fri, 25 Dec 2026 09:40:00 GMT",
+   "image": "",
+   "summary_short": "Reports cover Trump's visible reaction during Pope Leo's Christmas Day speech focusing on global challenges.",
+   "why": "Media attention on presidential demeanor during official international addresses.",
+   "effect": "Public perception of presidential etiquette and international relations.",
+   "impact": "🟢 Low",
+   "category": "Media Coverage",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "access",
+    "address",
+    "beast"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.175,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "36283eebeede8ca05ae19d6fa6b08a37",
+   "title": "Donald Trump Sends Everyone a Merry Christmas Except For Robbers and Murderers",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-sends-everyone-a-merry-christmas-except-for-robbers-and-murderers/ar-AA2kl46K",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "TMZ on MSN",
+   "published": "Fri, 25 Dec 2026 09:39:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.b33d823235fad0459db3dc1838ac8161&pid=News",
+   "summary_short": "President Donald Trump issued a holiday greeting excluding criminals such as robbers and murderers.",
+   "why": "Unconventional holiday statements from leadership shape political rhetoric and public debate.",
+   "effect": "The public and political commentators analyzing presidential public statements.",
+   "impact": "🟢 Low",
+   "category": "Political Rhetoric",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "christmas",
+    "donald",
+    "everyone",
+    "except",
+    "merry"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "3e66dcb95ec201fb782003ec3f1209ee",
+   "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+   "link": "https://www.msn.com/en-us/news/other/trump-questions-suspected-russian-sabotage-behind-serbia-blasts/ar-AA2kkn9s",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Fri, 25 Dec 2026 09:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.16_A15r0T1t0okIMSqrM7w&pid=News",
+   "summary_short": "President Donald Trump questioned potential Russian involvement in deadly explosions at a Serbian armaments plant.",
+   "why": "Questions surrounding potential foreign sabotage impact diplomatic relations and international security.",
+   "effect": "Diplomatic relations and intelligence cooperation between the U.S., Russia, and Serbia.",
+   "impact": "🔴 High",
+   "category": "International Security",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "behind",
+    "blasts",
+    "russian",
+    "sabotage",
+    "serbia"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "30f717edf4094a49dde6cc756c4d40a4",
+   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "Al Jazeera",
+   "published": "Fri, 25 Dec 2026 09:03:34 GMT",
+   "image": "",
+   "summary_short": "Donald Trump is set to sign a legislative bill implementing strict AI chip curbs targeting China.",
+   "why": "US-China tech decoupling and chip restrictions impact global semiconductor markets and supply chains.",
+   "effect": "Tech companies, chip manufacturers, and international trade between the US and China face new regulatory limits.",
+   "impact": "🔴 High",
+   "category": "Tech Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "china",
+    "chip",
+    "curbs",
+    "know"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
    "id": "ef1598ffa14051b613c5bc426bcad92a",
    "title": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News",
    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPUUZ4ZHJRMF9wVnozNENEdzhydVhXTWpYZThIYjl1TnlkSDAwbFhVbVdkaUJkd3RYUnNFRjhOZnVEMDRHMnQwcnJ6UUR3NkpyQXExUXRFRDc1NmVndURQWVlfc0YwR3VBaGJNY1NsUWhfOUxDbkY4XzJLMlJlX3MwNFRoM1pqdmthT09nOVlNZFFKVDkyYW5XZ0ljT0R5M1NSVmRzazN3MUg0U3dzX0FGYlVHRXNkZnVoWTB2dHB0TGxFLUZraHMzOXdtX3BiUHU0akVPT0x3YThQWkt3WTBBbnhfV2tTYkdlcU5tcTRNLTZvRE9UNzBRVkFYdng4RFJ6Y3dPblFyYjdrX1pHQVVIcXNGdzJKSWsxeVRDSy1iQ3BJc0Z5N2N3?oc=5",
@@ -28,6 +393,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.065,
    "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "0b77bd3a33ca2ffac5edc71c73a5af75",
+   "title": "Appeals court tosses Trump administration lawsuit that sought to block Democrat Mary Peltola's Alaska Senate win",
+   "link": "https://www.wonderwall.com/politics/appeals-court-tosses-trump-administration-lawsuit-that-sought-to-block-democrat-mary-peltolas-alaska-senate-win/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Fri, 25 Dec 2026 07:14:00 GMT",
+   "image": "",
+   "summary_short": "A federal court dismissed the Trump administration's legal challenge attempting to block certification of Alaska's Senate election.",
+   "why": "Dismissal of legal challenge secures democratic election results and congressional seat representation.",
+   "effect": "Senator Mary Peltola, Congress, and voters in Alaska.",
+   "impact": "🔴 High",
+   "category": "Election Law",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "alaska",
+    "appeals",
+    "court",
+    "democrat"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.8,
+   "first_seen": "2026-12-25T20:02:23+00:00"
   },
   {
    "id": "68a1e4f479ff5657f059b7d112ae0c61",
@@ -85,6 +478,146 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "109df1fc368bfb3946435548fc3accc7",
+   "title": "Map shows Donald Trump's approval rating in every state on Christmas Day",
+   "link": "https://www.msn.com/en-us/news/other/map-shows-donald-trump-s-approval-rating-in-every-state-on-christmas-day/ar-AA2kjWB7",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Fri, 25 Dec 2026 03:18:26 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0Nh8Rba_6X6e7iZbpOExRw&pid=News",
+   "summary_short": "Polling data shows President Donald Trump's approval rating is negative in 41 U.S. states on Christmas Day.",
+   "why": "Broad disapproval across 41 states reflects challenges for the administration's national standing.",
+   "effect": "The Trump administration and political strategists assessing national voter sentiment.",
+   "impact": "🟡 Medium",
+   "category": "Public Opinion",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "approval",
+    "christmas",
+    "rating",
+    "trump",
+    "donald"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "2759ecb3995d5270277691c01c2056cc",
+   "title": "In reversal, Trump administration expands disaster aid for southwestern Colorado flooding",
+   "link": "https://www.yahoo.com/news/weather-news/articles/reversal-trump-administration-expands-disaster-110049772.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Fri, 25 Dec 2026 03:01:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.JgPSsSL7mHttgMCWGMp7Bg&pid=News",
+   "summary_short": "President Trump reversed a previous denial to expand federal disaster funding for flood damage in southwestern Colorado.",
+   "why": "Expansion of disaster funds provides critical federal relief money to emergency-affected communities.",
+   "effect": "Southwestern Colorado residents, local emergency officials, and state recovery programs.",
+   "impact": "🟡 Medium",
+   "category": "Disaster Relief",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "colorado",
+    "disaster",
+    "flooding",
+    "southwestern",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.167,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "c1cc4e3fc021ec7e8fa957942e7bf2fa",
+   "title": "Waardering voor Donald Trump daalt bij zijn eigen kiezers",
+   "link": "https://www.msn.com/nl-nl/nieuws/overig/waardering-voor-donald-trump-daalt-bij-zijn-eigen-kiezers/ar-AA2kjWnC",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "TCE on MSN",
+   "published": "Fri, 25 Dec 2026 02:59:50 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.hsJ_rtw4U_1yT0k8GB-SMw&pid=News",
+   "summary_short": "Net approval ratings for Donald Trump among his 2024 voters dropped nine percentage points within two weeks.",
+   "why": "Erosion of support among core supporters signals shifting electoral backing and domestic political friction.",
+   "effect": "Trump's base voters and political campaign strategists evaluating voter retention.",
+   "impact": "🟡 Medium",
+   "category": "Polling Analysis",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "voor",
+    "daalt",
+    "eigen"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "471fca046808668c371e0c0515035e5f",
+   "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
+   "link": "https://www.msn.com/en-us/money/economy/donald-trump-just-told-the-fed-there-is-no-inflation-but-economists-have-linked-2-of-the-3-biggest-inflation-drivers-to-the-president/ar-AA2kjxrA",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Motley Fool on MSN",
+   "published": "Fri, 25 Dec 2026 02:06:02 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FRbN_TvOhF2yykBwBR3_4A&pid=News",
+   "summary_short": "Economists dispute Trump's claim of zero inflation, pointing to administration policies driving key economic pressures.",
+   "why": "Disagreements over inflation policy impact central bank decisions and overall national economic stability.",
+   "effect": "Federal Reserve officials, financial markets, and American consumers.",
+   "impact": "🔴 High",
+   "category": "Economic Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "inflation",
+    "donald",
+    "drivers",
+    "economists",
+    "linked"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.13,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "3fc8a74aaef4211c9512518070f2fdc4",
+   "title": "How Donald Trump shaped Mark Carney's popularity in 2026",
+   "link": "https://www.msn.com/en-us/news/other/how-donald-trump-shaped-mark-carneys-popularity-in-2026/ar-AA2kjeMq",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Fri, 25 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ICjt1DtFzA3CpXTdv1OMlQ&pid=News",
+   "summary_short": "Clashing with Donald Trump initially boosted Mark Carney's popularity, though recent polling indicates the effect is waning.",
+   "why": "International political friction influences voter approval and domestic political standing abroad.",
+   "effect": "Mark Carney and Canadian voters responding to international political conflicts.",
+   "impact": "🟡 Medium",
+   "category": "Political Dynamics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "carney",
+    "donald",
+    "mark",
+    "popularity",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T20:02:23+00:00"
   },
   {
    "id": "0348902d90381af6fbbbc194be93059c",
@@ -286,6 +819,34 @@
    "first_seen": "2026-12-25T09:10:44+00:00"
   },
   {
+   "id": "e8a9514b6cf8575a7b127551ed7206ed",
+   "title": "Donald Trump, 80, Flubs Simple Questions During Christmas Eve Calls",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-80-flubs-simple-061121845.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Thu, 24 Dec 2026 22:11:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wQ-oFGguXyr5Hi09UkRHxQ&pid=News",
+   "summary_short": "President Trump faced criticism after struggling to answer simple questions during live Christmas Eve calls with service members.",
+   "why": "Public memory lapses during official broadcasts raise questions about presidential capability.",
+   "effect": "Public trust in leadership and political discourse surrounding presidential health.",
+   "impact": "🟡 Medium",
+   "category": "Presidential Health",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "calls",
+    "christmas",
+    "donald",
+    "questions",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.107,
+   "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
    "id": "3f28160d0c5a63100abfc9244558dfbe",
    "title": "Trump Says Cuba In 'Weakened State' Amid Swirling Reports Of Military Planning",
    "link": "https://www.msn.com/en-us/news/other/trump-says-cuba-in-weakened-state-amid-swirling-reports-of-military-planning/ar-AA2kj8dU",
@@ -312,6 +873,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.1,
    "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "8dcf2ca1e18635ee67667f929f9649a9",
+   "title": "Donald Trump says he owns watch company, website tells another story",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-says-he-owns-watch-company-website-tells-another-story/ar-AA2kip3g",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Thu, 24 Dec 2026 20:39:44 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.916016892ae744a4da28d12ec6fad9c2&pid=News",
+   "summary_short": "Financial disclosures reveal Trump earns licensing fees rather than direct ownership of a branded watch company.",
+   "why": "Discrepancies between public statements and official financial disclosures raise transparency questions.",
+   "effect": "Public perception and ethics oversight regarding presidential financial disclosures.",
+   "impact": "🟢 Low",
+   "category": "Business Ethics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "company",
+    "donald",
+    "owns",
+    "trump",
+    "watch"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T20:02:23+00:00"
   },
   {
    "id": "84c5fabfa69ddb3649e61a0d07c4bc4f",
@@ -480,6 +1069,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "6ba83e22ff741385b1ac310f2afa0ebe",
+   "title": "REVOLT ON THE LEFT: Mamdani’s Socialist Allies Furious Over His Cooperation With Trump Administration On Subway Crime",
+   "link": "https://www.theyeshivaworld.com/news/general/2641503/revolt-on-the-left-mamdanis-socialist-allies-furious-over-his-cooperation-with-trump-administration-on-subway-crime.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Yeshiva World",
+   "published": "Thu, 24 Dec 2026 16:00:00 GMT",
+   "image": "",
+   "summary_short": "NYC Mayor Zohran Mamdani faces backlash from progressive allies for partnering with the Trump Justice Department on transit crime.",
+   "why": "Cross-party cooperation on urban public safety creates ideological rift within progressive municipal coalitions.",
+   "effect": "NYC Mayor Mamdani, local progressive groups, and federal law enforcement agencies.",
+   "impact": "🟡 Medium",
+   "category": "Urban Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "allies",
+    "mamdani",
+    "trump",
+    "cooperation"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-25T20:02:23+00:00"
   },
   {
    "id": "cb7af4d99b6c3d9be69ed8016b62bd26",
@@ -929,6 +1546,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "c438ab4fa85b0c0f9c9b045bfcaf2bd9",
+   "title": "Former Donald Trump supporter and UFC star Sean Strickland calls for president to be impeached 'immediately' as he hopes J.D. Vance can salvage the administration",
+   "link": "https://www.wonderwall.com/news/former-donald-trump-backer-sean-strickland-calls-for-the-presidents-removal/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Thu, 24 Dec 2026 06:33:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.U8-ntCgkC4FcaOHnM9nMxg&pid=News",
+   "summary_short": "Former UFC champion Sean Strickland publicly called for Trump's immediate impeachment, expressing hope J.D. Vance would take over.",
+   "why": "High-profile former allies calling for impeachment reflects shifting political dynamics among celebrity bases.",
+   "effect": "Political commentators and public audiences following high-profile political endorsements.",
+   "impact": "🟢 Low",
+   "category": "Public Commentary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "strickland",
+    "former",
+    "impeached",
+    "sean",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.097,
+   "first_seen": "2026-12-25T20:02:23+00:00"
   },
   {
    "id": "2f88a523793fdd108ea0dbdce58cd965",
@@ -2069,11 +2714,11 @@
    "source_name": "CNN on MSN",
    "published": "Wed, 23 Dec 2026 13:00:01 GMT",
    "image": "http://www.bing.com/th?id=ONUT.IR1l_fvwZ7n921kA1J4vfA&pid=News",
-   "summary_short": "A federal judge temporarily blocked the administration's plan to remove thousands of Somali refugees from the U.S.",
-   "why": "Judicial intervention halts a major federal deportation policy affecting thousands of refugees.",
-   "effect": "Somali refugees gain temporary legal protection against immediate detention and expulsion from the US.",
+   "summary_short": "A federal judge issued a temporary injunction blocking the Trump administration from deporting thousands of Somali refugees.",
+   "why": "Judicial injunctions protect thousands of vulnerable refugees from sudden federal deportation.",
+   "effect": "Somali refugees residing in the U.S. and federal immigration enforcement authorities.",
    "impact": "🔴 High",
-   "category": "Immigration",
+   "category": "Immigration Law",
    "topics": [
     "Donald Trump"
    ],

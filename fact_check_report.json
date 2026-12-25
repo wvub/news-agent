@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T09:10:45+00:00",
-  "total_articles": 230,
+  "generated_at": "2026-12-25T20:02:45+00:00",
+  "total_articles": 227,
   "disputed_articles": 1,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "Rumor says Google will do something unusual to the Pixel 11 line as soon as next week",
-      "topic": "rumor",
-      "source": "google_news",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3ZROUVxSG9BaG1OUWh1WlRQN0kwNFItOVhtNDRtRy1Qek43Q1Z5R29IR2hnMV9RZklYWHh6b0ZwMjJkZ3lYMUZsY0lhdkw4ZkxaeWItcDZqU2t3NDQwSW1jc054MEVBZ2s2YUR3ekt6UHpGUk1NRlJKcUEyYkltZVZnLUZzWW43bkhFbkJmS05IZEtTVkhDZE5fbzNGUkdScEM1YjlpQkNyc3NMMVZr?oc=5",
+      "title": "Nigeria: Christmas Day stampede leaves many dead",
+      "topic": "misinformation",
+      "source": "rss",
+      "link": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
       "fact_checks": []
     }
   ]
