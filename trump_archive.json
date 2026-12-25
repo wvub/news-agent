@@ -2,6 +2,346 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "ef1598ffa14051b613c5bc426bcad92a",
+   "title": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPUUZ4ZHJRMF9wVnozNENEdzhydVhXTWpYZThIYjl1TnlkSDAwbFhVbVdkaUJkd3RYUnNFRjhOZnVEMDRHMnQwcnJ6UUR3NkpyQXExUXRFRDc1NmVndURQWVlfc0YwR3VBaGJNY1NsUWhfOUxDbkY4XzJLMlJlX3MwNFRoM1pqdmthT09nOVlNZFFKVDkyYW5XZ0ljT0R5M1NSVmRzazN3MUg0U3dzX0FGYlVHRXNkZnVoWTB2dHB0TGxFLUZraHMzOXdtX3BiUHU0akVPT0x3YThQWkt3WTBBbnhfV2tTYkdlcU5tcTRNLTZvRE9UNzBRVkFYdng4RFJ6Y3dPblFyYjdrX1pHQVVIcXNGdzJKSWsxeVRDSy1iQ3BJc0Z5N2N3?oc=5",
+   "sector": "India",
+   "source": "google_news",
+   "source_name": "Hindustan Times",
+   "published": "Fri, 25 Dec 2026 07:59:50 GMT",
+   "image": "",
+   "summary_short": "Donald Trump issued a stern holiday warning to Iran regarding its regional behavior.",
+   "why": "It concerns international security rhetoric directed at a major geopolitical adversary by a US leader.",
+   "effect": "Diplomatic relations between the US and Iran face heightened verbal friction and potential instability.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "behave",
+    "christmas",
+    "iran",
+    "long",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.065,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "68a1e4f479ff5657f059b7d112ae0c61",
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Fri, 25 Dec 2026 04:54:35 GMT",
+   "image": "",
+   "summary_short": "President Trump prepares to sign legislation restricting China's access to AI chips, prompting retaliation threats from Beijing.",
+   "why": "Escalates trade tensions between the US and China over advanced technology.",
+   "effect": "Affects global technology supply chains and geopolitical relations as Beijing threatens retaliation.",
+   "impact": "🔴 High",
+   "category": "Tech Geopolitics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "access",
+    "beijing",
+    "bill",
+    "china",
+    "chips"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "e1bca74a319c1c5c080be455d5c06e1b",
+   "title": "Trump doesn't rule out US military action against Cuba",
+   "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-25T04:29:00Z",
+   "image": "",
+   "summary_short": "Donald Trump refused to rule out US military action against Cuba, drawing a fierce warning from Havana.",
+   "why": "Potential military conflict between the US and Cuba.",
+   "effect": "US-Cuba diplomatic and security relations.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "action",
+    "military",
+    "rule"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "0348902d90381af6fbbbc194be93059c",
+   "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "AP News",
+   "published": "Fri, 25 Dec 2026 01:28:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump questioned potential Russian sabotage involving blasts in Serbia.",
+   "why": "Political rhetoric regarding foreign sabotage.",
+   "effect": "International diplomatic relations and Serbia's security stance are questioned.",
+   "impact": "🟢 Low",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "behind",
+    "blasts",
+    "questions",
+    "russian",
+    "sabotage"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "835ba177c255b52504deda599a19e477",
+   "title": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
+   "link": "https://www.youtube.com/shorts/7Q7Y4GY_Zn8",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-25T01:15:50+00:00",
+   "image": "https://i4.ytimg.com/vi/7Q7Y4GY_Zn8/hqdefault.jpg",
+   "summary_short": "President Trump participated in the holiday tradition of answering children's calls about Santa on Christmas Eve.",
+   "why": "A routine holiday tradition involving the U.S. president answering children's calls.",
+   "effect": "Children and families participating in the NORAD tradition experience festive engagement.",
+   "impact": "🟢 Low",
+   "category": "Holiday Tradition",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "answers",
+    "bbcnews",
+    "calls",
+    "children",
+    "christmas"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "93070e067b0d5a8454b966fda6d00a5e",
+   "title": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures",
+   "link": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox Business",
+   "published": "Fri, 25 Dec 2026 00:51:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.vyXRVzNC2gZbcP8hHURn-Q&pid=News",
+   "summary_short": "President Trump plans to sign a bill tightening AI chip export controls as China vows countermeasures.",
+   "why": "New export controls and threatened countermeasures impact global technology supply chains and US-China relations.",
+   "effect": "Tech companies and international trade markets face heightened tensions over AI chip restrictions.",
+   "impact": "🔴 High",
+   "category": "Technology Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "chip",
+    "countermeasures",
+    "export",
+    "sign"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "6e46d0964999dd1c29599adf1c02309e",
+   "title": "Trump confirms he spoke to John McEntee, says the former WH director will \"have to change his messaging a little bit\" regarding the Iran War",
+   "link": "https://www.primetimer.com/news/trump-confirms-he-spoke-to-john-mcentee-says-the-former-wh-director-will-have-to-change-his-messaging-a-little-bit-regarding-the-iran-war",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Fri, 25 Dec 2026 00:44:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wKKsp4oaEaJelw8V7BF4tQ&pid=News",
+   "summary_short": "Trump confirmed speaking with John McEntee regarding public comments criticizing the Iran war.",
+   "why": "Public disagreement within political circles over involvement in foreign wars.",
+   "effect": "Political insiders and administration figures navigate messaging around foreign military conflicts.",
+   "impact": "🟡 Medium",
+   "category": "Political Controversy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "john",
+    "mcentee",
+    "change",
+    "confirms"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.022,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "856ac56a075574b00a313b6071b9538f",
+   "title": "Eisenkot weighs next steps on Iran following Trump talks",
+   "link": "https://www.jns.org/news/israel-news/eisenkot-weighs-next-steps-on-iran-following-trump-talks",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Jewish News Syndicate",
+   "published": "Fri, 25 Dec 2026 00:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.MAkfIH7MrmUjF2kOI3kWbA&pid=News",
+   "summary_short": "Israeli leadership weighs military options against Iran following discussions with the U.S. president.",
+   "why": "Involves international security strategy and potential military options against Iran.",
+   "effect": "Middle Eastern security dynamics are influenced by high-level diplomatic and military consultations.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "eisenkot",
+    "following",
+    "iran",
+    "steps",
+    "talks"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "4b81aaf4519b478fa586cc2f04339700",
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Fri, 25 Dec 2026 00:22:25 GMT",
+   "image": "",
+   "summary_short": "A UAE investor gave up a stake in the Trump family's crypto bank amid impending investigations.",
+   "why": "Involves presidential family business ties and foreign investment scrutiny.",
+   "effect": "Trump family crypto project and UAE investors face upcoming congressional investigations.",
+   "impact": "🟡 Medium",
+   "category": "Political Corruption",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "bank",
+    "crypto",
+    "family",
+    "gives"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "9519435e71f91ec31a4186605b7e55e1",
+   "title": "Report: Israeli military data shows it choked off aid to Gaza in breach of Trump plan",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/report-israeli-military-data-shows-it-choked-aid-gaza-breach-trump-plan",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Thu, 24 Dec 2026 23:05:51 +0000",
+   "image": "",
+   "summary_short": "Israeli military data reveals that aid shipments to Gaza were restricted below thresholds agreed under Trump's plan.",
+   "why": "Exposes potential breaches of international agreements regarding humanitarian aid delivery in an active conflict zone.",
+   "effect": "Affects Palestinian civilians in Gaza who face restricted humanitarian aid, and impacts US-Israel diplomatic relations.",
+   "impact": "🔴 High",
+   "category": "Humanitarian Crisis",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "data",
+    "gaza",
+    "israeli",
+    "military",
+    "plan"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.067,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "3f28160d0c5a63100abfc9244558dfbe",
+   "title": "Trump Says Cuba In 'Weakened State' Amid Swirling Reports Of Military Planning",
+   "link": "https://www.msn.com/en-us/news/other/trump-says-cuba-in-weakened-state-amid-swirling-reports-of-military-planning/ar-AA2kj8dU",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Thu, 24 Dec 2026 20:58:09 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.rJrwvGpUF12B6khHoUfSXw&pid=News",
+   "summary_short": "President Trump described Cuba as being in a weakened state amid reports of potential military planning.",
+   "why": "Public statements regarding military planning affect international relations with Cuba.",
+   "effect": "U.S.-Cuba diplomatic and security relations face increased uncertainty.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "military",
+    "planning",
+    "state",
+    "swirling"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "84c5fabfa69ddb3649e61a0d07c4bc4f",
+   "title": "“We love doing it”: Trump discusses Christmas celebrations before highlighting his administration’s achievements",
+   "link": "https://www.primetimer.com/features/we-love-doing-it-trump-discusses-christmas-celebrations-before-highlighting-his-administration-s-achievements",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Thu, 24 Dec 2026 20:10:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.sOE-wsXtU8k4BD7e8-0_CA&pid=News",
+   "summary_short": "President Trump discussed family Christmas traditions and highlighted administration achievements during a press interaction.",
+   "why": "Routine holiday remarks and administrative promotion by the president.",
+   "effect": "Public audiences receive standard holiday messaging from the administration.",
+   "impact": "🟢 Low",
+   "category": "Presidential Speech",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "achievements",
+    "administration",
+    "christmas",
+    "highlighting",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
    "id": "8b6a9418eef7f017c43549856da1858d",
    "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
    "link": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
@@ -30,6 +370,34 @@
    "first_seen": "2026-12-24T20:03:50+00:00"
   },
   {
+   "id": "4923afc6356fb2a72c95c9535826b553",
+   "title": "Donald Trump’s Aide Natalie Harp Likely Sees Mar-a-Lago Christmas As ‘A Privilege,’ Expert Says As New Photo Sparks Concern",
+   "link": "https://www.msn.com/en-us/news/news/donald-trump-s-aide-natalie-harp-likely-sees-mar-a-lago-christmas-as-a-privilege-expert-says-as-new-photo-sparks-concern/ar-AA2kirA8",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Thu, 24 Dec 2026 19:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.TcZkWWOSaR8qCrk401Xrng&pid=News",
+   "summary_short": "Speculation and media commentary surrounded whether presidential aide Natalie Harp would spend Christmas at Mar-a-Lago.",
+   "why": "Trivial media speculation regarding a political aide's holiday schedule.",
+   "effect": "Readers of tabloid-style political coverage are exposed to personal staff gossip.",
+   "impact": "🟢 Low",
+   "category": "Political Gossip",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "harp",
+    "mar-a-lago",
+    "natalie",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
    "id": "ebaae82ed3d311b65510f84118976478",
    "title": "Trump will sign sweeping export controls bill despite reservations",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
@@ -56,6 +424,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "f7928194080d9ae4f907c8791f94f397",
+   "title": "Donald Trump’s desertion reaches humiliating new heights: Author",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-s-desertion-reaches-humiliating-new-heights-author/ar-AA2kiqNY",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Thu, 24 Dec 2026 17:05:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wHJEg0kUYSNayXPDUlm4gQ&pid=News",
+   "summary_short": "An author claimed that international investors are reacting negatively to Donald Trump following midterm losses.",
+   "why": "Opinion commentary regarding political perception and international investment.",
+   "effect": "Political analysts and observers evaluate the standing of Donald Trump's administration.",
+   "impact": "🟢 Low",
+   "category": "Political Commentary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "author",
+    "donald",
+    "humiliating",
+    "trump",
+    "desertion"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.045,
+   "first_seen": "2026-12-25T09:10:44+00:00"
   },
   {
    "id": "287b0f1f363ba75e8161bd621bc2da6c",
@@ -339,6 +735,62 @@
    "first_seen": "2026-12-24T20:03:50+00:00"
   },
   {
+   "id": "661d0800fc7b8033eb1d69bfbad759bb",
+   "title": "Texas officials haven't said whether they will share voters' data with Trump administration",
+   "link": "https://www.msn.com/en-us/news/other/texas-officials-haven-t-said-whether-they-will-share-voters-data-with-trump-administration/ar-AA2khI73",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Dallas Morning News on MSN",
+   "published": "Thu, 24 Dec 2026 10:31:09 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Qo-f7R410YO_7HixYlPGuQ&pid=News",
+   "summary_short": "Texas officials have not clarified whether voter registration data will be shared with the federal administration.",
+   "why": "Legal and administrative discussions regarding voter registration data in Texas.",
+   "effect": "State and federal election officials navigate federal inquiries into voter rolls.",
+   "impact": "🟢 Low",
+   "category": "Elections",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "data",
+    "haven",
+    "officials",
+    "share"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "3998b7f58ad9a82f3c789d01a3d6bfee",
+   "title": "Donald Trump fires off 28 Truth Social posts in 34 minutes as Christmas Eve deadline for Epstein records looms",
+   "link": "https://www.wonderwall.com/news/donald-trump-fires-off-truth-social-posts-amid-pressure-over-jeffrey-epstein-files/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Thu, 24 Dec 2026 09:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.gG6erua9SQeeNg26cgRC1w&pid=News",
+   "summary_short": "Donald Trump posted heavily on social media as a deadline for Epstein records approached.",
+   "why": "Social media activity surrounding a political deadline.",
+   "effect": "Public observers and political commentators analyze Trump's social media output and impending records.",
+   "impact": "🟢 Low",
+   "category": "Political News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "deadline",
+    "donald",
+    "epstein",
+    "posts",
+    "records"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.033,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
    "id": "8ab362647c46527deac0b66b00da8205",
    "title": "Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUQtWndXcG5kRjJRdnVpSy1SLS1Mcm9wVWFQcEYxb3ZDWGVhRkVZTmtGOVdIekROVWFqTnNLS3FfemFRSmV4NVNzU2NPQjc1Y0FNY2tjMWVEV3pEZm1FS3dHN3FMeFJ2M0tORWNLNlphLXhuLWkteURRdjFXWDBodDBJLXNSYjZ5NnFjN3FvMjlsUHNVYjNHRjFsRHZWNlZSdUMxcFQwTXloX2x5SDk4RThyV3JyaUFLckd6S1h0M0VsZ3E3SUHSAcsBQVVfeXFMUGJXd1VMVmxXR1BxQmVzWHY4azd6LWlTTGNNUVd1WlpnQnl2bW83a3Q2dGlIWHQzU2stUFhZeldoVVFhOWdWd2pFbGJ0elBvUzIzT09Dc1Rrc1hQZnVkdURpc1ZMNVFYbjdaNjZqQks4X0R3aVNBU044dkxWdFpmRlNFNFdTd2tkLUZxM25MeXZtQ3NQZkV5TFBNOXQ5dlFZOWxRTm9KRHVYdXVwd3Q2LWtlcFpqSGpIcjgxeUlwcnF4emd2MThIb3B6SEE?oc=5",
@@ -535,6 +987,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "87bd36354a6cf382cbb69d6dd3c4bf31",
+   "title": "Donald Trump’s company makes new Bitcoin move",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-s-company-makes-new-bitcoin-move/ar-AA2khkDw",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Crypto on The Street on MSN",
+   "published": "Thu, 24 Dec 2026 05:47:58 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.EMR_vq4Weadz_52XP53gmQ&pid=News",
+   "summary_short": "A company owned by Donald Trump transferred 500 Bitcoin to an exchange platform.",
+   "why": "Cryptocurrency transactions tied to a presidential entity.",
+   "effect": "Crypto market watchers track asset movements associated with Trump-owned companies.",
+   "impact": "🟢 Low",
+   "category": "Cryptocurrency",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "company",
+    "bitcoin",
+    "donald",
+    "move",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-25T09:10:44+00:00"
   },
   {
    "id": "fa2cb78ae9732f626dfdc40b0a436b3f",
@@ -1271,6 +1751,34 @@
    "first_seen": "2026-12-23T20:04:41+00:00"
   },
   {
+   "id": "d3337de19e5ac2bc248267d6b8244704",
+   "title": "‘We See Through All Your Tricks’: Donald And Melania Trump’s Christmas Portrait Draws Photoshop Accusations",
+   "link": "https://www.msn.com/en-us/news/other/we-see-through-all-your-tricks-donald-and-melania-trumps-christmas-portrait-draws-photoshop-accusations/ar-AA2keyL2",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Wed, 23 Dec 2026 16:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.6d86a57858259748af4f34ee73683775&pid=News",
+   "summary_short": "The annual presidential Christmas portrait drew online accusations of digital alteration.",
+   "why": "Viral social media debate over a holiday portrait.",
+   "effect": "Social media users debate the authenticity of the official presidential holiday photograph.",
+   "impact": "🟢 Low",
+   "category": "Media Buzz",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "christmas",
+    "donald",
+    "melania",
+    "portrait"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
    "id": "398da2482f3ee709d1376ba7e189c664",
    "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
    "link": "https://www.ocregister.com/2026/12/23/trump-china-trade-truce/",
@@ -1925,11 +2433,11 @@
    "source_name": "Wonderwall",
    "published": "Wed, 23 Dec 2026 09:11:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.nPkrO-bOOE2kiLVwsj-SPA&pid=News",
-   "summary_short": "Presidential aide Natalie Harp reportedly spent her Christmas working closely with Donald Trump at Mar-a-Lago.",
-   "why": "Details surrounding presidential aides offer a glimpse into inner-circle White House routines.",
-   "effect": "Political insiders note staff loyalty during holiday breaks at Mar-a-Lago.",
+   "summary_short": "Presidential aide Natalie Harp reportedly spent the holidays working alongside Donald Trump at Mar-a-Lago.",
+   "why": "Routine coverage of a political staffer's holiday work schedule.",
+   "effect": "Followers of political staff activities note the continued presence of a presidential aide.",
    "impact": "🟢 Low",
-   "category": "White House Staff",
+   "category": "Political News",
    "topics": [
     "Donald Trump"
    ],
@@ -5527,11 +6035,11 @@
    "source_name": "HuffPost on MSN",
    "published": "Mon, 21 Dec 2026 02:16:07 GMT",
    "image": "http://www.bing.com/th?id=ONUT.xKTmy-v5DvQvHiLyUF-aKw&pid=News",
-   "summary_short": "CNN analysts note a new trend showing a Republican opening to push back against Donald Trump.",
-   "why": "Identifies emerging political vulnerabilities for Donald Trump within his own party.",
-   "effect": "Affects Republican political dynamics and Donald Trump's standing among conservative voters.",
-   "impact": "🟡 Medium",
-   "category": "US Politics",
+   "summary_short": "CNN's Harry Enten highlighted a new polling trend showing potential Republican pushback against Donald Trump.",
+   "why": "Electoral trend analysis regarding potential shifts in Republican politics.",
+   "effect": "Political strategists and voters evaluate emerging trends in the Republican party.",
+   "impact": "🟢 Low",
+   "category": "Political Analysis",
    "topics": [
     "Donald Trump"
    ],

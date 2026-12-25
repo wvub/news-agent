@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Trump administration wants to pay some parents to stay at home with their children\"?",
-      "answer": "America",
+      "question": "Which sector does this story belong to: \"No immediate plan for further military action in Iran, says Trump after Eisenkot meeting\"?",
+      "answer": "Middle East",
       "options": [
-        "Sports",
-        "America",
-        "Entertainment",
-        "Crypto"
+        "Markets",
+        "Europe",
+        "Middle East",
+        "Entertainment"
       ],
-      "explanation": "It represents a major federal shift toward pronatalist policy aimed at altering national demographics.",
-      "link": "https://www.msn.com/en-us/lifestyle/other/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/ar-AA2k4bRs",
+      "explanation": "Highlights international alliances and strategic decisions regarding Iran.",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a World headline today?",
-      "answer": "Christmas ceasefire begins in Ukraine after deadly Russian barrage",
+      "question": "Which of these was a America headline today?",
+      "answer": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
       "options": [
-        "Prismfold",
-        "Neuberger Berman 'Optimistic' About US Inflation in 2027",
-        "Christmas ceasefire begins in Ukraine after deadly Russian barrage",
-        "Africa: All of Africa Today - December 24, 2026"
+        "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
+        "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+        "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
+        "Defective human somitogenesis in the absence of HOX genes"
       ],
-      "explanation": "Provides brief humanitarian relief to an active war zone.",
-      "link": "https://www.msn.com/en-us/news/other/christmas-ceasefire-begins-in-ukraine-after-deadly-russian-barrage/ar-AA2kcKyt",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Trump administration offering to pay stay-at-home parents in new proposal\"?",
-      "answer": "America",
-      "options": [
-        "Africa",
-        "Asia",
-        "America",
-        "Sports"
-      ],
-      "explanation": "A federal childcare subsidy proposal directly affects millions of families and government spending.",
-      "link": "https://www.msn.com/en-us/news/other/trump-administration-offering-to-pay-stay-at-home-parents-in-new-proposal/ar-AA2k4G6t",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a World headline today?",
-      "answer": "Voices of frustration in the ranks over the leadership of the Iran war",
-      "options": [
-        "Voices of frustration in the ranks over the leadership of the Iran war",
-        "Can Democrats turn Christian support into victory in 2028? | DW News",
-        "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
-        "Trump signs first US farm bill since 2018 as growers struggle with high costs"
-      ],
-      "explanation": "Dissent within military ranks highlights operational concerns and strategic confusion during an active conflict.",
-      "link": "https://www.ms.now/news/iran-war-us-service-members-frustrations",
+      "explanation": "Widespread data breaches expose systemic vulnerabilities in Canadian digital infrastructure throughout 2026.",
+      "link": "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534?cmp=rss",
       "difficulty": "medium"
     },
     {
       "question": "Which sector does this story belong to: \"An hours-long Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine\"?",
       "answer": "World",
       "options": [
+        "Markets",
+        "India",
         "Crypto",
-        "World",
-        "Science",
-        "Africa"
+        "World"
       ],
       "explanation": "Massive missile and drone barrage resulted in numerous civilian casualties right before a truce.",
       "link": "https://www.msn.com/en-us/news/other/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine/ar-AA2kdvf4",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a America headline today?",
+      "answer": "California encourages Colorado River states to follow its lead",
+      "options": [
+        "The Nairobi roundabout home to 50 churches",
+        "Briton Cameron outpoints Mayer in enthralling title rematch",
+        "California encourages Colorado River states to follow its lead",
+        "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally"
+      ],
+      "explanation": "Addresses critical regional water scarcity and resource management.",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Report: Israeli military data shows it choked off aid to Gaza in breach of Trump plan\"?",
+      "answer": "Middle East",
+      "options": [
+        "India",
+        "Science",
+        "Middle East",
+        "World"
+      ],
+      "explanation": "Exposes potential breaches of international agreements regarding humanitarian aid delivery in an active conflict zone.",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/report-israeli-military-data-shows-it-choked-aid-gaza-breach-trump-plan",
       "difficulty": "easy"
     }
   ],
