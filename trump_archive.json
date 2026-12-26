@@ -2,6 +2,485 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "88f66e40fcc0a26073525bdf7c2c12a7",
+   "title": "Can the US block China's access to AI chips? | Inside Story",
+   "link": "https://www.youtube.com/watch?v=S5l0cFMwyGg",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-26T18:00:20+00:00",
+   "image": "https://i4.ytimg.com/vi/S5l0cFMwyGg/hqdefault.jpg",
+   "summary_short": "President Trump announced plans to sign legislation tightening advanced AI chip export controls targeting Beijing.",
+   "why": "Export controls shape global semiconductor supply chains and geopolitical tech supremacy.",
+   "effect": "Affects the global tech industry, US-China trade relations, and semiconductor manufacturers.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "access",
+    "block",
+    "chips",
+    "inside"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.268,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "4457c28598d8251101e32843f4730c18",
+   "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "Al Jazeera",
+   "published": "Sat, 26 Dec 2026 16:47:05 GMT",
+   "image": "",
+   "summary_short": "US lawmakers are increasingly warning the Trump administration against taking military action in Cuba.",
+   "why": "Involves potential foreign military intervention by the US government.",
+   "effect": "US lawmakers and Cuban relations are influenced by congressional warnings against military escalation.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "action",
+    "cuba",
+    "increasingly",
+    "lawmakers",
+    "military"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "b6912224d0ab233bf10996d8a80f5f69",
+   "title": "One company says Congress just gave it a green light for deep-sea mining",
+   "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "The Verge",
+   "published": "2026-12-26T08:00:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary_short": "The Trump administration certified a company's plans for controversial deep-sea mining.",
+   "why": "Regulatory approval sets a precedent for contentious deep-sea environmental exploitation.",
+   "effect": "Environmental groups, lawmakers, and mining companies clash over ocean resource rules.",
+   "impact": "🟡 Medium",
+   "category": "Environmental Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "company",
+    "mining",
+    "administration",
+    "congress",
+    "deep-sea"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.009,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "12c3a7c4ba0cccfec3f672fdc5878c8a",
+   "title": "Steve Bannon Warns Trump On Cuba: 'MAGA Supporters Have Seen Enough Wars'",
+   "link": "https://www.msn.com/en-us/news/other/steve-bannon-warns-trump-on-cuba-maga-supporters-have-seen-enough-wars/ar-AA2kntcO",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Sat, 26 Dec 2026 10:31:03 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0qhYoVRmL1Y3DsZERm9_IQ&pid=News",
+   "summary_short": "Steve Bannon cautioned President Trump against pursuing military action regarding Cuba.",
+   "why": "Political advisors cautioning the executive branch against foreign military engagement.",
+   "effect": "The Trump administration weighs political fallout regarding potential intervention in Cuba.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "bannon",
+    "cuba",
+    "enough",
+    "maga"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "41b5ce1d57f13bbafea1ac9b647083c8",
+   "title": "JD Vance Cites Donald Trump Tweet from 2013 in Weird X Post on His Personal Account: ‘Focus Focus Focus’",
+   "link": "https://www.msn.com/en-us/tv/news/jd-vance-cites-donald-trump-tweet-from-2013-in-weird-x-post-on-his-personal-account-focus-focus-focus/ar-AA2knxWa",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Mediaite on MSN",
+   "published": "Sat, 26 Dec 2026 10:15:09 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.7ff3e94adf78aec5187ba52d2c1894bf&pid=News",
+   "summary_short": "Vice President JD Vance's personal X account shared an old Donald Trump tweet from 2013.",
+   "why": "Peculiar social media activity by the U.S. Vice President.",
+   "effect": "Social media users and political observers react to an old presidential tweet being reshared.",
+   "impact": "🟢 Low",
+   "category": "Social Media",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "focus",
+    "donald",
+    "post",
+    "trump",
+    "vance"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "6694a23c82a39e23f4cca2c8f20e8e3d",
+   "title": "‘There Is Nothing to Appeal’: Judge Gives Scathing Rebuke to Trump Administration on Transgender Soldiers Order",
+   "link": "https://www.msn.com/en-us/news/other/there-is-nothing-to-appeal-judge-gives-scathing-rebuke-to-trump-administration-on-transgender-soldiers-order/ar-AA2knw7z",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Mediaite on MSN",
+   "published": "Sat, 26 Dec 2026 10:06:13 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.0TiWCUKqryk1m7D8lyoGew&pid=News",
+   "summary_short": "A federal judge sharply rebuked the Trump administration's order regarding transgender soldiers.",
+   "why": "Judicial oversight of military personnel policies regarding transgender individuals.",
+   "effect": "Department of Defense faces legal setbacks regarding transgender military policies.",
+   "impact": "🟡 Medium",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "judge",
+    "rebuke",
+    "scathing",
+    "appeal",
+    "gives"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.6,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "839c673e6712cbc492b9cc35ee631ca0",
+   "title": "Abdul El-Sayed blasts Trump over Cuba sanctions, military threat",
+   "link": "https://www.msn.com/en-us/news/other/abdul-el-sayed-blasts-trump-over-cuba-sanctions-military-threat/ar-AA2knmiD",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Sat, 26 Dec 2026 10:03:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.KgWHkl-LnYPFxJQR8H8RCw&pid=News",
+   "summary_short": "Critics condemn the Trump administration's consideration of military action and sanctions against Cuba.",
+   "why": "Potential military threats and sanctions against a foreign government.",
+   "effect": "Cuban-American relations and regional stability face potential military escalation.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "military",
+    "trump",
+    "abdul",
+    "blasts",
+    "cuba"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.025,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "c16a642a12198d5879faa53c949d410e",
+   "title": "Kelly Clarkson Faces Backlash After Performing At Donald Trump Ally's Holiday Party Despite Previously Criticizing President: 'Anything For Cash'",
+   "link": "https://www.msn.com/en-us/entertainment/general/kelly-clarkson-faces-backlash-after-performing-at-donald-trump-ally-s-holiday-party-despite-previously-criticizing-president-anything-for-cash/ar-AA2knemQ",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "SheFinds on MSN",
+   "published": "Sat, 26 Dec 2026 09:30:23 GMT",
+   "image": "",
+   "summary_short": "Singer Kelly Clarkson faced public backlash for performing at a Trump supporter's holiday party.",
+   "why": "Celebrity performance sparks public debate and social media backlash.",
+   "effect": "Kelly Clarkson faces criticism from fans over her private event performance.",
+   "impact": "🟢 Low",
+   "category": "Celebrity News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "performing",
+    "backlash",
+    "clarkson",
+    "donald",
+    "holiday"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.111,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "6a50637e36d2a3a01a82d2482f471edb",
+   "title": "Meet President Donald Trump's 3 Largest Stock Holdings",
+   "link": "https://www.fool.com/investing/2026/12/26/meet-president-donald-trump-3-largest-stock-holdings/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Motley Fool",
+   "published": "Sat, 26 Dec 2026 08:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.N_jsSd3WoQLf7Xu61VE6lw&pid=News",
+   "summary_short": "President Trump's independent investment team has executed numerous trades since taking office.",
+   "why": "Financial disclosures concerning the US president's personal investments.",
+   "effect": "Financial analysts and the public track President Trump's investment portfolio management.",
+   "impact": "🟢 Low",
+   "category": "Personal Finance",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "president",
+    "trump",
+    "donald",
+    "holdings",
+    "largest"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "32b95fddee5e769fef3bdad8df1bafe0",
+   "title": "Federal judge blocks Trump conditions threatening $7M in Michigan family planning funds",
+   "link": "https://www.msn.com/en-us/news/other/federal-judge-blocks-trump-conditions-threatening-7m-in-michigan-family-planning-funds/ar-AA2knKmA",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive on MSN",
+   "published": "Sat, 26 Dec 2026 07:47:55 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.66bce49e172481aa4f7709fc14e74587&pid=News",
+   "summary_short": "A federal judge blocked Trump administration rules threatening family planning funds in Michigan.",
+   "why": "Federal funding for healthcare and reproductive services in Michigan.",
+   "effect": "Michigan healthcare services and family planning programs are protected from federal funding cuts.",
+   "impact": "🟡 Medium",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "federal",
+    "michigan",
+    "blocks",
+    "conditions",
+    "family"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.14,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "6a3130d7e31d3d4eeb69d57efcd99e3a",
+   "title": "7 Donald Trump’s Most Controversial Celebrity-Inspired Truth Social Posts Of 2026",
+   "link": "https://www.msn.com/en-us/news/other/7-donald-trump-s-most-controversial-celebrity-inspired-truth-social-posts-of-2026/ar-AA2knC2p",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Sat, 26 Dec 2026 06:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.844fc0d39514ec468b78bf8f921cab8f&pid=News",
+   "summary_short": "A review highlights Donald Trump's most controversial celebrity-focused social media posts.",
+   "why": "Public feuds and social media posts involving the US president and celebrities.",
+   "effect": "Entertainment industry and media commentators engage with political social media content.",
+   "impact": "🟢 Low",
+   "category": "Pop Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "celebrity-inspired",
+    "controversial",
+    "posts"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.364,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "f85feb94e9c72ef5a8a9398841e1ba74",
+   "title": "Trump's IRS tax credit crackdown affecting H-1B workers sparks lawsuits",
+   "link": "https://www.yahoo.com/news/politics/articles/trumps-irs-tax-credit-crackdown-140131565.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Sat, 26 Dec 2026 06:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.LH5Ky9ZlRDK21xwaD497CQ&pid=News",
+   "summary_short": "Lawsuits challenge IRS rule changes under the Trump administration affecting legal immigrant workers.",
+   "why": "Tax rule changes trigger legal challenges impacting legal immigrant workers.",
+   "effect": "H-1B visa holders and legal immigrants face potential loss of refundable tax credits.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Law",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "lawsuits",
+    "trump",
+    "affecting",
+    "crackdown",
+    "credit"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.168,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "f8d983777121be03b2b42c0da9bd9e0a",
+   "title": "How much worse off are Americans under Donald Trump",
+   "link": "https://www.msn.com/en-us/news/other/how-much-worse-off-are-americans-under-donald-trump/ar-AA2kmO2O",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Sat, 26 Dec 2026 05:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.2406b8f1a4f98b23182da8f0a889d6c3&pid=News",
+   "summary_short": "An analysis examines how different Americans experience financial well-being under Donald Trump.",
+   "why": "Economic well-being under a presidential administration is a central political issue.",
+   "effect": "American citizens experience varying economic conditions based on demographics.",
+   "impact": "🟡 Medium",
+   "category": "Economy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "americans",
+    "donald",
+    "trump",
+    "worse",
+    "better"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.033,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "289cc56facea109f42bdf8ab33cd1e86",
+   "title": "A Special \"Bonus\" Awaits Up to 35 Million Social Security Retirees in the New Year, Courtesy of President Donald Trump",
+   "link": "https://www.fool.com/retirement/2026/12/26/special-bonus-awaits-up-to-35-million-social-security-retirees-new-year-courtesy-president-donald-trump/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Motley Fool",
+   "published": "Sat, 26 Dec 2026 03:36:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.1VGuuPPm2owsnPhsjN3f5A&pid=News",
+   "summary_short": "Millions of Social Security retirees are set to receive a significant cost-of-living adjustment.",
+   "why": "Financial changes affecting millions of retired American citizens.",
+   "effect": "Up to 35 million Social Security retirees receive cost-of-living adjustments.",
+   "impact": "🔴 High",
+   "category": "Social Security",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "security",
+    "social",
+    "awaits",
+    "bonus",
+    "courtesy"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.09,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "5746feaa7b24df0530e21625449b63ea",
+   "title": "Steve Bannon Tells Ex-Boss Donald Trump ‘MAGA Supporters Have Seen Enough Wars’ Amid Cuba Drama",
+   "link": "https://www.mediaite.com/media/news/steve-bannon-tells-ex-boss-donald-trump-maga-supporters-have-seen-enough-wars-amid-cuba-drama/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Mediaite",
+   "published": "Sat, 26 Dec 2026 03:03:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.MNX3Q6Fk5c5UdYxFh4QtSA&pid=News",
+   "summary_short": "Steve Bannon warned President Trump that his supporters oppose getting involved in new wars.",
+   "why": "Foreign policy tensions and potential military intervention involving Cuba.",
+   "effect": "Political allies advise the Trump administration against entering new foreign conflicts.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bannon",
+    "cuba",
+    "enough",
+    "maga",
+    "seen"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "1b094e1fcafec92b239948d5e9bb000c",
+   "title": "Donald Trump Says ‘I Don’t Want to Preside over a Depression’ When Asked if He Bet on the Wrong Horse by Backing Nvidia CEO Jensen Huang’s Return",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/donald-trump-says-don-t-104505339.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo Finance",
+   "published": "Sat, 26 Dec 2026 02:45:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.B-cI_yUDgn67MI6iwTa3Ww&pid=News",
+   "summary_short": "President Trump defended his support for Nvidia CEO Jensen Huang to avoid economic downturns.",
+   "why": "Economic policy and executive decisions regarding major tech leadership.",
+   "effect": "Investors and tech sector stakeholders evaluate the impact of leadership backing.",
+   "impact": "🟡 Medium",
+   "category": "Tech Economy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "huang",
+    "donald",
+    "jensen",
+    "nvidia",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.147,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "c4cfebbed8fe4b9ab1f91053a1074c21",
+   "title": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "Gizmodo",
+   "published": "Sat, 26 Dec 2026 02:01:43 GMT",
+   "image": "",
+   "summary_short": "China warned of countermeasures as Trump announced plans to sign a chip export bill.",
+   "why": "Chip export policy affects global technology supply chains and international trade relations.",
+   "effect": "Tech companies and US-China trade relations face regulatory and retaliatory impacts.",
+   "impact": "🔴 High",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "china",
+    "chip",
+    "countermeasures",
+    "export"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
    "id": "de5d90d695bf603e1222eae03cf5e318",
    "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
    "link": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
@@ -87,6 +566,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.1,
    "first_seen": "2026-12-26T08:47:53+00:00"
+  },
+  {
+   "id": "0cf1e40ac4e733a1c7f3f745551210b1",
+   "title": "Maine border agents under Trump arresting more people in the U.S at least a year",
+   "link": "https://www.bangordailynews.com/2026/12/26/state/state-police-courts/maine-border-agents-arresting-more-longtime-us-residents/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Bangor Daily News",
+   "published": "Fri, 25 Dec 2026 22:24:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.6diRDbY2IPSXHYGZi7yvKA&pid=News",
+   "summary_short": "Border patrol agents in Maine are arresting an increasing proportion of long-term U.S. residents.",
+   "why": "Shifting immigration enforcement priorities and higher long-term resident apprehensions.",
+   "effect": "Long-term undocumented residents in Maine face increased border patrol arrests.",
+   "impact": "🟡 Medium",
+   "category": "Immigration",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "border",
+    "least",
+    "maine",
+    "agents",
+    "arresting"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-26T18:58:39+00:00"
   },
   {
    "id": "b8f994f0e2191c702040414141592287",
@@ -344,7 +851,7 @@
    "id": "b314e74cbb93c808da88b875deefd85d",
    "title": "China warns of global economic chaos over US chip law",
    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "sector": "World",
+   "sector": "Asia",
    "source": "rss",
    "source_name": "BBC",
    "published": "Fri, 25 Dec 2026 14:01:20 GMT",
@@ -370,7 +877,7 @@
   },
   {
    "id": "88e87a12ab5d669d9de6f8de77cff160",
-   "title": "Trump administration launches probe Into sexual abuse in US schools",
+   "title": "Trump administration launches probe into sexual abuse in US schools",
    "link": "https://www.msn.com/en-us/news/other/trump-administration-launches-probe-into-sexual-abuse-in-us-schools/ar-AA2kla5l",
    "sector": "America",
    "source": "rss",
@@ -1354,6 +1861,34 @@
    "first_seen": "2026-12-24T20:03:50+00:00"
   },
   {
+   "id": "2eefd9d70b9287a6d62232c3fc715f54",
+   "title": "Trump admin plans to pay parents up to $9K per child",
+   "link": "https://www.foxnews.com/video/6410202496112",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Thu, 24 Dec 2026 17:23:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Inev2zn3ZGD1gtvnbmAZfQ&pid=News",
+   "summary_short": "The Trump administration plans to offer parents up to $9,000 per child annually for stay-at-home care.",
+   "why": "Major new family support financial policy proposals affecting parents nationwide.",
+   "effect": "Married parents with a stay-at-home parent could receive annual financial payouts.",
+   "impact": "🔴 High",
+   "category": "Family Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "child",
+    "trump",
+    "admin",
+    "parents",
+    "plans"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
    "id": "f7928194080d9ae4f907c8791f94f397",
    "title": "Donald Trump’s desertion reaches humiliating new heights: Author",
    "link": "https://www.msn.com/en-us/news/other/donald-trump-s-desertion-reaches-humiliating-new-heights-author/ar-AA2kiqNY",
@@ -1362,11 +1897,11 @@
    "source_name": "The Daily Beast on MSN",
    "published": "Thu, 24 Dec 2026 17:05:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.wHJEg0kUYSNayXPDUlm4gQ&pid=News",
-   "summary_short": "An author claimed that international investors are reacting negatively to Donald Trump following midterm losses.",
-   "why": "Opinion commentary regarding political perception and international investment.",
-   "effect": "Political analysts and observers evaluate the standing of Donald Trump's administration.",
+   "summary_short": "Author Michael Wolff claims international investors are reacting to Donald Trump's political setbacks.",
+   "why": "Biographer commentary on political momentum and international investor sentiment.",
+   "effect": "Political observers gain insight into shifting perceptions of the Trump administration.",
    "impact": "🟢 Low",
-   "category": "Political Commentary",
+   "category": "Political Analysis",
    "topics": [
     "Donald Trump"
    ],
@@ -2336,6 +2871,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-24T09:00:02+00:00"
+  },
+  {
+   "id": "7f091f1c5da7c5286c754498468dd73d",
+   "title": "Donald Trump’s Russia-Ukraine Christmas truce boast contradicted by his own words",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-s-russia-ukraine-christmas-truce-boast-contradicted-by-his-own-words/ar-AA2keD8V",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Wed, 23 Dec 2026 21:55:43 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.CWsYoTDW_AS86X1QaCczkg&pid=News",
+   "summary_short": "President Trump's recent diplomatic claims regarding Russia and Ukraine faced scrutiny over past statements.",
+   "why": "Political rhetoric regarding international diplomacy and past statements.",
+   "effect": "Political analysts scrutinize the consistency of presidential communications on foreign policy.",
+   "impact": "🟢 Low",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "boast",
+    "donald",
+    "christmas",
+    "contradicted"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.378,
+   "first_seen": "2026-12-26T18:58:39+00:00"
   },
   {
    "id": "48766a7e27a3506112eaffebf8f558c1",
