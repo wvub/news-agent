@@ -2,6 +2,177 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "de5d90d695bf603e1222eae03cf5e318",
+   "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "Bloomberg",
+   "published": "Sat, 26 Dec 2026 01:32:40 GMT",
+   "image": "",
+   "summary_short": "A Russian missile attack injured 11 people in Kyiv right after a holiday ceasefire ended.",
+   "why": "Direct military strikes causing civilian injuries following a broken ceasefire significantly escalate regional conflict.",
+   "effect": "Civilians in Kyiv face physical danger and infrastructure disruption due to ongoing missile attacks.",
+   "impact": "🔴 High",
+   "category": "Armed Conflict",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "kyiv",
+    "attack",
+    "christmas",
+    "missile",
+    "ends"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.133,
+   "first_seen": "2026-12-26T08:47:53+00:00"
+  },
+  {
+   "id": "3dc39c39b4054d6a67ebbfe41a5783d6",
+   "title": "Joey Mannarino believes \"Trump is about to pull off yet another MASSIVE piece of history\" by freeing Cuba",
+   "link": "https://www.primetimer.com/news/joey-mannarino-believes-trump-is-about-to-pull-off-yet-another-massive-piece-of-history-by-freeing-cuba",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Sat, 26 Dec 2026 00:17:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.6c5Mlq8lqy_QvvYo0mraNw&pid=News",
+   "summary_short": "Signals suggest the US is planning potential military action to overthrow the Cuban government.",
+   "why": "Involves potential military intervention and government overthrow in a foreign nation.",
+   "effect": "Cuban government and US foreign relations face severe potential disruption.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "believes",
+    "freeing",
+    "history",
+    "joey"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-26T08:47:53+00:00"
+  },
+  {
+   "id": "13c3c62cac3b7989f436d5ee0b0e0fa5",
+   "title": "Marjorie Taylor Greene says \"attacking Cuba makes no sense\" and proves that the Trump administration is \"out of control\"",
+   "link": "https://www.primetimer.com/news/marjorie-taylor-greene-says-attacking-cuba-makes-no-sense-and-proves-that-the-trump-administration-is-out-of-control",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Fri, 25 Dec 2026 22:57:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.X508vzf0hTOcYt3juto6MA&pid=News",
+   "summary_short": "Marjorie Taylor Greene criticized potential Trump administration military action against Cuba, calling it senseless.",
+   "why": "Highlights internal Republican division over potential military action against Cuba.",
+   "effect": "Trump administration faces friendly political pushback regarding foreign policy proposals.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "administration",
+    "attacking",
+    "control"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-26T08:47:53+00:00"
+  },
+  {
+   "id": "b8f994f0e2191c702040414141592287",
+   "title": "California Governor Gavin Newsom replaces Trump with himself in viral Home Alone 2 AI video",
+   "link": "https://www.primetimer.com/features/california-governor-gavin-newsom-replaces-trump-with-himself-in-viral-home-alone-2-ai-video",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Fri, 25 Dec 2026 22:14:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.3eG80vk4RMnIuN7tjhj2Tg&pid=News",
+   "summary_short": "California Governor Gavin Newsom replaced Donald Trump with himself in a viral AI-generated Home Alone 2 video.",
+   "why": "Viral social media content with no substantial policy impact.",
+   "effect": "Political tensions and online discourse are momentarily highlighted.",
+   "impact": "🟢 Low",
+   "category": "Political Satire",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "alone",
+    "gavin",
+    "home",
+    "newsom",
+    "replaces"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-26T08:47:53+00:00"
+  },
+  {
+   "id": "8da4258f050a605940a398544ad7a280",
+   "title": "China warns of \"chaos\" if Trump signs chip exports bill",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "Axios",
+   "published": "Fri, 25 Dec 2026 21:28:18 GMT",
+   "image": "",
+   "summary_short": "China warns of severe market chaos if Trump proceeds with signing a new chip exports bill.",
+   "why": "Potential restrictions on semiconductor exports could disrupt global supply chains and tech markets.",
+   "effect": "Global semiconductor manufacturers and tech companies face trade disruptions and increased costs.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "chaos",
+    "china",
+    "chip",
+    "exports"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-26T08:47:53+00:00"
+  },
+  {
+   "id": "dc151a8e6f91477bda37d3c22bcbf009",
+   "title": "Gavin Newsom's office posts AI-generated 'Home Alone 2' clip replacing Donald Trump at the Plaza Hotel",
+   "link": "https://www.primetimer.com/news/gavin-newsoms-office-posts-ai-generated-home-alone-2-clip-replacing-donald-trump-at-the-plaza",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Fri, 25 Dec 2026 20:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.QIeKPAQ1Rzs653A1u5GpvA&pid=News",
+   "summary_short": "Gavin Newsom's office shared an AI-generated video replacing Donald Trump with Newsom in a Home Alone 2 scene.",
+   "why": "It is a political social media jab with no major policy consequences.",
+   "effect": "Public perception of political figures is slightly altered through viral media.",
+   "impact": "🟢 Low",
+   "category": "Political Satire",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ai-generated",
+    "alone",
+    "gavin",
+    "home",
+    "newsom"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.318,
+   "first_seen": "2026-12-26T08:47:53+00:00"
+  },
+  {
    "id": "055b21b8d2142572aacab62f42aae8e6",
    "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
    "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
@@ -56,6 +227,34 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.333,
    "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "b806383703e71ada1127abd8bcb73de1",
+   "title": "Donald Trump Mocked After Turning To Melania To Explain Simple Christmas Question From Service Member: ‘Pretty Pathetic’",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-mocked-after-turning-to-melania-to-explain-simple-christmas-question-from-service-member-pretty-pathetic/ar-AA2kluIo",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Blast on MSN",
+   "published": "Fri, 25 Dec 2026 18:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.GnWKNyG52adRyJCATdxYOA&pid=News",
+   "summary_short": "Donald Trump faced online mockery after turning to Melania to help explain a Christmas question from a service member.",
+   "why": "Generates public commentary and social media reaction over a minor political gaffe.",
+   "effect": "Online audiences debate and mock a viral interaction between the president and military personnel.",
+   "impact": "🟢 Low",
+   "category": "Political Gossip",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "service",
+    "christmas",
+    "donald",
+    "trump",
+    "explain"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-26T08:47:53+00:00"
   },
   {
    "id": "44974bf5654a6c5075b67871bc2252fc",
@@ -114,6 +313,34 @@
    "first_seen": "2026-12-25T20:02:23+00:00"
   },
   {
+   "id": "378b7eda99d3504442aa09451d649fc1",
+   "title": "Critics raise job loss concerns as Trump administration announces Interior reorganization",
+   "link": "https://www.yahoo.com/news/politics/articles/critics-raise-job-loss-concerns-230600965.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Fri, 25 Dec 2026 15:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News",
+   "summary_short": "Critics raised job loss concerns over the Trump administration's plan to reorganize Interior Department agencies.",
+   "why": "Threatens regional employment and administrative presence in states like Alaska.",
+   "effect": "Federal employees and local economies face potential job losses and agency closures.",
+   "impact": "🟡 Medium",
+   "category": "Government Bureaucracy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "interior",
+    "administration",
+    "critics",
+    "trump",
+    "announces"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.038,
+   "first_seen": "2026-12-26T08:47:53+00:00"
+  },
+  {
    "id": "b314e74cbb93c808da88b875deefd85d",
    "title": "China warns of global economic chaos over US chip law",
    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -140,6 +367,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.05,
    "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "88e87a12ab5d669d9de6f8de77cff160",
+   "title": "Trump administration launches probe Into sexual abuse in US schools",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-launches-probe-into-sexual-abuse-in-us-schools/ar-AA2kla5l",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Fri, 25 Dec 2026 12:45:52 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.E3eiyvZf8lfrZbksYPo_Lg&pid=News",
+   "summary_short": "The Trump administration announced a Department of Education probe into sexual abuse in US schools.",
+   "why": "Addresses systemic student safety and educational oversight issues nationwide.",
+   "effect": "US schools and educational institutions will face federal scrutiny regarding adult sexual misconduct.",
+   "impact": "🟡 Medium",
+   "category": "Education Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "schools",
+    "sexual",
+    "abuse",
+    "administration",
+    "launches"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-26T08:47:53+00:00"
   },
   {
    "id": "ba7436fc8f68171f26c8fc8cd5442066",
@@ -367,6 +622,34 @@
    "first_seen": "2026-12-25T20:02:23+00:00"
   },
   {
+   "id": "9ba2d1f8bd56c05718fdaea2493d0469",
+   "title": "Trump directs administration to explore ways to curb white-collar job offshoring",
+   "link": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Hill",
+   "published": "Fri, 25 Dec 2026 08:59:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Si7FINHD5awz1mZTppb63g&pid=News",
+   "summary_short": "President Trump directed administration officials to explore methods to curb white-collar job offshoring.",
+   "why": "Could potentially reshape corporate hiring practices and domestic labor markets.",
+   "effect": "American white-collar workers and corporations face potential changes to outsourcing regulations.",
+   "impact": "🟡 Medium",
+   "category": "Labor Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "trump",
+    "white-collar",
+    "curb",
+    "directs"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.006,
+   "first_seen": "2026-12-26T08:47:53+00:00"
+  },
+  {
    "id": "ef1598ffa14051b613c5bc426bcad92a",
    "title": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News",
    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPUUZ4ZHJRMF9wVnozNENEdzhydVhXTWpYZThIYjl1TnlkSDAwbFhVbVdkaUJkd3RYUnNFRjhOZnVEMDRHMnQwcnJ6UUR3NkpyQXExUXRFRDc1NmVndURQWVlfc0YwR3VBaGJNY1NsUWhfOUxDbkY4XzJLMlJlX3MwNFRoM1pqdmthT09nOVlNZFFKVDkyYW5XZ0ljT0R5M1NSVmRzazN3MUg0U3dzX0FGYlVHRXNkZnVoWTB2dHB0TGxFLUZraHMzOXdtX3BiUHU0akVPT0x3YThQWkt3WTBBbnhfV2tTYkdlcU5tcTRNLTZvRE9UNzBRVkFYdng4RFJ6Y3dPblFyYjdrX1pHQVVIcXNGdzJKSWsxeVRDSy1iQ3BJc0Z5N2N3?oc=5",
@@ -451,6 +734,34 @@
    "first_seen": "2026-12-25T09:10:44+00:00"
   },
   {
+   "id": "b56828cbcbb14324e8ef119e146e82fc",
+   "title": "President Donald Trump's \"Big, Beautiful Bill\" Has Created a Glaring $169 Billion Problem for Social Security",
+   "link": "https://www.msn.com/en-us/news/other/president-donald-trumps-big-beautiful-bill-has-created-a-glaring-169-billion-problem-for-social-security/ar-AA2kklGB",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Motley Fool on MSN",
+   "published": "Fri, 25 Dec 2026 04:36:01 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.8v-TiWN7ZUDaQlAxOo5N8w&pid=News",
+   "summary_short": "A legislative bill championed by Donald Trump has unintentionally created a $169 billion shortfall for Social Security.",
+   "why": "Creates a massive multi-billion-dollar funding gap affecting a critical public entitlement program.",
+   "effect": "Millions of Americans relying on Social Security face long-term financial uncertainty due to legislative impacts.",
+   "impact": "🔴 High",
+   "category": "Economic Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "security",
+    "social",
+    "trump",
+    "beautiful"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.229,
+   "first_seen": "2026-12-26T08:47:53+00:00"
+  },
+  {
    "id": "e1bca74a319c1c5c080be455d5c06e1b",
    "title": "Trump doesn't rule out US military action against Cuba",
    "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
@@ -478,6 +789,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-25T09:10:44+00:00"
+  },
+  {
+   "id": "fca622a7f4511c5f856d3bc5db33163a",
+   "title": "Map Shows Donald Trump’s Approval Rating in Every State on Christmas Day",
+   "link": "https://www.newsweek.com/map-shows-donald-trump-approval-rating-in-every-state-on-christmas-day-12872716",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Fri, 25 Dec 2026 03:26:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.uWy36qCjwUwLej1InDz-_w&pid=News",
+   "summary_short": "President Donald Trump's approval rating is underwater in 42 states, including all battleground states.",
+   "why": "Reflects low public standing across critical electoral battlegrounds.",
+   "effect": "Political analysts and lawmakers gauge Donald Trump's vulnerability heading into future elections.",
+   "impact": "🟡 Medium",
+   "category": "Political Poll",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "approval",
+    "christmas",
+    "donald",
+    "rating",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-26T08:47:53+00:00"
   },
   {
    "id": "109df1fc368bfb3946435548fc3accc7",
@@ -541,7 +880,7 @@
    "link": "https://www.msn.com/nl-nl/nieuws/overig/waardering-voor-donald-trump-daalt-bij-zijn-eigen-kiezers/ar-AA2kjWnC",
    "sector": "America",
    "source": "rss",
-   "source_name": "TCE on MSN",
+   "source_name": "Newsweek on MSN",
    "published": "Fri, 25 Dec 2026 02:59:50 GMT",
    "image": "http://www.bing.com/th?id=ONUT.hsJ_rtw4U_1yT0k8GB-SMw&pid=News",
    "summary_short": "Net approval ratings for Donald Trump among his 2024 voters dropped nine percentage points within two weeks.",
@@ -2234,11 +2573,11 @@
    "source_name": "The Daily Beast on MSN",
    "published": "Wed, 23 Dec 2026 19:19:07 GMT",
    "image": "http://www.bing.com/th?id=ONUT.orAUPn7fqZNifwKhx_YWBA&pid=News",
-   "summary_short": "Fox News abruptly cut away from Donald Trump's Mar-a-Lago speech after he veered into political grievances.",
-   "why": "Reflects media management and political speech broadcasting decisions.",
-   "effect": "Viewers missed the remainder of Donald Trump's Mar-a-Lago speech due to a network cutaway.",
+   "summary_short": "Fox News cut away from Donald Trump's speech after he pivoted from agricultural topics to political grievances.",
+   "why": "Demonstrates media editorial decisions regarding live political broadcasts.",
+   "effect": "Viewers see network media pivot away from unfiltered political grievances during presidential speeches.",
    "impact": "🟢 Low",
-   "category": "Media Broadcast",
+   "category": "Media Coverage",
    "topics": [
     "Donald Trump"
    ],
@@ -4644,6 +4983,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.038,
    "first_seen": "2026-12-22T20:33:31+00:00"
+  },
+  {
+   "id": "53ec3c0b781b86dab910811aab167eb6",
+   "title": "Trump shakes up agencies overseeing parks, wildlife and energy after deep staff cuts",
+   "link": "https://www.msn.com/en-us/news/other/trump-shakes-up-agencies-overseeing-parks-wildlife-and-energy-after-deep-staff-cuts/ar-AA2k8eUh",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Tue, 22 Dec 2026 07:11:43 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.USUUa5k0McuuU1Yqq52DPw&pid=News",
+   "summary_short": "The Trump administration shook up agencies overseeing parks and energy following deep staff cuts.",
+   "why": "Alters federal management of natural resources and public lands.",
+   "effect": "Public land management agencies and employees face structural reductions and operational changes.",
+   "impact": "🟡 Medium",
+   "category": "Government Reform",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "agencies",
+    "cuts",
+    "deep",
+    "energy",
+    "overseeing"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.15,
+   "first_seen": "2026-12-26T08:47:53+00:00"
   },
   {
    "id": "a2c502171704116b67e1f9c75a944dcc",
@@ -28555,35 +28922,6 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "3701ab2bb4682339fb291fb13ee1fe47",
-   "title": "Israel intensifies assassinations in Gaza as US urges Netanyahu to proceed with ceasefire plan",
-   "link": "https://www.msn.com/en-us/news/other/israel-intensifies-assassinations-in-gaza-as-us-urges-netanyahu-to-proceed-with-ceasefire-plan/ar-AA2iiARn",
-   "sector": "World",
-   "source": "rss",
-   "source_name": "CNN on MSN",
-   "published": "Thu, 26 Nov 2026 06:56:27 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.qmJfbDzXVveGk0n4jZfTvQ&pid=News",
-   "summary_short": "Israel has intensified its campaign of targeted assassinations in Gaza, striking and killing Hamas commanders and political leaders, as the Trump administration",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "assassinations",
-    "gaza",
-    "israel",
-    "netanyahu",
-    "urges"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.25,
-   "first_seen": "2026-12-01T04:48:36+00:00"
   }
  ]
 }

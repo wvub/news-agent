@@ -1,15 +1,7 @@
 {
-  "generated_at": "2026-12-25T20:02:45+00:00",
-  "total_articles": 227,
-  "disputed_articles": 1,
+  "generated_at": "2026-12-26T08:47:54+00:00",
+  "total_articles": 219,
+  "disputed_articles": 0,
   "api_enabled": false,
-  "disputed_items": [
-    {
-      "title": "Nigeria: Christmas Day stampede leaves many dead",
-      "topic": "misinformation",
-      "source": "rss",
-      "link": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
-      "fact_checks": []
-    }
-  ]
+  "disputed_items": []
 }

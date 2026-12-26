@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"No immediate plan for further military action in Iran, says Trump after Eisenkot meeting\"?",
+      "question": "Which sector does this story belong to: \"Morning recap\"?",
       "answer": "Middle East",
       "options": [
-        "Markets",
-        "Europe",
         "Middle East",
-        "Entertainment"
+        "Europe",
+        "Health",
+        "America"
       ],
-      "explanation": "Highlights international alliances and strategic decisions regarding Iran.",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "explanation": "Disrupts critical energy shipping lanes and raises regional conflict risks.",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-183",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a America headline today?",
-      "answer": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
+      "question": "Which of these was a Science headline today?",
+      "answer": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
       "options": [
-        "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
-        "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-        "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
-        "Defective human somitogenesis in the absence of HOX genes"
+        "Morning recap",
+        "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+        "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
+        "Abandonment of safe medical advice by LLMs under patient resistance"
       ],
-      "explanation": "Widespread data breaches expose systemic vulnerabilities in Canadian digital infrastructure throughout 2026.",
-      "link": "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534?cmp=rss",
+      "explanation": "Demonstrates the profound persuasive capability of AI on human beliefs.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"An hours-long Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine\"?",
+      "question": "Which sector does this story belong to: \"Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News\"?",
       "answer": "World",
       "options": [
-        "Markets",
-        "India",
-        "Crypto",
-        "World"
+        "Middle East",
+        "Entertainment",
+        "World",
+        "India"
       ],
-      "explanation": "Massive missile and drone barrage resulted in numerous civilian casualties right before a truce.",
-      "link": "https://www.msn.com/en-us/news/other/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine/ar-AA2kdvf4",
+      "explanation": "Represents fragile diplomatic engagement and temporary cessation of hostilities in a major war.",
+      "link": "https://www.youtube.com/watch?v=DhPvRqxozkM",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a America headline today?",
-      "answer": "California encourages Colorado River states to follow its lead",
+      "question": "Which of these was a World headline today?",
+      "answer": "China warns of global economic chaos over US chip law",
       "options": [
-        "The Nairobi roundabout home to 50 churches",
-        "Briton Cameron outpoints Mayer in enthralling title rematch",
-        "California encourages Colorado River states to follow its lead",
-        "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally"
+        "China warns of global economic chaos over US chip law",
+        "Loglane",
+        "BNP activist killed in fresh Bangladesh violence after Awami League announces Sheikh Hasina’s December 28",
+        "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
       ],
-      "explanation": "Addresses critical regional water scarcity and resource management.",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+      "explanation": "Threatens global economic stability and international supply chains through potential trade wars.",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Report: Israeli military data shows it choked off aid to Gaza in breach of Trump plan\"?",
-      "answer": "Middle East",
+      "question": "Which sector does this story belong to: \"Finland says object it shot down was 'highly likely' Russian cruise missile, reports new a\"?",
+      "answer": "World",
       "options": [
-        "India",
-        "Science",
         "Middle East",
-        "World"
+        "World",
+        "Markets",
+        "Health"
       ],
-      "explanation": "Exposes potential breaches of international agreements regarding humanitarian aid delivery in an active conflict zone.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/report-israeli-military-data-shows-it-choked-aid-gaza-breach-trump-plan",
+      "explanation": "Cross-border airspace violations by foreign military assets threaten European security and NATO borders.",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
       "difficulty": "easy"
     }
   ],
