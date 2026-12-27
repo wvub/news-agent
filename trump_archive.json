@@ -2,6 +2,347 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "656db34e73bddd7db0d7e35203098c9c",
+   "title": "Trump seeks to ban Somalis from sending money from US to Somalia",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Sun, 27 Dec 2026 18:49:04 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/8d41bae0-a289-4128-9a7c-b9858241530f_4df2150d.jpg?itok=i8S0sm-4&v=1798397270",
+   "summary_short": "US President Donald Trump announced plans to ban remittances from the United States to Somalia.",
+   "why": "Could restrict financial flows for Somali immigrants in the US.",
+   "effect": "Affects Somali-Americans and their families in Somalia relying on remittances.",
+   "impact": "🟡 Medium",
+   "category": "Immigration Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "somalia",
+    "money",
+    "seeks",
+    "sending"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.178,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "1bfc2f8c23cbe9eaf9a10ae8be312998",
+   "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+   "link": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Sun, 27 Dec 2026 13:29:32 EST",
+   "image": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+   "summary_short": "Dominican Republic authorities seized diesel from a Cuba-bound ship amid U.S. pressure.",
+   "why": "Demonstrates international supply restrictions and geopolitical economic pressure.",
+   "effect": "Cuba faces energy constraints as shipments are intercepted under U.S. pressure campaigns.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "diesel",
+    "dominican",
+    "litres",
+    "republic",
+    "ship"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.133,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "ce394b3503fce8a31f1525ae168e9c0c",
+   "title": "Group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+   "link": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Sun, 27 Dec 2026 17:42:39 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/263996f9-fa3f-4426-a46e-4e9d2c1fabdd_2661e34e.jpg?itok=ldeqx2RD&v=1798393304",
+   "summary_short": "Caribbean nations offered to mediate amid rising tensions between the United States and Cuba.",
+   "why": "Addresses escalating geopolitical tensions between the US and Cuba.",
+   "effect": "Affects US-Cuba diplomatic relations and regional stability in the Caribbean.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Mediation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "caribbean",
+    "group",
+    "cuba",
+    "mediate",
+    "nations"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.062,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "96949e38fd64a783f9099306e06985d7",
+   "title": "'Putin is boiling Europe like a frog’: Estonian FM Tsahkna | The Bottom Line",
+   "link": "https://www.youtube.com/watch?v=9HAKYrMPX58",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-27T17:00:28+00:00",
+   "image": "https://i2.ytimg.com/vi/9HAKYrMPX58/hqdefault.jpg",
+   "summary_short": "Estonian FM warns Europe against Russian strategy while urging continued support for Ukraine.",
+   "why": "Involves major European security and the ongoing war in Ukraine.",
+   "effect": "European nations are urged to maintain unity and support for Kyiv against Russia.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "tsahkna",
+    "europe",
+    "estonian",
+    "putin",
+    "boiling"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "7111ec1500539ff377065f4ecd5b27f2",
+   "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "CBS News",
+   "published": "Sun, 27 Dec 2026 16:17:11 GMT",
+   "image": "",
+   "summary_short": "U.S. lawmakers have issued warnings to the Trump administration against conducting military operations targeting Cuba.",
+   "why": "Potential military escalation against Cuba involves significant geopolitical risks.",
+   "effect": "U.S. lawmakers caution the administration to prevent unauthorized military action.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "conduct",
+    "cuba",
+    "lawmakers",
+    "military"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "944e47d413fe36dc0a3f6232bbcbfb76",
+   "title": "Why has the US stepped up pressure on Cuba and what could happen next? | BBC News",
+   "link": "https://www.youtube.com/watch?v=cqp13fyfRfg",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-27T15:35:37+00:00",
+   "image": "https://i4.ytimg.com/vi/cqp13fyfRfg/hqdefault.jpg",
+   "summary_short": "The US administration increases pressure on Cuba, raising speculation about potential military action.",
+   "why": "Potential US military intervention against Cuba would drastically alter regional stability.",
+   "effect": "The Cuban government faces heightened diplomatic isolation and threats of regime change.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "happen",
+    "military",
+    "pressure",
+    "stepped"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.083,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "1ca69866e58c828da649e7070ddcab1d",
+   "title": "US warship seen off coast of Cuba as fears of strike mount",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmpZVlQybE1PVVE3Wnp5ZnZCVDVVTk9sSzUtaFA0bkNDemNwU2tXbE1wZEtNTWZueUFuMk1vZEVqVlZsa3ZFN2lPOVRTbXd1eXBSSEprU24zbmtrSWtTZkpLR28wazZqWVpKX3QxMlZHTElOanZJNlFSVnRCREdydVA5QVdEVWYzZldsV0RmbXJaby16OGQ3cUJFaVNaZTdiRTQ0cm5SbE9jV1AzelE?oc=5",
+   "sector": "Europe",
+   "source": "google_news",
+   "source_name": "The Independent",
+   "published": "Sun, 27 Dec 2026 10:58:00 GMT",
+   "image": "",
+   "summary_short": "A US warship was spotted off the coast of Cuba amid growing fears of a strike.",
+   "why": "Signals potential military escalation or show of force near Cuba.",
+   "effect": "Affects US-Cuba military posture and regional security perception.",
+   "impact": "🟡 Medium",
+   "category": "Military Deployment",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "coast",
+    "cuba",
+    "fears",
+    "mount",
+    "seen"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "dc8662c3cafa7b428490c734667784bb",
+   "title": "Trump announces plan to ban Somalis from sending remittances to Somalia, claims money reaches “criminals” and “terrorists”",
+   "link": "https://www.primetimer.com/news/trump-announces-plan-to-ban-somalis-from-sending-remittances-to-somalia-claims-money-reaches-criminals-and-terrorists",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Sun, 27 Dec 2026 10:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wCPT9aoUs0gDnROHxr4F0w&pid=News",
+   "summary_short": "President Trump proposed banning Somalis from sending remittances, citing security concerns.",
+   "why": "Cuts off vital economic lifelines for families in Somalia.",
+   "effect": "Somali families lose crucial financial support from relatives abroad.",
+   "impact": "🔴 High",
+   "category": "Financial Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "announces",
+    "claims",
+    "criminals",
+    "money",
+    "plan"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.042,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "d6f4d0fb490a5a86f049122703605856",
+   "title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
+   "link": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Sun, 27 Dec 2026 09:53:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.fpwWKiM2OPWyLmWcYpHfpw&pid=News",
+   "summary_short": "President Donald Trump directs an upcoming ban on money remittances from the US to Somalia.",
+   "why": "Financial restrictions affect diaspora remittances and economic conditions in Somalia.",
+   "effect": "Somali diaspora in the US are blocked from sending money transfers home.",
+   "impact": "🟡 Medium",
+   "category": "Economic Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "money",
+    "somalia",
+    "transfers",
+    "trump",
+    "announces"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "5d6c7c2ceecd136526297e8d44bdb862",
+   "title": "EXCLUSIVE… Sen. Tommy Tuberville Backs Trump’s Epstein Bill Veto: ‘He’s Got to Have a Good Reason’",
+   "link": "https://www.thegatewaypundit.com/2026/12/exclusive-sen-tommy-tuberville-backs-trumps-epstein-bill/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Gateway Pundit",
+   "published": "Sun, 27 Dec 2026 09:20:00 GMT",
+   "image": "",
+   "summary_short": "Senator Tommy Tuberville defended Trump's veto of the Epstein Files Transparency Act.",
+   "why": "Reflects ongoing congressional battles over executive transparency.",
+   "effect": "Legislative tensions persist between Congress and the executive branch.",
+   "impact": "🟢 Low",
+   "category": "Political Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "trump",
+    "backs",
+    "bill",
+    "exclusive"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.35,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "244e4dcf957e39afd93b7dd887bdc8ec",
+   "title": "Incoming oversight chair Robert Garcia says a war with Cuba would be ‘illegal and unconstitutional’",
+   "link": "https://www.msn.com/en-us/news/other/incoming-oversight-chair-robert-garcia-says-a-war-with-cuba-would-be-illegal-and-unconstitutional/ar-AA2kq2OC",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Idaho Public Press on MSN",
+   "published": "Sun, 27 Dec 2026 09:16:22 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.KdgbPYb4T7NSzDhC-Lwxvg&pid=News",
+   "summary_short": "Rep. Robert Garcia called any potential war with Cuba illegal and unconstitutional.",
+   "why": "Challenges the legality of potential executive military action.",
+   "effect": "The executive branch faces legal warnings from incoming congressional leadership.",
+   "impact": "🟡 Medium",
+   "category": "Constitutional Law",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "garcia",
+    "illegal",
+    "robert",
+    "unconstitutional"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "986d877f130d896767319d77ed2b4294",
+   "title": "What Trump really wants with Cuba",
+   "link": "https://www.yahoo.com/news/politics/articles/trump-really-wants-cuba-171326441.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Sun, 27 Dec 2026 09:13:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.N9O31LXtxLUolGAEe9v1pQ&pid=News",
+   "summary_short": "The Trump administration focuses on Cuba following intelligence regarding drone acquisitions.",
+   "why": "Signals potential escalation and regime change efforts near US borders.",
+   "effect": "Cuban government faces heightened pressure amid foreign intelligence reports.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "cuba",
+    "really",
+    "wants",
+    "acquired"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.119,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
    "id": "435b8a171fd8f0bebd5e1f7d9c016863",
    "title": "How Europe’s 2027 elections could reshape its ties with Moscow and Beijing",
    "link": "https://www.scmp.com/opinion/world-opinion/article/3379126/how-europes-2027-elections-could-reshape-its-ties-moscow-and-beijing",
@@ -28,6 +369,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.1,
    "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "f03d9146136ae0dfcc23757ea9ac294d",
+   "title": "Pressure builds on Cuba as President Trump weighs military action",
+   "link": "https://www.wmur.com/article/pressure-cuba-trump-military-action/74798081",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "WMUR Channel 9",
+   "published": "Sun, 27 Dec 2026 07:21:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.yCYVMW2KezAbAYyy1wbULQ&pid=News",
+   "summary_short": "President Trump weighs impending military action against Cuba amid mounting pressure.",
+   "why": "Raises the prospect of direct military intervention in the Caribbean.",
+   "effect": "Cuba faces potential military action as US pressure intensifies.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "military",
+    "trump",
+    "action",
+    "cuba",
+    "president"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.013,
+   "first_seen": "2026-12-27T18:58:24+00:00"
   },
   {
    "id": "826467f4fad5665340c7377ba52df0ac",
@@ -87,33 +457,60 @@
    "first_seen": "2026-12-27T09:01:42+00:00"
   },
   {
-   "id": "7111ec1500539ff377065f4ecd5b27f2",
-   "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
-   "sector": "Middle East",
-   "source": "google_news",
-   "source_name": "CBS News",
-   "published": "Sun, 27 Dec 2026 01:31:00 GMT",
-   "image": "",
-   "summary_short": "U.S. lawmakers have issued warnings to the Trump administration against conducting military operations targeting Cuba.",
-   "why": "Potential military escalation against Cuba involves significant geopolitical risks.",
-   "effect": "U.S. lawmakers caution the administration to prevent unauthorized military action.",
-   "impact": "🟡 Medium",
-   "category": "Geopolitical Tension",
+   "id": "b950366e92ba0562ebe68e8417df1489",
+   "title": "How Many Trump Accounts Have Been Claimed After Musk Signals Big Boost",
+   "link": "https://www.newsweek.com/trump-accounts-claimed-musk-signals-boost-12876688",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Sun, 27 Dec 2026 06:51:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Ave5Eqibg7QgqHd-_AEUvA&pid=News",
+   "summary_short": "Low claim rates persist for government-backed accounts following promotion efforts.",
+   "why": "Involves government-backed accounts with low initial engagement rates.",
+   "effect": "Eligible children have automatic enrollments, but few have claimed funds.",
+   "impact": "🟢 Low",
+   "category": "Government Program",
    "topics": [
-    "War",
     "Donald Trump"
    ],
    "keywords": [
-    "administration",
-    "conduct",
-    "cuba",
-    "lawmakers",
-    "military"
+    "accounts",
+    "claimed",
+    "boost",
+    "musk",
+    "signals"
    ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.1,
-   "first_seen": "2026-12-27T09:01:42+00:00"
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "6f4efc130b26dc11c4f8b945743da128",
+   "title": "Donald Trump, 80, shares bizarre AI fantasy as Cuba tensions mount",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-80-shares-bizarre-ai-fantasy-as-cuba-tensions-mount/ar-AA2koHBe",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Sun, 27 Dec 2026 00:20:29 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.LwotUOh-f4GJ56oP63fmvQ&pid=News",
+   "summary_short": "President Donald Trump shares an AI fantasy video as military tensions with Cuba rise.",
+   "why": "US leadership messaging amid escalating tensions creates international uncertainty.",
+   "effect": "Observers analyze US President Donald Trump's online behavior as Cuba tensions mount.",
+   "impact": "🔴 High",
+   "category": "Political News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "donald",
+    "trump",
+    "bizarre",
+    "fantasy"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-27T18:58:24+00:00"
   },
   {
    "id": "a5ce64fbb6f29c03e20fd207e5a6d883",
@@ -282,6 +679,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "edf499fee976d55cf28e0c5f819a4aa2",
+   "title": "CONGRESS PUSHBACK: Lawmakers Warn President Trump Against Launching Military Action In Cuba",
+   "link": "https://www.theyeshivaworld.com/news/general/2641840/congress-pushback-lawmakers-warn-president-trump-against-launching-military-action-in-cuba.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Yeshiva World",
+   "published": "Sat, 26 Dec 2026 16:00:00 GMT",
+   "image": "",
+   "summary_short": "Lawmakers warned President Trump against launching unauthorized military action in Cuba.",
+   "why": "Highlights potential constitutional conflicts over war powers.",
+   "effect": "The Trump administration faces bipartisan pushback against military intervention.",
+   "impact": "🟡 Medium",
+   "category": "Congressional Oversight",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "military",
+    "action",
+    "cuba",
+    "launching",
+    "lawmakers"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-27T18:58:24+00:00"
   },
   {
    "id": "c890c7b6785479426c38a9f1573d01d1",
@@ -3053,11 +3479,11 @@
    "source_name": "HuffPost on MSN",
    "published": "Thu, 24 Dec 2026 06:31:21 GMT",
    "image": "http://www.bing.com/th?id=ONUT.KRmc__g54HBIxclouhHMtQ&pid=News",
-   "summary_short": "Critics noted a TPUSA figure's shift toward staunchly defending Trump after previously questioning war.",
-   "why": "It reflects shifts in public commentary among conservative media figures.",
-   "effect": "Influences public opinion and political discourse surrounding conservative media personalities.",
+   "summary_short": "A Turning Point USA figure faced criticism after a pro-Trump interview.",
+   "why": "Demonstrates shifting political loyalties within media circles.",
+   "effect": "Public commentators face scrutiny over ideological consistency.",
    "impact": "🟢 Low",
-   "category": "Media Commentary",
+   "category": "Political Commentary",
    "topics": [
     "War",
     "Donald Trump"
@@ -29967,34 +30393,6 @@
    ],
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.8,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "f4f918095e9fb57bf488fcae41c48ffe",
-   "title": "Donald Trump Jr criticizes Netflix over racy 'Hunting Wives' Thanksgiving post",
-   "link": "https://www.msn.com/en-us/entertainment/celebrities/donald-trump-jr-criticizes-netflix-over-racy-hunting-wives-thanksgiving-post/ar-AA2inuFb",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Fox News on MSN",
-   "published": "Fri, 27 Nov 2026 13:30:23 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.xHNk4B1Ceq7yCTmM6IxZ6A&pid=News",
-   "summary_short": "Donald Trump Jr. publicly criticized Netflix on social media over a racy Thanksgiving promotional post.",
-   "why": "Highlights cultural friction between public figures and corporate media content.",
-   "effect": "Netflix faces public criticism from Donald Trump Jr. over promotional social media posts.",
-   "impact": "🟢 Low",
-   "category": "Media Culture",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "donald",
-    "hunting",
-    "netflix",
-    "thanksgiving",
-    "trump"
-   ],
-   "sentiment_label": "Negative 😞",
-   "sentiment_score": -0.5,
    "first_seen": "2026-11-30T11:24:27+00:00"
   }
  ]
