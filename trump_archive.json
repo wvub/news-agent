@@ -2,6 +2,204 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "435b8a171fd8f0bebd5e1f7d9c016863",
+   "title": "How Europe’s 2027 elections could reshape its ties with Moscow and Beijing",
+   "link": "https://www.scmp.com/opinion/world-opinion/article/3379126/how-europes-2027-elections-could-reshape-its-ties-moscow-and-beijing",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Sun, 27 Dec 2026 08:30:09 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/00470574-4dd8-4474-a575-731f9402bea0_6bc7c89e.jpg?itok=Rw9qWTK-&v=1798018081",
+   "summary_short": "Upcoming European elections in 2027 threaten to redefine the continent's diplomatic ties with Moscow and Beijing.",
+   "why": "European elections could drastically shift global diplomatic alignments and superpowers' relations.",
+   "effect": "Affects European, Russian, and Chinese geopolitical strategies and international relations.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Shift",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "beijing",
+    "europe",
+    "elections",
+    "group",
+    "leaders"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "826467f4fad5665340c7377ba52df0ac",
+   "title": "Signs of US military buildup near Cuba stoke speculation of attack preparations | DW News",
+   "link": "https://www.youtube.com/watch?v=m5G9COhOrRI",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-27T07:08:29+00:00",
+   "image": "https://i2.ytimg.com/vi/m5G9COhOrRI/hqdefault.jpg",
+   "summary_short": "Signs of a US military buildup near Cuba have sparked speculation about possible intervention.",
+   "why": "Potential military buildup signals a major escalation in US-Cuba relations.",
+   "effect": "Regional stability in the Caribbean is threatened by potential military action.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "military",
+    "buildup",
+    "cuba",
+    "near",
+    "signs"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.014,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "692da7d2bbe6aae0d97d67d112590e55",
+   "title": "Trump has not lost his power to shape US politics",
+   "link": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Sun, 27 Dec 2026 07:04:44 +0000",
+   "image": "",
+   "summary_short": "Donald Trump retains significant power to shape US politics and determine the GOP's future direction.",
+   "why": "Demonstrates enduring influence over the future trajectory of the Republican Party.",
+   "effect": "US political landscape and Republican lawmakers remain influenced by his political directives.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "lost",
+    "politics",
+    "power",
+    "shape",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "7111ec1500539ff377065f4ecd5b27f2",
+   "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "CBS News",
+   "published": "Sun, 27 Dec 2026 01:31:00 GMT",
+   "image": "",
+   "summary_short": "U.S. lawmakers have issued warnings to the Trump administration against conducting military operations targeting Cuba.",
+   "why": "Potential military escalation against Cuba involves significant geopolitical risks.",
+   "effect": "U.S. lawmakers caution the administration to prevent unauthorized military action.",
+   "impact": "🟡 Medium",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "conduct",
+    "cuba",
+    "lawmakers",
+    "military"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "a5ce64fbb6f29c03e20fd207e5a6d883",
+   "title": "Aaron Rupar jokes Callista Gingrich's \"facetune\" dried up a freshwater lake as Trump’s ambassador’s selfie goes viral",
+   "link": "https://www.primetimer.com/news/aaron-rupar-jokes-callista-gingrichs-facetune-dried-up-a-freshwater-lake-as-trump-s-ambassador-s-selfie-goes-viral",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Sun, 27 Dec 2026 00:08:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT._Zw4s8PYNRAPjmtrOUA_Kw&pid=News",
+   "summary_short": "Commentators joked online after a Christmas selfie posted by the U.S. ambassador to Switzerland went viral.",
+   "why": "A minor online joke about a diplomat's selfie with no policy impact.",
+   "effect": "Social media users amused by online commentary targeting a U.S. ambassador.",
+   "impact": "🟢 Low",
+   "category": "Social Media",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "aaron",
+    "ambassador",
+    "callista",
+    "dried",
+    "facetune"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "18959f36742a82c8a616204fa9ef6378",
+   "title": "Donald Trump posts AI video of himself scoring a touchdown on the verge of US invading Cuba",
+   "link": "https://www.primetimer.com/news/donald-trump-posts-ai-video-of-himself-scoring-a-touchdown-on-the-verge-of-us-invading-cuba",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Sat, 26 Dec 2026 22:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.fWuskrJUaLdgn9yirhcDkQ&pid=News",
+   "summary_short": "Donald Trump posted a viral AI-generated video of himself scoring a touchdown amid tensions with Cuba.",
+   "why": "A humorous social media post highlights political tensions through internet meme culture.",
+   "effect": "Social media audiences view a manipulated football clip involving the U.S. president.",
+   "impact": "🟢 Low",
+   "category": "Social Media",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "video",
+    "cuba",
+    "donald",
+    "invading"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.003,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "8372b8493a35f4e87aab034e74b785ce",
+   "title": "Donald Trump Jr. makes awkward admission about dad’s political pull",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-jr-makes-awkward-admission-about-dad-s-political-pull/ar-AA2korGB",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Sat, 26 Dec 2026 21:19:23 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jzSh9NfmoOghQwK26eIyNw&pid=News",
+   "summary_short": "Donald Trump Jr. admitted that presidential endorsements do not guarantee electoral victories.",
+   "why": "Political commentary on endorsement influence.",
+   "effect": "Political analysts and voters evaluate the limits of presidential political pull.",
+   "impact": "🟢 Low",
+   "category": "Political Commentary",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "admission",
+    "awkward",
+    "political"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.3,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
    "id": "88f66e40fcc0a26073525bdf7c2c12a7",
    "title": "Can the US block China's access to AI chips? | Inside Story",
    "link": "https://www.youtube.com/watch?v=S5l0cFMwyGg",
@@ -28,6 +226,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.268,
    "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "609421eddd92278f9eea0c46926c8dd2",
+   "title": "Donald Trump’s DOJ moves to sideline judge scrutinizing his pet projects",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-s-doj-moves-to-sideline-judge-scrutinizing-his-pet-projects/ar-AA2kogP9",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Sat, 26 Dec 2026 17:54:14 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.70sQLlJifYdDbNqZOSfixw&pid=News",
+   "summary_short": "The DOJ filed a motion to replace a federal judge scrutinizing Trump administration projects.",
+   "why": "Executive branch attempts to influence judicial oversight.",
+   "effect": "The Department of Justice and the federal judiciary navigate administrative power struggles.",
+   "impact": "🟡 Medium",
+   "category": "Legal Dispute",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "judge",
+    "moves",
+    "projects"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-27T09:01:42+00:00"
   },
   {
    "id": "4457c28598d8251101e32843f4730c18",
@@ -58,6 +284,63 @@
    "first_seen": "2026-12-26T18:58:39+00:00"
   },
   {
+   "id": "c890c7b6785479426c38a9f1573d01d1",
+   "title": "Lawmakers warn Trump administration against military intervention in Cuba",
+   "link": "https://www.msn.com/en-us/news/other/lawmakers-warn-trump-administration-against-military-intervention-in-cuba/ar-AA2kodLw",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico on MSN",
+   "published": "Sat, 26 Dec 2026 15:14:07 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jJRPW7bF105pSy2r0xA_5A&pid=News",
+   "summary_short": "Lawmakers are warning the Trump administration against any military intervention near Cuba.",
+   "why": "Legislative opposition to executive military actions.",
+   "effect": "US lawmakers work to prevent potential military intervention in Cuba.",
+   "impact": "🟡 Medium",
+   "category": "Congressional Pushback",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "military",
+    "administration",
+    "cuba",
+    "intervention",
+    "lawmakers"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "0c6822a6488277b5e86890fc18d118c9",
+   "title": "Trump administration warns American tourists of reported...",
+   "link": "https://nypost.com/2026/12/26/world-news/trump-administration-warns-american-tourists-of-reported-christmas-ban-in-maldives/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "New York Post",
+   "published": "Sat, 26 Dec 2026 13:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.-2oiWYeIPMwg8RZusaulaQ&pid=News",
+   "summary_short": "The U.S. State Department issued a warning following reports of a Christmas ban in the Maldives.",
+   "why": "Travel advisory highlights conflicting reports over holiday celebrations in resort nations.",
+   "effect": "U.S. tourists receive caution regarding potential holiday restrictions in the Maldives.",
+   "impact": "🟢 Low",
+   "category": "Travel Advisory",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "american",
+    "reported",
+    "tourists",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
    "id": "b6912224d0ab233bf10996d8a80f5f69",
    "title": "One company says Congress just gave it a green light for deep-sea mining",
    "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
@@ -84,6 +367,92 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.009,
    "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "83dfeb42ec9b511967d97ad563cc66a6",
+   "title": "Trump administration signals moves on Cuba; Senators ally against it",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-signals-moves-on-cuba-senators-ally-against-it/ar-AA2ko3fh",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "UPI on MSN",
+   "published": "Sat, 26 Dec 2026 12:36:43 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.27af2c14712a885fc2a2fe8a906e8220&pid=News",
+   "summary_short": "Senators are uniting against the Trump administration's aggressive signals toward Cuba.",
+   "why": "Foreign policy disagreement between the executive branch and lawmakers.",
+   "effect": "US-Cuba relations and domestic legislative oversight are impacted by conflicting stances.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "administration",
+    "ally",
+    "moves"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "42d1dfff1bd931a45eb3761967b36513",
+   "title": "Trump administration's 'bizarre' Christmas post to federal employees raises eyebrows for appearing to send them off a day early",
+   "link": "https://www.wonderwall.com/politics/donald-trump-administration-bizarre-christmas-post-federal-employees-raises-eyebrows-appearing-send-them-off-day-early/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Sat, 26 Dec 2026 12:09:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.SbNZ-CtSUR1o_MaRC9DdEQ&pid=News",
+   "summary_short": "The Office of Personnel Management raised eyebrows with a confusing Christmas post sent to federal employees.",
+   "why": "A scheduling confusion for federal employees caused minor holiday miscommunication.",
+   "effect": "Federal workers received an ambiguous holiday message regarding their schedule.",
+   "impact": "🟢 Low",
+   "category": "Government Operations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "christmas",
+    "early",
+    "employees",
+    "federal",
+    "send"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "2c5e8b7c766f20445d3cc4cd5591c20a",
+   "title": "Lawmakers warn Trump administration against preemptive strike on Cuba",
+   "link": "https://www.msn.com/en-us/news/other/lawmakers-warn-trump-administration-against-preemptive-strike-on-cuba/ar-AA2kocEk",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post on MSN",
+   "published": "Sat, 26 Dec 2026 11:05:33 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.DG96wB-as_0ScIwMXuFhHg&pid=News",
+   "summary_short": "Lawmakers warned the Trump administration against launching a preemptive strike on Cuba, citing a lack of security threats.",
+   "why": "Potential military conflict with Cuba poses significant geopolitical and national security risks.",
+   "effect": "U.S. lawmakers and administration officials debate potential preemptive military actions against Cuba.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cuba",
+    "lawmakers",
+    "preemptive",
+    "strike"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-27T09:01:42+00:00"
   },
   {
    "id": "12c3a7c4ba0cccfec3f672fdc5878c8a",
@@ -141,6 +510,34 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.25,
    "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "844603cb87d754b5ea9257f6e5b63459",
+   "title": "Trump admin accused of ‘cover-up’ over remaining Epstein files",
+   "link": "https://www.msn.com/en-gb/news/other/trump-admin-accused-of-cover-up-over-remaining-epstein-files/ar-AA2kngps",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Independent on MSN",
+   "published": "Sat, 26 Dec 2026 10:14:09 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.38JBKIN8Op0YsFo0qlqFsg&pid=News",
+   "summary_short": "The Trump administration faced accusations of a cover-up over remaining Epstein files despite legislative overrides.",
+   "why": "Involves transparency and potential legal fallout surrounding prominent historical records.",
+   "effect": "The Trump administration faces accusations of a cover-up regarding unreleased Epstein files.",
+   "impact": "🟡 Medium",
+   "category": "Political Scandal",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "epstein",
+    "files",
+    "trump",
+    "accused",
+    "cover-up"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-27T09:01:42+00:00"
   },
   {
    "id": "6694a23c82a39e23f4cca2c8f20e8e3d",
@@ -228,6 +625,62 @@
    "first_seen": "2026-12-26T18:58:39+00:00"
   },
   {
+   "id": "2681a728a2500f44066dd1054e67b7d7",
+   "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
+   "link": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Sat, 26 Dec 2026 04:00:00 EST",
+   "image": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B",
+   "summary_short": "A former Trump aide's speech sparked 2028 presidential speculation and praise from the far right.",
+   "why": "Speculation surrounding a political figure's future role influences national political discourse.",
+   "effect": "Voters and political analysts observe the rising influence of a conservative social media figure.",
+   "impact": "🟢 Low",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cheers",
+    "drew",
+    "praise",
+    "speech",
+    "white"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.007,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "c463b2900b9a2ee09787d80327e62f83",
+   "title": "Trump administration warns American tourists of reported Christmas ban in Maldives",
+   "link": "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Sat, 26 Dec 2026 08:35:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.2YJIkDjnXrQWoTc2sgBgGQ&pid=News",
+   "summary_short": "The State Department warned American tourists about a reported Christmas ban in the Maldives.",
+   "why": "Travel advisory affects tourists planning holiday trips to the Maldives.",
+   "effect": "U.S. tourists traveling to the Maldives receive State Department warnings regarding holiday bans.",
+   "impact": "🟢 Low",
+   "category": "Travel Advisory",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "christmas",
+    "maldives",
+    "reported",
+    "administration",
+    "american"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
    "id": "6a50637e36d2a3a01a82d2482f471edb",
    "title": "Meet President Donald Trump's 3 Largest Stock Holdings",
    "link": "https://www.fool.com/investing/2026/12/26/meet-president-donald-trump-3-largest-stock-holdings/",
@@ -254,6 +707,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.05,
    "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "8ac60a6775260d409501324da480f8c5",
+   "title": "Steve Bannon Tells Ex-Boss Donald Trump ‘MAGA Supporters Have Seen Enough Wars’ Amid Cuba Drama",
+   "link": "https://www.yahoo.com/news/politics/articles/steve-bannon-tells-ex-boss-160449791.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Sat, 26 Dec 2026 08:04:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.uElg0xdkmKEIfrmS_684IA&pid=News",
+   "summary_short": "Steve Bannon warned President Trump that MAGA supporters oppose new military conflicts amid Cuba tensions.",
+   "why": "Internal political pushback against potential military engagement.",
+   "effect": "The Trump administration faces pressure from key supporters regarding foreign policy.",
+   "impact": "🟡 Medium",
+   "category": "Political Pressure",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bannon",
+    "cuba",
+    "enough",
+    "maga",
+    "seen"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-27T09:01:42+00:00"
   },
   {
    "id": "32b95fddee5e769fef3bdad8df1bafe0",
@@ -340,6 +822,34 @@
    "first_seen": "2026-12-26T18:58:39+00:00"
   },
   {
+   "id": "fd0efabe345dc62c9cca81b88fa99f64",
+   "title": "7 Donald Trump’s Most Controversial Celebrity-Inspired Truth Social Posts Of 2026",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/7-donald-trump-most-controversial-140000301.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Sat, 26 Dec 2026 06:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Fcl0DK65pgRqfFMYzOCPkA&pid=News",
+   "summary_short": "A retrospective highlights President Trump's most controversial celebrity-inspired social media posts.",
+   "why": "Public entertainment and social media controversy.",
+   "effect": "Celebrities and social media users react to presidential statements.",
+   "impact": "🟢 Low",
+   "category": "Media Controversy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "celebrity-inspired",
+    "controversial",
+    "posts"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.364,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
    "id": "f8d983777121be03b2b42c0da9bd9e0a",
    "title": "How much worse off are Americans under Donald Trump",
    "link": "https://www.msn.com/en-us/news/other/how-much-worse-off-are-americans-under-donald-trump/ar-AA2kmO2O",
@@ -423,6 +933,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-26T18:58:39+00:00"
+  },
+  {
+   "id": "fd87e6e90ae4605e7839dfec9435249f",
+   "title": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
+   "link": "https://www.yahoo.com/news/politics/articles/snake-bites-dj-gigs-toddler-110007345.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Sat, 26 Dec 2026 03:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.YLJjHjsFkCh8mer_8jYmHw&pid=News",
+   "summary_short": "Viral internet moments from the Trump administration in 2026 included doctored memes and odd social media posts.",
+   "why": "Internet culture and viral memes have negligible real-world political consequences.",
+   "effect": "Social media users engage with humorous, doctored images of administration officials.",
+   "impact": "🟢 Low",
+   "category": "Viral Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "moments",
+    "trump",
+    "viral",
+    "bites"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-27T09:01:42+00:00"
   },
   {
    "id": "1b094e1fcafec92b239948d5e9bb000c",
@@ -874,6 +1412,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.05,
    "first_seen": "2026-12-25T20:02:23+00:00"
+  },
+  {
+   "id": "1e0e7a4ff0272acbe67745086d0cb9ce",
+   "title": "Trump Touts Home Alone 2 Cameo as Macaulay Culkin Shares On Set Story",
+   "link": "https://www.msn.com/en-us/news/other/trump-touts-home-alone-2-cameo-as-macaulay-culkin-shares-on-set-story/ar-AA2kkZo4",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Hollywood Reporter on MSN",
+   "published": "Fri, 25 Dec 2026 13:21:27 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.c226e078f3513014688fa126a2ccbbf1&pid=News",
+   "summary_short": "President Trump discussed his Home Alone 2 cameo while taking holiday calls at Mar-a-Lago.",
+   "why": "Pop culture commentary by the president.",
+   "effect": "Public audiences and media engage with political pop culture trivia.",
+   "impact": "🟢 Low",
+   "category": "Pop Culture",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "alone",
+    "cameo",
+    "culkin",
+    "home",
+    "macaulay"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-27T09:01:42+00:00"
   },
   {
    "id": "88e87a12ab5d669d9de6f8de77cff160",
@@ -1973,6 +2539,35 @@
    "first_seen": "2026-12-25T20:02:23+00:00"
   },
   {
+   "id": "79148c45b81a46a891f8079634f8bb94",
+   "title": "The World in Brief: Russia-Ukraine Christmas ceasefire frays; Trump’s chip U-turn",
+   "link": "https://www.economist.com/the-world-in-brief/2026/12/25/cb138ebb-848b-4844-8e8c-28c0f7825cdc",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Economist",
+   "published": "Thu, 24 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.7deG7s6V2bwt_XIUuQcAJA&pid=News",
+   "summary_short": "A 48-hour Christmas ceasefire between Russia and Ukraine came under strain amid minor drone attacks.",
+   "why": "Directly impacts ongoing military conflict and international diplomatic efforts in Eastern Europe.",
+   "effect": "Military forces and civilians in Ukraine experience renewed strain as temporary truces falter.",
+   "impact": "🔴 High",
+   "category": "Military Conflict",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "christmas",
+    "brief",
+    "chip",
+    "frays"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.008,
+   "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
    "id": "cb7af4d99b6c3d9be69ed8016b62bd26",
    "title": "Judge dismisses challenge to planned Trump library in Miami",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVIzcXN2YjZRSjNRSkdWNDcwdTU3dVItcXNFaHZyOEY0NjBuNUZHUWFDVGtNVkRzT3o5cUJrdXgxQWtaVlh0aXo1aDNiOXU1elo2VUUxMHpUX1A4dV9TWUVxRFdMLUdNRlJOVGE2am8zN0VuUmw5ZlpOZlhKeVk2aFdiLW8xajF3eEZkTktIX1NweHpVZkHSAZsBQVVfeXFMT1BrVm42S1d4bEYxaWlJZlNxamJ5WE5FMnRQOEtneWFZMDg4S1pYS1dTazYyN21TVkRuRXNzeUNnLUJjYm1qOVcycGZIM2hMNlVyaXRNSVhDajlkNjJRYWZScVNmSFNtTFlZNWtRMkNSUTBxbmJKU3dDNWg3NTRwX3Q4cklnYUZnYlpoRXZuVVRub0thTUdHMzlBTjg?oc=5",
@@ -2346,11 +2941,11 @@
    "source_name": "The Philadelphia Inquirer",
    "published": "Thu, 24 Dec 2026 07:51:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT._6WyUUgSYMBwfedBOlcD_Q&pid=News",
-   "summary_short": "Reports indicate U.N. migration officials assisted the Trump administration's deportation efforts by pressuring migrants.",
-   "why": "It alters international migration protocols and affects the rights of deported individuals.",
-   "effect": "Impacts migrants who report facing pressure and threats from international migration officials.",
+   "summary_short": "The Trump administration collaborated with U.N. migration officials to facilitate its deportation campaign.",
+   "why": "Involves international migration policies and human rights concerns regarding deportees.",
+   "effect": "Deported individuals experience pressure to return to countries they previously fled.",
    "impact": "🟡 Medium",
-   "category": "Deportation Policy",
+   "category": "Immigration Policy",
    "topics": [
     "Donald Trump"
    ],
@@ -2702,6 +3297,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.209,
    "first_seen": "2026-12-24T20:03:50+00:00"
+  },
+  {
+   "id": "4faea8662143760582dd4f1f875d09b4",
+   "title": "Trump faces a new challenge in his presidency: sharing the spotlight",
+   "link": "https://www.nbcnews.com/politics/donald-trump/faces-2-years-sharing-spotlight-congress-democrats-2028-candidates-rcna616051",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Thu, 24 Dec 2026 03:00:00 GMT",
+   "image": "",
+   "summary_short": "President Trump faces new political challenges competing for attention with a Democratic Congress.",
+   "why": "Shifting political power dynamics in Washington.",
+   "effect": "The presidential administration must navigate a divided government and rising competitors.",
+   "impact": "🟡 Medium",
+   "category": "Political Dynamics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "challenge",
+    "faces",
+    "presidency",
+    "sharing",
+    "spotlight"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.091,
+   "first_seen": "2026-12-27T09:01:42+00:00"
   },
   {
    "id": "8e4cb24e7394ec8b14f268a7bebf0b9d",
@@ -29372,119 +29995,6 @@
    ],
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.5,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "9dba9ccb6127ff69a437965037a5f1b2",
-   "title": "ACLU seeks court order blocking Trump administration’s efforts to unmask ICE critics on social media",
-   "link": "https://www.denverpost.com/2026/11/27/aclu-ice-lawsuit/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The Denver Post",
-   "published": "Fri, 27 Nov 2026 07:59:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.Cy-amauQrGTAPjjbdRDkVw&pid=News",
-   "summary_short": "The ACLU requested a court order to block administration efforts to unmask social media critics of ICE.",
-   "why": "Seeks judicial intervention to protect free speech rights from alleged government overreach.",
-   "effect": "Affects the Department of Justice and Homeland Security by attempting to halt social media unmasking efforts.",
-   "impact": "🟡 Medium",
-   "category": "Civil Liberties",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "court",
-    "order",
-    "seeks",
-    "aclu",
-    "administration"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.044,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "4e2613d333323c60707625dd2552cb19",
-   "title": "Could Donald Trump And Abdul El-Sayed Really Team Up On Universal Healthcare?",
-   "link": "https://www.msn.com/en-us/news/other/could-donald-trump-and-abdul-el-sayed-really-team-up-on-universal-healthcare/ar-AA2imzSZ",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "HuffPost on MSN",
-   "published": "Fri, 27 Nov 2026 04:01:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.x_rQsQMhQSi16ijtG02nmw&pid=News",
-   "summary_short": "Discussions between Donald Trump and Democrat Abdul El-Sayed spark speculation about universal healthcare cooperation.",
-   "why": "Suggests surprising bipartisan policy discussions on healthcare reform.",
-   "effect": "Voters and policymakers debate the feasibility of an unlikely healthcare partnership.",
-   "impact": "🟡 Medium",
-   "category": "Healthcare Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "abdul",
-    "donald",
-    "el-sayed",
-    "healthcare",
-    "really"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.05,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "a2e8b12430f829b4de577725ecdf1c21",
-   "title": "Will the Trump administration try to sell national parks? They won't say.",
-   "link": "https://www.msn.com/en-us/news/other/will-the-trump-administration-try-to-sell-national-parks-they-won-t-say/ar-AA2imRUH",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "SFGATE on MSN",
-   "published": "Fri, 27 Nov 2026 04:00:12 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.0PbuPS2xCpiyUQPBzQ7ziw&pid=News",
-   "summary_short": "The Interior Department declined to clarify whether a new plan would attempt to sell national park lands.",
-   "why": "Concerns the potential commercialization or sale of federally protected public lands.",
-   "effect": "Affects public land conservationists and the Department of the Interior's land management policies.",
-   "impact": "🟡 Medium",
-   "category": "Public Lands",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "national",
-    "parks",
-    "sell",
-    "trump"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.136,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "e32c182df6af2f154c84392012928a83",
-   "title": "Donald Trump’s ‘Despicable’ Iran War Remark To U.S. Service Member Sparks Backlash",
-   "link": "https://www.huffpost.com/entry/donald-trump-iran-comment-reaction_n_6b092979e4b01f494a036ec4",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "HuffPost",
-   "published": "Fri, 27 Nov 2026 03:40:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.TqJMw2esdtfYujkko8SLVg&pid=News",
-   "summary_short": "Donald Trump drew backlash for remarks about an Iran war timeline made during a Thanksgiving call with troops.",
-   "why": "Raises concerns over foreign policy statements and troop morale during active conflicts.",
-   "effect": "U.S. service members and critics react to controversial statements regarding military conflicts.",
-   "impact": "🟡 Medium",
-   "category": "Foreign Policy",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "backlash",
-    "donald",
-    "iran",
-    "service",
-    "trump"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
    "first_seen": "2026-11-30T11:24:27+00:00"
   }
  ]

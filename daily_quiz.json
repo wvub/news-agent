@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Morning recap\"?",
-      "answer": "Middle East",
+      "question": "Which sector does this story belong to: \"Ukraine capitol hit by missiles after Christmas ceasefire with Russia ends\"?",
+      "answer": "World",
       "options": [
-        "Middle East",
-        "Europe",
-        "Health",
-        "America"
+        "World",
+        "America",
+        "Sports",
+        "Tech/AI"
       ],
-      "explanation": "Disrupts critical energy shipping lanes and raises regional conflict risks.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-183",
+      "explanation": "Capital city attacks demonstrate the failure of holiday truces to stop hostilities.",
+      "link": "https://www.msn.com/en-us/news/other/ukraine-capitol-hit-by-missiles-after-christmas-ceasefire-with-russia-ends/ar-AA2klkM1",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Science headline today?",
-      "answer": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "question": "Which of these was a Africa headline today?",
+      "answer": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "options": [
-        "Morning recap",
-        "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-        "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
-        "Abandonment of safe medical advice by LLMs under patient resistance"
+        "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+        "Mohammed Shami joins RLD in Jayant Chaudhary's presence at his native village in U.P.'s Amroha",
+        "Korean food is having a global moment - but is struggling at home",
+        "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026"
       ],
-      "explanation": "Demonstrates the profound persuasive capability of AI on human beliefs.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "explanation": "Mass casualty attacks by militant groups destabilize West Africa and threaten security forces.",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News\"?",
-      "answer": "World",
+      "question": "Which sector does this story belong to: \"A Special \"Bonus\" Awaits Up to 35 Million Social Security Retirees in the New Year, Courte\"?",
+      "answer": "America",
       "options": [
-        "Middle East",
-        "Entertainment",
+        "America",
         "World",
-        "India"
+        "Entertainment",
+        "Tech/AI"
       ],
-      "explanation": "Represents fragile diplomatic engagement and temporary cessation of hostilities in a major war.",
-      "link": "https://www.youtube.com/watch?v=DhPvRqxozkM",
+      "explanation": "Financial changes affecting millions of retired American citizens.",
+      "link": "https://www.fool.com/retirement/2026/12/26/special-bonus-awaits-up-to-35-million-social-security-retirees-new-year-courtesy-president-donald-trump/",
       "difficulty": "easy"
     },
     {
       "question": "Which of these was a World headline today?",
-      "answer": "China warns of global economic chaos over US chip law",
+      "answer": "Russian launches strikes across Ukraine as Christmas ceasefire ends | BBC News",
       "options": [
-        "China warns of global economic chaos over US chip law",
-        "Loglane",
-        "BNP activist killed in fresh Bangladesh violence after Awami League announces Sheikh Hasina’s December 28",
-        "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
+        "'She's world class' - Greaves' stock continues to rise",
+        "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "Russian launches strikes across Ukraine as Christmas ceasefire ends | BBC News",
+        "Nor'easter could disrupt travel as millions head home after Christmas"
       ],
-      "explanation": "Threatens global economic stability and international supply chains through potential trade wars.",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "explanation": "Resumed missile attacks cause civilian casualties and critical infrastructure damage.",
+      "link": "https://www.youtube.com/watch?v=_ijK5UNvxSs",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Finland says object it shot down was 'highly likely' Russian cruise missile, reports new a\"?",
-      "answer": "World",
+      "question": "Which sector does this story belong to: \"Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire\"?",
+      "answer": "Europe",
       "options": [
-        "Middle East",
-        "World",
+        "Sports",
+        "Europe",
         "Markets",
-        "Health"
+        "World"
       ],
-      "explanation": "Cross-border airspace violations by foreign military assets threaten European security and NATO borders.",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "explanation": "Escalating strikes signal intensifying conflict and civilian casualties in Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "difficulty": "easy"
     }
   ],
