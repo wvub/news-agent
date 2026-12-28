@@ -1,16 +1,9 @@
 {
-  "generated_at": "2026-12-27T18:58:25+00:00",
-  "total_articles": 220,
-  "disputed_articles": 2,
+  "generated_at": "2026-12-28T10:02:08+00:00",
+  "total_articles": 227,
+  "disputed_articles": 1,
   "api_enabled": false,
   "disputed_items": [
-    {
-      "title": "Experts warn of ‘massive surge’ in measles cases in 2027 as vaccination rates decline",
-      "topic": "vaccination",
-      "source": "google_news",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzEwVEl4czRpZkNmbFFnSjBZQjJuXzBHcFVJRWF0X3VHMkpfYnFfeEp2alBKWW9ldVJpcENnWWNmZmxTMUJKNUJfbnh2em5aa2ZKRm1CWERmRk5iWWlIUUVOZlpSSWgzemZwRGlkMXRVcFV6Yy0yZEo2WDZMY2FoYjhiS1d3RGx2OHc?oc=5",
-      "fact_checks": []
-    },
     {
       "title": "Why reindeer in Finland are getting 5G | BBC News",
       "topic": "5g",

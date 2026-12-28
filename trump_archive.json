@@ -2,6 +2,1028 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "f4d7c3bdc280c112b57ca048fe6ed95f",
+   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Mon, 28 Dec 2026 09:51:42 GMT",
+   "image": "",
+   "summary_short": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "precision",
+    "strike",
+    "attack"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "e5398a1a0d435100e99b2a0c5f1d6ba8",
+   "title": "Morning news brief",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Mon, 28 Dec 2026 04:49:54 -0500",
+   "image": "",
+   "summary_short": "President Trump says the U.S. launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "brief",
+    "morning",
+    "alleged",
+    "charges",
+    "chips"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.012,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "c9ec2afe28299e1100caadf7471365f6",
+   "title": "US launches unprovoked military attack on Cuba after months of economic strangulation",
+   "link": "https://www.middleeasteye.net/news/us-launches-unprovoked-military-attack-cuba-after-months-economic-strangulation",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Mon, 28 Dec 2026 09:33:12 +0000",
+   "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/MEE%20BREAKING%20SLIDE_0_1.jpeg.jpg?itok=njpSgq6i",
+   "summary_short": "US launches unprovoked military attack on Cuba after months of economic strangulation Submitted by Elis Gjevori on Mon, 12/28/2026 - 09:13 Washington bombs Hava",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "military",
+    "attack",
+    "economic",
+    "launches"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.029,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "811616d8ca7b58f6667f8b9ce2435721",
+   "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+   "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Mon, 28 Dec 2026 09:06:26 +0000",
+   "image": "",
+   "summary_short": "Taiwan's Foreign Ministry rejected Donald Trump's comments claiming Taiwan is part of China, emphasizing its separate identity.",
+   "why": "A shift or misstatement in US stance on Taiwan's sovereignty affects global stability.",
+   "effect": "Taiwan's foreign ministry and regional geopolitical relations are strained by sovereignty comments.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "taiwan",
+    "china",
+    "calls",
+    "erroneous",
+    "part"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.312,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "9adc540ec0f3da03741b8ecb90321206",
+   "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
+   "link": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Mon, 28 Dec 2026 04:00:00 EST",
+   "image": "https://i.cbc.ca/ais/c5efecc4-86b0-466d-8603-d59c48c52785,1798213094557/full/max/0/default.jpg?im=Crop%2Crect%3D%28145%2C169%2C6118%2C3441%29%3B",
+   "summary_short": "U.S. auto industry analysts, and at least one executive, warn of manufacturing standstill if U.S. President Donald Trump hikes imporot duties on Canadian vehicl",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "auto",
+    "trump",
+    "canadians",
+    "catastrophic",
+    "dreads"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.3,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "8cad41380457767b1e33b7a9a17e1f01",
+   "title": "Trump Says China Could Attack Taiwan Over US Semiconductor Curbs: Report",
+   "link": "https://www.ndtv.com/world-news/donald-trump-says-china-could-attack-taiwan-over-us-semiconductor-curbs-report-12520051#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Mon, 28 Dec 2026 14:25:09 +0530",
+   "image": "https://c.ndtvimg.com/2026-12/mlr5qpmpd_donald-trump_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+   "summary_short": "Donald Trump warned that US semiconductor restrictions could trigger a Chinese military attack on Taiwan despite extended trade truces.",
+   "why": "Connects semiconductor export restrictions to potential global conflict between US, China, and Taiwan.",
+   "effect": "Global semiconductor supply chains, Taiwanese security, and US-China geopolitical strategy are heavily impacted.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Risk",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "attack",
+    "curbs",
+    "semiconductor",
+    "taiwan"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "478d474115195fa2f769f36b347ea3c2",
+   "title": "Trump says US military launched precision strike against Cuba",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUERZN3RpYVB4aWh2VnNpa1o2a1U4U1lFTTUwbkNrY3JpaU5HUFRMZng2TlhmMGdRNlJsY2lLbVh5bkROc21JM2g1T3RDY1RGS21IYWhEZ3BxRUpTYWpsenItQURTNTQtdHJjUEphMXZuR0MzXzFkOGFkSTZ6eGRtZw?oc=5",
+   "sector": "Asia",
+   "source": "google_news",
+   "source_name": "CNA",
+   "published": "Mon, 28 Dec 2026 08:50:06 GMT",
+   "image": "",
+   "summary_short": "Donald Trump announced that the US military launched a precision strike against Cuba.",
+   "why": "Military action by the US against Cuba marks a major escalation in regional geopolitics.",
+   "effect": "Affects US-Cuba relations and regional stability through military strikes.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "military",
+    "precision",
+    "strike",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "d3727c1cad7747b3df600f0e220ba778",
+   "title": "LIVE: Trump orders precision strikes on Cuba | DW News",
+   "link": "https://www.youtube.com/watch?v=B_W9VY6PhfM",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-28T08:47:59+00:00",
+   "image": "https://i3.ytimg.com/vi/B_W9VY6PhfM/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] President Donald Trump says the United States has launched a \"precision\" strike against Cuba to destroy its offensive weapons. His administr",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "precision",
+    "live",
+    "orders"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.112,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "c66670c41cf235b85d45c7acda366b68",
+   "title": "Trump Calls Taiwan Part Of China, Sparks Questions Over US Policy",
+   "link": "https://www.ndtv.com/world-news/us-president-donald-trump-calls-taiwan-part-of-china-sparks-questions-over-us-policy-12520909#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Mon, 28 Dec 2026 14:16:12 +0530",
+   "image": "https://c.ndtvimg.com/2026-12/3wr4ctjly_trump-taiwan_625x300_28_December_26.jpeg",
+   "summary_short": "Remarks by Donald Trump referring to Taiwan as part of China have sparked widespread questions regarding US foreign policy.",
+   "why": "Challenges decades of established US strategic ambiguity regarding Taiwan's political status.",
+   "effect": "Taiwan, US foreign policy analysts, and Chinese leadership face shifted geopolitical parameters.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "part",
+    "taiwan",
+    "calls",
+    "policy"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "c13595e276185056cabccca67041ff82",
+   "title": "US strikes Cuba drone facility, Trump says",
+   "link": "https://www.dw.com/en/us-strikes-cuba-drone-facility-trump-says/live-80303551?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-28T08:42:00Z",
+   "image": "",
+   "summary_short": "The US president said he had ordered a \"precision strike\" against Cuba to destroy its offensive weapons. The Trump administration has repeatedly called for the ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "drone",
+    "facility",
+    "strikes"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.2,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "383bc2b2eb84d5439fb4192011fdf56e",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Mon, 28 Dec 2026 08:29:23 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+   "summary_short": "Donald Trump stated he will not sign a bill limiting AI chip exports, allowing it to pass without his signature to avoid damaging US-China relations.",
+   "why": "It affects global tech regulation, US-China trade relations, and AI export policy.",
+   "effect": "US semiconductor firms, China, and global tech markets face altered export control dynamics.",
+   "impact": "🔴 High",
+   "category": "Tech Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "trump",
+    "chip",
+    "exports",
+    "limits"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.179,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "56312f0eca2ae7e4bf9ddd898dab71a0",
+   "title": "Trump says U.S. launched 'precision strike' against Cuba",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Mon, 28 Dec 2026 03:20:42 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F2e%2F72f2a9d8498f92b2362e1820f213%2Fgettyimages-2307596094-1.jpg",
+   "summary_short": "Donald Trump confirmed the US conducted successful precision strikes targeting a military facility and naval shipyard in Havana, Cuba.",
+   "why": "US military action against Cuba marks a significant escalation in regional security and international law.",
+   "effect": "Cuban military facilities, regional geopolitics, and US military forces are directly impacted by the attack.",
+   "impact": "🔴 High",
+   "category": "Military Attack",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "strike",
+    "trump",
+    "precision",
+    "completely"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.325,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "464e077db27429ab9a0cc5f6fefdbb11",
+   "title": "Trump claims successful US strike on Cuba and warns Havana against retaliation",
+   "link": "https://www.youtube.com/watch?v=5FKX8C1AqKE",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-28T07:54:30+00:00",
+   "image": "https://i2.ytimg.com/vi/5FKX8C1AqKE/hqdefault.jpg",
+   "summary_short": "[YouTube · Al Jazeera] US President Donald Trump says the United States military has carried out a strike against Cuba, claiming it destroyed a military facilit",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "strike",
+    "trump",
+    "havana",
+    "successful"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.206,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "56ad433119344e9912bc9546e18fc458",
+   "title": "Trump says US has carried out 'precision strike' on Cuba | BBC News",
+   "link": "https://www.youtube.com/watch?v=E1v4D7oC468",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-28T07:48:42+00:00",
+   "image": "https://i2.ytimg.com/vi/E1v4D7oC468/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News] Donald Trump says the US has carried out a military strike on Cuba. He says the \"precision strike\" has \"destroyed the military facility and",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "strike",
+    "trump",
+    "carried",
+    "precision"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.13,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "c13375a186783f58daa2eea5f703041c",
+   "title": "U.S. hit military targets in Cuba, says Trump",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYndka0YyU21sWjRIZ01DLXhUVm9IVzFUMU1ZTjhVRVQyVEFEVEhTYThFY3VueUJNYVFEQUlTNXhjYzlHTGZPTFhmc1RKUU12a1pOM2xfM3pVRjZQUXl1YmM2TldHZ05ZOFludUxCZ1UtNGdaOXBGU1R4TDdLVVlUNFBPZUFCcmFlNm9zVXhpQmFoN2VXcHhHWS1nRFlHcUhqQW1tMU1zay1LUGtVaWZULW9rMi00NU5reWpodGJDNNIBxgFBVV95cUxPclN0TTVORGdMR1RuWHdaOTdCM3UzMm9MRXdlTVZlMlVBUEdRZURpUHZ1WDZDcHVRZ2F6UzQyQTd1cVI1NDZua0NzZG1oeU5jLUxRNXVXUTRHSE5CdkRPMEY3Q0xtVTNCRThmQWlZREpnZ0pvc1poTF8xejBsYUhIOTY2NTBHV1JQYW1kVHJrTU9iX0VPb0JIaFo2elRpUElFbUV4U2lldDNaYmNhUVBwejF2YmlHX080OWRQWU5lM2QySXBSdkE?oc=5",
+   "sector": "India",
+   "source": "google_news",
+   "source_name": "The Hindu",
+   "published": "Mon, 28 Dec 2026 07:28:13 GMT",
+   "image": "",
+   "summary_short": "Donald Trump confirmed that the United States executed military strikes targeting defense facilities in Cuba.",
+   "why": "Direct military strike by the US against Cuban military targets causes severe international escalation.",
+   "effect": "Cuban defense structures, US military operations, and international diplomatic relations are directly impacted.",
+   "impact": "🔴 High",
+   "category": "Military Attack",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "military",
+    "targets",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "ffbc9a71e4b5386a62d3137ee052acb2",
+   "title": "Trump says US launched ‘precision strike’ against Cuba and claims ‘all offensive weapons’ destroyed – live updates",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX2Y2X1JlRXc2NEZjUFRUdnV2MFhuMEt1ZjV5SmxJdW4zd1BUWmFGcWc1RU10enlOeGRhRnhwcFp5VXcyQzhmckVOSUdaMS03OU85QUJmMm1UM1AxSk5OT003bVdROXhNMVE5Y0VkX0dubjlLZlR3NmFUVEQ5U1JfX3prNzBleUd0WjVpd2VJWE1hMDFEN3JaNDkwZkF3WXNOaG9RQkFkSjlFdkJQ?oc=5",
+   "sector": "Europe",
+   "source": "google_news",
+   "source_name": "The Guardian",
+   "published": "Mon, 28 Dec 2026 07:28:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump stated that the US launched a precision strike against Cuba, claiming all offensive weapons were destroyed.",
+   "why": "US military action against Cuba represents a major escalation in hemispheric tensions.",
+   "effect": "Affects US-Cuba relations and international security with reported precision strikes.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "claims",
+    "cuba",
+    "destroyed",
+    "live",
+    "offensive"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "6c3d7aca37914e53b2a6b15d836e7e28",
+   "title": "Trump will not sign China AI chip bill but will let it become law",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Mon, 28 Dec 2026 05:59:22 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "china",
+    "chip",
+    "sign",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "63d1cad1f8a7637bbf46acca8043c432",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Mon, 28 Dec 2026 02:29:02 GMT",
+   "image": "",
+   "summary_short": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "dangerous",
+    "enemy",
+    "federal",
+    "reserve",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "920b0374504b6e54d7a25286a681f95b",
+   "title": "US launches strikes on Cuba as Trump escalates conflict: Live updates",
+   "link": "https://www.detroitnews.com/story/news/world/2026/12/28/trump-us-military-strike-cuba-updates--live/90044430007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Detroit News",
+   "published": "Mon, 28 Dec 2026 01:52:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.HAYSPmb8WZaNY_q89oG8yA&pid=News",
+   "summary_short": "The operation follows months of pressure on Cuba by Washington, which wants to see political and economic change on the island.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "conflict",
+    "escalates",
+    "launches",
+    "live"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.134,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "6d5065b0d576b293b7b381b60547c1db",
+   "title": "Trump announces US 'precision strike' against military facility, naval shipyard in Cuba",
+   "link": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Mon, 28 Dec 2026 01:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.mkx3VT3XdNKikywYH2Kosw&pid=News",
+   "summary_short": "President Donald Trump on Monday announced a U.S. precision strike against a military facility and naval shipyard in Havana, Cuba, targeting drone programs.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "facility",
+    "military",
+    "naval",
+    "precision"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "2aab559e69dbdce655158da8321ebd46",
+   "title": "Live updates: US launches military strikes on Cuba, Trump says",
+   "link": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Mon, 28 Dec 2026 01:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.v-nwtblgQ5NWE_zeGy_Mfg&pid=News",
+   "summary_short": "President Donald Trump said in a post on social media early Monday that the military facility and naval shipyard in the Port of Havana had ben destroyed ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "military",
+    "trump",
+    "cuba",
+    "launches",
+    "live"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.014,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "37b4a9b92800c4a1c3eb6b249e5e4c14",
+   "title": "Lawmakers from both parties warn Trump against attacking Cuba as U.S. military aircraft mass in Florida",
+   "link": "https://www.msn.com/en-us/news/other/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida/ar-AA2kquKI",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo on MSN",
+   "published": "Mon, 28 Dec 2026 01:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.736fcabcd13c391011fb891414773450&pid=News",
+   "summary_short": "Lawmakers from both parties are warning Trump not to strike Cuba without Congress's approval as Air Force tankers and a Navy warship gather near the island.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "lawmakers",
+    "parties",
+    "trump",
+    "aircraft"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "0833d324bf358d39097e9c6eb0897059",
+   "title": "US launches ‘precision strike’ at Cuba, Donald Trump says",
+   "link": "https://www.msn.com/en-au/news/other/us-launches-precision-strike-at-cuba-donald-trump-says/ar-AA2krVvC",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "nine.com.au on MSN",
+   "published": "Mon, 28 Dec 2026 01:25:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.r5iO1-LW7eja1fZhrLJOnw&pid=News",
+   "summary_short": "The US President has launched a ’precision strike” at Cuba, he said.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "precision",
+    "strike",
+    "donald",
+    "launches"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "07768d9c29302c0092240814da54ca08",
+   "title": "Dems Blast Trump For Attack On Cuba: ‘Illegal, Dangerous Escalation’",
+   "link": "https://www.msn.com/en-us/news/other/dems-blast-trump-for-attack-on-cuba-illegal-dangerous-escalation/ar-AA2ksK3U",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Mon, 28 Dec 2026 01:07:50 GMT",
+   "image": "",
+   "summary_short": "The president and multiple administration officials called Cuba’s drone program a threat to national security.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "attack",
+    "blast",
+    "dangerous",
+    "dems"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.367,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "87bc495b24cb57c847e39923b5ed763b",
+   "title": "Trump says Cuba is ‘ready to talk’ following U.S. military strikes",
+   "link": "https://www.politico.com/news/2026/12/28/trump-says-cuba-is-ready-to-talk-following-u-s-military-strikes-01228210",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico",
+   "published": "Mon, 28 Dec 2026 00:57:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.IuJxy_q3ZDcSeXlaLyiCOg&pid=News",
+   "summary_short": "President Donald Trump told POLITICO in a telephone interview early Monday the Cuban regime is “ready to talk” following a U.S. attack on a military installatio",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "following",
+    "military",
+    "ready",
+    "talk",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.043,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "fcce6e8d01abf45cd17406e87f2b44b9",
+   "title": "Mark Kelly urges Trump to show evidence of Cuba presenting \"imminent threat to Americans\" before waging \"another reckless war\"",
+   "link": "https://www.primetimer.com/news/mark-kelly-urges-trump-to-show-evidence-of-cuba-presenting-imminent-threat-to-americans-before-waging-another-reckless-war",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Mon, 28 Dec 2026 00:52:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.BDnFWyfa3Oktmbn1jTHFhA&pid=News",
+   "summary_short": "Since Donald Trump has mentioned carrying out military action on Cuba, several lawmakers have reportedly argued against it. According to them, there was no poin",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "americans",
+    "evidence",
+    "imminent"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "7840b09e7e59189af036ef70c6e95747",
+   "title": "Trump says US hit military targets in Cuba",
+   "link": "https://www.yahoo.com/news/articles/trump-says-us-military-launched-071726123.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 28 Dec 2026 00:46:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ncZZBxm76lN0Q4agR3DWgA&pid=News",
+   "summary_short": "Dec 28 () - President Donald Trump said on Monday that the US had struck military facilities ‌in Cuba's capital Havana after long threatening its ‌communist lea",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "military",
+    "trump",
+    "targets",
+    "capital"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.083,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "c764b8306d7b992cfd9621ad2b074c07",
+   "title": "“He’s a sociopath”: Joe Walsh blasts Donald Trump in new X post over recent Chips act controversy",
+   "link": "https://www.primetimer.com/news/he-s-a-sociopath-joe-walsh-blasts-donald-trump-in-new-x-post-over-recent-chips-act-controversy",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Mon, 28 Dec 2026 00:37:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.R4i6iDeOm4CabxQcDcdG8w&pid=News",
+   "summary_short": "Joe Walsh criticized Donald Trump in a new X post over AI chip exports to China and tensions with Cuba, calling for the 25th Amendment to be invoked.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "post",
+    "trump",
+    "walsh",
+    "blasts"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.091,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "97d0f875d58487e0321372850f7d9c77",
+   "title": "Trump says US has launched strikes on Cuba in a major escalation",
+   "link": "https://www.bostonglobe.com/2026/12/28/nation/trump-administration-cuba-strikes/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Boston Globe",
+   "published": "Mon, 28 Dec 2026 00:16:00 GMT",
+   "image": "",
+   "summary_short": "President Trump said the strikes were to “eliminate” Cuba’s drone and missile program, saying it could threaten the US.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "strikes",
+    "trump",
+    "escalation",
+    "major"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.062,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "a218f1e634f1d93d1b98ad638295b0ff",
+   "title": "Trump announces ‘precision strike’ against Cuban military targets",
+   "link": "https://www.msn.com/en-us/news/other/trump-announces-precision-strike-against-cuban-military-targets/ar-AA2krQBw",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Washington Examiner on MSN",
+   "published": "Mon, 28 Dec 2026 00:02:40 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.835c9a08c6a6432b178ab678f50ed31c&pid=News",
+   "summary_short": "President Donald Trump said the United States launched a “precision strike” against Cuban missile and drone targets early Monday morning and threatened further ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuban",
+    "precision",
+    "strike",
+    "targets",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.025,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "145c3f568f438bdab9ecc4217d6fba0f",
+   "title": "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTkZCVmNlVERDN2JNQktUWmZDVGEtY2Q0a2tMYmFnZHBCZnlfOW1oUDRuM0t6QjFuUEJTQ05idXJsbGIxaXUzY3ZGSUFXMW1pV1ExWlFsRnV0MkhyY1ktbjJxV2xwZDlTbFVHQkJVOHhXQ25PRnVRdUl2WjdiM2gtcmZncG9VMWMwellkZGhTYmtUb2gtSEc0S1hTMk85X0FDenc?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "USA Today",
+   "published": "Sun, 27 Dec 2026 23:51:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump declared an opportunity to 'free Cuba' as diplomatic tensions between the US and Cuba escalate.",
+   "why": "Signals aggressive US policy and escalation of geopolitical stance towards Cuba.",
+   "effect": "US-Cuba diplomatic relations, Cuban leadership, and citizens are impacted by escalating US rhetoric.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chance",
+    "cuba",
+    "free",
+    "tensions",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.45,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "0198d3db69b47cc3411dfdae5de4e364",
+   "title": "Trump says he ‘liked’ and ‘signed off on’ killing of Hezbollah commander, report says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-liked-and-signed-killing-hezbollah-commander-report-says",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Sun, 27 Dec 2026 23:33:49 +0000",
+   "image": "",
+   "summary_short": "Trump says he ‘liked’ and ‘signed off on’ killing of Hezbollah commander, report says Trump was informed in advance of Israel’s plan to kill one of Hezbollah’s ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "hezbollah",
+    "liked",
+    "signed",
+    "commander"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.51,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "b2955c0b80eb9769bd7e5aa0ce7e9249",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "TechCrunch",
+   "published": "Sun, 27 Dec 2026 22:15:00 +0000",
+   "image": "",
+   "summary_short": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chip",
+    "export",
+    "republicans",
+    "trump",
+    "attack"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "c47e272174104f6684ee90014df5b13f",
+   "title": "Trump says he plans to ban US cash transfers to Somalia",
+   "link": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+   "sector": "Africa",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Sun, 27 Dec 2026 21:44:15 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b120/live/497e2630-0250-11f2-b462-6bbda1ac84cb.jpg",
+   "summary_short": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diasp",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "somalia",
+    "cash",
+    "plans",
+    "transfers",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "93432f732f59f2832049ec42c2875a11",
+   "title": "“No more illegal regime-change wars”: Adam Schiff warns Trump administration against military action in Cuba",
+   "link": "https://www.primetimer.com/news/no-more-illegal-regime-change-wars-adam-schiff-warns-trump-administration-against-military-action-in-cuba",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Sun, 27 Dec 2026 21:18:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.wkoVXKOQ5gaayzwIP87Ahw&pid=News",
+   "summary_short": "Following U.S. naval movements and Donald Trump’s comments about freeing Cuba, Sen. Adam Schiff urges lawmakers to revive a resolution stopping unauthorized mil",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "adam",
+    "cuba",
+    "military",
+    "schiff",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.142,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "442f3276262180e623c3bed845131950",
+   "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Sun, 27 Dec 2026 16:12:10 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
+   "summary_short": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and C",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "attack",
+    "cuban",
+    "flexes",
+    "lawmakers"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.049,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
    "id": "656db34e73bddd7db0d7e35203098c9c",
    "title": "Trump seeks to ban Somalis from sending money from US to Somalia",
    "link": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
@@ -144,6 +1166,91 @@
    "first_seen": "2026-12-27T09:01:42+00:00"
   },
   {
+   "id": "db820f1e82e9a4b7394987d27992876c",
+   "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
+   "link": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News",
+   "published": "Sun, 27 Dec 2026 16:11:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.p1TrxM1HZGxJmO0UvamTiw&pid=News",
+   "summary_short": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so with",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cuba",
+    "lawmakers",
+    "military",
+    "operation"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.067,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "661cdedfd3d4a0739daa372b6ca009a9",
+   "title": "Donald Trump says US has launched ‘precision strike’ on Cuba",
+   "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Financial Times",
+   "published": "Sun, 27 Dec 2026 16:00:00 GMT",
+   "image": "",
+   "summary_short": "The US has launched a “precision strike” on Cuba, according to President Donald Trump, following days of speculation as the US built up forces around the Caribb",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "donald",
+    "precision",
+    "strike",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "ac402ceba998167c772618aabc5601d9",
+   "title": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+   "link": "https://www.msn.com/en-us/news/politics/kyiv-mayor-says-city-was-struck-by-russia-minutes-after-christmas-ceasefire-ended/ar-AA2knkwM",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Hill on MSN",
+   "published": "Sun, 27 Dec 2026 16:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.rzWmrSjALH4msPSE6BDWhg&pid=News",
+   "summary_short": "Russia attacked Ukraine’s capital early Saturday, shortly after the Christmas truce brokered by the Trump administration concluded, according to Ukrainian offic",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "christmas",
+    "russia",
+    "ceasefire",
+    "city",
+    "ended"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
    "id": "944e47d413fe36dc0a3f6232bbcbfb76",
    "title": "Why has the US stepped up pressure on Cuba and what could happen next? | BBC News",
    "link": "https://www.youtube.com/watch?v=cqp13fyfRfg",
@@ -171,6 +1278,63 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.083,
    "first_seen": "2026-12-27T18:58:24+00:00"
+  },
+  {
+   "id": "21133deaf82f93109ccb50e5861039ed",
+   "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+   "link": "https://www.msn.com/en-us/money/markets/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats/ar-AA2kqYPP",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "CNBC on MSN",
+   "published": "Sun, 27 Dec 2026 14:45:36 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.rqUqKHUK5mC1Buhyu4hQIg&pid=News",
+   "summary_short": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "intensifies",
+    "lawmakers",
+    "potential",
+    "recoil"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.007,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "b46937f35454a8f918fb935f8f61cd68",
+   "title": "What is the Trump administration planning next for Cuba?",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6093343/what-is-the-trump-administration-planning-next-for-cuba",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Sun, 27 Dec 2026 13:54:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.WdlH6HFW0E2cwf5GyAL1Tw&pid=News",
+   "summary_short": "The United States has spent the past year tightening an economic blockade of Cuba. What is the Trump administration planning next for the island nation, and wha",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cuba",
+    "planning",
+    "trump",
+    "blockade"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.002,
+   "first_seen": "2026-12-28T10:02:00+00:00"
   },
   {
    "id": "1ca69866e58c828da649e7070ddcab1d",
@@ -343,6 +1507,35 @@
    "first_seen": "2026-12-27T18:58:24+00:00"
   },
   {
+   "id": "d8ee365362d9e88db66675ad0fc02114",
+   "title": "US warships seen near Cuba, holiday ceasefire ends in Ukraine",
+   "link": "https://www.msn.com/en-us/news/other/us-warships-seen-near-cuba-holiday-ceasefire-ends-in-ukraine/vi-AA2kqu18",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Sun, 27 Dec 2026 08:35:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Y9Usj88ugFCRJAlozwIyCw&pid=News",
+   "summary_short": "There are international concerns on two fronts this holiday weekend — some lawmakers are warning the Trump administration not to take military action against Cu",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "cuba",
+    "holiday",
+    "ends",
+    "near"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.025,
+   "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
    "id": "435b8a171fd8f0bebd5e1f7d9c016863",
    "title": "How Europe’s 2027 elections could reshape its ties with Moscow and Beijing",
    "link": "https://www.scmp.com/opinion/world-opinion/article/3379126/how-europes-2027-elections-could-reshape-its-ties-moscow-and-beijing",
@@ -369,6 +1562,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.1,
    "first_seen": "2026-12-27T09:01:42+00:00"
+  },
+  {
+   "id": "538c75a660374276bdc7a7f704f2da6e",
+   "title": "Donald Trump Jr. breaks with his father over Iran war: 'Not a fan'",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-jr-breaks-with-his-father-over-iran-war-not-a-fan/ar-AA2kqr5P",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Sun, 27 Dec 2026 07:23:48 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.44ccc2239d7b25ebee2531fda11afef0&pid=News",
+   "summary_short": "The president's eldest son said that the war had been \"hard to campaign\" for, and said it was a \"factor\" in the 2026 midterms.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "breaks",
+    "donald",
+    "father",
+    "iran",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.292,
+   "first_seen": "2026-12-28T10:02:00+00:00"
   },
   {
    "id": "f03d9146136ae0dfcc23757ea9ac294d",
@@ -796,13 +2017,13 @@
   },
   {
    "id": "83dfeb42ec9b511967d97ad563cc66a6",
-   "title": "Trump administration signals moves on Cuba; Senators ally against it",
+   "title": "Trump administration signals moves on Cuba; senators ally against it",
    "link": "https://www.msn.com/en-us/news/other/trump-administration-signals-moves-on-cuba-senators-ally-against-it/ar-AA2ko3fh",
    "sector": "America",
    "source": "rss",
    "source_name": "UPI on MSN",
    "published": "Sat, 26 Dec 2026 12:36:43 GMT",
-   "image": "http://www.bing.com/th?id=ORMS.27af2c14712a885fc2a2fe8a906e8220&pid=News",
+   "image": "http://www.bing.com/th?id=ONUT.1hqCYjVHDZUcrMjeWkwwXw&pid=News",
    "summary_short": "Senators are uniting against the Trump administration's aggressive signals toward Cuba.",
    "why": "Foreign policy disagreement between the executive branch and lawmakers.",
    "effect": "US-Cuba relations and domestic legislative oversight are impacted by conflicting stances.",
@@ -30337,62 +31558,6 @@
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.05,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "8648791c2681963fe0a4d373fbdeefa1",
-   "title": "ACLU Accuses Trump Administration of Secretly Targeting ICE Critics as Dozens of Subpoenas Seek Their Identities",
-   "link": "https://radaronline.com/p/aclu-trump-targeting-ice-critics-dozens-subpoenas-seek-their-identities/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Radar Online",
-   "published": "Sat, 28 Nov 2026 04:27:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.YIp20QT433BN4m4Uu3w0FQ&pid=News",
-   "summary_short": "The ACLU accused the administration of secretly subpoenaing tech companies to identify online critics of ICE.",
-   "why": "Raises significant privacy and free speech concerns regarding government surveillance of online dissent.",
-   "effect": "Affects tech users and civil rights advocates by exposing social media critics to federal scrutiny.",
-   "impact": "🟡 Medium",
-   "category": "Civil Liberties",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "aclu",
-    "subpoenas",
-    "accuses",
-    "administration",
-    "critics"
-   ],
-   "sentiment_label": "Negative 😞",
-   "sentiment_score": -0.169,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "ab9597cb7c0045e96a4ff713d4c254fa",
-   "title": "Donald Trump’s Approval Rating Erodes Among His Core Coalition",
-   "link": "https://www.newsweek.com/donald-trump-approval-rating-erodes-core-coalition-12771391",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Newsweek",
-   "published": "Sat, 28 Nov 2026 02:00:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.8xPnj9z8lffkViL6CiR6pw&pid=News",
-   "summary_short": "Midterm analysis reveals an erosion in Donald Trump's approval rating among his core voter coalition.",
-   "why": "Indicates potential shifts in voter loyalty within key political coalitions.",
-   "effect": "Donald Trump experiences a drop in approval ratings among his core non-college base.",
-   "impact": "🟡 Medium",
-   "category": "Political Polling",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "among",
-    "trump",
-    "approval",
-    "coalition",
-    "core"
-   ],
-   "sentiment_label": "Negative 😞",
-   "sentiment_score": -0.8,
    "first_seen": "2026-11-30T11:24:27+00:00"
   }
  ]

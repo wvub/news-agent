@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "questions": [
     {
       "question": "Which sector does this story belong to: \"Ukraine capitol hit by missiles after Christmas ceasefire with Russia ends\"?",
       "answer": "World",
       "options": [
+        "Asia",
+        "Africa",
         "World",
-        "America",
-        "Sports",
-        "Tech/AI"
+        "Health"
       ],
       "explanation": "Capital city attacks demonstrate the failure of holiday truces to stop hostilities.",
       "link": "https://www.msn.com/en-us/news/other/ukraine-capitol-hit-by-missiles-after-christmas-ceasefire-with-russia-ends/ar-AA2klkM1",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Africa headline today?",
-      "answer": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "question": "Which of these was a Europe headline today?",
+      "answer": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "options": [
-        "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-        "Mohammed Shami joins RLD in Jayant Chaudhary's presence at his native village in U.P.'s Amroha",
-        "Korean food is having a global moment - but is struggling at home",
-        "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026"
-      ],
-      "explanation": "Mass casualty attacks by militant groups destabilize West Africa and threaten security forces.",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"A Special \"Bonus\" Awaits Up to 35 Million Social Security Retirees in the New Year, Courte\"?",
-      "answer": "America",
-      "options": [
-        "America",
-        "World",
-        "Entertainment",
-        "Tech/AI"
-      ],
-      "explanation": "Financial changes affecting millions of retired American citizens.",
-      "link": "https://www.fool.com/retirement/2026/12/26/special-bonus-awaits-up-to-35-million-social-security-retirees-new-year-courtesy-president-donald-trump/",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a World headline today?",
-      "answer": "Russian launches strikes across Ukraine as Christmas ceasefire ends | BBC News",
-      "options": [
-        "'She's world class' - Greaves' stock continues to rise",
-        "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-        "Russian launches strikes across Ukraine as Christmas ceasefire ends | BBC News",
-        "Nor'easter could disrupt travel as millions head home after Christmas"
-      ],
-      "explanation": "Resumed missile attacks cause civilian casualties and critical infrastructure damage.",
-      "link": "https://www.youtube.com/watch?v=_ijK5UNvxSs",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire\"?",
-      "answer": "Europe",
-      "options": [
-        "Sports",
-        "Europe",
-        "Markets",
-        "World"
+        "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
+        "US launches strikes on Cuba as Trump escalates conflict: Live updates",
+        "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+        "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
       ],
       "explanation": "Escalating strikes signal intensifying conflict and civilian casualties in Ukraine.",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Trump says U.S. launched 'precision strike' against Cuba\"?",
+      "answer": "World",
+      "options": [
+        "World",
+        "Health",
+        "America",
+        "India"
+      ],
+      "explanation": "US military action against Cuba marks a significant escalation in regional security and international law.",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a India headline today?",
+      "answer": "Trump Says China Could Attack Taiwan Over US Semiconductor Curbs: Report",
+      "options": [
+        "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+        "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+        "Trump Says China Could Attack Taiwan Over US Semiconductor Curbs: Report",
+        "What is the Trump administration planning next for Cuba?"
+      ],
+      "explanation": "Connects semiconductor export restrictions to potential global conflict between US, China, and Taiwan.",
+      "link": "https://www.ndtv.com/world-news/donald-trump-says-china-could-attack-taiwan-over-us-semiconductor-curbs-report-12520051#publisher=newsstand",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Christmas ceasefire takes hold in Ukraine after deadly Russian barrage\"?",
+      "answer": "World",
+      "options": [
+        "World",
+        "America",
+        "Markets",
+        "Entertainment"
+      ],
+      "explanation": "Heavy bombardments immediately preceding a ceasefire underscore the brutality of the ongoing war.",
+      "link": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl",
       "difficulty": "easy"
     }
   ],
