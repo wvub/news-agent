@@ -2,6 +2,632 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "f383aabce788157f2495bc110f65d0cf",
+   "title": "Judge Rules Trump Media’s Service Offering ‘Preferential’ Access to President’s Truth Social Posts Is Likely Unconstitutional",
+   "link": "https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/",
+   "sector": "Entertainment",
+   "source": "rss",
+   "source_name": "Variety",
+   "published": "Tue, 29 Dec 2026 21:14:20 +0000",
+   "image": "https://variety.com/wp-content/uploads/2026/09/Donald-Trump-2.jpg",
+   "summary_short": "A federal judge ruled that Trump Media's paid service providing preferential access to President Donald Trump's posts likely violates the U.S. Constitution. The court raised First and Fifth Amendment concerns regarding the subscription model.",
+   "why": "Sets legal precedent on commercializing privileged presidential communications under constitutional law.",
+   "effect": "Affects Trump Media, President Donald Trump, Truth Social users, and legal standards.",
+   "impact": "🔴 High",
+   "category": "Constitutional Law",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "access",
+    "service",
+    "trump",
+    "judge",
+    "likely"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.063,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "1481c0b5ed9175fdf06baaa4fa7a895a",
+   "title": "By attacking Cuba, what is Trump trying to achieve?",
+   "link": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-29T21:04:00Z",
+   "image": "",
+   "summary_short": "An analysis evaluates Donald Trump's strategic objectives behind direct US military strikes on Cuba. Experts assess whether the action aims at regime destabilization or forcing diplomatic negotiations.",
+   "why": "Direct military strikes against Cuba mark a critical escalation in US foreign policy.",
+   "effect": "Affects US foreign relations, Cuban sovereignty, regional Caribbean security, and global trade.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "achieve",
+    "attacking",
+    "trying"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "30ccd6b738006758c1a61549aeeb91ba",
+   "title": "Why has Trump attacked Cuba now?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Tue, 29 Dec 2026 20:42:46 +0000",
+   "image": "",
+   "summary_short": "Reports examine the timing and motivations behind Donald Trump's decision to launch strikes against Cuba. Western allies have raised concerns that the action violates international legal standards.",
+   "why": "A direct military order by Donald Trump against Cuba carries significant risks of wider international conflict.",
+   "effect": "Affects US geopolitical standing, international law frameworks, and Cuban stability.",
+   "impact": "🔴 High",
+   "category": "Military Conflict",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "attacked",
+    "cuba",
+    "trump",
+    "allies",
+    "international"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "85d31a3babb89e5c131644ffbc4c2729",
+   "title": "US and Cuban diplomats spar at United Nations over airstrikes",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "AP News",
+   "published": "Tue, 29 Dec 2026 20:40:00 GMT",
+   "image": "",
+   "summary_short": "American and Cuban diplomats clashed during a United Nations meeting over recent U.S. airstrikes. Cuba denounced the military action while U.S. officials defended the operation.",
+   "why": "Escalates diplomatic friction between Washington and Havana following direct American airstrikes on Cuban territory.",
+   "effect": "Affects bilateral U.S.-Cuba ties, United Nations delegations, and international diplomatic relations.",
+   "impact": "🔴 High",
+   "category": "Diplomatic Conflict",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "airstrikes",
+    "cuban",
+    "diplomats",
+    "nations",
+    "spar"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "d14e29d1b8c41bc0192fe4ddf77ea475",
+   "title": "Why has Trump attacked Cuba now? | Inside Story",
+   "link": "https://www.youtube.com/watch?v=NyfK8jdmnOY",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-29T19:57:54+00:00",
+   "image": "https://i3.ytimg.com/vi/NyfK8jdmnOY/hqdefault.jpg",
+   "summary_short": "Analysts examine President Trump's sudden military strikes against Cuba and threats of further operations.",
+   "why": "Escalates geopolitical tensions in Latin America and triggers intense domestic and international criticism.",
+   "effect": "Geopolitical stability in the region is threatened, while the US administration faces severe diplomatic backlash.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Conflict",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "attacked",
+    "inside",
+    "story"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.083,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "a5668db4882f887ddb405749d4f2e19b",
+   "title": "Tensions flare at UN over US strike on Cuba | DW News",
+   "link": "https://www.youtube.com/watch?v=YsynSokupH0",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-29T19:30:38+00:00",
+   "image": "https://i2.ytimg.com/vi/YsynSokupH0/hqdefault.jpg",
+   "summary_short": "Tensions peak at an emergency UN Security Council meeting regarding the recent US strike on Cuba.",
+   "why": "Deepens diplomatic rifts between Western powers and Latin American nations following military action.",
+   "effect": "UN diplomats clash over the legality and security implications of US military strikes.",
+   "impact": "🔴 High",
+   "category": "Diplomatic Crisis",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "flare",
+    "security",
+    "strike",
+    "tensions"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "8e534b24271b818da1923217d9211334",
+   "title": "Indian protest against US strikes on Cuba | DW News",
+   "link": "https://www.youtube.com/shorts/Q-wxa4s6Wi8",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-29T19:30:09+00:00",
+   "image": "https://i2.ytimg.com/vi/Q-wxa4s6Wi8/hqdefault.jpg",
+   "summary_short": "Protesters in New Delhi rally against US airstrikes on Cuba, leading to police detentions.",
+   "why": "Reflects international solidarity movements and political opposition to US foreign military actions.",
+   "effect": "Indian police detain demonstrators protesting US military actions against Cuba.",
+   "impact": "🟡 Medium",
+   "category": "Political Protest",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "strikes",
+    "indian",
+    "protest",
+    "protesters"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.179,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "1f541184685eca688ade3a040a2983ed",
+   "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+   "link": "https://www.youtube.com/shorts/t-FFf_ta3ug",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-29T18:50:50+00:00",
+   "image": "https://i1.ytimg.com/vi/t-FFf_ta3ug/hqdefault.jpg",
+   "summary_short": "US envoy Mike Waltz defends strikes on Cuba at the UN, comparing Havana's threats to Yemen's Houthis.",
+   "why": "Justifies military escalation by linking regional adversaries to global shipping threats at the UN.",
+   "effect": "US officials defend military actions while facing sharp criticism from international bodies.",
+   "impact": "🔴 High",
+   "category": "UN Security Council",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "envoy",
+    "houthis",
+    "aljazeera",
+    "check"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.093,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "cb9790ef850bcaca23581a09670f0088",
+   "title": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY3ctSTFRYWN2cVhnR2JHTVNRODNHdTN0QWVNbmdYSWNFX1NYOEFPM1ltdTdqNXM0UFRoS0cxOGJhRUJ1Y3NzcVF3dlVWU0lVQWw5UE5LVHNtN3lHZmE2aThuOXB4WWJRNXYzT0dsLWlWNnI5TnNvTXBRN1hUTjZoMXlR?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Politico",
+   "published": "Tue, 29 Dec 2026 18:34:00 GMT",
+   "image": "",
+   "summary_short": "House Democrats have scheduled a War Powers vote to counter military strikes ordered by Donald Trump on Cuba. The measure seeks to assert congressional authority over unauthorized foreign military actions.",
+   "why": "Tests congressional war powers and legislative oversight of presidential military action.",
+   "effect": "Challenges presidential executive military authority regarding actions taken in Cuba.",
+   "impact": "🔴 High",
+   "category": "War Powers",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "dems",
+    "house",
+    "powers",
+    "rebuke"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "8cb5600067f49418dab2b94a51ddd79a",
+   "title": "US strikes Cuba: What happens next? | DW News",
+   "link": "https://www.youtube.com/shorts/EIsdXqC7sc8",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-29T16:00:17+00:00",
+   "image": "https://i2.ytimg.com/vi/EIsdXqC7sc8/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] The US has launched airstrikes on Cuba amid renewed efforts by President Donald Trump to topple the island's communist government. Cuban Pre",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "strikes",
+    "cuban",
+    "government",
+    "happens"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "8d70724a7c40ee9631dbd0d49c370f7b",
+   "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk1WNDhVYXlNUjVLQTkySHlhLVhEaWRVTm1LM2lJNHVFaDlpOHhZSGVqYVZTQWpKaUwyTkV0SjJGajk3RGhqLTZfZDZwZHdOQ1VfdWlmampUS1lidkxqN19PQno1ODNxUnlma1hEb3hOQXlhN3M2S2dxc2syMHdQVHhmZUdrck95MWE2VlNiZkc5eVNvbHpmakY5MnZEemlTTjhtNnp3LWE1bmQwS1Uw0gG0AUFVX3lxTE9WS2pwejFsNm9fSkRiQ3FYajlaUDB1YnpjVGhOS0hkWWxtcVB0Q3hFemRfQ1NnNzluLVFkQW5qVXJ0LXBfSTBlWWVjNDczaEpTRVI3aVZRVk4tNWhiZTlzbDlzUEVpVkRWdjVnSEdKQ2tWTnhaT1ppWUI3eDRYRGNTN3N5dEIzWFVJT3dlM2U0b2NjX01obXlYN0kzTVUzb1ctMjduaDZHeHJya3cyb1loM0V2Qg?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Al Jazeera",
+   "published": "Tue, 29 Dec 2026 13:51:47 GMT",
+   "image": "",
+   "summary_short": "Donald Trump questioned export controls on advanced AI chips and made remarks characterizing Taiwan as part of China. Analysts are assessing the strategic and economic implications of this policy shift.",
+   "why": "Alters major geopolitical assumptions regarding Taiwan and US tech export restrictions.",
+   "effect": "Shakes US-China-Taiwan geopolitical relations and global semiconductor markets.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "behind",
+    "calls",
+    "china",
+    "chip",
+    "curbs"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.4,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "df5c264c9effb25088a1490ad6250a67",
+   "title": "‘Trump’s Not Dumb’ vs. ‘Small-Minded Leader’: Americans on the Cuba Strike",
+   "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Tue, 29 Dec 2026 12:57:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.xy7Gc17miq1PpScXjooNtQ&pid=News",
+   "summary_short": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "americans",
+    "trump",
+    "cuba",
+    "dumb",
+    "leader"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.147,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "1758b5696ca6aa0db36533a8ad6f3bbc",
+   "title": "Trump impeachment enters the 2028 Democratic primary before candidates do",
+   "link": "https://www.ms.now/news/trump-impeachment-enters-the-2028-democratic-primary-before-candidates-do",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "ms",
+   "published": "Tue, 29 Dec 2026 12:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Z1qBddHUWH3wZxpOE3TyRQ&pid=News",
+   "summary_short": "No major Democratic contenders have announced presidential runs just yet, but Trump administration accountability is sure to be a base motivator once again.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democratic",
+    "trump",
+    "candidates",
+    "enters",
+    "impeachment"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.017,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "2dd56114f03241dc531253e85b20ad35",
+   "title": "\"I have a question for Marco Rubio\": Brian Krassenstein questions why Trump admin was planning to auction Cuba assets months before attack",
+   "link": "https://www.primetimer.com/news/i-have-a-question-for-marco-rubio-brian-krassenstein-questions-why-trump-admin-was-planning-to-auction-cuba-assets-months-before-attack",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Tue, 29 Dec 2026 12:49:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.X6NIr7iSK0UJ0stCvCwlpA&pid=News",
+   "summary_short": "Brian Krassenstein posed a question for the Trump administration and Marco Rubio after the President launched precision strikes against Cuba.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "brian",
+    "cuba",
+    "krassenstein",
+    "marco",
+    "question"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "8ea22a8fc07482ea494792ce3da64491",
+   "title": "Trump's escalating threats from \"taking Cuba\" to US military strikes",
+   "link": "https://www.msn.com/en-us/news/other/trumps-escalating-threats-from-taking-cuba-to-us-military-strikes/ar-AA2kz7V8",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Tue, 29 Dec 2026 12:34:21 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.6fe21cf1f2a8bce3c99ad61a8af5e1f0&pid=News",
+   "summary_short": "Trump's threats to take control of Cuba have escalated from suggestions of a \"friendly takeover\" to direct U.S. military strikes.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "military",
+    "strikes",
+    "threats",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.069,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "5234fc827843121e53f3af8998ccb9d3",
+   "title": "Donald Trump Jr. Defends Dad’s Cuba Attack Days After Slamming Iran War",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-jr-defends-dad-202823799.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Tue, 29 Dec 2026 12:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.CdrV095BmGSbW6tWV6Uz1w&pid=News",
+   "summary_short": "Donald Trump Jr. has defended President Donald Trump‘s military strikes on Cuba, days after privately criticizing the Iran war. Trump Jr. argued that the attack",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "cuba",
+    "donald",
+    "days",
+    "iran"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "4ac37988d4ed2ab1bb6a925acf3cdebb",
+   "title": "Haley Stevens Faces Backlash Over Siding With Trump On Cuba Attack",
+   "link": "https://www.msn.com/en-us/news/other/haley-stevens-faces-backlash-over-siding-with-trump-on-cuba-attack/ar-AA2kyO6N",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Tue, 29 Dec 2026 12:26:15 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nOwXjBfYudNT03KOYkhqLw&pid=News",
+   "summary_short": "“How long till she defects?” one X user jokingly asked.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "attack",
+    "backlash",
+    "cuba",
+    "faces",
+    "haley"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "4bb881f814aaf822b8f618aebdd07767",
+   "title": "Can Trump’s counter-cartel coalition become the new front in isolating Cuba?",
+   "link": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Tue, 29 Dec 2026 12:03:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.KuXPXu4MjOQCzToAc6Bnxw&pid=News",
+   "summary_short": "Trump gathers the Shield of the Americas at Mar-a-Lago after U.S. strikes on Cuba, as CARICOM urges restraint and the U.N. Security Council meets.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "coalition",
+    "counter-cartel",
+    "front"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "02d15c899cee21e0992b3733305590ed",
+   "title": "Donald Trump’s claim that Taiwan is part of China raises fears he is abandoning decades of U.S. policy and weakening the island’s security",
+   "link": "https://www.wonderwall.com/politics/donald-trump-calls-taiwan-part-of-china/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Tue, 29 Dec 2026 11:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.RZqE3ilw2xDtq1rGpv2rog&pid=News",
+   "summary_short": "Donald Trump linked Taiwan to China, prompting a response from President Lai Ching-te and renewed concerns over U.S. policy.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "china",
+    "donald",
+    "policy",
+    "taiwan",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "8b9dc385382e5db0ac6df6c55b93549f",
+   "title": "Outgoing GOP congressman backstabs Trump twice in one day",
+   "link": "https://www.msn.com/en-us/news/other/outgoing-gop-congressman-backstabs-trump-twice-in-one-day/ar-AA2kyNVR",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "al.com on MSN",
+   "published": "Tue, 29 Dec 2026 11:44:53 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.5d6b48666d8c67f0d9178c8cff14a1f9&pid=News",
+   "summary_short": "He is set to leave Congress Sunday.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "backstabs",
+    "congressman",
+    "outgoing",
+    "trump",
+    "twice"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "9cbce187c03e4f5ac1bf1a3a87eac220",
+   "title": "When will Donald Trump sign Protect College Sports Act? President opts for White House ceremony over CFP",
+   "link": "https://www.msn.com/en-us/sports/college-sports/when-will-donald-trump-sign-protect-college-sports-act-president-opts-for-white-house-ceremony-over-cfp/ar-AA2kyDPL",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS Sports on MSN",
+   "published": "Tue, 29 Dec 2026 10:10:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Bz67IkYU49bynfcctpys7w&pid=News",
+   "summary_short": "Trump opted against a ceremony at a College Football Playoff game and will instead sign the bill at the White House ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceremony",
+    "college",
+    "house",
+    "sign",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.133,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "3b42bba8c308fb1396f97712f9aa0602",
+   "title": "Full list of Republicans questioning Donald Trump's Cuba strikes",
+   "link": "https://www.msn.com/en-us/news/other/full-list-of-republicans-questioning-donald-trumps-cuba-strikes/ar-AA2kxIVV",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Tue, 29 Dec 2026 10:00:07 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.36e706e80207ce946cd2e4441b3b2d8b&pid=News",
+   "summary_short": "At least 11 Republicans in Congress have opposed or questioned President Donald Trump’s military action against Cuba.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "donald",
+    "republicans",
+    "trump",
+    "full"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.012,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
    "id": "c84dd680644c3e8a01410f910f9371aa",
    "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
    "link": "https://www.cbc.ca/news/world/trumps-faces-mounting-questions-cuba-9.7476144?cmp=rss",
@@ -58,6 +684,62 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.083,
    "first_seen": "2026-12-28T23:54:25+00:00"
+  },
+  {
+   "id": "ce947c2e13f647f168c403ce19426ca2",
+   "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Guardian",
+   "published": "Tue, 29 Dec 2026 09:01:00 GMT",
+   "image": "",
+   "summary_short": "Lower court had earlier denied housing department’s push to redistribute funds within the ‘Continuum of Care’ program ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "court",
+    "program",
+    "administration",
+    "allow",
+    "asks"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "127cb163aae31181b7007d16335c9789",
+   "title": "Greenland Slaps Down Trump’s Claim US Has ‘Total Control’ of Arctic Island",
+   "link": "https://www.newsweek.com/greenland-trump-total-control-12889659",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Tue, 29 Dec 2026 08:42:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.iJ3OoCMhYKNOo0mGvtLeyA&pid=News",
+   "summary_short": "Trump falsely claimed that a security agreement signed in September had effectively handed ownership of Greenland to Washington.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "greenland",
+    "trump",
+    "arctic",
+    "claim",
+    "control"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.011,
+   "first_seen": "2026-12-29T21:22:40+00:00"
   },
   {
    "id": "ed8c7884f9a50866cb69d1641d1be2cc",
@@ -118,6 +800,34 @@
    "first_seen": "2026-12-29T09:48:37+00:00"
   },
   {
+   "id": "f94fa691017ef86dd0099bf68d5822b1",
+   "title": "Whitmer opts Michigan into Trump’s education freedom tax credit",
+   "link": "https://www.mlive.com/politics/2026/12/whitmer-opts-michigan-into-trumps-education-freedom-tax-credit.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive",
+   "published": "Tue, 29 Dec 2026 07:44:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.YwQ59wbbmH8WhSnV5UxRQg&pid=News",
+   "summary_short": "LANSING, MI – Outgoing Gov. Gretchen Whitmer has opted Michigan into President Donald Trump’s Education Freedom Tax Credit. The move, made during her final week",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "credit",
+    "education",
+    "freedom",
+    "michigan",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
    "id": "4924ac7f681f345cf8b0b5c8b8e4a274",
    "title": "Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmIzYjhzTm5HSmNEVm40aVNfbnhJUWcxTE9sVS1NbzJESUcza1RWMDFQN0ppYkFUaDdzZWJUV1FGYTJkS3RsWmdROXp4YUh2S2I1N2lMdVhJOGZWOHVIQUJxUXJsN21HQWRMQUU0eTNFbWZjTTNrRDVrdm1FZVFQVTdUYnJMTkpCRUhuZVdTeFFTcms5YWdINlQ2UGtKdTI5ZHFVWmNjWXVXOWtBalA4YWVQaFhhV28?oc=5",
@@ -147,6 +857,90 @@
    "first_seen": "2026-12-29T09:48:37+00:00"
   },
   {
+   "id": "212e843c886e8a726a90c5d060441882",
+   "title": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
+   "link": "https://www.msn.com/en-us/news/other/digging-into-trump-admins-ties-to-cuban-cobalt-mining-after-us-strikes/ar-AA2kyJzW",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Snopes on MSN",
+   "published": "Tue, 29 Dec 2026 07:41:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.340458ce1230ba92d1982b16770769f3&pid=News",
+   "summary_short": "Trump critics claim the attack on Cuba is an effort to enrich the president and his allies with access to cobalt mines. These are the facts.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cobalt",
+    "trump",
+    "admin",
+    "cuban",
+    "digging"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "91e3f4001d63142742c87b4eef1d04ea",
+   "title": "Trump’s UN ambassador torched over Cuba warning: ‘Does he know who he’s working for?’",
+   "link": "https://www.nj.com/politics/2026/12/trumps-un-ambassador-torched-over-cuba-warning-does-he-know-who-hes-working-for.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NJ.com",
+   "published": "Tue, 29 Dec 2026 07:38:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.CKJfGKGJiB6RN8-0Xivrcw&pid=News",
+   "summary_short": "President Donald Trump’s ambassador to the United Nations faced widespread mocking on social media over the warning he delivered to Cuba during an emergency mee",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ambassador",
+    "cuba",
+    "trump",
+    "warning",
+    "know"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.033,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "31937ad15d4847ca59508e6854a7dff6",
+   "title": "Trump administration’s own threat assessments largely ignored Cuba",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-s-own-threat-assessments-largely-ignored-cuba/ar-AA2kycuF",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico on MSN",
+   "published": "Tue, 29 Dec 2026 07:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.OnI2Z4oOSgjMG-tAeWFxlA&pid=News",
+   "summary_short": "Current and former officials said their closed-door discussions had included few if any concerns about Cuban attacks against the homeland.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "assessments",
+    "cuba",
+    "ignored",
+    "largely"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.123,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
    "id": "068a2f3f689bc11cb37eeeabfa0f2861",
    "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2UwdmpURlZjaWZYMWNrbVNEY0VhVFFwX3VjRXhnSDFMeUxiei1VV0N0WktvWjA4bk5iX2kwRFAtcTFxYkJTZG5xa0xZUzdFZkFsZlZ5SVM3RVdhR1NSa2FKdm9DeHdIVmlvOS1pQ1h5MEFFV2VSLTM1YW5JM09vV2RHVWlqbDRDUHBZVFg1R1YxOG11N0dEMGpsWDFDTURteXZXMQ?oc=5",
@@ -174,6 +968,62 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "1da1bb6593205cbced9f200fffa7c70e",
+   "title": "Trump will sign the college sports bill into law at the White House on Monday",
+   "link": "https://www.bostonherald.com/2026/12/29/trump-college-sports-bill-signing-time/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Boston Herald",
+   "published": "Tue, 29 Dec 2026 05:29:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.iJjyyB5yvn4trpNVQyefdQ&pid=News",
+   "summary_short": "Trump will sign the landmark Protect College Sports Act on Jan. 4 during a ceremony in the White House East Room featuring key members of Congress and college s",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "college",
+    "sports",
+    "house",
+    "sign",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "511b02e68ebaabb569cd7375bcab0d50",
+   "title": "Trump administration defends Cuba strikes as world reacts",
+   "link": "https://www.deseret.com/politics/2026/12/29/latest-on-us-strikes-on-cuba-world-leaders-react/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Deseret News",
+   "published": "Tue, 29 Dec 2026 05:21:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.duoAWAV_1FB57it3gmdQcA&pid=News",
+   "summary_short": "Speaking at an emergency U.N. Security Council meeting, Mike Waltz defended strikes on Cuba while Secretary-General António Guterres criticized the Trump admini",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cuba",
+    "strikes",
+    "trump",
+    "defends"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
   },
   {
    "id": "0253344dcc337ca1e22a96563846fa0b",
@@ -290,6 +1140,35 @@
    "first_seen": "2026-12-29T09:48:37+00:00"
   },
   {
+   "id": "bfb700a214d720a41340d0a494550ca0",
+   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Tue, 29 Dec 2026 02:51:30 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg",
+   "summary_short": "President Donald Trump authorized a limited strike on Cuba, leaving observers uncertain regarding the administration's next steps. Analysts note the rationale for the attack faces rigorous testing in coming weeks.",
+   "why": "Shifts U.S. military policy toward Cuba, raising uncertainty about subsequent strategic actions and regional repercussions.",
+   "effect": "Affects the Trump administration, Cuban governance and civilians, and broader Western Hemisphere security.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chose",
+    "comes",
+    "cuba",
+    "limited",
+    "strike"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.036,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
    "id": "595e8124425300fddc3c21ed1cacf182",
    "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
    "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
@@ -345,6 +1224,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.097,
    "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "bed655cf3a78d6434a18df4462d78798",
+   "title": "Live updates: Trump ‘did his duty’ with Cuba strike, U.S. ambassador tells U.N.",
+   "link": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Tue, 29 Dec 2026 01:47:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.imcb91_0O7z3wdCI6xcwUg&pid=News",
+   "summary_short": "Follow live coverage of Trump’s attack on Cuba, the U.S. military fallout and reaction from Congress and the world.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "live",
+    "trump",
+    "ambassador",
+    "duty"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.058,
+   "first_seen": "2026-12-29T21:22:40+00:00"
   },
   {
    "id": "04b845577bf19f26cac0b14bca796d6a",
@@ -461,6 +1368,34 @@
    "first_seen": "2026-12-29T09:48:37+00:00"
   },
   {
+   "id": "a24ca55e70d5f58054703d4f52b7c9ec",
+   "title": "Trump Administration Takes $4 Billion Homelessness Funding Fight to Supreme Court as Five USVI Projects Seek Up to $668,095",
+   "link": "https://viconsortium.com/vi-federal/virgin-islands-trump-administration-takes--4-billion-homelessness-funding-fight-to-supreme-court-as-five-usvi-projects-seek-up-to--668-095",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Virgin Islands Consortium",
+   "published": "Mon, 28 Dec 2026 23:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jIpcHP7DWFEaXvobum6XuQ&pid=News",
+   "summary_short": "Three USVI organizations, including UVI, were selected locally to seek federal funding for housing, homeless outreach, transportation and other services. The Tr",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "funding",
+    "seek",
+    "trump",
+    "usvi"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.062,
+   "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
    "id": "26022b2f90b51f2a83a46ce837706fb2",
    "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
@@ -545,6 +1480,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.129,
    "first_seen": "2026-12-28T23:54:25+00:00"
+  },
+  {
+   "id": "690ff1d8c7a993e66e90267c5013f4e7",
+   "title": "The Internet Reacts To 'Disgusting' Viral Clip Of Donald Trump Eating 'With His Mouth Open' In Front Of World Leaders: 'He Doesn't Even Know How To Hold A Fork'",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/internet-reacts-disgusting-viral-clip-073008547.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 28 Dec 2026 23:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.9_cYHUO_GOfmdwRQm3QPZg&pid=News",
+   "summary_short": "The viral footage was captured during the G20 Summit in Miami, Florida, where Trump hosted fellow world leaders at his Trump National Doral resort. During a wor",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "leaders",
+    "viral",
+    "world",
+    "clip"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.5,
+   "first_seen": "2026-12-29T21:22:40+00:00"
   },
   {
    "id": "16dff1fb91ccc339c9f451b6d64f5d4e",
@@ -1578,6 +2541,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-28T23:54:25+00:00"
+  },
+  {
+   "id": "2de5f3e1aa5c78fc44c769e41946d520",
+   "title": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
+   "link": "https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Mon, 28 Dec 2026 09:02:46 EST",
+   "image": "https://i.cbc.ca/ais/557f47f4-20ca-4d36-a076-f45e16b44ab7,1798573247151/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C8192%2C4608%29%3B",
+   "summary_short": "The UN Security Council held an emergency meeting after U.S. airstrikes in Cuba drew widespread international criticism. Diplomatic tensions escalated sharply among council members over the strikes.",
+   "why": "Marks an unprecedented direct military attack on Cuba, triggering an emergency United Nations Security Council debate.",
+   "effect": "Affects U.S.-Cuba diplomatic relations, UN Security Council members, and regional Caribbean stability.",
+   "impact": "🔴 High",
+   "category": "Military Strike",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "council",
+    "criticism",
+    "cuba",
+    "draws",
+    "emergency"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
   },
   {
    "id": "7e9617ca9230ac9642c39fcc3752314f",
@@ -4542,11 +5534,11 @@
    "source_name": "Fox News on MSN",
    "published": "Sat, 26 Dec 2026 05:06:43 GMT",
    "image": "http://www.bing.com/th?id=ONUT.hmQPBNUBhGNx2UaUTK4N2g&pid=News",
-   "summary_short": "A deadly Russian ballistic missile struck Kyiv right after a Trump-brokered Christmas ceasefire expired.",
-   "why": "Ballistic missile attacks cause immediate casualties and mark the breakdown of diplomacy.",
-   "effect": "Affects the civilian population in Kyiv and escalates ongoing hostilities in Ukraine.",
-   "impact": "🔴 High",
-   "category": "Military Attack",
+   "summary_short": "Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
    "topics": [
     "War",
     "Donald Trump"
@@ -33343,146 +34335,6 @@
    ],
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.194,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "451ec0df979b27ab86246e19d7e45f71",
-   "title": "Trump cheers Pedro Sánchez's loss in Spain: \"He deserves to lose\"",
-   "link": "https://www.aol.com/articles/trump-cheers-pedro-nchezs-loss-233547000.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "AOL",
-   "published": "Sun, 29 Nov 2026 20:20:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.bp9tY8fIhVt2dGcD8tcmPw&pid=News",
-   "summary_short": "Donald Trump publicly cheered the defeat of Spanish leader Pedro Sánchez following conservative electoral gains.",
-   "why": "Demonstrates international political alignments between right-wing figures.",
-   "effect": "Spanish conservative politicians receive validation from US political figures following election shifts.",
-   "impact": "🟢 Low",
-   "category": "International Politics",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "trump",
-    "cheers",
-    "deserves",
-    "lose",
-    "loss"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "a870ff796e3e20347f155f7dcb6a4ab3",
-   "title": "Former 'Below Deck' Star Calls on Trump Administration to Investigate Bravo Over Alleged Workplace Abuse",
-   "link": "https://www.msn.com/en-us/news/other/former-below-deck-star-calls-on-trump-administration-to-investigate-bravo-over-alleged-workplace-abuse/ar-AA2ivwnL",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "TheWrap on MSN",
-   "published": "Sun, 29 Nov 2026 18:04:06 GMT",
-   "image": "http://www.bing.com/th?id=ORMS.7294c264cf8691cacd3b1e5d3bba804b&pid=News",
-   "summary_short": "A former reality TV star urged the Trump administration to investigate alleged workplace abuse in the industry.",
-   "why": "A reality television personality petitioning the government for a niche entertainment industry investigation.",
-   "effect": "Affects reality TV production companies and federal law enforcement if an inquiry is formally opened.",
-   "impact": "🟢 Low",
-   "category": "Industry Investigation",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "bravo",
-    "deck",
-    "former",
-    "star",
-    "trump"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.033,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "186ac68a25d5d11c47f4cf8e0ebac01d",
-   "title": "Donald Trump mourns 'good friend' Mike Love as new details emerge in star's death",
-   "link": "https://www.aol.com/articles/donald-trump-mourns-good-friend-041100000.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "AOL",
-   "published": "Sun, 29 Nov 2026 16:00:00 GMT",
-   "image": "",
-   "summary_short": "President Donald Trump paid tribute to late Beach Boys member Mike Love following his death at age 85.",
-   "why": "Marks the passing of a notable cultural figure with presidential condolences.",
-   "effect": "Fans and public figures mourn the death of Beach Boys member Mike Love.",
-   "impact": "🟢 Low",
-   "category": "Obituary",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "donald",
-    "love",
-    "mike",
-    "trump",
-    "death"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.307,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "1070dea81d5b82787d5747d5c55e9686",
-   "title": "Trump Administration's Top DHS Lawyer Pushes Back as States Move to Prosecute ICE Agents: 'Unconstitutional'",
-   "link": "https://radaronline.com/p/trump-administrations-lawyer-states-prosecute-ice-agents-unconstitutional/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Radar Online",
-   "published": "Sun, 29 Nov 2026 12:12:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.dE5a0o5z8vXlJNZ9nUBh2Q&pid=News",
-   "summary_short": "A top DHS lawyer condemned state-level prosecutions of ICE agents as unconstitutional.",
-   "why": "Highlights a major constitutional clash between state prosecutors and federal immigration enforcement authorities.",
-   "effect": "Affects federal ICE agents and state legal systems as prosecutions move forward in Minnesota.",
-   "impact": "🟡 Medium",
-   "category": "Legal Dispute",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "agents",
-    "lawyer",
-    "move",
-    "prosecute",
-    "unconstitutional"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.033,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "286fc22860b46af2eb9f870cba4e0a40",
-   "title": "Hassett says Trump administration to investigate allegations of partisan civil servants manipulating data",
-   "link": "https://www.msn.com/en-us/news/other/hassett-says-trump-administration-to-investigate-allegations-of-partisan-civil-servants-manipulating-data/ar-AA2iuc3G",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Washington Examiner on MSN",
-   "published": "Sun, 29 Nov 2026 11:43:54 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.NnhvpE56eryS9Oj59HrggA&pid=News",
-   "summary_short": "The Trump administration announced plans to investigate allegations that civil servants manipulated data to harm the president.",
-   "why": "Questions the integrity of federal agencies and statistical reporting mechanisms used by the government.",
-   "effect": "Affects civil servants and government agencies by triggering potential federal investigations into data manipulation.",
-   "impact": "🟡 Medium",
-   "category": "Government Investigation",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "allegations",
-    "civil",
-    "data",
-    "hassett"
-   ],
-   "sentiment_label": "Negative 😞",
-   "sentiment_score": -0.25,
    "first_seen": "2026-11-30T11:24:27+00:00"
   }
  ]
