@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Ukraine capitol hit by missiles after Christmas ceasefire with Russia ends\"?",
-      "answer": "World",
+      "question": "Which sector does this story belong to: \"China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules\"?",
+      "answer": "Crypto",
+      "options": [
+        "Africa",
+        "Crypto",
+        "Europe",
+        "Markets"
+      ],
+      "explanation": "Sets major regulatory precedents for artificial intelligence development and liability in a key market.",
+      "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a World headline today?",
+      "answer": "Iran War",
+      "options": [
+        "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+        "Iran War",
+        "Trump joins Teddy Roosevelt, CIA and the mafia in the pantheon of Cuba interventionists",
+        "Javed Akhtar calls Donald Trump cheap uncouth street bully over US strikes on Cuba"
+      ],
+      "explanation": "Prolonged economic warfare and naval blockades stress national economies.",
+      "link": "https://www.reuters.com/world/iran/",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"The Trump administration's case for attacking Cuba\"?",
+      "answer": "America",
       "options": [
         "Asia",
-        "Africa",
-        "World",
-        "Health"
+        "America",
+        "Crypto",
+        "Sports"
       ],
-      "explanation": "Capital city attacks demonstrate the failure of holiday truces to stop hostilities.",
-      "link": "https://www.msn.com/en-us/news/other/ukraine-capitol-hit-by-missiles-after-christmas-ceasefire-with-russia-ends/ar-AA2klkM1",
+      "explanation": "Military strikes on Cuba mark a major escalation in U.S. foreign policy.",
+      "link": "https://www.msn.com/en-us/news/other/the-trump-administrations-case-for-attacking-cuba/ar-AA2kuiGB",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Europe headline today?",
-      "answer": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "question": "Which of these was a Crypto headline today?",
+      "answer": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
       "options": [
-        "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
-        "US launches strikes on Cuba as Trump escalates conflict: Live updates",
-        "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
-        "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
+        "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
+        "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+        "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+        "Second Finance Minister Jeffrey Siow to deliver Budget 2027 speech on Feb 12"
       ],
-      "explanation": "Escalating strikes signal intensifying conflict and civilian casualties in Ukraine.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "explanation": "Geopolitical conflict and export restrictions directly triggered a sell-off in risk assets like Bitcoin.",
+      "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Trump says U.S. launched 'precision strike' against Cuba\"?",
+      "question": "Which sector does this story belong to: \"Russia attacks Kyiv with missiles after ceasefire ends, mayor says\"?",
       "answer": "World",
       "options": [
-        "World",
         "Health",
         "America",
-        "India"
+        "Science",
+        "World"
       ],
-      "explanation": "US military action against Cuba marks a significant escalation in regional security and international law.",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a India headline today?",
-      "answer": "Trump Says China Could Attack Taiwan Over US Semiconductor Curbs: Report",
-      "options": [
-        "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
-        "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-        "Trump Says China Could Attack Taiwan Over US Semiconductor Curbs: Report",
-        "What is the Trump administration planning next for Cuba?"
-      ],
-      "explanation": "Connects semiconductor export restrictions to potential global conflict between US, China, and Taiwan.",
-      "link": "https://www.ndtv.com/world-news/donald-trump-says-china-could-attack-taiwan-over-us-semiconductor-curbs-report-12520051#publisher=newsstand",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Christmas ceasefire takes hold in Ukraine after deadly Russian barrage\"?",
-      "answer": "World",
-      "options": [
-        "World",
-        "America",
-        "Markets",
-        "Entertainment"
-      ],
-      "explanation": "Heavy bombardments immediately preceding a ceasefire underscore the brutality of the ongoing war.",
-      "link": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl",
+      "explanation": "Resumption of missile strikes causes civilian casualties and destruction in Kyiv.",
+      "link": "https://www.msn.com/en-us/news/other/russia-attacks-kyiv-with-missiles-after-ceasefire-ends-mayor-says/ar-AA2klplW",
       "difficulty": "easy"
     }
   ],

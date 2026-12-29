@@ -2,6 +2,493 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "c84dd680644c3e8a01410f910f9371aa",
+   "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
+   "link": "https://www.cbc.ca/news/world/trumps-faces-mounting-questions-cuba-9.7476144?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Tue, 29 Dec 2026 04:35:37 EST",
+   "image": "https://i.cbc.ca/ais/c3908a4d-157b-4875-9de0-423516a6caa4,1798537081093/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C6000%2C3375%29%3B",
+   "summary_short": "The White House faces demands from Democrats and allies to justify recent airstrikes against Cuba.",
+   "why": "It scrutinizes the legal and ethical justification for military strikes by a superpower.",
+   "effect": "The White House faces political pressure from domestic lawmakers and international allies.",
+   "impact": "🔴 High",
+   "category": "Political Scrutiny",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "enough",
+    "evidence",
+    "faces",
+    "justify"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.067,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "5f9ed61f83ecc3a21a90ba069aa9a005",
+   "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Tue, 29 Dec 2026 09:05:36 GMT",
+   "image": "",
+   "summary_short": "President Trump defended U.S. military strikes on Cuba, claiming the island posed a direct homeland threat.",
+   "why": "Military strikes on sovereign nations escalate geopolitical conflict and heighten regional instability.",
+   "effect": "US military forces and Cuba face heightened tensions following direct armed conflict.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "attacks",
+    "direct",
+    "homeland"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.083,
+   "first_seen": "2026-12-28T23:54:25+00:00"
+  },
+  {
+   "id": "ed8c7884f9a50866cb69d1641d1be2cc",
+   "title": "Cuba strikes show gloves are off in US imperial ambitions",
+   "link": "https://www.scmp.com/opinion/world-opinion/article/3379624/cuba-strikes-show-gloves-are-us-imperial-ambitions",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Tue, 29 Dec 2026 08:30:06 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/c90e3329-fbef-44c6-bfa6-4c2892cf6a13_6443613a.jpg?itok=VkUqm3Us&v=1798519001",
+   "summary_short": "U.S. forces conducted airstrikes against drone and missile infrastructure in Havana port warehouses under orders from Donald Trump. Commentators argue the operation signals a more aggressive interventionist policy.",
+   "why": "Marks a significant military escalation in U.S. foreign policy toward Latin America.",
+   "effect": "Affects bilateral U.S.-Cuba relations, Caribbean shipping security, and regional diplomacy.",
+   "impact": "🔴 High",
+   "category": "Airstrikes",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "strikes",
+    "aerial",
+    "ambitions",
+    "forces"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "64f5ab861c1140046e87a9ae50d31488",
+   "title": "Cuban President Miguel Díaz-Canel joins protests after US air strikes on Havana | BBC News",
+   "link": "https://www.youtube.com/watch?v=3BOhYvwDJ6Y",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-29T08:25:02+00:00",
+   "image": "https://i4.ytimg.com/vi/3BOhYvwDJ6Y/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News] After reminding the US that Cuba \"never will be\" a threat to its neighbour, Cuban President Miguel Díaz-Canel led thousands in protest on t",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "president",
+    "canel",
+    "cuba",
+    "cuban",
+    "havana"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "4924ac7f681f345cf8b0b5c8b8e4a274",
+   "title": "Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmIzYjhzTm5HSmNEVm40aVNfbnhJUWcxTE9sVS1NbzJESUcza1RWMDFQN0ppYkFUaDdzZWJUV1FGYTJkS3RsWmdROXp4YUh2S2I1N2lMdVhJOGZWOHVIQUJxUXJsN21HQWRMQUU0eTNFbWZjTTNrRDVrdm1FZVFQVTdUYnJMTkpCRUhuZVdTeFFTcms5YWdINlQ2UGtKdTI5ZHFVWmNjWXVXOWtBalA4YWVQaFhhV28?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The Guardian",
+   "published": "Tue, 29 Dec 2026 07:42:00 GMT",
+   "image": "",
+   "summary_short": "Cuban authorities defy US threats of further attacks as tensions between the nations escalate.",
+   "why": "It involves active military threats and geopolitical escalation between nations.",
+   "effect": "Cuban citizens and US leadership are engaged in a tense standoff.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "attacks",
+    "cuba",
+    "live",
+    "nobody",
+    "surrenders"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "068a2f3f689bc11cb37eeeabfa0f2861",
+   "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2UwdmpURlZjaWZYMWNrbVNEY0VhVFFwX3VjRXhnSDFMeUxiei1VV0N0WktvWjA4bk5iX2kwRFAtcTFxYkJTZG5xa0xZUzdFZkFsZlZ5SVM3RVdhR1NSa2FKdm9DeHdIVmlvOS1pQ1h5MEFFV2VSLTM1YW5JM09vV2RHVWlqbDRDUHBZVFg1R1YxOG11N0dEMGpsWDFDTURteXZXMQ?oc=5",
+   "sector": "Europe",
+   "source": "google_news",
+   "source_name": "The Guardian",
+   "published": "Tue, 29 Dec 2026 05:39:00 GMT",
+   "image": "",
+   "summary_short": "Cuba's leadership declared the nation will not surrender following U.S. airstrikes and subsequent warnings from Donald Trump. Both sides have adopted increasingly defiant stances.",
+   "why": "Escalates diplomatic and military rhetoric between hostile nations, increasing conflict risks.",
+   "effect": "Affects the Cuban populace, U.S. armed forces, and Latin American diplomatic stability.",
+   "impact": "🔴 High",
+   "category": "Military Crisis",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "country",
+    "cuba",
+    "issues",
+    "leader",
+    "strike"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "0253344dcc337ca1e22a96563846fa0b",
+   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Tue, 29 Dec 2026 05:17:31 GMT",
+   "image": "",
+   "summary_short": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "hormuz",
+    "iran",
+    "talks",
+    "washington",
+    "commitment"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "633ffd7d4984dcccf6ee275c85fb1d80",
+   "title": "US strikes Cuba: What happens next? | DW News",
+   "link": "https://www.youtube.com/watch?v=H6xSAhszuDM",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-29T04:15:26+00:00",
+   "image": "https://i1.ytimg.com/vi/H6xSAhszuDM/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] The US has launched airstrikes on Cuba amid renewed efforts by President Donald Trump to topple the island's communist government. Cuban Pre",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "strikes",
+    "cuban",
+    "government",
+    "happens"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "5612db58bd8e213d841aa642cc3473d8",
+   "title": "Protests erupt worldwide after US strikes on Cuba | DW News",
+   "link": "https://www.youtube.com/shorts/RmRxTK6dE8M",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-29T04:10:51+00:00",
+   "image": "https://i3.ytimg.com/vi/RmRxTK6dE8M/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] From Havana to New York, Berlin and Paris, protesters have taken to the streets to condemn US military strikes on Cuba. President Donald Tru",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "dwnews",
+    "strikes",
+    "erupt",
+    "facebook"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.081,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "e1fb75b93b30e5ec08acff34a9643ff5",
+   "title": "Cuba rejects US pressure as Trump threatens further action | DW News",
+   "link": "https://www.youtube.com/shorts/-5WpkfQ9tSE",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-29T04:02:46+00:00",
+   "image": "https://i2.ytimg.com/vi/-5WpkfQ9tSE/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] Cuba has rejected talks with Washington following US airstrikes on Havana, as Trump warns further military action remains an option. For mor",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "dwnews",
+    "action",
+    "cuba",
+    "trump",
+    "facebook"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.079,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "595e8124425300fddc3c21ed1cacf182",
+   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Tue, 29 Dec 2026 02:49:28 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg",
+   "summary_short": "Analysts question whether Cuba's military capabilities genuinely threaten the US mainland as claimed.",
+   "why": "It questions military intelligence and justifications for potential conflict.",
+   "effect": "Analysts and policymakers debate the legitimacy of military threats.",
+   "impact": "🟡 Medium",
+   "category": "Military Analysis",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "analysts",
+    "believe",
+    "drones",
+    "threat"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "f110160737172db22a04b9f9361b75a0",
+   "title": "Did US strikes on Cuba violate international law? | DW News",
+   "link": "https://www.youtube.com/shorts/FwoFVfNwgLA",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-29T02:03:10+00:00",
+   "image": "https://i3.ytimg.com/vi/FwoFVfNwgLA/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] Were Trump's strikes on Cuba legal? Could the US face consequences? And how can Cuba fight back under international law? Legal expert Mary E",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "dwnews",
+    "international",
+    "strikes",
+    "facebook"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.097,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "04b845577bf19f26cac0b14bca796d6a",
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Tue, 29 Dec 2026 01:41:10 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+   "summary_short": "Democrats are pushing a war powers measure to challenge the Trump administration following strikes on Cuba.",
+   "why": "It challenges executive war powers and risks escalating tensions regarding US military actions.",
+   "effect": "US lawmakers and the executive branch face institutional conflict over military authority.",
+   "impact": "🔴 High",
+   "category": "War Powers",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "strikes",
+    "trump",
+    "cuba",
+    "measure"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "9ad065344803db6c680236b74be6b4b0",
+   "title": "Move Over, Donald Trump! There's a New Stock Market Sheriff in 2027.",
+   "link": "https://www.fool.com/investing/2026/12/29/move-over-donald-trump-theres-a-new-stock-market-sheriff-in-2027/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Motley Fool",
+   "published": "Tue, 29 Dec 2026 01:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.zPTCBXqjsfN2UQQXPJnlOA&pid=News",
+   "summary_short": "But in 2027, Donald Trump will be moved out of the spotlight, whether he likes it or not. There's a new stock market sheriff for the new year, and his name is K",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "market",
+    "sheriff",
+    "stock",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "e40d2402bb586b3e3cb0a509cafd58fe",
+   "title": "Javed Akhtar calls Donald Trump cheap uncouth street bully over US strikes on Cuba",
+   "link": "https://www.indiatoday.in/movies/celebrities/story/javed-akhtar-calls-donald-trump-street-bully-over-reported-us-strikes-on-cuba-3070705-2026-12-29",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "India Today",
+   "published": "Tue, 29 Dec 2026 00:30:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.cQlUBqx9EN9YqhA0DhQMlg&pid=News",
+   "summary_short": "Javed Akhtar criticised Donald Trump over the reported US strikes on Cuba. His remarks sharpened international concerns about legality and possible military esc",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "akhtar",
+    "cuba",
+    "donald",
+    "javed",
+    "strikes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.075,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "37173517bd37f614ad1fcf45abb4e89d",
+   "title": "Donald Trump Calls Cuba Operation ‘Phase One’ & Issues a Fresh Warning",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-calls-cuba-operation-081732002.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Tue, 29 Dec 2026 00:17:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ULZRHHiy8KlZrfLSiddS7w&pid=News",
+   "summary_short": "Cuba woke to a damaged military site and a blunt message from Washington. Hours after an overnight airstrike hit a naval shipyard in Havana, Donald Trump descri",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "donald",
+    "phase",
+    "trump",
+    "calls"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "26022b2f90b51f2a83a46ce837706fb2",
+   "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "ABC News - Breaking News, Latest News and Videos",
+   "published": "Mon, 28 Dec 2026 23:40:29 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "dangerous",
+    "enemy",
+    "federal",
+    "reserve",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
    "id": "86c6be690cf1ea84f6a71d6c67b15435",
    "title": "Protesters and politicians label the US attacks on Cuba as violation of international law | DW News",
    "link": "https://www.youtube.com/watch?v=MHlA7z2RaEA",
@@ -115,35 +602,6 @@
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.044,
-   "first_seen": "2026-12-28T23:54:25+00:00"
-  },
-  {
-   "id": "5f9ed61f83ecc3a21a90ba069aa9a005",
-   "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "sector": "Markets",
-   "source": "rss",
-   "source_name": "CNBC",
-   "published": "Mon, 28 Dec 2026 22:49:48 GMT",
-   "image": "",
-   "summary_short": "President Trump defended U.S. military strikes on Cuba, claiming the island posed a direct homeland threat.",
-   "why": "Military strikes on sovereign nations escalate geopolitical conflict and heighten regional instability.",
-   "effect": "US military forces and Cuba face heightened tensions following direct armed conflict.",
-   "impact": "🔴 High",
-   "category": "Geopolitical Tension",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "cuba",
-    "trump",
-    "attacks",
-    "direct",
-    "homeland"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.083,
    "first_seen": "2026-12-28T23:54:25+00:00"
   },
   {
@@ -489,6 +947,35 @@
    "first_seen": "2026-12-28T23:54:25+00:00"
   },
   {
+   "id": "97b074e9a7fb5e69c15311adcb9535fc",
+   "title": "Cuba hopes international pressure will prevent further US attacks",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggm2gk4edo?at_medium=RSS&at_campaign=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Mon, 28 Dec 2026 19:01:33 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/91e0/live/b2b0ad80-02eb-11f2-a4a7-53525c6acf58.jpg",
+   "summary_short": "Cuba is relying on international pressure to help prevent additional military strikes from the US.",
+   "why": "It highlights diplomatic efforts to de-escalate military aggression.",
+   "effect": "Cuba seeks international diplomatic backing to deter further US military action.",
+   "impact": "🟡 Medium",
+   "category": "International Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "international",
+    "attacks",
+    "hopes",
+    "pressure"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
    "id": "4dd00af54b52ba4b2cbb6bbf395a3015",
    "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
    "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
@@ -604,6 +1091,35 @@
    "first_seen": "2026-12-28T23:54:25+00:00"
   },
   {
+   "id": "d3782da980cf15c4d4a46ec3877b4621",
+   "title": "Oregon lawmakers react to President Donald Trump's attack on Cuba",
+   "link": "https://www.usatoday.com/story/news/politics/2026/12/28/oregon-senators-condemn-trump-cuba-attack/93397046007/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "USA TODAY",
+   "published": "Mon, 28 Dec 2026 16:32:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Y4RIyRGr2a7yqBYvnxSc2Q&pid=News",
+   "summary_short": "Oregon lawmakers criticized President Trump's sudden military attack on Cuba's alleged weapons programs.",
+   "why": "Local political fallout from a federal foreign policy decision.",
+   "effect": "Oregon lawmakers express official criticism regarding the president's military orders.",
+   "impact": "🟢 Low",
+   "category": "Domestic Politics",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "attack",
+    "donald",
+    "lawmakers"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-28T23:54:25+00:00"
+  },
+  {
    "id": "4873111b32b8ec65964f7cc06b8c5df9",
    "title": "Trump says Cuba strikes were 'complete success' | DW News",
    "link": "https://www.youtube.com/shorts/o6Q7IQHWgZA",
@@ -631,6 +1147,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.122,
    "first_seen": "2026-12-28T23:54:25+00:00"
+  },
+  {
+   "id": "a2f7d496be506251274924304d8fadd4",
+   "title": "Trump offers scattered rationale in defending Cuba strikes",
+   "link": "https://www.nbcnews.com/politics/donald-trump/president-offers-scattered-rationale-defending-us-strikes-cuba-rcna616740",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Mon, 28 Dec 2026 16:03:00 GMT",
+   "image": "",
+   "summary_short": "The images and arguments offered by Trump have been undercut by defense experts and his administration’s intelligence assessments.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "cuba",
+    "defending",
+    "offers",
+    "rationale"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-29T09:48:37+00:00"
   },
   {
    "id": "443773659b7525369fbc1f17cf5e9ab0",
@@ -747,6 +1291,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-28T23:54:25+00:00"
+  },
+  {
+   "id": "03ec19a4ec6fd6b3776a8af86ef935fc",
+   "title": "What Russia thinks of US strikes on Cuba",
+   "link": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Mon, 28 Dec 2026 15:26:43 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/89fe/live/26e3d5c0-02d2-11f2-857b-116d6e26972c.jpg",
+   "summary_short": "Russian officials weighed in on Donald Trump's precision strikes against military sites in Cuba. Moscow's reaction underscores the broader international friction surrounding unilateral military interventions.",
+   "why": "Influences great-power dynamics and potential Russian geopolitical countermoves against the U.S.",
+   "effect": "Affects Russian-Cuban security ties, U.S. strategic calculus, and global balance of power.",
+   "impact": "🟡 Medium",
+   "category": "International Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "strikes",
+    "russia",
+    "thinks",
+    "breaks"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.156,
+   "first_seen": "2026-12-29T09:48:37+00:00"
   },
   {
    "id": "9576625c8d54d851f671312f7f79a8eb",
@@ -1091,6 +1664,63 @@
    "first_seen": "2026-12-28T23:54:25+00:00"
   },
   {
+   "id": "71395d545d8507112d772ae8e2735012",
+   "title": "Trump Says Cuba Is a ‘Direct Threat’ to the United States. Is It?",
+   "link": "https://nationalinterest.org/blog/buzz/trump-says-cuba-direct-threat-united-states-ps-122826",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The National Interest",
+   "published": "Mon, 28 Dec 2026 13:00:00 GMT",
+   "image": "",
+   "summary_short": "President Donald Trump justified the recent bombing of Havana by claiming that Cuba was preparing a drone arsenal for use against the United States—but lawmaker",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "states",
+    "trump",
+    "united",
+    "direct"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.167,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "c028ee3507be755f58bbfbaa93d3373c",
+   "title": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power",
+   "link": "https://www.cnn.com/2026/12/28/politics/democrats-trump-cuba-strikes-congress",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN",
+   "published": "Mon, 28 Dec 2026 11:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.-DWl8HKxaepVtlTqm2f5dw&pid=News",
+   "summary_short": "Democrats on Capitol Hill are planning to ratchet up scrutiny of a president they say has too often seen lawmakers as an afterthought.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "administration",
+    "briefing",
+    "cuba",
+    "military"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
    "id": "2568f8a754d6ce9fbe32792fb8386d36",
    "title": "What, if anything, can Congress do to stop Trump’s war with Cuba?",
    "link": "https://www.vox.com/politics/515878/trump-cuba-war-powers-resolution-congress-stop-constitution",
@@ -1117,35 +1747,6 @@
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.022,
-   "first_seen": "2026-12-28T23:54:25+00:00"
-  },
-  {
-   "id": "d3782da980cf15c4d4a46ec3877b4621",
-   "title": "Oregon lawmakers react to President Donald Trump's attack on Cuba",
-   "link": "https://www.usatoday.com/story/news/politics/2026/12/28/oregon-senators-condemn-trump-cuba-attack/93397046007/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "USA TODAY",
-   "published": "Mon, 28 Dec 2026 11:04:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.Y4RIyRGr2a7yqBYvnxSc2Q&pid=News",
-   "summary_short": "Oregon lawmakers criticized President Trump's sudden military attack on Cuba's alleged weapons programs.",
-   "why": "Local political fallout from a federal foreign policy decision.",
-   "effect": "Oregon lawmakers express official criticism regarding the president's military orders.",
-   "impact": "🟢 Low",
-   "category": "Domestic Politics",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "cuba",
-    "trump",
-    "attack",
-    "donald",
-    "lawmakers"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.1,
    "first_seen": "2026-12-28T23:54:25+00:00"
   },
   {
@@ -1178,35 +1779,6 @@
    "first_seen": "2026-12-28T23:54:25+00:00"
   },
   {
-   "id": "800b6a1101c5e5214d21a1cfee88137c",
-   "title": "The Trump administration's case for attacking Cuba",
-   "link": "https://www.msn.com/en-us/news/other/the-trump-administrations-case-for-attacking-cuba/ar-AA2kuiGB",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Newsweek on MSN",
-   "published": "Mon, 28 Dec 2026 10:42:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.8CCKdOLP1TEiIfIkmLFvcQ&pid=News",
-   "summary_short": "The Trump administration faces questions over the strategic justification and timing of its military strikes against Cuba.",
-   "why": "Military strikes on Cuba mark a major escalation in U.S. foreign policy.",
-   "effect": "Affects U.S.-Cuba relations and raises regional security concerns.",
-   "impact": "🔴 High",
-   "category": "Military Conflict",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "cuba",
-    "trump",
-    "administration",
-    "attacking",
-    "case"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.067,
-   "first_seen": "2026-12-28T23:54:25+00:00"
-  },
-  {
    "id": "d427cf1f189bd6fb109bb21bb75be111",
    "title": "Donald Trump, 80, Accused of 'Falling Asleep While Standing Up' During Press Conference as General Dan Caine Addresses U.S. Military Strikes on Cuba",
    "link": "https://radaronline.com/p/donald-trump-asleep-standing-press-conference-dan-caine-military-strikes-cuba/",
@@ -1234,6 +1806,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.026,
    "first_seen": "2026-12-28T23:54:25+00:00"
+  },
+  {
+   "id": "5097021b0c89a13c82733200aa7854d2",
+   "title": "Donald Trump hit with humiliating nickname for his new war",
+   "link": "https://www.msn.com/en-us/news/other/donald-trump-hit-with-humiliating-nickname-for-his-new-war/ar-AA2kuSao",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Mon, 28 Dec 2026 10:29:05 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.aUMZU3IgN4rQQqjxLFmREg&pid=News",
+   "summary_short": "Critics of President Donald Trump’s military intervention in Cuba are dusting off a nickname first used to mock his war in Iran. The president, 80, launched str",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "nickname",
+    "trump",
+    "cuba",
+    "humiliating"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.097,
+   "first_seen": "2026-12-29T09:48:37+00:00"
   },
   {
    "id": "f4d7c3bdc280c112b57ca048fe6ed95f",
@@ -1350,6 +1951,91 @@
    "first_seen": "2026-12-28T10:02:00+00:00"
   },
   {
+   "id": "e7e15180413325064254185a5f7914b3",
+   "title": "Trump administration asks high court to allow homelessness program revamp",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-asks-high-court-to-allow-homelessness-program-revamp/ar-AA2ktYNN",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Reuters on MSN",
+   "published": "Mon, 28 Dec 2026 09:03:47 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.uKu3ncoQ0ZA8uAIj9MBOEw&pid=News",
+   "summary_short": "By Jan Wolfe Dec 28 (Reuters) - US President Donald Trump's administration on Monday urged the Supreme Court to allow it to overhaul a $4 billion homelessness p",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "allow",
+    "court",
+    "homelessness",
+    "program"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.16,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "6ecc55a63b60098222e48515741cb2bd",
+   "title": "Needy Donald Trump, 80, Begs for Blonde Reporter’s Approval in 3 A.M. Call",
+   "link": "https://www.msn.com/en-us/news/other/needy-donald-trump-80-begs-for-blonde-reporter-s-approval-in-3-am-call/ar-AA2ktQW6",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Daily Beast on MSN",
+   "published": "Mon, 28 Dec 2026 09:01:13 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Kyt9SnN2sOgEFyOiXcDngA&pid=News",
+   "summary_short": "President Donald Trump had more than the future of Cuba on his mind in the immediate aftermath of his surprise military operation. About an hour after his 2:08 ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "trump",
+    "approval",
+    "begs",
+    "blonde"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.06,
+   "first_seen": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "800b6a1101c5e5214d21a1cfee88137c",
+   "title": "The Trump administration's case for attacking Cuba",
+   "link": "https://www.msn.com/en-us/news/other/the-trump-administrations-case-for-attacking-cuba/ar-AA2kuiGB",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Mon, 28 Dec 2026 09:00:34 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.8CCKdOLP1TEiIfIkmLFvcQ&pid=News",
+   "summary_short": "The Trump administration faces questions over the strategic justification and timing of its military strikes against Cuba.",
+   "why": "Military strikes on Cuba mark a major escalation in U.S. foreign policy.",
+   "effect": "Affects U.S.-Cuba relations and raises regional security concerns.",
+   "impact": "🔴 High",
+   "category": "Military Conflict",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "trump",
+    "administration",
+    "attacking",
+    "case"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.067,
+   "first_seen": "2026-12-28T23:54:25+00:00"
+  },
+  {
    "id": "9adc540ec0f3da03741b8ecb90321206",
    "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
    "link": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854?cmp=rss",
@@ -1404,6 +2090,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "f19a35590b94d0cdb2c576461a616126",
+   "title": "Former NFL Wide Receiver Blasts 'Psycho' Trump Administration For Monday's Cuba Strikes",
+   "link": "https://www.yahoo.com/news/politics/articles/former-nfl-wide-receiver-blasts-165535973.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Mon, 28 Dec 2026 08:55:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT._Z_cNYoXy9pKoBxqSDdIvQ&pid=News",
+   "summary_short": "A former NFL wide receiver took to social media to blast the President Trump administration for Monday's early morning missile strikes on Cuba. The United State",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "cuba",
+    "former",
+    "monday",
+    "receiver"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.011,
+   "first_seen": "2026-12-29T09:48:37+00:00"
   },
   {
    "id": "478d474115195fa2f769f36b347ea3c2",
@@ -1632,6 +2347,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.206,
    "first_seen": "2026-12-28T10:02:00+00:00"
+  },
+  {
+   "id": "5d7a67f149af1ba057773caf430d3a25",
+   "title": "Trump Defends Attack On Cuba, Democrats Condemn Military Action: Live Updates",
+   "link": "https://www.huffpost.com/entry/live-updates_n_6b322d2fe4b08783e277c4a1",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost",
+   "published": "Mon, 28 Dec 2026 07:51:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.W1gz9ptYHc-twCojK2GSKg&pid=News",
+   "summary_short": "Democratic lawmakers blasted President Donald Trump’s decision to attack Cuba on Monday. Sen. Ruben Gallego (D-Ariz.) and Rep. Pramila Jayapal (D-Wash.) were am",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "attack",
+    "cuba",
+    "democrats",
+    "trump",
+    "action"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.043,
+   "first_seen": "2026-12-29T09:48:37+00:00"
   },
   {
    "id": "56ad433119344e9912bc9546e18fc458",
@@ -3828,11 +4571,11 @@
    "source_name": "Newsweek on MSN",
    "published": "Sat, 26 Dec 2026 05:00:00 GMT",
    "image": "http://www.bing.com/th?id=ORMS.2406b8f1a4f98b23182da8f0a889d6c3&pid=News",
-   "summary_short": "An analysis examines how different Americans experience financial well-being under Donald Trump.",
-   "why": "Economic well-being under a presidential administration is a central political issue.",
-   "effect": "American citizens experience varying economic conditions based on demographics.",
+   "summary_short": "Whether you are better off than before can look dramatically different depending on who you are.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
    "impact": "🟡 Medium",
-   "category": "Economy",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],
@@ -32741,91 +33484,6 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.25,
    "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "11a3cf55e63dbc2b741bd444ab6b1bbe",
-   "title": "Donald Trump Sparks Backlash from Critics After Demanding AI Be Renamed 'Super Intelligence': 'Resist the Language Police'",
-   "link": "https://radaronline.com/p/donald-trump-backlash-ai-renamed-super-intelligence/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Radar Online",
-   "published": "Sun, 29 Nov 2026 08:17:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.u5H-LGQd9i_Rmt6SgiZPRg&pid=News",
-   "summary_short": "Donald Trump faced conservative backlash after demanding that artificial intelligence be renamed 'Super Intelligence'.",
-   "why": "Reflects ongoing public debates over artificial intelligence terminology and governance.",
-   "effect": "Donald Trump faces conservative criticism after suggesting artificial intelligence be renamed 'Super Intelligence'.",
-   "impact": "🟢 Low",
-   "category": "AI Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "intelligence",
-    "backlash",
-    "demanding",
-    "donald",
-    "renamed"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.022,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "789beb05b3b71f98ac939f4eef4ce09d",
-   "title": "Tiffany Trump shares glimpse into lavish Mar-a-Lago Thanksgiving bash with sweet snaps as dad Donald is on grandpa dut",
-   "link": "https://www.the-sun.com/news/17376606/tiffany-trump-thanksgiving-donald-trump-mar-a-lago/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The US Sun",
-   "published": "Sun, 29 Nov 2026 07:37:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.O1BuTOBFzz8DqrHp0J9xGA&pid=News",
-   "summary_short": "Tiffany Trump shared photos of a lavish Thanksgiving family celebration at Mar-a-Lago featuring Donald Trump.",
-   "why": "Offers personal lifestyle glimpses of a political family.",
-   "effect": "Social media followers view private family celebrations at the Mar-a-Lago estate.",
-   "impact": "🟢 Low",
-   "category": "Celebrity News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "trump",
-    "donald",
-    "grandpa",
-    "lavish",
-    "mar-a-lago"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.243,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "a4d866b20097231383d2e17a3c85c91b",
-   "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
-   "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
-   "sector": "World",
-   "source": "rss",
-   "source_name": "The New York Times",
-   "published": "Sun, 29 Nov 2026 02:01:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.jAW9oeWjCjVNLdzbw3YROw&pid=News",
-   "summary_short": "The G.O.P. faces an internal civil war regarding the MAGA movement following election setbacks.",
-   "why": "Internal ideological conflicts can redefine major political parties and future election cycles.",
-   "effect": "The Republican party faces factional debates over the future of the MAGA movement.",
-   "impact": "🟡 Medium",
-   "category": "Party Politics",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "maga",
-    "movement",
-    "civil",
-    "faces",
-    "future"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.15,
-   "first_seen": "2026-12-01T04:48:36+00:00"
   }
  ]
 }
