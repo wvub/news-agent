@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules\"?",
-      "answer": "Crypto",
+      "question": "Which sector does this story belong to: \"Just 5 minutes with AI changed nearly 1 in 3 people’s minds\"?",
+      "answer": "Science",
       "options": [
-        "Africa",
-        "Crypto",
-        "Europe",
-        "Markets"
+        "Markets",
+        "Science",
+        "India",
+        "America"
       ],
-      "explanation": "Sets major regulatory precedents for artificial intelligence development and liability in a key market.",
-      "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+      "explanation": "Demonstrates the profound persuasive capability of AI on human beliefs.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a World headline today?",
-      "answer": "Iran War",
+      "question": "Which of these was a Europe headline today?",
+      "answer": "Russian missile attack hits Kyiv hours before New Year ceasefire",
       "options": [
-        "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-        "Iran War",
-        "Trump joins Teddy Roosevelt, CIA and the mafia in the pantheon of Cuba interventionists",
-        "Javed Akhtar calls Donald Trump cheap uncouth street bully over US strikes on Cuba"
+        "Politics overrules personal experience: partisanship and antidepressants",
+        "Russian missile attack hits Kyiv hours before New Year ceasefire",
+        "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "How white dwarf magnetism could power alien habitability"
       ],
-      "explanation": "Prolonged economic warfare and naval blockades stress national economies.",
-      "link": "https://www.reuters.com/world/iran/",
+      "explanation": "Direct military strikes cause civilian casualties and infrastructure damage during active conflict.",
+      "link": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"The Trump administration's case for attacking Cuba\"?",
-      "answer": "America",
-      "options": [
-        "Asia",
-        "America",
-        "Crypto",
-        "Sports"
-      ],
-      "explanation": "Military strikes on Cuba mark a major escalation in U.S. foreign policy.",
-      "link": "https://www.msn.com/en-us/news/other/the-trump-administrations-case-for-attacking-cuba/ar-AA2kuiGB",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Crypto headline today?",
-      "answer": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-      "options": [
-        "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
-        "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-        "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-        "Second Finance Minister Jeffrey Siow to deliver Budget 2027 speech on Feb 12"
-      ],
-      "explanation": "Geopolitical conflict and export restrictions directly triggered a sell-off in risk assets like Bitcoin.",
-      "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Russia attacks Kyiv with missiles after ceasefire ends, mayor says\"?",
+      "question": "Which sector does this story belong to: \"Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis\"?",
       "answer": "World",
       "options": [
-        "Health",
+        "Asia",
+        "Middle East",
         "America",
-        "Science",
         "World"
       ],
-      "explanation": "Resumption of missile strikes causes civilian casualties and destruction in Kyiv.",
-      "link": "https://www.msn.com/en-us/news/other/russia-attacks-kyiv-with-missiles-after-ceasefire-ends-mayor-says/ar-AA2klplW",
+      "explanation": "Extreme weather and poor sanitation pose immediate life-threatening risks to displaced populations.",
+      "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Europe headline today?",
+      "answer": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
+      "options": [
+        "Report says New Jersey organ transplant organization's practices put patients at risk",
+        "Rain denies New Zealand chance of victory against Australia",
+        "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
+        "Turkey's Russian S-400s out of country, clearing way for US F-35 deal"
+      ],
+      "explanation": "Major geopolitical shift in military alliances and arms sales.",
+      "link": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Parliament Winter Session 2026 LIVE: Lok Sabha, Rajya Sabha Adjourned Sine Die, Winter Ses\"?",
+      "answer": "India",
+      "options": [
+        "Crypto",
+        "Health",
+        "Europe",
+        "India"
+      ],
+      "explanation": "Concludes key legislative activity while highlighting debate over tribal rights and identity.",
+      "link": "https://www.ndtv.com/india-news/parliament-winter-session-live-final-day-key-bills-bjp-congress-row-last-day-of-parliament-winter-session-today-lok-sabha-to-take-up-tobacco-bill-12528766#publisher=newsstand",
       "difficulty": "easy"
     }
   ],

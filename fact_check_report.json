@@ -1,14 +1,21 @@
 {
-  "generated_at": "2026-12-29T21:22:42+00:00",
-  "total_articles": 221,
-  "disputed_articles": 2,
+  "generated_at": "2026-12-30T09:35:00+00:00",
+  "total_articles": 224,
+  "disputed_articles": 3,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "topic": "vaccine",
+      "title": "Landmark EU anti-deforestation law takes effect",
+      "topic": "climate change",
       "source": "rss",
-      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "link": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
+      "fact_checks": []
+    },
+    {
+      "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+      "topic": "voter fraud",
+      "source": "rss",
+      "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
       "fact_checks": []
     },
     {
