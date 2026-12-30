@@ -2,6 +2,796 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "6962c0d357d478878bf4b7b6dc6b5c2e",
+   "title": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Wed, 30 Dec 2026 20:31:34 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/aacfba25-faa1-4777-abeb-65dbe43143e4_20ef2f48.jpg?itok=njs6VHT8&v=1798662597",
+   "summary_short": "US President Donald Trump received Israeli intelligence suggesting Iran delivered drones to Cuba.",
+   "why": "Involves international security threats and geopolitical tensions between the US and foreign actors.",
+   "effect": "US national security policy and diplomatic relations with Cuba and Iran are impacted.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "intelligence",
+    "trump",
+    "israeli",
+    "cuba",
+    "sources"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "d3acb1c565f4c3f91967302975da164c",
+   "title": "New Ukraine peace talks possible in January, Kremlin says",
+   "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Wed, 30 Dec 2026 20:26:15 +0000",
+   "image": "",
+   "summary_short": "The Kremlin signals that new Ukraine peace talks could occur in January as Putin discusses terms with Trump.",
+   "why": "Potential peace talks could shape the end of the Russia-Ukraine war.",
+   "effect": "Affects geopolitical stability and diplomatic relations between Russia, Ukraine, and the US.",
+   "impact": "🔴 High",
+   "category": "Peace Diplomacy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "january",
+    "kremlin",
+    "peace",
+    "possible",
+    "president"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.112,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "d1daf26a917830b980aabe2a5203e146",
+   "title": "'Not going to interfere': Trump administration silent on US citizen detained by Israel",
+   "link": "https://www.middleeasteye.net/news/not-going-interfere-trump-administration-silent-us-citizen-detained-israel",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Wed, 30 Dec 2026 20:19:30 +0000",
+   "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Image%20from%20iOS%20%281%29_6.jpg.jpg?itok=LAcs-fD-",
+   "summary_short": "The Trump administration remains silent regarding the detention of US citizen Hatem Mohtaseb in Israel.",
+   "why": "Involves US-Israel diplomatic relations and the detention of an American citizen abroad.",
+   "effect": "The family of the detained US citizen faces distress amid administration silence on foreign detention.",
+   "impact": "🟡 Medium",
+   "category": "Diplomatic Tension",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "citizen",
+    "detained",
+    "israel",
+    "administration",
+    "going"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "d01569ce9adfc7c107d0b642ae8e0782",
+   "title": "The Trump Administration doesn't have a science policy; it has four",
+   "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "Ars Technica",
+   "published": "Wed, 30 Dec 2026 20:12:33 +0000",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
+   "summary_short": "An analysis highlights fragmented and contradictory science policies within the Trump administration.",
+   "why": "Conflicting national science policies create uncertainty for research funding, innovation, and tech development.",
+   "effect": "Research institutions and technology firms face fragmented administrative guidance and funding priorities.",
+   "impact": "🟡 Medium",
+   "category": "Public Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "science",
+    "four",
+    "policy",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "f3c421b96baa95feb54cff597e448104",
+   "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oVWZTOHFUQVVjNlc5aXFkam5DSWlwSms5eGduMDQydG5Eem15VXpsLU8yUk1SUFgza0xUOXRBejlPVTVhazFYclJOcmtVcHY3akZfMnliaEdBVm0zSzg1LU5GdHItSGhfZkxBVFBxdmNxMmtsSEdSclF3?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "The Guardian",
+   "published": "Wed, 30 Dec 2026 20:06:00 GMT",
+   "image": "",
+   "summary_short": "Donald Trump indicated that positive talks have occurred between Marco Rubio and Cuban officials.",
+   "why": "It signals potential diplomatic shifts in U.S. foreign policy regarding Cuba under the administration.",
+   "effect": "Diplomatic observers and international relations experts evaluate potential changes in U.S.-Cuba relations.",
+   "impact": "🟡 Medium",
+   "category": "Diplomacy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuban",
+    "extremely",
+    "good",
+    "officials",
+    "rubio"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.7,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "cf0e5b82c67b18b0dcbf7f0c5da3f6bb",
+   "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTV4enNsSEpqRGl2ZGVoMHlJSFZGWXVWb0I5WmJtQUxjMy1sRzBwOURlYU5SWG85NmllQnlwODd1OEthWmJwZXZzb1g0UzFPMWF1VUltalk1SlFhbGpOTDlvbUZVbE5kNWMteXkwWVN0Z2djSFg2alhPQTMzNUpBdXJXNG1mYmhPMHVEalFR?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "NPR",
+   "published": "Wed, 30 Dec 2026 19:24:04 GMT",
+   "image": "",
+   "summary_short": "Donald Trump vows to achieve a 'free Cuba' during a meeting with regional allies.",
+   "why": "Shapes US foreign policy toward Latin America and anti-regime messaging.",
+   "effect": "Affects diplomatic standing and regional perceptions of US intentions in Latin America.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "allies",
+    "american",
+    "cuba",
+    "free",
+    "latin"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "79959e27a091c8f49997d573e892ae7b",
+   "title": "Man charged in connection with fatal stabbing of nurse at Ottawa mental health centre",
+   "link": "https://www.cbc.ca/news/canada/ottawa/nurse-stabbing-update-ottawa-police-9.7477278?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Wed, 30 Dec 2026 14:22:57 EST",
+   "image": "https://i.cbc.ca/ais/b5bd99a3-9559-4b76-9641-70e2966373b8,1798657410348/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1069%2C3024%2C1701%29%3B",
+   "summary_short": "A man has been charged in connection with the fatal stabbing of a nurse at an Ottawa mental health center.",
+   "why": "It is an isolated criminal incident impacting a specific healthcare facility and local community.",
+   "effect": "The community and staff at the Ottawa mental health center are impacted by the violent incident.",
+   "impact": "🟢 Low",
+   "category": "Crime",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "centre",
+    "charged",
+    "connection",
+    "fatal",
+    "health"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.35,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "679a37c177764778eeacc3078d1d969c",
+   "title": "Trump's proposed Somalia remittance ban threatens a vital lifeline | #AJ shorts",
+   "link": "https://www.youtube.com/shorts/MRqpWMp16ik",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2026-12-30T19:18:05+00:00",
+   "image": "https://i2.ytimg.com/vi/MRqpWMp16ik/hqdefault.jpg",
+   "summary_short": "[YouTube · Al Jazeera] Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict. Now, US President Donald Trump is",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "somalia",
+    "trump",
+    "aljazeera",
+    "check",
+    "facebook"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.175,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "9edcc6b05268599db4993f22c8acfe52",
+   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Wed, 30 Dec 2026 18:49:24 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
+   "summary_short": "Potential 2028 contenders Vance and Rubio navigate political challenges following the US strike on Cuba.",
+   "why": "Influences the future leadership and political strategy of the US Republican party for 2028.",
+   "effect": "Affects Vance and Rubio as they balance Trump's ambitions with voter expectations.",
+   "impact": "🟡 Medium",
+   "category": "Political Strategy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "analysis",
+    "attack",
+    "cuba",
+    "election",
+    "navigate"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.5,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "efd66f03ccca95801871f4e29c4777d6",
+   "title": "How Elon Musk's Starlink Has Trump, Putin And Zelensky Playing For His Favour",
+   "link": "https://www.ndtv.com/world-news/how-elon-musks-starlink-has-donald-trump-vladimir-putin-and-volodymyr-zelensky-playing-for-his-favour-12532404#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Thu, 31 Dec 2026 00:02:09 +0530",
+   "image": "https://c.ndtvimg.com/2026-12/iacbtcj41_trump-putin-zelensky-afp_625x300_30_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+   "summary_short": "Elon Musk's Starlink becomes a pivotal geopolitical asset in Ukraine's military communications and drone operations.",
+   "why": "Demonstrates the critical strategic importance of private satellite infrastructure in modern warfare.",
+   "effect": "Affects military communications and geopolitical leverage for Ukraine, Russia, and the US.",
+   "impact": "🔴 High",
+   "category": "Tech Geopolitics",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "starlink",
+    "elon",
+    "favour",
+    "musk",
+    "playing"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "a453d013177e68fca980c042fa41f542",
+   "title": "Trump signs ban on prediction market gambling involving war and death",
+   "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "The Verge",
+   "published": "2026-12-30T13:25:25-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary_short": "President Donald Trump signed legislation restricting prediction platforms from offering contracts linked to war, violence, and death.",
+   "why": "Outlaws high-stakes, ethically questionable prediction contracts, altering product offerings for major financial platforms.",
+   "effect": "Prediction platforms like Kalshi and Polymarket must remove contracts tied to war, violence, and casualties.",
+   "impact": "🔴 High",
+   "category": "Financial Regulation",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "prediction",
+    "cftc",
+    "death",
+    "gambling",
+    "involving"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.045,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "060f1a4fdce1bedd23e14e4f861450b9",
+   "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1wZVFOWVlGLWpXZGFJYWM4bUZQZ1luMEt3eHFja3NObmZIZ2VzRFAtUlE2N2ttR0h5NTdTVWctbVhHS2hoQ3gxX1Y3YThIWDlOeWhwVGNicmY0dFJFRXhMNERrdVlFcFI4cnpwZ0R1MnRDVnRlbl9VV1o5c3ZQZEoteTZDMktpcU5MamF3?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "CNN",
+   "published": "Wed, 30 Dec 2026 16:58:40 GMT",
+   "image": "",
+   "summary_short": "US intelligence assesses that the Cuban regime remains entrenched despite a year of Trump pressure.",
+   "why": "Reflects US foreign policy effectiveness and intelligence assessments regarding the Cuban government.",
+   "effect": "US policymakers and Cuban political actors navigate ongoing diplomatic and economic standoff dynamics.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "assesses",
+    "cuban",
+    "deeply",
+    "despite",
+    "entrenched"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "61881193b32f3fe006e52625d1e015e1",
+   "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "The Guardian",
+   "published": "Wed, 30 Dec 2026 16:25:26 GMT",
+   "image": "",
+   "summary_short": "Ukraine suffers a massive missile and drone attack while Trump claims Putin desires peace.",
+   "why": "Massive military attacks demonstrate ongoing intense warfare despite diplomatic claims.",
+   "effect": "Affects Ukrainian civilians and infrastructure through widespread destruction from missiles and drones.",
+   "impact": "🔴 High",
+   "category": "Military Conflict",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "attack",
+    "drone",
+    "huge",
+    "missile",
+    "peace"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "7cef1742e0f88225c84e16de434a8277",
+   "title": "Trump wants a 'free Cuba'. Can the US legally force regime change? | DW News",
+   "link": "https://www.youtube.com/watch?v=COeFOZJ3H8Y",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-30T15:30:27+00:00",
+   "image": "https://i4.ytimg.com/vi/COeFOZJ3H8Y/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] Donald Trump says a \"free Cuba\" is coming, following US air strikes on Havana. The president says negotiations with Cuban officials are goin",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "change",
+    "cuba",
+    "force",
+    "free"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.143,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "013cd25f10da382f5ec29f88ac9419fb",
+   "title": "Trump’s Own Officials Admit Enemy’s Weapons Program Is Booming",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQjljb1llN3hCa2h2NkdBN2xUV0ZsekRZQU13ZUg1N0c5Ym9jaTdneUdtODEwN0pWRWZwSGFaR2JWckhLdmRZdm1qTElsNGM0QkJUTnZMbWx3dzd3ZWFqZUY1SjBLbktidmlORVlyc2JuLWZUTGFDZmxocHNOWDdUQXp3VXJ2SEtza0ZkdGgxRzU2MGs?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The Daily Beast",
+   "published": "Wed, 30 Dec 2026 14:50:15 GMT",
+   "image": "",
+   "summary_short": "Trump administration officials reportedly admit that an enemy's weapons program is continuing to expand.",
+   "why": "National security implications regarding adversary weapons programs affect global strategic stability.",
+   "effect": "US defense officials and international security planners face challenges regarding foreign military capabilities.",
+   "impact": "🔴 High",
+   "category": "National Security",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "admit",
+    "booming",
+    "enemy",
+    "officials",
+    "program"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.6,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "d33d1a64cb30bd23835d8ce1858364dd",
+   "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+   "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 30 Dec 2026 07:46:19 -0500",
+   "image": "",
+   "summary_short": "Lawmakers question the justification for Cuba strikes while facing potential lawsuits over Trump's D.C. projects.",
+   "why": "Involves congressional oversight of military actions and legal challenges to presidential construction projects.",
+   "effect": "Affects US administration policies, executive powers, and congressional accountability.",
+   "impact": "🟡 Medium",
+   "category": "Political Oversight",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "lawmakers",
+    "projects",
+    "threat",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "590c80fcce9bc6bc8cdba3594274d5e7",
+   "title": "Trump’s Methane Plan May Cost the US $159 Billion and 8,350 Lives, Former EPA Staffers Warn",
+   "link": "https://gizmodo.com/trumps-methane-plan-may-cost-the-us-159-billion-and-8350-lives-former-epa-staffers-warn-2000858849",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Gizmodo",
+   "published": "Wed, 30 Dec 2026 12:45:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.-Y54SJwINGZOJa6MNV7TWg&pid=News",
+   "summary_short": "An analysis by the Environmental Protection Network estimates that rolling back Biden-era methane regulations would lead to thousands of excess deaths and signi",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "methane",
+    "billion",
+    "cost",
+    "former",
+    "lives"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.144,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "7f968f6186280879e6002d780275ed8c",
+   "title": "Trump says Rubio is having 'extremely good talks' with Cuba after strikes",
+   "link": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Fox News",
+   "published": "Wed, 30 Dec 2026 12:28:00 GMT",
+   "image": "",
+   "summary_short": "President Donald Trump told reporters he wants to \"free Cuba\" on Tuesday after he dispatched Secretary of State Marco Rubio to negotiate with the regime.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "rubio",
+    "trump",
+    "extremely",
+    "good"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.433,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "d0403a7789dcfd779dde7d32545ca37a",
+   "title": "Cuba ‘less willing’ to make a deal following strikes, as Trump says US has delivered ‘our terms’",
+   "link": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN",
+   "published": "Wed, 30 Dec 2026 12:21:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.PiCLHRA5AD4MlmOrCNDM-A&pid=News",
+   "summary_short": "President Donald Trump said Secretary of State Marco Rubio has been “dispatched” to deliver the US’ “terms” to Cuba. Follow for live updates.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "terms",
+    "trump",
+    "deal",
+    "delivered"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.055,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "bcc0254368f6bac47c8f36d0c7192026",
+   "title": "Donald Trump Suffers Court Blow Over $100K Wall Street Perk — Report",
+   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-suffers-court-blow-193652649.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Wed, 30 Dec 2026 11:35:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.QRdgjTMYHFPTGsRJLqFfdA&pid=News",
+   "summary_short": "Donald Trump’s paid Truth Social service, which gives Wall Street firms early access to his market-moving posts for up to $100,000 a month, has suffered a legal",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "street",
+    "trump",
+    "wall",
+    "blow"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.067,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "c71bfade3610bcce2d97777da4108827",
+   "title": "‘The last bonanza’: Trump strikes renew dreams of riches in post-Castro Cuba",
+   "link": "https://www.nbcnews.com/business/business-news/trump-cuba-attack-renews-dreams-post-castro-riches-rcna616816",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Wed, 30 Dec 2026 11:29:00 GMT",
+   "image": "",
+   "summary_short": "With the country’s economy in shambles, it would likely take years for any significant turnaround to materialize.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bonanza",
+    "cuba",
+    "dreams",
+    "post-castro",
+    "renew"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.125,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "519c81a102c5844614d2780a9aea2358",
+   "title": "Trump administration proposes payments to stay-at-home parents",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-proposes-payments-to-stay-at-home-parents/vi-AA2kDjDw",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Wed, 30 Dec 2026 10:37:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.rpRDjUI2Pacb6G0IClgwcQ&pid=News",
+   "summary_short": "The Trump administration is proposing payments to stay-at-home parents. Caroline Welles, The First Ask Executive Director, joins CBS LA to talk about the propos",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "parents",
+    "payments",
+    "stay-at-home",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "3267845bc8479913e5106eac02ba6f5f",
+   "title": "Donald Trump says Democrats couldn't demolish his White House ballroom as construction costs climb to at least $660 million: 'The largest jackhammer' wouldn't 'even make a dent'",
+   "link": "https://www.wonderwall.com/politics/donald-trump-democrats-could-not-demolish-white-house-ballroom-construction-costs-climb-660-million-dollars-largest-jackhammer-would-not-even-make-dent/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Wed, 30 Dec 2026 10:09:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.eSDMsOrckriz1IMYkn7jFw&pid=News",
+   "summary_short": "Donald Trump says his White House ballroom would withstand demolition as construction costs for the new East Wing reach at least $660 million.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ballroom",
+    "construction",
+    "costs",
+    "donald",
+    "house"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.093,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "f5e694502b6a542bb07cb145eb809306",
+   "title": "Donald Trump & Melania’s NYE Bash Costs Guests $2.5K Before Extras — Report",
+   "link": "https://www.yahoo.com/entertainment/celebrity/articles/donald-trump-melania-nye-bash-175906091.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Wed, 30 Dec 2026 09:59:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.UK8nJyM-FPURtiVx4BrjWw&pid=News",
+   "summary_short": "Donald Trump and Melania Trump are preparing to welcome 2027 with an extravagant New Year’s Eve celebration at Mar-a-Lago. However, attending the exclusive even",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "melania",
+    "bash",
+    "costs"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.468,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "9e5991ad6b9e976c972a4214f7bc488b",
+   "title": "Top Senate Democrat targets Trump administration’s plan to sell Red Cross HQ",
+   "link": "https://www.msn.com/en-us/news/politics/top-senate-democrat-targets-trump-administration-s-plan-to-sell-red-cross-hq/ar-AA2kDj46",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Hill on MSN",
+   "published": "Wed, 30 Dec 2026 09:22:50 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.IP-dqxg4N_vUVWHBzazf_g&pid=News",
+   "summary_short": "Sen. Jeff Merkley (D-Ore.) denounced the Trump administration’s plan to sell the American Red Cross headquarters to President Trump’s library foundation, saying",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "cross",
+    "plan",
+    "sell"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.083,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "96f61f56d466ee4769c1eb18cb2bd8a1",
+   "title": "President Donald Trump again says he may deserve the Medal of Honor despite never serving in the military: ‘In many ways I sort of feel that way,’ he says months after ...",
+   "link": "https://www.aol.com/articles/president-donald-trump-again-says-164719000.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "AOL",
+   "published": "Wed, 30 Dec 2026 09:11:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.3WqgCILEq_7zggnTJQimDA&pid=News",
+   "summary_short": "President Donald Trump again said he may deserve the Medal of Honor — the nation’s highest military decoration — despite never having served in the military. Th",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "military",
+    "president",
+    "deserve",
+    "despite",
+    "donald"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.05,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "ce4bcd29ca36f4df32d146de917b455d",
+   "title": "Trump signs a bill designating the 1921 Tulsa Race Massacre site in Oklahoma as a national monument",
+   "link": "https://www.msn.com/en-us/news/other/trump-signs-a-bill-designating-the-1921-tulsa-race-massacre-site-in-oklahoma-as-a-national-monument/ar-AA2kCFw9",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Wed, 30 Dec 2026 09:06:11 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.DO4XeooWLJdUUVu8oUcg-Q&pid=News",
+   "summary_short": "President Donald Trump has designated the site of the 1921 Tulsa Race Massacre in Oklahoma as a national monument ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "massacre",
+    "monument",
+    "national",
+    "oklahoma",
+    "race"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "a7ace307c67331fd41d7d5883831af0f",
+   "title": "US territory faces blackout risk as Trump administration issues power order",
+   "link": "https://www.msn.com/en-us/news/other/us-territory-faces-blackout-risk-as-trump-administration-issues-power-order/ar-AA2kCCI2",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Wed, 30 Dec 2026 09:05:25 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.bPbucKeXvqvtGw-f15eRwg&pid=News",
+   "summary_short": "A federal order lets Guam’s utility dispatch extra generation to reduce the risk of widespread outages.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "order",
+    "risk",
+    "administration",
+    "blackout",
+    "faces"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
    "id": "3c7e780628f549e3955193d95d6645fb",
    "title": "Donald Trump says US in ‘extremely good talks’ with Cuba",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY0FWNkJpQXJ6TE5IR0p0azBzMzJoUFVvUVJmV0o0c3VoRV9pUnZqZ2owbzA3SkdlcUJfUWRla2ZlZUtmbC1PSmlLeHhGSVZGbWs2LVN4UWdRRlV3ekE2TTUxT2VRVEJsVThfdlo4RTUzR0FzYUtLN045UnE1TEZmdm1sSGQ?oc=5",
@@ -28,6 +818,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.7,
    "first_seen": "2026-12-30T09:34:59+00:00"
+  },
+  {
+   "id": "71f610d5526113c074bf5a610652139c",
+   "title": "Trump’s Canada Tariff Deadline Nears as Automakers Await Decision",
+   "link": "https://www.newsweek.com/trumps-canada-tariff-deadline-nears-as-automakers-await-decision-12895062",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Wed, 30 Dec 2026 08:37:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.BoNc4etQ39oB5DXtBxjutQ&pid=News",
+   "summary_short": "Experts have warned that a potential surcharge will be reflected in vehicle prices and harm American automakers, given that roughly $96 billion of vehicles and ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "automakers",
+    "await",
+    "canada",
+    "deadline",
+    "decision"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2026-12-30T20:58:41+00:00"
   },
   {
    "id": "56d046e6135318789932695e731aa5eb",
@@ -58,14 +876,42 @@
    "first_seen": "2026-12-30T09:34:59+00:00"
   },
   {
+   "id": "e41f3d1ed6cc1bccbb4bd773989e57c3",
+   "title": "Outgoing GOP senator issues blistering Trump critique: ‘Recipe for another disaster’ in 2028",
+   "link": "https://www.mlive.com/politics/2026/12/outgoing-gop-senator-issues-blistering-trump-critique-recipe-for-another-disaster-in-2028.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "mlive",
+   "published": "Wed, 30 Dec 2026 07:37:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.HMOlh-C1ffDHs1VIz9ObBQ&pid=News",
+   "summary_short": "President Donald Trump’s about-face on foreign policy is a “recipe for another disaster at the polls in 2028 for Republicans,” an outgoing GOP senator warned We",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "disaster",
+    "outgoing",
+    "recipe",
+    "senator",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
    "id": "ed786a2b79336f0f26553a70e89b3dea",
    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "sector": "World",
+   "sector": "America",
    "source": "rss",
    "source_name": "BBC",
    "published": "Wed, 30 Dec 2026 07:34:28 GMT",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg",
    "summary_short": "President Donald Trump stated the US is communicating daily with Cuba following recent military strikes. The strikes face widespread international criticism.",
    "why": "US military strikes and diplomacy with Cuba carry significant geopolitical ramifications.",
    "effect": "Affects US-Cuba diplomatic relations, regional stability, and international alliances.",
@@ -76,15 +922,44 @@
     "Donald Trump"
    ],
    "keywords": [
-    "strikes",
     "basis",
     "cuba",
     "daily",
-    "international"
+    "international",
+    "strikes"
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-30T09:34:59+00:00"
+  },
+  {
+   "id": "8682e66aadd2695a958e1b3f37fb0188",
+   "title": "Trump speaks with Putin before latest holiday ceasefire in Russia’s war on Ukraine",
+   "link": "https://www.msn.com/en-us/news/other/trump-speaks-with-putin-before-latest-holiday-ceasefire-in-russia-s-war-on-ukraine/ar-AA2kBRMj",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Politico on MSN",
+   "published": "Wed, 30 Dec 2026 07:16:18 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.MEG7hTAXbzPT-jj6qt8XXg&pid=News",
+   "summary_short": "The Russian leader “would like to end the war,” Trump wrote on Truth Social Wednesday.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "ceasefire",
+    "holiday",
+    "putin",
+    "russia"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.178,
+   "first_seen": "2026-12-30T20:58:41+00:00"
   },
   {
    "id": "5f1d8acf8f17246ec80028885e5dcd81",
@@ -141,6 +1016,146 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.078,
    "first_seen": "2026-12-30T09:34:59+00:00"
+  },
+  {
+   "id": "752c7093e1363c3d598ce29a895255aa",
+   "title": "A top Democrat probes Trump administration’s proposed sale of Red Cross headquarters",
+   "link": "https://www.baltimoresun.com/2026/12/30/a-top-democrat-probes-trump-administrations-proposed-sale-of-red-cross-headquarters/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Baltimore Sun",
+   "published": "Wed, 30 Dec 2026 05:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.J4HN3L63q1Gsc0_bsFQ58A&pid=News",
+   "summary_short": "The attempt to sell the Red Cross headquarters for less than a quarter of its assessed value of $111 million, and potentially an even smaller fraction of its ma",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cross",
+    "headquarters",
+    "administration",
+    "democrat",
+    "probes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.042,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "511076b423c3618e846cc549f1702b84",
+   "title": "Bessent: Four million more Trump Accounts claimed after Musk’s SpaceX deposits",
+   "link": "https://www.baltimoresun.com/2026/12/30/bessent-four-million-more-trump-accounts-claimed-after-musks-spacex-deposits/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Baltimore Sun",
+   "published": "Wed, 30 Dec 2026 05:24:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ZdlR6K6i0sQ3VGPYAET1dA&pid=News",
+   "summary_short": "American families have responded with great enthusiasm and now an additional four million Trump Accounts have been claimed,” Treasury Secretary Scott Bessent sa",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "accounts",
+    "bessent",
+    "claimed",
+    "four",
+    "million"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.433,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "330358deeaab79c4e1c05da52203f849",
+   "title": "12 appalling things Donald Trump said to women this year",
+   "link": "https://www.msn.com/en-us/news/other/12-appalling-things-donald-trump-said-to-women-this-year/ar-AA2kBmYX",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Wed, 30 Dec 2026 04:00:19 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.g3ZAj2hMVKlSEm3FT9Jk7Q&pid=News",
+   "summary_short": "“And your whole outfit is fake, and so are you,” said the president of the United States.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "appalling",
+    "donald",
+    "things",
+    "trump",
+    "women"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.217,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "1dacc3307170d33fa29377ea9e4a3a03",
+   "title": "Donald Trump claims he attacked Cuba to free the country from communism as lawmakers question dangerous drones allegation",
+   "link": "https://www.primetimer.com/news/donald-trump-claims-he-attacked-cuba-to-free-the-country-from-communism-as-lawmakers-question-dangerous-drones-allegation",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Wed, 30 Dec 2026 02:48:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.9nWbofE6PegJB6qQhpIfhw&pid=News",
+   "summary_short": "Speaking about Cuba, Trump claimed that it was dangerous for the Cuban government, which had close ties with countries opposed to the US, to possess dangerous w",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "dangerous",
+    "cuba",
+    "trump",
+    "allegation",
+    "attacked"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.35,
+   "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "8fb2972e2a5510266045b1a5d4fe5e24",
+   "title": "Map shows states where Donald Trump's approval rating crashed most in 2026",
+   "link": "https://www.msn.com/en-us/news/other/map-shows-states-where-donald-trumps-approval-rating-crashed-most-in-2026/ar-AA2kByuK",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Wed, 30 Dec 2026 02:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.d2ee2c81a25f7e1e22d522ae12a8636a&pid=News",
+   "summary_short": "The president's support fell across every state in 2026, with some of the steepest declines in traditionally GOP strongholds.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "approval",
+    "crashed",
+    "donald",
+    "rating",
+    "states"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-30T20:58:41+00:00"
   },
   {
    "id": "0195305e16dbd554b7de862a24c6d226",
@@ -4991,11 +6006,11 @@
    "source_name": "CNBC on MSN",
    "published": "Sun, 27 Dec 2026 14:45:36 GMT",
    "image": "http://www.bing.com/th?id=ONUT.rqUqKHUK5mC1Buhyu4hQIg&pid=News",
-   "summary_short": "Lawmakers are pushing back against potential military conflicts with Cuba as incoming congressional leaders prepare to take power.",
-   "why": "Incoming congressional majorities threaten institutional pushback against new foreign conflicts.",
-   "effect": "Affects the administration's ability to wage unapproved military campaigns.",
-   "impact": "🔴 High",
-   "category": "Legislative Pushback",
+   "summary_short": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
    "topics": [
     "War",
     "Donald Trump"
@@ -34083,398 +35098,6 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "eab5b8d0909bf75f376c6275902f8b68",
-   "title": "Macron to Trump: Don’t ‘interfere’ in French elections",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ2MtdUZ3ajRJRDdwbmxOWDVpYVNad3JzSzBGV3pmWldkU3dXeTNnUkJIVzA2RUdvQUl2aGFmaTZnRmZWeGliMUwtTzlYd1lwRHVGUXg4WmllMGlpS09FQ1dmcFl0UHpuWXE4ckVSenFkZXNFekZ1MUlpcXZTam1iQWFLSm1ONkxnSVhqTlpzU1RzaXl0WHZJSk42amp4TTVVdC1R?oc=5",
-   "sector": "America",
-   "source": "google_news",
-   "source_name": "Politico",
-   "published": "Mon, 30 Nov 2026 20:54:00 GMT",
-   "image": "",
-   "summary_short": "Emmanuel Macron warned Donald Trump not to interfere in French elections.",
-   "why": "Addresses international political interference in national elections.",
-   "effect": "French and American diplomatic relations are tested by election warnings.",
-   "impact": "🟡 Medium",
-   "category": "Diplomatic Tensions",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "elections",
-    "french",
-    "interfere",
-    "macron",
-    "trump"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "873f559e8771cb59b25ee45b3221f933",
-   "title": "List of Democrats Voting for Trump-Appointed Judge Who Dodged 2020 Question",
-   "link": "https://www.newsweek.com/list-of-democrats-voting-for-trump-appointed-judge-who-dodged-2020-question-12781214",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Newsweek",
-   "published": "Mon, 30 Nov 2026 18:49:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.UuM8n0IKzEBG_6lZIbM2EQ&pid=News",
-   "summary_short": "A list reveals which Democrats voted to confirm a federal judge who dodged 2020 election questions.",
-   "why": "It highlights bipartisan dynamics in judicial confirmations.",
-   "effect": "Democrats who voted for a controversial judge face scrutiny from constituents.",
-   "impact": "🟢 Low",
-   "category": "Judicial Confirmation",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "democrats",
-    "judge",
-    "dodged",
-    "list",
-    "question"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "0bd8bec96f8982e09966df26f9e4720a",
-   "title": "Donald Trump Jr. explains gash above eyebrow after Thanksgiving incident",
-   "link": "https://www.msn.com/en-us/news/other/donald-trump-jr-explains-gash-above-eyebrow-after-thanksgiving-incident/ar-AA2iANNB",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Newsweek on MSN",
-   "published": "Mon, 30 Nov 2026 18:43:43 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.ggwYFWrfS6UyIes9grZvsg&pid=News",
-   "summary_short": "Donald Trump Jr. explained how he received a gash above his eyebrow after walking into a door.",
-   "why": "It is a minor personal anecdote about a public figure's minor injury.",
-   "effect": "Donald Trump Jr. deals with a minor facial gash.",
-   "impact": "🟢 Low",
-   "category": "Celebrity News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "donald",
-    "trump",
-    "explains",
-    "eyebrow",
-    "gash"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.05,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "10787cd580f0c649979b41ff0417afde",
-   "title": "Trump’s Oval Office Gold Obsession Gets a Festive Upgrade",
-   "link": "https://www.msn.com/en-us/news/other/trump-s-oval-office-gold-obsession-gets-a-festive-upgrade/ar-AA2iA54Q",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The Daily Beast on MSN",
-   "published": "Mon, 30 Nov 2026 18:42:16 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.-3f4o3u35YN1AM4Sv91P6Q&pid=News",
-   "summary_short": "President Donald Trump's gold-themed Oval Office received a festive Christmas tree upgrade.",
-   "why": "It is a lighthearted detail regarding the presidential office decor.",
-   "effect": "The White House Oval Office environment receives a festive seasonal modification.",
-   "impact": "🟢 Low",
-   "category": "White House Decor",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "office",
-    "oval",
-    "festive",
-    "trump",
-    "upgrade"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.1,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "4a18fc57644294a4bca09eae66e5f988",
-   "title": "Trump administration names Dr. Sara Brenner, an RFK Jr. ally, as temporary FDA head",
-   "link": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "CBS News",
-   "published": "Mon, 30 Nov 2026 18:00:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.Elyd9tormbHpIQ--psBHeA&pid=News",
-   "summary_short": "The Trump administration appointed Dr. Sara Brenner, an RFK Jr. ally, as the temporary head of the FDA.",
-   "why": "Changes in health agency leadership affect federal regulatory oversight and public health decisions.",
-   "effect": "Dr. Sara Brenner takes charge of the FDA as acting commissioner under the Trump administration.",
-   "impact": "🟡 Medium",
-   "category": "Health Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "brenner",
-    "sara",
-    "trump",
-    "administration",
-    "ally"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.15,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "283c0de8e6338732bca5d4bad53179f1",
-   "title": "Trump administration issues warning about dangers of doing business in China",
-   "link": "https://www.msn.com/en-us/news/other/trump-administration-issues-warning-about-dangers-of-doing-business-in-china/ar-AA2iA3rf",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The Washington Post on MSN",
-   "published": "Mon, 30 Nov 2026 15:54:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.FHc43ps3EPbTsdKUdTyMKg&pid=News",
-   "summary_short": "The Trump administration issued a formal warning regarding the risks of doing business in China.",
-   "why": "Shapes international corporate strategy and bilateral economic relations with China.",
-   "effect": "Multi-national corporations and investors operating or trading within China.",
-   "impact": "🔴 High",
-   "category": "Foreign Relations",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "china",
-    "trump",
-    "administration",
-    "business",
-    "dangers"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "1b99c5ff42cc35ea08e125ba1a8eef3a",
-   "title": "Former Trump ally Alex Jones predicts Republican Party could die",
-   "link": "https://www.yahoo.com/news/politics/articles/former-trump-ally-alex-jones-230808429.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Yahoo",
-   "published": "Mon, 30 Nov 2026 15:08:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.tgVEEhvZ2PaYuOPQcl75mg&pid=News",
-   "summary_short": "Former ally Alex Jones warned that the Republican Party could collapse if it fails to decouple from Donald Trump.",
-   "why": "It reflects ongoing internal divisions and strategic debates within the Republican Party.",
-   "effect": "Republican party strategists and supporters navigate party identity following recent election losses.",
-   "impact": "🟡 Medium",
-   "category": "Republican Party",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "alex",
-    "jones",
-    "party",
-    "republican",
-    "trump"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "f868c615483192055e80ac9ea88c3605",
-   "title": "Trump administration warns US companies that China has gotten riskier",
-   "link": "https://www.msn.com/en-us/news/other/trump-administration-warns-us-companies-that-china-has-gotten-riskier/ar-AA2izbDw",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "POLITICO on MSN",
-   "published": "Mon, 30 Nov 2026 14:59:08 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.wh1K_kpQN-gOquWvDTRKow&pid=News",
-   "summary_short": "The Trump administration warned US companies about increasing operational risks in China.",
-   "why": "Escalating warnings to corporations increase economic friction between the US and China.",
-   "effect": "American companies operating in China must navigate rising geopolitical and regulatory risks.",
-   "impact": "🟡 Medium",
-   "category": "Trade Relations",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "trump",
-    "china",
-    "companies",
-    "gotten"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "99dcf8ab253cd9e5c4edd6bb17b763b9",
-   "title": "‘The View’ Drags Donald Trump Into His Son’s Netflix Controversy",
-   "link": "https://www.aol.com/articles/view-drags-donald-trump-son-212310000.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "AOL",
-   "published": "Mon, 30 Nov 2026 13:23:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.PJYvOVDVs3ynuZkAndQmlg&pid=News",
-   "summary_short": "Hosts of 'The View' criticized Donald Trump over his son's comments on a Netflix show promotion.",
-   "why": "It is a pop-culture media dispute involving political figures' families.",
-   "effect": "Talk show hosts and media commentators debate social media commentary by Donald Trump Jr.",
-   "impact": "🟢 Low",
-   "category": "Media Controversy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "trump",
-    "donald",
-    "netflix",
-    "view",
-    "controversy"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "654a1ef1502f557571d4c03e86819a3f",
-   "title": "Donald Trump Sparks Health Concerns as Critics Claim President Looks 'Very Wet' and 'Sweaty' in Daughter Tiffany's Thanksgiving Photo",
-   "link": "https://www.aol.com/articles/donald-trump-sparks-health-concerns-202332000.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "AOL",
-   "published": "Mon, 30 Nov 2026 12:25:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.GLT7K4-zUthIme2TcmpmVQ&pid=News",
-   "summary_short": "A family Thanksgiving photo sparked online speculation from critics questioning Donald Trump's physical appearance.",
-   "why": "It reflects public and media scrutiny over the health and appearance of political leaders.",
-   "effect": "Donald Trump faces online speculation regarding his physical appearance.",
-   "impact": "🟢 Low",
-   "category": "Political Rumors",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "trump",
-    "critics",
-    "donald",
-    "photo",
-    "president"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.033,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "6f2df3595267175f0e21a40805725649",
-   "title": "Trump says film and TV production credit legislation is ‘going to happen’",
-   "link": "https://www.dailynews.com/2026/11/30/trump-says-film-and-tv-production-credit-legislation-is-going-to-happen/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Los Angeles Daily News",
-   "published": "Mon, 30 Nov 2026 11:44:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.lYkAcsKVaj09VKRoZMniQA&pid=News",
-   "summary_short": "President Trump stated that legislation to bring entertainment production back to the U.S. is progressing.",
-   "why": "Proposed entertainment legislation could impact domestic media production economics.",
-   "effect": "The U.S. film and television production industry may see regulatory and tax incentive changes.",
-   "impact": "🟢 Low",
-   "category": "Entertainment Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "legislation",
-    "production",
-    "credit",
-    "film",
-    "going"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.086,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "16d236bd5f24cc2b8bb2440b61d20ce7",
-   "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
-   "link": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
-   "sector": "Markets",
-   "source": "rss",
-   "source_name": "CNBC",
-   "published": "Mon, 30 Nov 2026 11:00:01 GMT",
-   "image": "",
-   "summary_short": "The U.S. hemp industry faces an existential crisis as marijuana and alcohol giants lobby for influence in Washington.",
-   "why": "A multibillion-dollar industry faces potential extinction due to regulatory and lobbyist battles.",
-   "effect": "U.S. hemp businesses face severe operational threats from competing industries in Washington.",
-   "impact": "🟡 Medium",
-   "category": "Industry Regulation",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "hemp",
-    "industry",
-    "trump",
-    "allies",
-    "battling"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "c079ece417b3748d7ea2617fccff7bc7",
-   "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-   "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-   "sector": "Markets",
-   "source": "rss",
-   "source_name": "CNBC",
-   "published": "Mon, 30 Nov 2026 10:30:01 GMT",
-   "image": "",
-   "summary_short": "Nvidia CEO Jensen Huang faces a hostile U.S. Congress following his reinstatement.",
-   "why": "Congressional scrutiny of major tech executives impacts regulatory and corporate policies.",
-   "effect": "Nvidia and the broader tech sector navigate heightened political and congressional pressure.",
-   "impact": "🟡 Medium",
-   "category": "Congressional Hearing",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "congress",
-    "faces",
-    "huang",
-    "jensen",
-    "embattled"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.133,
-   "first_seen": "2026-11-30T11:24:27+00:00"
-  },
-  {
-   "id": "49388d5077d98b3d06abdf4f2a8c755c",
-   "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-   "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
-   "sector": "Crypto",
-   "source": "rss",
-   "source_name": "Decrypt",
-   "published": "Mon, 30 Nov 2026 10:29:56 +0000",
-   "image": "https://cdn.decrypt.co/wp-content/uploads/2025/11/world-liberty-financial-wlfi-trump-decrypt-style-gID_7.jpg",
-   "summary_short": "The Trump-backed WLFI token halved in value over the weekend following liquidation issues and insider cashing out.",
-   "why": "High-profile political association links a major token crash to insider actions and exchange liquidations.",
-   "effect": "Holders of the Trump-backed WLFI token lose significant value in a weekend plunge.",
-   "impact": "🟡 Medium",
-   "category": "Crypto Crash",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "wlfi",
-    "halves",
-    "happened",
-    "plunge",
-    "token"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-11-30T11:24:27+00:00"
   }
  ]
 }
