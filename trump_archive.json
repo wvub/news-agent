@@ -2,6 +2,542 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "64406a65a87ebef7cd34a9b573646f3d",
+   "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Thu, 31 Dec 2026 08:40:01 GMT",
+   "image": "",
+   "summary_short": "Oil prices surged as reports indicated Trump is weighing new strikes against Iran.",
+   "why": "Geopolitical tensions directly drive significant spikes in global oil prices.",
+   "effect": "Affects global energy consumers and financial markets facing rising crude prices.",
+   "impact": "🔴 High",
+   "category": "Commodity Market",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "major",
+    "strikes",
+    "trump",
+    "annual"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.062,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "3b54fba0650b9dd86aaff829af60cd99",
+   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Al Jazeera",
+   "published": "Thu, 31 Dec 2026 08:39:21 +0000",
+   "image": "",
+   "summary_short": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "considering",
+    "iran",
+    "prices",
+    "spike"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.0,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "5ada564d06c87cd8cf0efb10ac009f8d",
+   "title": "New US Congress sets Trump on collision course with Democrats",
+   "link": "https://www.channelnewsasia.com/world/new-us-congress-donald-trump-collision-course-democrats-6744511",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "CNA",
+   "published": "Thu, 31 Dec 2026 16:26:00 +0800",
+   "image": "https://dam.mediacorp.sg/image/upload/s--f_lbynWI--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/Congress_4_542.jpg?itok=2PAxveJ9",
+   "summary_short": "A new US Congress with Democratic majorities sets the stage for political clashes with Donald Trump.",
+   "why": "Major shifts in legislative power set up intense domestic political conflict in the US.",
+   "effect": "Affects the US legislative agenda, the presidency, and national governance.",
+   "impact": "🔴 High",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "democrats",
+    "trump",
+    "collision",
+    "congress",
+    "course"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "1e7d478872cd40f15dbd7838c7093c3d",
+   "title": "US: Trump signs bill banning Chinese cars until 2042",
+   "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-31T08:22:00Z",
+   "image": "",
+   "summary_short": "Donald Trump signed a bipartisan bill banning Chinese vehicles from the US market until 2042.",
+   "why": "Major trade restriction impacts international automotive markets and US-China commercial relations.",
+   "effect": "Affects Chinese automakers, US car manufacturers, and bilateral trade dynamics.",
+   "impact": "🔴 High",
+   "category": "Trade War",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "cars",
+    "chinese",
+    "banning",
+    "signs"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.071,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "6488c815b55a5871d3ea82ee3c4c4c89",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Thu, 31 Dec 2026 07:20:23 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+   "summary_short": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cars",
+    "chinese",
+    "legislation",
+    "market",
+    "signs"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "fc2ff15a14ced4f5462a9c75038a174b",
+   "title": "South Africa: Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
+   "link": "https://allafrica.com/stories/202612310203.html",
+   "sector": "Africa",
+   "source": "rss",
+   "source_name": "AllAfrica",
+   "published": "Thu, 31 Dec 2026 07:10:11 GMT",
+   "image": "",
+   "summary_short": "President Trump removed South Africa and Rwanda from the AGOA duty-free trade pact.",
+   "why": "Significantly impacts trade relations and economies of targeted nations.",
+   "effect": "South African and Rwandan exporters lose duty-free access to the US market.",
+   "impact": "🔴 High",
+   "category": "International Trade",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "africa",
+    "south",
+    "duty-free",
+    "rwanda",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "7ee3c037aaec3e2421394a91722d3e30",
+   "title": "Special meeting to speed up Trump’s construction projects can proceed, judge rules",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWDY4Q2ZKYXprOUNheVV4VVZ3WC15S1RHTmhiMktlQzJCbHptVTFlWmg0aklZV0FObmtUV2NmM2QyR0FIQ21xVV84S21BenBTM0p4MTRubkpjYVhMREthVGVsQ3NsdlgtXzhMSEpWeUg0TVZKbjUtcW9NR1FQTGQyMUl6Rks3UlFzR3FWeVFPa0F5SV9uTUtPNFM4UUROUGJrbThBUGN6ZmVCRExtSnR5YWhKNk9naFRCam5tdEJGMC0tYzg?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "The Washington Post",
+   "published": "Thu, 31 Dec 2026 05:27:00 GMT",
+   "image": "",
+   "summary_short": "A judge rules that a special meeting to accelerate Trump's construction projects can proceed.",
+   "why": "Legal clearance for specific administrative and construction procedures.",
+   "effect": "Affects the timeline of federal or national construction projects supported by Trump.",
+   "impact": "🟢 Low",
+   "category": "Legal Ruling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "construction",
+    "judge",
+    "meeting",
+    "proceed",
+    "projects"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.357,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "2ced4721b5ae9bda02e23195d30e7dc1",
+   "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "AP News",
+   "published": "Thu, 31 Dec 2026 04:35:00 GMT",
+   "image": "",
+   "summary_short": "President Trump officially notified Congress about the targeted military strikes on Cuba.",
+   "why": "Formalizes executive military action and congressional notification.",
+   "effect": "US lawmakers and Cuban relations are directly affected.",
+   "impact": "🟡 Medium",
+   "category": "Military Action",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "attack",
+    "calls",
+    "congress",
+    "cuba",
+    "formally"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.071,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "ca7d2632948288a2dbef4ec57441ee6d",
+   "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Axios",
+   "published": "Thu, 31 Dec 2026 03:25:56 GMT",
+   "image": "",
+   "summary_short": "President Trump meets national security officials to discuss potential strikes on Iran.",
+   "why": "Potential military conflict between the US and Iran could destabilize global markets.",
+   "effect": "Affects global security and Middle Eastern stability as leaders weigh military action.",
+   "impact": "🔴 High",
+   "category": "Military Action",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "fresh",
+    "iran",
+    "meets",
+    "national",
+    "security"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.3,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "9bdf8a62b70ecf762d6e5053b0449f93",
+   "title": "Cuban president vows no surrender to US pressure | BBC News",
+   "link": "https://www.youtube.com/watch?v=n-zruLTt9fE",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-31T03:18:50+00:00",
+   "image": "https://i3.ytimg.com/vi/n-zruLTt9fE/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News] Cuban President Miguel Díaz-Canel has said his country \"will not kneel before the empire\" two days after the US military carried out an att",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuban",
+    "president",
+    "canel",
+    "pressure",
+    "surrender"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "6cef0ceb6762cc9af670b847dafae490",
+   "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlZyRGRkTWNQQzNHbXUxRnFXbll0dDhaTXhnMDZBTV84OWV5bXJWY2lBN3ZtSUh4WlFwS1RIVi10bE9jakFwc1VvZm1CTzNsM2U5OU55dEltOEg3R051MGJqUGE2NVBVMXRnZkh2M3ByOHdIU0U5WWN2MDlYcUZyRi1WT3hVX2xSMGlYcHZ3ZmNfRUFnUEZhR3lPYXBkbFktQ2c4TGFB?oc=5",
+   "sector": "Europe",
+   "source": "google_news",
+   "source_name": "The Guardian",
+   "published": "Thu, 31 Dec 2026 02:30:00 GMT",
+   "image": "",
+   "summary_short": "Experts argue that Trump's aggressive policy goals regarding Cuba are destined to fail.",
+   "why": "Highlights geopolitical tensions between the US and Cuba.",
+   "effect": "Cuban stability and US foreign policy debates are impacted.",
+   "impact": "🟡 Medium",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "dream",
+    "experts",
+    "fail",
+    "fever"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.25,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "f9e4884d653f5cd17ab9cc84b92285b7",
+   "title": "Trump’s claim of Cuban funding for US protests rests on thin evidence",
+   "link": "https://www.msn.com/en-us/news/other/trump-s-claim-of-cuban-funding-for-us-protests-rests-on-thin-evidence/ar-AA2kEYL0",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Thu, 31 Dec 2026 01:00:21 GMT",
+   "image": "",
+   "summary_short": "A State Department report that Trump’s UN ambassador cites to justify the Cuba strike makes no claim that Cuba funded Black Lives Matter or Minnesota protests, ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "claim",
+    "evidence",
+    "protests",
+    "trump",
+    "cuba"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.164,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "32927920c5b7708effcca1543c10aed0",
+   "title": "Last-ditch New Year’s Eve meeting expected to OK Trump projects before Democrats take control of Congress",
+   "link": "https://www.msn.com/en-us/news/other/last-ditch-new-year-s-eve-meeting-expected-to-ok-trump-projects-before-democrats-take-control-of-congress/ar-AA2kFiVe",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Thu, 31 Dec 2026 01:00:20 GMT",
+   "image": "",
+   "summary_short": "A federal agency, in defiance of public backlash and after a federal judge rejected a lawsuit aiming to stop the meeting, will gather to vote on four Trump prop",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "meeting",
+    "trump",
+    "congress",
+    "control",
+    "democrats"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.134,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "25c342398a4b369f74acef996fc05f9c",
+   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "link": "https://www.msn.com/en-us/news/other/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/ar-AA2kEzPd",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Reuters on MSN",
+   "published": "Thu, 31 Dec 2026 00:53:00 GMT",
+   "image": "",
+   "summary_short": "By David Shepardson Dec 30 (Reuters) - President Donald Trump signed legislation on Wednesday to ban Chinese cars through at least 2042 after US lawmakers sound",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cars",
+    "chinese",
+    "least",
+    "legislation",
+    "trump"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.15,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "17fc2a5d7ac3f8d17e988ee232893623",
+   "title": "Donald Trump Is About to Enter the Third Year of His Second Term. Here's What 76 Years of Stock Market History Suggests Will Happen Next.",
+   "link": "https://www.fool.com/investing/2026/12/31/donald-trump-is-about-to-enter-the-third-year-of-his-second-term-here-s-what-76-years-of-stock-market-history-suggests-will-happen-next/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Motley Fool",
+   "published": "Thu, 31 Dec 2026 00:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.1VGuuPPm2owsnPhsjN3f5A&pid=News",
+   "summary_short": "Will 2027, the third year of President Donald Trump's second term, make it 18 out of 20? To get a better sense of the odds, it might help to understand why the ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "term",
+    "third",
+    "donald",
+    "second",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.071,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "7488e5d02c921455a04a34ffd822665a",
+   "title": "“It’s all about money for him”: Video of Richard Gere calling Trump a “moron” with no “emotional intelligence” goes viral",
+   "link": "https://www.primetimer.com/news/video-of-richard-gere-calling-trump-a-moron-with-no-emotional-intelligence-goes-viral",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Wed, 30 Dec 2026 23:54:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jvnNi9t0cZ7VGTl3XSo5IQ&pid=News",
+   "summary_short": "In February 2025, during Spain’s Goya Awards, Richard Gere said that America was in a dark place because a “b*lly” and a “th*g” was the president. As seen in hi",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "gere",
+    "richard",
+    "calling",
+    "emotional",
+    "goes"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.317,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "18467b9e051d0700497a72a5ea6c8b5e",
+   "title": "Xi Has Reason to Wait on Taiwan After Trump Invasion Warning",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
+   "sector": "World",
+   "source": "google_news",
+   "source_name": "Bloomberg.com",
+   "published": "Wed, 30 Dec 2026 23:20:40 GMT",
+   "image": "",
+   "summary_short": "",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "invasion",
+    "reason",
+    "taiwan",
+    "trump",
+    "wait"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "5d84e2d8854208f29c7347d0c315c28a",
+   "title": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senate-pro-israel-hawk-john-fetterman-lands-critical-foreign-policy-0",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Wed, 30 Dec 2026 22:52:56 +0000",
+   "image": "https://www.middleeasteye.net/sites/default/files/images-story/AFP__20230418__33DF3JL__v1__HighRes__UsPoliticsCongressFettermanSchumer-2.jpg",
+   "summary_short": "Pro-Israel Senator John Fetterman has secured a key role on the Senate Foreign Relations Committee.",
+   "why": "Influences US foreign policy direction in the Middle East.",
+   "effect": "Affects Senate foreign policy decisions and US-Israel relations through new committee assignments.",
+   "impact": "🟡 Medium",
+   "category": "US Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "fetterman",
+    "foreign",
+    "john",
+    "senate",
+    "critical"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.132,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "d931c585eb59965a9657286a560768d2",
+   "title": "\"How many men could last through what Donald Trump has been through?\": MAGA supporter claims 'Trump is Jesus', lists reasons why she believes so",
+   "link": "https://www.primetimer.com/features/how-many-men-could-last-through-what-donald-trump-has-been-through-maga-supporter-claims-trump-is-jesus-lists-reasons-why-she-believes-so",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Wed, 30 Dec 2026 20:50:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.vmTVzR5wY5lcTN3y7XnBkQ&pid=News",
+   "summary_short": "Conspiracy Kee claimed that the people the President has been \"rude\" to were all \"demons.\" She mentioned viral memes that depict Trump as Jesus and people prayi",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "jesus",
+    "believes",
+    "claims",
+    "donald"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.067,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
    "id": "6962c0d357d478878bf4b7b6dc6b5c2e",
    "title": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
    "link": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say",
@@ -57,6 +593,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.112,
    "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "2c4ce67818782f88f491e330fa2e0fee",
+   "title": "Trump's $4 billion homelessness funding fight nears key deadline",
+   "link": "https://www.yahoo.com/news/us/articles/trumps-4-billion-homelessness-funding-042209228.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Wed, 30 Dec 2026 20:22:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.05MdVVFfRvPzd7dH8083-Q&pid=News",
+   "summary_short": "The Trump administration requested the Supreme Court pause a ruling blocking it from redirecting homelessness funding.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "funding",
+    "homelessness",
+    "trump",
+    "billion",
+    "deadline"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T09:39:06+00:00"
   },
   {
    "id": "d1daf26a917830b980aabe2a5203e146",
@@ -255,6 +819,34 @@
    "first_seen": "2026-12-30T20:58:41+00:00"
   },
   {
+   "id": "b7cb37fd0e1d67bb1a559bf91798ffd7",
+   "title": "Judge lets Trump admin. move forward with vote on golf course",
+   "link": "https://www.msn.com/en-us/news/other/judge-lets-trump-admin-move-forward-with-vote-on-golf-course/ar-AA2kDfwE",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Wed, 30 Dec 2026 18:37:00 GMT",
+   "image": "",
+   "summary_short": "A judge on Wednesday denied a last-ditch request from D.C. officials to stop the government from holding a New Year's Eve vote to approve a slate of projects bo",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "judge",
+    "trump",
+    "vote",
+    "admin",
+    "course"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
    "id": "efd66f03ccca95801871f4e29c4777d6",
    "title": "How Elon Musk's Starlink Has Trump, Putin And Zelensky Playing For His Favour",
    "link": "https://www.ndtv.com/world-news/how-elon-musks-starlink-has-donald-trump-vladimir-putin-and-volodymyr-zelensky-playing-for-his-favour-12532404#publisher=newsstand",
@@ -370,6 +962,34 @@
    "first_seen": "2026-12-30T20:58:41+00:00"
   },
   {
+   "id": "4ce7ce4b042d033825cdb139ce8d106a",
+   "title": "Trump administration reinstates mineral leases near Boundary Waters for Twin Metals",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-reinstates-mineral-leases-near-boundary-waters-for-twin-metals/ar-AA2kDDk1",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Star Tribune on MSN",
+   "published": "Wed, 30 Dec 2026 15:43:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.d4slAf8HDIs7ebQFuqfG_A&pid=News",
+   "summary_short": "The federal government Wednesday reinstated controversial leases that pave a path for a subsidiary of the Chilean company Antofagasta to mine minerals near the ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "boundary",
+    "leases",
+    "near",
+    "waters",
+    "administration"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
    "id": "7cef1742e0f88225c84e16de434a8277",
    "title": "Trump wants a 'free Cuba'. Can the US legally force regime change? | DW News",
    "link": "https://www.youtube.com/watch?v=COeFOZJ3H8Y",
@@ -399,6 +1019,62 @@
    "first_seen": "2026-12-30T20:58:41+00:00"
   },
   {
+   "id": "04097fa645f5f23d40455a73fbccf82e",
+   "title": "Trump administration reinstates mining leases near Boundary Waters wilderness",
+   "link": "https://www.washingtonpost.com/climate-environment/2026/12/30/trump-administration-reinstates-mining-leases-near-boundary-waters-wilderness/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post",
+   "published": "Wed, 30 Dec 2026 15:04:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.xHHQAT_UkO9TMqIxwGJ4uA&pid=News",
+   "summary_short": "The department reinstated the leases held by Twin Metals Minnesota, a Chilean-owned company, to mine one of the largest undeveloped copper-nickel deposits in th",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "leases",
+    "administration",
+    "boundary",
+    "mining",
+    "near"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "e611de44ed91ba8b7018e16eda3cdad0",
+   "title": "Barack Obama’s and Donald Trump’s military intervention records compared",
+   "link": "https://www.msn.com/en-us/news/other/barack-obama-s-and-donald-trump-s-military-intervention-records-compared/ar-AA2kDzzS",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Wed, 30 Dec 2026 14:56:04 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.DnASMaJ9oazk2zRc8onprw&pid=News",
+   "summary_short": "Trump has ordered strikes in eight nations in 2026, while Obama's busiest year was 2016, with seven.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "obama",
+    "trump",
+    "barack",
+    "compared",
+    "donald"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
    "id": "013cd25f10da382f5ec29f88ac9419fb",
    "title": "Trump’s Own Officials Admit Enemy’s Weapons Program Is Booming",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQjljb1llN3hCa2h2NkdBN2xUV0ZsekRZQU13ZUg1N0c5Ym9jaTdneUdtODEwN0pWRWZwSGFaR2JWckhLdmRZdm1qTElsNGM0QkJUTnZMbWx3dzd3ZWFqZUY1SjBLbktidmlORVlyc2JuLWZUTGFDZmxocHNOWDdUQXp3VXJ2SEtza0ZkdGgxRzU2MGs?oc=5",
@@ -425,6 +1101,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.6,
    "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "58c29b2a0ab5f8c3fe666f36e2344088",
+   "title": "'She was ticked': Melania Trump was reportedly upset after Donald Trump tore down the East Wing and left her staff hunting for new offices",
+   "link": "https://www.wonderwall.com/politics/melania-trump-reportedly-upset-donald-trump-tore-down-east-wing-left-staff-hunting-new-offices/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Wed, 30 Dec 2026 14:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.yxmPFMZ6Yh_7sObqC6oeSQ&pid=News",
+   "summary_short": "Melania Trump was reportedly 'ticked' after Donald Trump tore down the East Wing and left her staff hunting for new offices.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "donald",
+    "east",
+    "hunting",
+    "left"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.006,
+   "first_seen": "2026-12-31T09:39:06+00:00"
   },
   {
    "id": "d33d1a64cb30bd23835d8ce1858364dd",
@@ -537,6 +1241,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.055,
    "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "adcd3e02d74d823bfac124e67aa6f7be",
+   "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "NPR",
+   "published": "Wed, 30 Dec 2026 07:19:32 -0500",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg",
+   "summary_short": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strike",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "allies",
+    "american",
+    "cuba",
+    "latin",
+    "meeting"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.133,
+   "first_seen": "2026-12-31T09:39:06+00:00"
   },
   {
    "id": "bcc0254368f6bac47c8f36d0c7192026",
@@ -679,6 +1411,34 @@
    "first_seen": "2026-12-30T20:58:41+00:00"
   },
   {
+   "id": "1fe3a9d97e1b43af1fa17e4f55c04c26",
+   "title": "Donald Trump’s Ex-Lawyer Expecting Baby With Billionaire in His 20s",
+   "link": "https://www.realitytea.com/2026/12/30/alina-habba-pregnant-much-younger-billionaire-marriage/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Reality Tea",
+   "published": "Wed, 30 Dec 2026 09:26:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jgbv4gkhpCsEj99OfryckQ&pid=News",
+   "summary_short": "Donald Trump's former lawyer Alina Habba announces her pregnancy with younger billionaire husband Turhan Mildon, months after their wedding.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "billionaire",
+    "donald",
+    "trump",
+    "baby",
+    "ex-lawyer"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
    "id": "9e5991ad6b9e976c972a4214f7bc488b",
    "title": "Top Senate Democrat targets Trump administration’s plan to sell Red Cross HQ",
    "link": "https://www.msn.com/en-us/news/politics/top-senate-democrat-targets-trump-administration-s-plan-to-sell-red-cross-hq/ar-AA2kDj46",
@@ -792,6 +1552,34 @@
    "first_seen": "2026-12-30T20:58:41+00:00"
   },
   {
+   "id": "cebfb7166272a124ea352d22e51a04de",
+   "title": "US Territory Faces Blackout Risk as Trump Administration Issues Power Order",
+   "link": "https://www.newsweek.com/us-territory-faces-blackout-risk-as-trump-administration-issues-power-order-12895226",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Wed, 30 Dec 2026 09:05:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.D7eXA3ucRq9H8l2zF5Kfsg&pid=News",
+   "summary_short": "The order is a response to a risk identified by GPA, not an announcement that widespread blackouts will occur. Its purpose is to give the utility more flexibili",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "order",
+    "risk",
+    "administration",
+    "blackout",
+    "faces"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
    "id": "3c7e780628f549e3955193d95d6645fb",
    "title": "Donald Trump says US in ‘extremely good talks’ with Cuba",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY0FWNkJpQXJ6TE5IR0p0azBzMzJoUFVvUVJmV0o0c3VoRV9pUnZqZ2owbzA3SkdlcUJfUWRla2ZlZUtmbC1PSmlLeHhGSVZGbWs2LVN4UWdRRlV3ekE2TTUxT2VRVEJsVThfdlo4RTUzR0FzYUtLN045UnE1TEZmdm1sSGQ?oc=5",
@@ -846,6 +1634,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.033,
    "first_seen": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "id": "b3605c709edffc9dddabb10205cffca8",
+   "title": "Trump administration sues over six new California laws targeting ICE",
+   "link": "https://www.sacbee.com/news/politics-government/capitol-alert/article318801164.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Sacramento Bee",
+   "published": "Wed, 30 Dec 2026 08:34:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.J03jI3_PQXUiUkxy2tE-DA&pid=News",
+   "summary_short": "The U.S. Department of Justice on Wednesday sued Gov. Gavin Newsom and Attorney General Rob Bonta over six new state laws it says illegally regulate the actions",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "laws",
+    "administration",
+    "california",
+    "sues",
+    "targeting"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.044,
+   "first_seen": "2026-12-31T09:39:06+00:00"
   },
   {
    "id": "56d046e6135318789932695e731aa5eb",
@@ -2209,34 +3025,6 @@
    "first_seen": "2026-12-28T23:54:25+00:00"
   },
   {
-   "id": "ce947c2e13f647f168c403ce19426ca2",
-   "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
-   "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The Guardian",
-   "published": "Tue, 29 Dec 2026 09:01:00 GMT",
-   "image": "",
-   "summary_short": "Lower court had earlier denied housing department’s push to redistribute funds within the ‘Continuum of Care’ program ...",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "court",
-    "program",
-    "administration",
-    "allow",
-    "asks"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-29T21:22:40+00:00"
-  },
-  {
    "id": "127cb163aae31181b7007d16335c9789",
    "title": "Greenland Slaps Down Trump’s Claim US Has ‘Total Control’ of Arctic Island",
    "link": "https://www.newsweek.com/greenland-trump-total-control-12889659",
@@ -2631,6 +3419,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.2,
    "first_seen": "2026-12-30T09:34:59+00:00"
+  },
+  {
+   "id": "ce947c2e13f647f168c403ce19426ca2",
+   "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Guardian",
+   "published": "Tue, 29 Dec 2026 04:16:00 GMT",
+   "image": "",
+   "summary_short": "Lower court had earlier denied housing department’s push to redistribute funds within the ‘Continuum of Care’ program ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "court",
+    "program",
+    "administration",
+    "allow",
+    "asks"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-29T21:22:40+00:00"
   },
   {
    "id": "633ffd7d4984dcccf6ee275c85fb1d80",
@@ -4036,6 +4852,35 @@
    "first_seen": "2026-12-28T23:54:25+00:00"
   },
   {
+   "id": "14aeb99bf1f5c3465aff58280643ab87",
+   "title": "Cuba attack deepens congressional clash over Trump's war powers",
+   "link": "https://www.msn.com/en-us/news/other/cuba-attack-deepens-congressional-clash-over-trumps-war-powers/ar-AA2kvge9",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Mon, 28 Dec 2026 14:48:03 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.dhZQA3kinAuzICkaom9VGQ&pid=News",
+   "summary_short": "The critical GOP response showcases a growing rift between the president and members of his party who are already frustrated by his reluctance to end the Iran w",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "attack",
+    "clash",
+    "congressional",
+    "cuba",
+    "deepens"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.35,
+   "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
    "id": "8d78649ba233c5d49f2522dcdd12c204",
    "title": "Hours After U.S. Attacks Havana, Trump Warns: ‘We’re Not Finished’",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
@@ -4234,6 +5079,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-29T21:22:40+00:00"
+  },
+  {
+   "id": "efb4db35850e8c335e8b2788267d410e",
+   "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+   "link": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBC",
+   "published": "Mon, 28 Dec 2026 09:02:46 EST",
+   "image": "https://i.cbc.ca/ais/8582cf24-af38-4350-8c0f-43f5d8d762ed,1798677586429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C444%2C8527%2C4796%29%3B",
+   "summary_short": "Amid heavy criticism over strikes in Cuba, President Trump surrounds himself with supportive voices.",
+   "why": "Reflects political polarization surrounding military actions.",
+   "effect": "The Trump administration's political standing is influenced.",
+   "impact": "🟡 Medium",
+   "category": "Political Controversy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "criticism",
+    "cuba",
+    "praise",
+    "strike",
+    "surrounds"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T09:39:06+00:00"
   },
   {
    "id": "7e9617ca9230ac9642c39fcc3752314f",
@@ -34818,286 +35692,6 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.125,
    "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "c92a8755ca3fb6e9d9559a4b744e2e3b",
-   "title": "Trump administration names RFK Jr. ally to lead FDA on temporary basis",
-   "link": "https://www.msn.com/en-us/news/other/trump-administration-names-rfk-jr-ally-to-lead-fda-on-temporary-basis/ar-AA2iDqAR",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Los Angeles Times on MSN",
-   "published": "Tue, 01 Dec 2026 08:48:49 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.PsFJW-9whASFPaq3pxAQ2A&pid=News",
-   "summary_short": "The Trump administration appointed an RFK Jr. ally to lead the FDA on a temporary basis.",
-   "why": "Leadership changes at the FDA influence national public health regulation and pharmaceutical policy.",
-   "effect": "Public health stakeholders adapt to temporary agency leadership aligned with RFK Jr.",
-   "impact": "🟡 Medium",
-   "category": "Public Health",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "trump",
-    "administration",
-    "ally",
-    "basis",
-    "lead"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.15,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "db0caa791175656db6cccc2175805349",
-   "title": "Donald Trump Jr. reveals gash that forced him to be ‘sewed up’ night before Thanksgiving",
-   "link": "https://nypost.com/2026/12/01/us-news/donald-trump-jr-reveals-gash-that-forced-him-to-be-sewed-up-night-before-thanksgiving/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "New York Post",
-   "published": "Tue, 01 Dec 2026 07:24:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.aDNCo5qfQC6kQHj9w-a46g&pid=News",
-   "summary_short": "Donald Trump Jr. showed off stitches on his forehead following a holiday accident.",
-   "why": "Focuses on minor personal news concerning a political figure's family member.",
-   "effect": "Donald Trump Jr., who received medical stitches prior to a holiday.",
-   "impact": "🟢 Low",
-   "category": "Celebrity News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "donald",
-    "gash",
-    "night",
-    "thanksgiving",
-    "trump"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.025,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "3558ef61d9264e9268c9bb017e15f8da",
-   "title": "Kim Jong Un's first state visit to China: What's at stake for Beijing and Pyongyang?",
-   "link": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-first-state-visit-stakes-6595041",
-   "sector": "Asia",
-   "source": "rss",
-   "source_name": "CNA",
-   "published": "Tue, 01 Dec 2026 12:33:35 +0800",
-   "image": "https://dam.mediacorp.sg/image/upload/s--NBL_FiFj--/c_crop,h_1125,w_2000,x_0,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/01/2026-11-30t213823z_658158370_rc2lyoawh3uh_rtrmadp_3_china-northkorea.jpg?itok=pJ5Wyrwn",
-   "summary_short": "Kim Jong Un's first state visit to China highlights strategic coordination between Beijing and Pyongyang.",
-   "why": "High-level diplomatic visits shape East Asian geopolitical stability and international alliances.",
-   "effect": "Beijing and Pyongyang coordinate diplomatic strategies amidst shifting US-China relations.",
-   "impact": "🔴 High",
-   "category": "Geopolitical Tension",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "beijing",
-    "pyongyang",
-    "china",
-    "jong",
-    "stake"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.006,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "a28704776717d45203c51827963ec45b",
-   "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-   "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-   "sector": "Crypto",
-   "source": "rss",
-   "source_name": "CoinDesk",
-   "published": "Tue, 01 Dec 2026 04:24:06 +0000",
-   "image": "https://cdn.sanity.io/images/s3y3vcno/production/84a461bc77fdc8be2e55a8cfa0a0aa196e958396-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-   "summary_short": "Trump Media has borrowed $450 million backed by its bitcoin holdings to retire previous debt used for coin purchases.",
-   "why": "Involves corporate debt leveraging and large cryptocurrency holdings by a public company.",
-   "effect": "Trump Media takes on financial exposure by borrowing against its Bitcoin assets.",
-   "impact": "🟡 Medium",
-   "category": "Corporate Finance",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "bitcoin",
-    "borrows",
-    "debt",
-    "media",
-    "million"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "f58cb71fff9ba66b85bee411e87c6de8",
-   "title": "'Better Not To Interfere': Emmanuel Macron Warns Trump Over Poll Remarks",
-   "link": "https://www.ndtv.com/world-news/french-presidential-elections-better-not-to-interfere-president-emmanuel-macron-warns-us-president-donald-trump-over-poll-remarks-us-france-relations-12399662#publisher=newsstand",
-   "sector": "India",
-   "source": "rss",
-   "source_name": "NDTV",
-   "published": "Tue, 01 Dec 2026 09:42:09 +0530",
-   "image": "https://c.ndtvimg.com/2026-12/l4mhg1hps_emmanuel-macron-donald-trump_625x300_01_December_26.jpeg",
-   "summary_short": "Emmanuel Macron warns Donald Trump against interfering in European political poll remarks.",
-   "why": "Demonstrates diplomatic friction between Western allies regarding political commentary.",
-   "effect": "Affects Franco-American diplomatic relations and international political rhetoric.",
-   "impact": "🟢 Low",
-   "category": "Diplomatic Tension",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "emmanuel",
-    "macron",
-    "better",
-    "interfere",
-    "poll"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.167,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "2b3204c77878655eb8ee44a8ba7f2b3d",
-   "title": "Nobody’s buying Donald Trump Jr.’s explanation for gash on his forehead",
-   "link": "https://www.nj.com/politics/2026/12/nobodys-buying-donald-trump-jrs-explanation-for-gash-on-his-forehead.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "NJ.com",
-   "published": "Tue, 01 Dec 2026 03:59:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.qrkKzn6PKH9kBqpUpGpHdQ&pid=News",
-   "summary_short": "Online commentators expressed skepticism regarding Donald Trump Jr.'s explanation for a forehead injury.",
-   "why": "Serves as tabloid-style gossip involving the family of a prominent politician.",
-   "effect": "Donald Trump Jr. and his social media followers discussing his minor injury.",
-   "impact": "🟢 Low",
-   "category": "Celebrity News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "gash",
-    "donald",
-    "forehead",
-    "trump",
-    "buying"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "427fd18f16f3de4a6dadf10b4546aa2e",
-   "title": "Did Donald Trump claim New York Knicks were “uninvited” to White House? Alleged Truth Social post goes viral as NBA champs reportedly decline visit",
-   "link": "https://www.primetimer.com/news/did-donald-trump-claim-new-york-knicks-were-uninvited-to-white-house-truth-social-post-goes-viral-as-nba-champs-reportedly-decline-visit",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "PRIMETIMER",
-   "published": "Tue, 01 Dec 2026 03:49:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.4qxMvbChSSlkn_OkqtcUCw&pid=News",
-   "summary_short": "A viral social media post claiming Donald Trump uninvited the New York Knicks to the White House is fake.",
-   "why": "Exposes the circulation of fabricated political statements online.",
-   "effect": "Social media users misled by fake news regarding a sports team's White House invitation.",
-   "impact": "🟢 Low",
-   "category": "Misinformation",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "donald",
-    "house",
-    "knicks",
-    "post",
-    "social"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.057,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "5e32b44992d8ec68e94c45c20c6b65d6",
-   "title": "US issues rare warning over risks of doing business in China",
-   "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-   "sector": "Asia",
-   "source": "rss",
-   "source_name": "BBC",
-   "published": "Tue, 01 Dec 2026 01:55:03 GMT",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
-   "summary_short": "The US issued a rare warning regarding the risks of conducting business in China.",
-   "why": "US warnings affect bilateral trade relations and corporate investment decisions in China.",
-   "effect": "Multinational businesses face increased caution and risk assessment when operating in China.",
-   "impact": "🔴 High",
-   "category": "US-China Relations",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "business",
-    "china",
-    "issues",
-    "rare",
-    "risks"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.244,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "285d010146afa0a1ba8d6e25a55800f8",
-   "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
-   "link": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
-   "sector": "Health",
-   "source": "rss",
-   "source_name": "STAT",
-   "published": "Tue, 01 Dec 2026 00:37:14 +0000",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/09/GettyImages-1227710420-1-1024x576.jpg",
-   "summary_short": "Sara Brenner has been appointed acting commissioner of the FDA by health secretary Robert F. Kennedy Jr.",
-   "why": "It affects regulatory policy and leadership at a major federal health agency.",
-   "effect": "",
-   "impact": "🔴 High",
-   "category": "Public Health",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "acting",
-    "brenner",
-    "sara",
-    "ally",
-    "commissioner"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-01T04:48:36+00:00"
-  },
-  {
-   "id": "0a7ea595189cfca9ed23d63759ea4984",
-   "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0ljMThua3Q2SWM1WmNXTjlfSVB3WHFaMmJVSl9sYzd4ajVCSzRGYTFwMjF5VnJSM1RoYWw0S19CSzlRZnNRMnBLUWtRLVlldmRNVTUxNThzcW5lZXo5Vmo3U0xLa0JpaWwtcVpYUzN0RzBSMWdmSE1DckNBOFhKaFNmRUFCcERxdTh5UmNjSm9tOWw3NVg4VGhuRFZqRUNlenc0cDV3TVVMYzdvMWlPUE1NZ3I1THlaNXc?oc=5",
-   "sector": "Markets",
-   "source": "google_news",
-   "source_name": "Reuters",
-   "published": "Mon, 30 Nov 2026 23:16:42 GMT",
-   "image": "",
-   "summary_short": "Investor losses reached $1.8 billion after a Trump-linked crypto token plummeted in value.",
-   "why": "Massive financial losses totaling $1.8 billion impact numerous retail crypto investors.",
-   "effect": "Individual investors suffer significant financial losses following a sharp drop in a political cryptocurrency.",
-   "impact": "🔴 High",
-   "category": "Crypto Market Crash",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "billion",
-    "crypto",
-    "investor",
-    "losses",
-    "plummets"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-01T04:48:36+00:00"
   }
  ]
 }

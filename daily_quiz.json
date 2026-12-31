@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Just 5 minutes with AI changed nearly 1 in 3 people’s minds\"?",
-      "answer": "Science",
+      "question": "Which sector does this story belong to: \"Snapchat will add a 90-minute time limit for teens as part of child safety settlement\"?",
+      "answer": "Tech/AI",
       "options": [
-        "Markets",
-        "Science",
-        "India",
-        "America"
-      ],
-      "explanation": "Demonstrates the profound persuasive capability of AI on human beliefs.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Europe headline today?",
-      "answer": "Russian missile attack hits Kyiv hours before New Year ceasefire",
-      "options": [
-        "Politics overrules personal experience: partisanship and antidepressants",
-        "Russian missile attack hits Kyiv hours before New Year ceasefire",
-        "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-        "How white dwarf magnetism could power alien habitability"
-      ],
-      "explanation": "Direct military strikes cause civilian casualties and infrastructure damage during active conflict.",
-      "link": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis\"?",
-      "answer": "World",
-      "options": [
-        "Asia",
-        "Middle East",
-        "America",
-        "World"
-      ],
-      "explanation": "Extreme weather and poor sanitation pose immediate life-threatening risks to displaced populations.",
-      "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a Europe headline today?",
-      "answer": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
-      "options": [
-        "Report says New Jersey organ transplant organization's practices put patients at risk",
-        "Rain denies New Zealand chance of victory against Australia",
-        "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
-        "Turkey's Russian S-400s out of country, clearing way for US F-35 deal"
-      ],
-      "explanation": "Major geopolitical shift in military alliances and arms sales.",
-      "link": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Parliament Winter Session 2026 LIVE: Lok Sabha, Rajya Sabha Adjourned Sine Die, Winter Ses\"?",
-      "answer": "India",
-      "options": [
+        "Sports",
         "Crypto",
-        "Health",
-        "Europe",
-        "India"
+        "Tech/AI",
+        "Entertainment"
       ],
-      "explanation": "Concludes key legislative activity while highlighting debate over tribal rights and identity.",
-      "link": "https://www.ndtv.com/india-news/parliament-winter-session-live-final-day-key-bills-bjp-congress-row-last-day-of-parliament-winter-session-today-lok-sabha-to-take-up-tobacco-bill-12528766#publisher=newsstand",
+      "explanation": "Establishes significant legal precedents for social media platforms' duty of care towards minor users.",
+      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Asia headline today?",
+      "answer": "New US Congress sets Trump on collision course with Democrats",
+      "options": [
+        "JNU hostel murder: Roommate arrested; confesses to killing Andhra student with dumbbells after month of fights",
+        "Odd Lots: What Crandall Learned in His 44-Year Career (Podcast)",
+        "Russia, Ukraine swap more prisoners before 2nd holiday ceasefire",
+        "New US Congress sets Trump on collision course with Democrats"
+      ],
+      "explanation": "Major shifts in legislative power set up intense domestic political conflict in the US.",
+      "link": "https://www.channelnewsasia.com/world/new-us-congress-donald-trump-collision-course-democrats-6744511",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Trump meets with national security team to weigh fresh strikes on Iran\"?",
+      "answer": "Middle East",
+      "options": [
+        "Middle East",
+        "India",
+        "Tech/AI",
+        "Europe"
+      ],
+      "explanation": "Potential military conflict between the US and Iran could destabilize global markets.",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Asia headline today?",
+      "answer": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "options": [
+        "Judge lets Trump admin. move forward with vote on golf course",
+        "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+        "Samsung Is Bringing A TV-Sized OLED Gaming Monitor To CES",
+        "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
+      ],
+      "explanation": "Massive financial loss for a major retailer impacts corporate earnings and market confidence.",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Hacker steals Google's powerful AI code, feds search for attacker\"?",
+      "answer": "America",
+      "options": [
+        "Africa",
+        "Sports",
+        "America",
+        "Health"
+      ],
+      "explanation": "The theft of core proprietary AI code from a major tech giant poses severe intellectual property and security risks.",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
       "difficulty": "easy"
     }
   ],

@@ -1,14 +1,21 @@
 {
-  "generated_at": "2026-12-30T20:59:03+00:00",
-  "total_articles": 216,
-  "disputed_articles": 1,
+  "generated_at": "2026-12-31T09:39:07+00:00",
+  "total_articles": 223,
+  "disputed_articles": 2,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "Fact check: Why planning your next trip with AI might be dangerous | DW News",
-      "topic": "fact check",
-      "source": "youtube",
-      "link": "https://www.youtube.com/shorts/mfgX3YLyi5A",
+      "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+      "topic": "climate change",
+      "source": "rss",
+      "link": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+      "fact_checks": []
+    },
+    {
+      "title": "\"How many men could last through what Donald Trump has been through?\": MAGA supporter claims 'Trump is Jesus', lists reasons why she believes so",
+      "topic": "conspiracy",
+      "source": "rss",
+      "link": "https://www.primetimer.com/features/how-many-men-could-last-through-what-donald-trump-has-been-through-maga-supporter-claims-trump-is-jesus-lists-reasons-why-she-believes-so",
       "fact_checks": []
     }
   ]
