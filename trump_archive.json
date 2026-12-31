@@ -2,6 +2,970 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "4a415fcedd4dfd7d2abf6e92e43e646b",
+   "title": "Trump removes South Africa, Rwanda from Africa trade deal",
+   "link": "https://www.channelnewsasia.com/world/trump-removes-south-africa-rwanda-africa-trade-deal-6745286",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "CNA",
+   "published": "Fri, 01 Jan 2027 04:43:19 +0800",
+   "image": "https://dam.mediacorp.sg/image/upload/s--yhh5Hg8o--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/G2__Summit_South_Africa_Explainer_65287.jpg?itok=_fLWk9Vb",
+   "summary_short": "The Trump administration removed South Africa and Rwanda from a major African trade deal over eligibility issues.",
+   "why": "Alters trade privileges and economic partnerships for African nations under US trade schemes.",
+   "effect": "Affects South African and Rwandan export economies and bilateral trade relations with the US.",
+   "impact": "🟡 Medium",
+   "category": "International Trade",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "africa",
+    "rwanda",
+    "south",
+    "trade",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "dceafdd0b067ee303589961678582331",
+   "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "Bloomberg",
+   "published": "Thu, 31 Dec 2026 20:43:19 GMT",
+   "image": "",
+   "summary_short": "Gary Gensler expressed concern over Trump's pressure on AI trade amid a weak year-end for equities.",
+   "why": "Connects regulatory concerns to broader market performance.",
+   "effect": "Financial markets and tech industry participants react to regulatory warnings over trade pressures.",
+   "impact": "🟡 Medium",
+   "category": "Market Regulation",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "concerned",
+    "gary",
+    "gensler",
+    "pressure",
+    "trade"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.016,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "87d19652f7a82fa37bf9a57fa2439386",
+   "title": "Trump signs two key bills targeting China, as Beijing condemns move",
+   "link": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Thu, 31 Dec 2026 20:39:45 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/b096ff9a-c568-4d4d-8f2f-86653c2f7717_82582f22.jpg?itok=K4EP_7Wi&v=1798749577",
+   "summary_short": "US President Trump signed legislation targeting China and imposed new tariffs to protect domestic industries.",
+   "why": "Directly impacts international trade, US-China relations, and domestic manufacturing.",
+   "effect": "Affects global supply chains, Chinese export industries, and American trade policy.",
+   "impact": "🔴 High",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "bills",
+    "china",
+    "targeting",
+    "beijing"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "e5259dddb49be2fdcb03ace65620889c",
+   "title": "Iran warns it is 'locked and loaded' as US weighs renewed attacks",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "Middle East Eye",
+   "published": "Thu, 31 Dec 2026 20:13:06 +0000",
+   "image": "https://www.middleeasteye.net/sites/default/files/images-story/2026-12-04T141224Z_1451362569_RC211PAR1CT5_RTRMADP_3_USA-TRUMP-2.jpg",
+   "summary_short": "Iran declared it is 'locked and loaded' as President Trump weighs renewed military strikes.",
+   "why": "Escalating rhetoric between the US and Iran threatens global security and stability.",
+   "effect": "Middle Eastern stability and international markets react to warnings of renewed warfare.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "loaded",
+    "locked",
+    "renewed",
+    "attacks",
+    "iran"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.08,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "f2697250d24e289b4c63a4802295ea2d",
+   "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
+   "sector": "Markets",
+   "source": "google_news",
+   "source_name": "NBC News",
+   "published": "Thu, 31 Dec 2026 20:07:53 GMT",
+   "image": "",
+   "summary_short": "President Trump shocked markets with sudden copper tariffs, impacting the final trading day of 2026.",
+   "why": "Tariff announcements directly shock commodity and equity trading.",
+   "effect": "Global traders and copper markets experience sudden volatility at year-end.",
+   "impact": "🔴 High",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "copper",
+    "markets",
+    "shocks",
+    "tariffs",
+    "trading"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "8d443b4aeb6cedfafc5ffb170df7ae4e",
+   "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Thu, 31 Dec 2026 20:03:15 GMT",
+   "image": "",
+   "summary_short": "Oil prices surged 7% as President Trump weighs the possibility of resuming strikes on Iran.",
+   "why": "Spiking oil prices directly affect global energy markets and consumer costs worldwide.",
+   "effect": "Global energy markets experience volatility as oil prices surge 7%.",
+   "impact": "🔴 High",
+   "category": "Market Impact",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "resuming",
+    "strikes",
+    "surges",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "2f7314ac25efdd3a11cbb69889b1a286",
+   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Thu, 31 Dec 2026 19:21:31 GMT",
+   "image": "",
+   "summary_short": "Copper prices spiked following a 15% U.S. tariff on refined copper imports announced by Trump.",
+   "why": "Tariffs immediately alter industrial metal pricing worldwide.",
+   "effect": "Manufacturers and commodity investors face higher costs following new import tariffs.",
+   "impact": "🔴 High",
+   "category": "Commodity Prices",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "copper",
+    "tariff",
+    "trump",
+    "july",
+    "jump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.5,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "f10f1034c69ec90dd0847054c7d3e8f3",
+   "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Thu, 31 Dec 2026 19:19:55 GMT",
+   "image": "",
+   "summary_short": "Sources report US intelligence has found no evidence that Cuba is developing the missiles cited by Trump.",
+   "why": "Clarifies intelligence regarding contested foreign policy claims.",
+   "effect": "US officials and Cuba navigate diplomatic relations amid unverified missile allegations.",
+   "impact": "🟡 Medium",
+   "category": "International Relations",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cited",
+    "cuba",
+    "developing",
+    "found",
+    "intelligence"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "63a9f72e495497da00623135f276e7d9",
+   "title": "Why is America so worried about Chinese cars? | BBC News",
+   "link": "https://www.youtube.com/watch?v=k_apzG4ptG0",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-31T19:15:50+00:00",
+   "image": "https://i4.ytimg.com/vi/k_apzG4ptG0/hqdefault.jpg",
+   "summary_short": "President Trump signed legislation prohibiting Chinese car sales in the United States until 2042 over national security concerns.",
+   "why": "Long-term ban on Chinese car sales significantly alters international automotive commerce.",
+   "effect": "US consumers, foreign auto manufacturers, and global supply chains.",
+   "impact": "🔴 High",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cars",
+    "chinese",
+    "america",
+    "worried",
+    "actions"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.167,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "a55896be60ecde3c820613bada2989d6",
+   "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "Reuters",
+   "published": "Thu, 31 Dec 2026 18:49:11 GMT",
+   "image": "",
+   "summary_short": "Iran states readiness for renewed conflict as the Trump administration weighs resuming military strikes.",
+   "why": "Escalates geopolitical tensions between the US and Iran.",
+   "effect": "Middle Eastern stability and global energy markets face heightened disruption risks.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "ready",
+    "renewed",
+    "resuming",
+    "strikes"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "24b5e88d10d9ae32a81628dc16ecbbfb",
+   "title": "Iran 'ready' to confront US as Trump reportedly mulls new strikes | DW News",
+   "link": "https://www.youtube.com/watch?v=_l6EpcMthNI",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2026-12-31T18:15:01+00:00",
+   "image": "https://i4.ytimg.com/vi/_l6EpcMthNI/hqdefault.jpg",
+   "summary_short": "Iran warned it is ready to confront the US as Donald Trump reportedly considers new military strikes.",
+   "why": "Potential US military action against Iran risks igniting a devastating wider Middle East war.",
+   "effect": "Middle Eastern stability and global security threatened by escalating US-Iran tensions.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "trump",
+    "strikes",
+    "reportedly",
+    "confront"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.089,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "605818bf1eba993b7962316848e26ab6",
+   "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
+   "sector": "America",
+   "source": "google_news",
+   "source_name": "Axios",
+   "published": "Thu, 31 Dec 2026 17:27:40 GMT",
+   "image": "",
+   "summary_short": "President Trump stated that no final decision has been made regarding new strikes on Iran.",
+   "why": "Decisions by the US president regarding Iran could trigger a broader military conflict.",
+   "effect": "International markets and geopolitical relations react to potential military escalation.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "axios",
+    "decision",
+    "haven",
+    "iran",
+    "strikes"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "704c6eaaa81acae5a6cce0cf9bd9d58e",
+   "title": "US: Trump signs aviation safety bill after deadly midair collision",
+   "link": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-31T16:18:00Z",
+   "image": "",
+   "summary_short": "US President Trump signed a new aviation safety bill following a fatal midair collision.",
+   "why": "Improves national aviation safety standards following a major historical disaster.",
+   "effect": "Affects commercial aviation operators and passengers in the United States.",
+   "impact": "🟡 Medium",
+   "category": "Aviation Safety",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "aviation",
+    "bill",
+    "collision",
+    "midair",
+    "safety"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "913790d9a2462f2da5d64b47ec62ce5e",
+   "title": "After US airstrikes, an uneasy calm in Havana",
+   "link": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2026-12-31T15:46:00Z",
+   "image": "",
+   "summary_short": "Havana remains tense yet outwardly calm following recent US airstrikes, sparking fears of further escalation.",
+   "why": "Direct military action by the US creates regional instability and fear in Cuba.",
+   "effect": "Affects Cuban citizens and US-Cuba diplomatic stability following recent military strikes.",
+   "impact": "🔴 High",
+   "category": "Military Conflict",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "airstrikes",
+    "calm",
+    "havana",
+    "uneasy",
+    "appears"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.14,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "7d27122fce64d98bcd9d277d0ad3bef6",
+   "title": "What are Donald Trump's military options in Cuba? | The Security Brief",
+   "link": "https://www.youtube.com/watch?v=9dTAQs8cQcs",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2026-12-31T15:30:12+00:00",
+   "image": "https://i2.ytimg.com/vi/9dTAQs8cQcs/hqdefault.jpg",
+   "summary_short": "The US launched military strikes on a Havana port facility, with President Trump keeping further military options open.",
+   "why": "Direct US military strikes on foreign ports escalate regional geopolitical conflicts.",
+   "effect": "US foreign relations, Cuban defense security, and Caribbean regional stability.",
+   "impact": "🔴 High",
+   "category": "Military Action",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cuba",
+    "brief",
+    "donald",
+    "options",
+    "security"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.1,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "c9976b900869eaf6921c14131f5d7138",
+   "title": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlNtYTE3SG9Cdk5Bd1otRUlyRTkyUWdPS3BoNzl1cm5VX0V2bzFrVVJxRVU3c1VXRUxQZTJleW9udlN3MzRQYm9BZ0tPR1dDY05JWGFlTzNaaWQ1VjNRbmxucmRzRk5UbUFZZTV1RFZrNC1BbHJyeFNfSEdsTGRNbmxIblpVaFkycWV0OU4yT2R6NUxScWw5ZkQ0bGZROUllTG9rTzJlZHVQRjRsSmMwbWFnNHp3SmJGTS1EONIBwwFBVV95cUxOeUN6LU9Yb2xabWhSU0ZvRU0wRGFSN0VtYUthbkYyY2pSa1pOSFVHT3d4UHpJZ0RpOHpER3JtSkx5TTRVM3hDemRkcVVBRlpaTDZDbHpGa05lU2EwQ3Q0SXRGdkNxVDdwdVFucUUwUDF2RjRpUEJ0VEJnazJlaFY3Ul9tZE9FWVlUeUVGVXFHbVJmZ0JJWXI3Qm5BRFoyR0J3Z0lGM0pmemFHQ1RIY3lKMUNqOXNSY0E4dEQ1a3J2bUtwcFU?oc=5",
+   "sector": "India",
+   "source": "google_news",
+   "source_name": "The Hindu",
+   "published": "Thu, 31 Dec 2026 13:32:48 GMT",
+   "image": "",
+   "summary_short": "Iran remains on high alert as US President Trump reportedly considers launching new military strikes.",
+   "why": "Involves potential military conflict between the US and Iran with global security implications.",
+   "effect": "Affects regional stability in the Middle East and international diplomatic relations.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "loaded",
+    "locked",
+    "mulls",
+    "reportedly"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "f2768eb80cc520ae1daba74400b8ab7f",
+   "title": "2026: a year in art on The Verge",
+   "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+   "sector": "Tech/AI",
+   "source": "rss",
+   "source_name": "The Verge",
+   "published": "2026-12-31T08:00:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "summary_short": "A retrospective review highlights the major technological, cultural, and artistic trends of 2026.",
+   "why": "Recaps cultural and technological milestones over the past year.",
+   "effect": "Readers review significant artistic, cultural, and technological talking points from 2026.",
+   "impact": "🟢 Low",
+   "category": "Year in Review",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "verge",
+    "printed",
+    "anniversary",
+    "apple",
+    "backlash"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.467,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "e392273ce92b17e5b45dbe2762e7eb28",
+   "title": "Key panel set to approve Trump's Washington projects days before Democrats take over Congress",
+   "link": "https://www.inquirer.com/news/nation-world/panel-trump-construction-projects-golf-course-20261231.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Philadelphia Inquirer",
+   "published": "Thu, 31 Dec 2026 12:42:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Ec-MDXXDAi3XS9vrZQ8c4Q&pid=News",
+   "summary_short": "A key commission is set to approve pro-Trump Washington D.C. projects before Democrats take congressional control.",
+   "why": "Fast-tracks urban and federal building initiatives ahead of a major congressional power shift.",
+   "effect": "Affects Washington D.C. urban development and incoming lawmakers seeking oversight control.",
+   "impact": "🟡 Medium",
+   "category": "Infrastructure Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "congress",
+    "democrats",
+    "panel",
+    "take",
+    "approve"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "e8e372fa80736ff95d2716052bc91764",
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Thu, 31 Dec 2026 12:33:17 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
+   "summary_short": "Iran warned it is ready for conflict as oil prices jumped following reports that Trump weighed major US strikes.",
+   "why": "Potential US military strikes against Iran could trigger a major geopolitical conflict and spike oil prices.",
+   "effect": "Global oil markets and international relations between the US and Iran face severe instability.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "major",
+    "iran",
+    "loaded",
+    "locked",
+    "reportedly"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.208,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "091aa20ad97501e3973bf27fbf4f4a38",
+   "title": "Trump Confirms Briefing on Cuban Drone Threat to Mar-a-Lago",
+   "link": "https://www.newsmax.com/newsfront/donald-trump-mar-a-lago-cuba-defense/2026/12/31/id/1281282/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsmax",
+   "published": "Thu, 31 Dec 2026 12:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.lGPH5E_aQv6yD15kR8q0hQ&pid=News",
+   "summary_short": "President Trump confirmed receiving an intelligence report on potential Cuban drone threats to his Mar-a-Lago estate.",
+   "why": "Alleged foreign drone threats near presidential properties raise security protocols and foreign policy friction.",
+   "effect": "Secret Service operations, Mar-a-Lago security, and US-Cuba diplomatic relations.",
+   "impact": "🟡 Medium",
+   "category": "National Security",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "mar-a-lago",
+    "trump",
+    "briefing",
+    "confirms",
+    "cuban"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.4,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "f280168971fbb83fa607666400b44495",
+   "title": "Donald Trump reportedly asked to see a photo of Nvidia CEO Jensen Huang's mistress when officials warned him about her alleged ties to Chinese intelligence",
+   "link": "https://www.wonderwall.com/politics/donald-trump-reportedly-asked-see-photo-nvidia-ceo-jensen-huang-mistress-officials-warned-alleged-ties-chinese-intelligence/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Thu, 31 Dec 2026 12:23:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.JRmab0Jx5GJMdPLtAhlTWQ&pid=News",
+   "summary_short": "Reports claim President Trump requested a photo of Jensen Huang's alleged mistress following intelligence warnings.",
+   "why": "Sensationalized detail regarding intelligence briefings without immediate policy consequences.",
+   "effect": "Public perception of White House security operations and executive behavior.",
+   "impact": "🟢 Low",
+   "category": "Political News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "alleged",
+    "asked",
+    "chinese",
+    "donald",
+    "huang"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "133c6d31a348e814616b0c5a01c65201",
+   "title": "White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving",
+   "link": "https://www.washingtonpost.com/politics/2026/12/31/white-house-lawyer-seeks-rewrite-panel-rules-keep-trumps-projects-moving/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Washington Post",
+   "published": "Thu, 31 Dec 2026 12:21:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.kgd4fZYBXJ7c4hnpNuGOhQ&pid=News",
+   "summary_short": "A White House proposal seeks to empower two presidential appointees to advance projects despite panel deadlocks.",
+   "why": "Altering regulatory rules centralizes executive decision-making power over federal panel decisions.",
+   "effect": "Federal regulatory oversight, administrative panels, and presidential project approvals.",
+   "impact": "🟡 Medium",
+   "category": "Regulatory Reform",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "panel",
+    "projects",
+    "rules",
+    "trump",
+    "house"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "8a662d67c70482d2d218651c5ae431d7",
+   "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+   "link": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Associated Press News",
+   "published": "Thu, 31 Dec 2026 12:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.f98vm5A4vK5_Qjsj5Z8wyQ&pid=News",
+   "summary_short": "President Trump signed legislation banning Chinese vehicles from the United States market for at least 15 years.",
+   "why": "Imposes long-term protectionist restrictions shielding the domestic domestic auto industry from foreign competition.",
+   "effect": "Affects U.S. auto manufacturers positively while restricting Chinese EV manufacturers and consumer choices.",
+   "impact": "🔴 High",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "bill",
+    "chinese",
+    "least",
+    "trump",
+    "automakers"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.04,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "77ea535ff79c0ecec8ea25cc7f096ed5",
+   "title": "Trump Rips Tucker Carlson’s Claim That Hegseth Supplies Him With ‘Graphic War Pornography:’ ‘FAKE NEWS!’",
+   "link": "https://www.msn.com/en-us/entertainment/general/trump-rips-tucker-carlson-s-claim-that-hegseth-supplies-him-with-graphic-war-pornography-fake-news/ar-AA2kHNq7",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Mediaite on MSN",
+   "published": "Thu, 31 Dec 2026 12:01:58 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.o-mdOQ49G3697w-_PCKqvQ&pid=News",
+   "summary_short": "Donald Trump denied claims by Tucker Carlson regarding material provided to him by Defense Secretary Pete Hegseth.",
+   "why": "Public dispute between political figures and media personalities regarding administrative conduct.",
+   "effect": "Political commentators, news media outlets, and White House communications staff.",
+   "impact": "🟢 Low",
+   "category": "Media Feud",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "carlson",
+    "claim",
+    "hegseth",
+    "trump",
+    "tucker"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.208,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "3020603334d2a3451a209fd59f3ead09",
+   "title": "One-time MAGA darling says Trump must be kicked out of Republican Party immediately",
+   "link": "https://www.yahoo.com/news/politics/articles/one-time-maga-darling-says-195357318.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo",
+   "published": "Thu, 31 Dec 2026 11:53:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.CSxm9GcL02qtvCowCEUoZQ&pid=News",
+   "summary_short": "Internal political friction continues as former allies criticize Trump, while Cuban authorities place dissident Manuel Cuesta Morúa under house arrest.",
+   "why": "Reflects internal Republican party fractures and ongoing foreign dissident detention dynamics.",
+   "effect": "Affects Republican party politics and Cuban human rights activists monitoring political detainment.",
+   "impact": "🟢 Low",
+   "category": "Domestic Politics",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "darling",
+    "immediately",
+    "kicked",
+    "maga",
+    "must"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "303deabfc145c6b52dba15c306589dd9",
+   "title": "Trump's 50% tariffs on Canadian cars, steel to take effect Jan. 1",
+   "link": "https://www.msn.com/en-us/money/general/trump-s-50-tariffs-on-canadian-cars-steel-to-take-effect-jan-1/ar-AA2kHeeB",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CBS News on MSN",
+   "published": "Thu, 31 Dec 2026 11:49:12 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.MBPxyuynivUpuReYpjMfig&pid=News",
+   "summary_short": "President Trump's 50% tariffs on Canadian cars and steel will double U.S. import duties starting January 1.",
+   "why": "Significant trade policy shift impacting cross-border automotive manufacturing and international trade relationships.",
+   "effect": "Affects Canadian auto exporters and US car buyers through higher import costs and market disruption.",
+   "impact": "🔴 High",
+   "category": "Trade Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "canadian",
+    "tariffs",
+    "trump",
+    "cars",
+    "effect"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "ad438a145d487e7483fdb54099a7cbbf",
+   "title": "Trump Administration Puts $20 Billion Price Tag on Canada’s Tariffs",
+   "link": "https://www.newsweek.com/trump-administration-canada-tariffs-trade-deal-12902358",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek",
+   "published": "Thu, 31 Dec 2026 11:48:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.-QO81td9As24jWIkMN6c_Q&pid=News",
+   "summary_short": "The Trump administration estimated Canada's tariff impact at $20 billion amid ongoing trade negotiations.",
+   "why": "Tariffs totaling tens of billions impact cross-border trade between major North American economies.",
+   "effect": "Canadian exporters, US importers, and cross-border commercial trade.",
+   "impact": "🔴 High",
+   "category": "Trade Conflict",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "tariffs",
+    "administration",
+    "billion",
+    "canada",
+    "price"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "01c82423d3d66bef6104276d90f8adc8",
+   "title": "CIA assessment reportedly found Cuba’s drones could not reach continental U.S. as Donald Trump faces fresh questions over justification for airstrikes",
+   "link": "https://www.wonderwall.com/politics/cia-report-disputes-donald-trumps-claims-about-cuban-drones/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Thu, 31 Dec 2026 11:36:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.mMZENm7eHC4afSCCyeL-7g&pid=News",
+   "summary_short": "A CIA report found Cuban drones lack long-range attack capability, raising questions about Trump's strike justifications.",
+   "why": "Challenges the intelligence basis used by the executive branch to justify military airstrikes.",
+   "effect": "Affects military strategists, congressional oversight committees, and U.S. foreign policy credibility.",
+   "impact": "🔴 High",
+   "category": "Military Intelligence",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "assessment",
+    "cuba",
+    "drones",
+    "found",
+    "airstrikes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "26742d30446c3e6bb9d8e828ea5be98d",
+   "title": "Trump administration restores Twin Metals mining leases canceled under Biden",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-restores-twin-metals-mining-leases-canceled-under-biden/ar-AA2kH2jW",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Washington Examiner on MSN",
+   "published": "Thu, 31 Dec 2026 11:30:44 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Kq-4cwAe1SLZ7ptdzG6BNg&pid=News",
+   "summary_short": "The Interior Department reinstated Minnesota mining leases for Twin Metals to strengthen US critical mineral supplies.",
+   "why": "Restoring mining leases reverses environmental protections to expand domestic mineral production.",
+   "effect": "Twin Metals mining company, domestic mineral supply chains, and environmental conservationists.",
+   "impact": "🟡 Medium",
+   "category": "Resource Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "mining",
+    "administration",
+    "leases",
+    "metals",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "05c2b016497feb3e789849ad8fd7354f",
+   "title": "Trump briefed that Cuban drones could target Mar-a-Lago",
+   "link": "https://www.msn.com/en-us/news/other/trump-briefed-that-cuban-drones-could-target-mar-a-lago/ar-AA2kHe7B",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News on MSN",
+   "published": "Thu, 31 Dec 2026 11:11:43 GMT",
+   "image": "",
+   "summary_short": "Donald Trump was briefed on Israeli intelligence regarding potential Cuban drone threats to Mar-a-Lago, though he downplayed the risk.",
+   "why": "Highlights ongoing presidential security monitoring and potential drone intelligence reports.",
+   "effect": "Affects U.S. secret service protocols and diplomatic intelligence assessments regarding Cuba.",
+   "impact": "🟢 Low",
+   "category": "National Security",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "briefed",
+    "cuban",
+    "drones",
+    "mar-a-lago",
+    "target"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "963074fa229902c3c871c07835c1abb5",
+   "title": "Stephen Miller makes Donald Trump’s controversial national security memo a priority as critics warn it could be used to punish political opponents",
+   "link": "https://www.wonderwall.com/politics/stephen-miller-president-donald-trump-domestic-terrorism-memo-2027/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Thu, 31 Dec 2026 11:09:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.SW58JXZ8_BdcX29p-ccDsw&pid=News",
+   "summary_short": "Stephen Miller designated Trump's domestic terrorism memo a top 2027 priority, alarming critics over potential political abuse.",
+   "why": "Prioritizing broad domestic terrorism directives sparks major civil liberties and political enforcement concerns.",
+   "effect": "Civil rights groups, political opponents, and federal law enforcement agencies.",
+   "impact": "🔴 High",
+   "category": "National Security Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "memo",
+    "miller",
+    "priority",
+    "stephen"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.138,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "0e508c9e75f90ed4570bdbdb690a771e",
+   "title": "Trump's Lincoln Memorial makeover, D.C. golf course face New Year's Eve hearing",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNlaXdXRGJqd3J5T3BneVBtcWxtWk1sZ3BtN3k5WTMtLTI3aFFXVGVJTzN1M0wtMWJwV2IzUkpzeVdab01LQ3d3WWhYcjlhenZNOElDSnBhOEJrSjFCWFZCaGxub1hBN3BvU1A0RnItT3JXZ3JpalRGQUJnM3lxUGpTcTc2Wl94c2p6TGdnZFpVZXNRLW5NSmZ3?oc=5",
+   "sector": "Middle East",
+   "source": "google_news",
+   "source_name": "CBS News",
+   "published": "Thu, 31 Dec 2026 11:00:17 GMT",
+   "image": "",
+   "summary_short": "Proposed changes to a D.C. golf course and Lincoln Memorial face a public hearing.",
+   "why": "It involves local urban development and public planning decisions in Washington, D.C.",
+   "effect": "Local stakeholders and planners debate proposed changes to a D.C. landmark and golf course.",
+   "impact": "🟢 Low",
+   "category": "Urban Development",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "course",
+    "face",
+    "golf",
+    "hearing",
+    "lincoln"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "eb0875432cb777b4e2054582330f1bee",
+   "title": "Cuban drone Trump cited as threat resembles model used for agricultural research",
+   "link": "https://www.nbcnews.com/tech/security/cuba-drones-photos-trade-data-show-commercial-roots-aircraft-cited-us-rcna616996",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News",
+   "published": "Thu, 31 Dec 2026 10:42:00 GMT",
+   "image": "",
+   "summary_short": "Evidence suggests a Cuban drone cited to justify US military strikes may actually be an agricultural research model.",
+   "why": "Questions over intelligence claims challenge official justifications for foreign military action.",
+   "effect": "Defense officials, intelligence analysts, and public oversight of military strikes.",
+   "impact": "🟡 Medium",
+   "category": "Military Intelligence",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cited",
+    "cuban",
+    "drone",
+    "trump",
+    "agricultural"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "055b029ca579d1492bbef25fea669c8c",
+   "title": "CIA contradicts Trump’s claims over Cuba drone threat",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSmZ6YkdxNEVOOUN2T2VySmpFTzhBUzFfWm5QS19hN3FYMUs1bmZIU2stQWhlSDdsR3BldUgtRnl5Z3VTQUNIcUlwajh6SW03WlI4OFNPUFZIcUlqNE5pTG50cS1yMGhmOThiRXplRmJ4X0tsdzZWenppUlFUY25EMXljVnZPVXJtYVNRLVk4T09xS0tBamVUTmhjLXFsczFCUm0welJpcnpiaEE?oc=5",
+   "sector": "Europe",
+   "source": "google_news",
+   "source_name": "The Telegraph",
+   "published": "Thu, 31 Dec 2026 09:52:00 GMT",
+   "image": "",
+   "summary_short": "The CIA has publicly contradicted US claims regarding an alleged drone threat from Cuba.",
+   "why": "Highlights intelligence discrepancies regarding foreign policy decisions and national security threats.",
+   "effect": "Affects the credibility of US administration claims and intelligence agency oversight.",
+   "impact": "🟡 Medium",
+   "category": "Intelligence and Security",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "claims",
+    "contradicts",
+    "cuba",
+    "drone",
+    "threat"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
    "id": "64406a65a87ebef7cd34a9b573646f3d",
    "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
@@ -115,6 +1079,34 @@
    "first_seen": "2026-12-31T09:39:06+00:00"
   },
   {
+   "id": "8602599a72585ffac1f617582528dcb9",
+   "title": "New Report Details What Melania Trump Really Thought On East Wing Destruction",
+   "link": "https://www.msn.com/en-us/news/other/new-report-details-what-melania-trump-really-thought-on-east-wing-destruction/ar-AA2kGQRS",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Thu, 31 Dec 2026 08:11:22 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.ZcD1luSny-7sPHLZZPP5Fw&pid=News",
+   "summary_short": "A new report describes Melania Trump's reaction to structural changes made to the White House East Wing.",
+   "why": "Focuses on internal White House residential renovations and interpersonal dynamics.",
+   "effect": "Media commentators and the public following presidential family affairs.",
+   "impact": "🟢 Low",
+   "category": "White House News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "destruction",
+    "details",
+    "east",
+    "happy",
+    "melania"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.407,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
    "id": "6488c815b55a5871d3ea82ee3c4c4c89",
    "title": "Trump signs legislation to ban Chinese cars from US market",
    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -171,6 +1163,64 @@
    "first_seen": "2026-12-31T09:39:06+00:00"
   },
   {
+   "id": "2009065ad78266f6b11fe1b9446fa7f0",
+   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The New York Times",
+   "published": "Thu, 31 Dec 2026 07:08:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.H18wokROBjup77RncFxqlA&pid=News",
+   "summary_short": "Iran's foreign minister stated the nation is ready for war amid reports of prospective U.S. military strikes.",
+   "why": "Signals direct military escalation risks between major state powers in the Middle East.",
+   "effect": "Affects international energy security, regional stability, and military readiness.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "minister",
+    "considers",
+    "foreign",
+    "iran",
+    "ready"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.042,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "4a9f6c29f475bb6c08e4165ede9a7701",
+   "title": "Trump brokers 48-hour New Year's ceasefire between Russia and Ukraine",
+   "link": "https://www.msn.com/en-us/news/other/trump-brokers-48-hour-new-years-ceasefire-between-russia-and-ukraine/vi-AA2kGBbe",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Fox News on MSN",
+   "published": "Thu, 31 Dec 2026 06:41:38 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.nFYbKWzHYrWTu5OyQLmQxQ&pid=News",
+   "summary_short": "Retired Navy TOPGUN fighter pilot Matthew 'Whiz' Buckley talks about the Russia-Ukraine New Year holiday ceasefire and the possibility of a peace deal.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "ceasefire",
+    "brokers",
+    "hour",
+    "russia",
+    "trump"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
    "id": "7ee3c037aaec3e2421394a91722d3e30",
    "title": "Special meeting to speed up Trump’s construction projects can proceed, judge rules",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWDY4Q2ZKYXprOUNheVV4VVZ3WC15S1RHTmhiMktlQzJCbHptVTFlWmg0aklZV0FObmtUV2NmM2QyR0FIQ21xVV84S21BenBTM0p4MTRubkpjYVhMREthVGVsQ3NsdlgtXzhMSEpWeUg0TVZKbjUtcW9NR1FQTGQyMUl6Rks3UlFzR3FWeVFPa0F5SV9uTUtPNFM4UUROUGJrbThBUGN6ZmVCRExtSnR5YWhKNk9naFRCam5tdEJGMC0tYzg?oc=5",
@@ -197,6 +1247,63 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.357,
    "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "346f859f595982191683e1655f0aae34",
+   "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+   "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "The Guardian",
+   "published": "Thu, 31 Dec 2026 05:13:00 GMT",
+   "image": "",
+   "summary_short": "Ukrainians enter the New Year facing power outages as temporary ceasefires end without long-term resolution.",
+   "why": "Widespread utility destruction during winter prolongs severe humanitarian suffering.",
+   "effect": "Affects millions of Ukrainian residents relying on electrical infrastructure.",
+   "impact": "🔴 High",
+   "category": "Humanitarian Crisis",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "attacks",
+    "ceasefire",
+    "ends",
+    "enter",
+    "outages"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.026,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "ceaa1df3d86870776efb5d961eccd4f6",
+   "title": "Trump shocks markets with new copper tariffs, causing prices to surge",
+   "link": "https://www.msn.com/en-us/news/other/trump-shocks-markets-with-new-copper-tariffs-causing-prices-to-surge/ar-AA2kFRf2",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "NBC News on MSN",
+   "published": "Thu, 31 Dec 2026 05:00:58 GMT",
+   "image": "",
+   "summary_short": "President Trump imposed new tariffs on copper, causing immediate market spikes alongside rising oil prices.",
+   "why": "New commodity tariffs trigger sudden price surges across global raw material markets.",
+   "effect": "Industrial manufacturers, metal traders, and international commodity markets.",
+   "impact": "🔴 High",
+   "category": "Market Shock",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "copper",
+    "prices",
+    "tariffs",
+    "trump",
+    "causing"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.258,
+   "first_seen": "2026-12-31T21:03:32+00:00"
   },
   {
    "id": "2ced4721b5ae9bda02e23195d30e7dc1",
@@ -226,6 +1333,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.071,
    "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "3dede21a1f6e86bd8903867c352d33af",
+   "title": "47 times Trump said the Iran war he started was almost over",
+   "link": "https://www.msn.com/en-us/news/news/47-times-trump-said-the-iran-war-he-started-was-almost-over/ar-AA2kFNMN",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "HuffPost on MSN",
+   "published": "Thu, 31 Dec 2026 04:00:17 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.pcbG-5i1ZXev4NpLT2Azdw&pid=News",
+   "summary_short": "Reports detail repeated public claims by Donald Trump regarding the imminent end of the Iran war.",
+   "why": "Highlights conflict duration and political messaging during an active international war.",
+   "effect": "Affects U.S. military personnel, Iranian civilians, and international diplomatic relations.",
+   "impact": "🔴 High",
+   "category": "Foreign Policy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "trump",
+    "almost",
+    "iran",
+    "started",
+    "happen"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.1,
+   "first_seen": "2026-12-31T21:03:32+00:00"
   },
   {
    "id": "ca7d2632948288a2dbef4ec57441ee6d",
@@ -311,6 +1447,63 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.25,
    "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "e14c91858883fe11d566f9f6b5e37100",
+   "title": "Trump ‘Seriously Weighing’ a Return to War Against Iran",
+   "link": "https://www.nationalreview.com/the-morning-jolt/trump-seriously-weighing-a-return-to-war-against-iran",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "National Review",
+   "published": "Thu, 31 Dec 2026 02:27:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.4qe1huAhXb8PZruGmtTwDA&pid=News",
+   "summary_short": "President Trump is actively evaluating potential military conflict against Iran amid rising strategic tensions.",
+   "why": "Potential military action against Iran risks broad international warfare and severe economic disruption.",
+   "effect": "Middle Eastern nations, US military forces, and global energy supply lines.",
+   "impact": "🔴 High",
+   "category": "Geopolitical Tension",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "return",
+    "trump",
+    "seriously",
+    "weighing"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.333,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
+   "id": "695f0d92a15156d5c4979264cc886027",
+   "title": "Donald Trump Is About to Enter the Third Year of His Second Term. Here's What 76 Years of Stock Market History Suggests Will Happen Next.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/donald-trump-enter-third-second-091002257.html",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Yahoo Finance",
+   "published": "Thu, 31 Dec 2026 01:10:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.63tJbbpPmRTXE6WjGnpMQw&pid=News",
+   "summary_short": "Financial analysts examine 76 years of market data to forecast economic performance for the third year of Trump's term.",
+   "why": "Historical stock market trends during presidential term years inform financial investment expectations.",
+   "effect": "Stock market investors, financial analysts, and corporate planners.",
+   "impact": "🟡 Medium",
+   "category": "Market Forecast",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "term",
+    "third",
+    "donald",
+    "second",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.071,
+   "first_seen": "2026-12-31T21:03:32+00:00"
   },
   {
    "id": "f9e4884d653f5cd17ab9cc84b92285b7",
@@ -480,6 +1673,35 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2026-12-31T09:39:06+00:00"
+  },
+  {
+   "id": "48e0762adc2e4b2f56b5b11888c2ffa2",
+   "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "Bloomberg",
+   "published": "Wed, 30 Dec 2026 23:01:59 GMT",
+   "image": "",
+   "summary_short": "Oil prices finished the year volatile as potential US strikes on Iran clashed with oversupply forecasts.",
+   "why": "Geopolitical threats drive sudden volatility in global energy costs.",
+   "effect": "Consumers and energy markets react to potential supply disruptions and oversupply forecasts.",
+   "impact": "🔴 High",
+   "category": "Energy Market",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "jolt",
+    "market",
+    "oversupply",
+    "braces",
+    "ends"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.212,
+   "first_seen": "2026-12-31T21:03:32+00:00"
   },
   {
    "id": "5d84e2d8854208f29c7347d0c315c28a",
@@ -905,6 +2127,35 @@
    "first_seen": "2026-12-30T20:58:41+00:00"
   },
   {
+   "id": "74a967bbe9c1f14e572fa426101bd3e5",
+   "title": "Fresh off Cuba attack, Trump convenes Cabinet officials as he seriously mulls new Iran strikes",
+   "link": "https://www.msn.com/en-us/news/other/fresh-off-cuba-attack-trump-convenes-cabinet-officials-as-he-seriously-mulls-new-iran-strikes/ar-AA2kEk6n",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "CNN on MSN",
+   "published": "Wed, 30 Dec 2026 17:34:24 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.IiCjdQ-PPFggN7GhrukmrA&pid=News",
+   "summary_short": "Following military actions in Cuba, President Trump convened top advisers to consider strikes on Iran.",
+   "why": "High-level military planning following air strikes signals potential multi-front armed conflict.",
+   "effect": "US military command, foreign governments in Iran and Cuba, and international security.",
+   "impact": "🔴 High",
+   "category": "Military Strategy",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "officials",
+    "cabinet",
+    "iran",
+    "seriously",
+    "trump"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.054,
+   "first_seen": "2026-12-31T21:03:32+00:00"
+  },
+  {
    "id": "060f1a4fdce1bedd23e14e4f861450b9",
    "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1wZVFOWVlGLWpXZGFJYWM4bUZQZ1luMEt3eHFja3NObmZIZ2VzRFAtUlE2N2ttR0h5NTdTVWctbVhHS2hoQ3gxX1Y3YThIWDlOeWhwVGNicmY0dFJFRXhMNERrdVlFcFI4cnpwZ0R1MnRDVnRlbl9VV1o5c3ZQZEoteTZDMktpcU5MamF3?oc=5",
@@ -970,11 +2221,11 @@
    "source_name": "Star Tribune on MSN",
    "published": "Wed, 30 Dec 2026 15:43:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.d4slAf8HDIs7ebQFuqfG_A&pid=News",
-   "summary_short": "The federal government Wednesday reinstated controversial leases that pave a path for a subsidiary of the Chilean company Antofagasta to mine minerals near the ",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "The federal government restored mineral leases near the Boundary Waters wilderness for a Chilean mining subsidiary.",
+   "why": "Reinstating mining rights near protected wilderness areas reopens key environmental and commercial disputes.",
+   "effect": "Antofagasta subsidiary Twin Metals, local Minnesota ecosystems, and environmental advocates.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Environmental Policy",
    "topics": [
     "Donald Trump"
    ],
@@ -1560,11 +2811,11 @@
    "source_name": "Newsweek",
    "published": "Wed, 30 Dec 2026 09:05:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.D7eXA3ucRq9H8l2zF5Kfsg&pid=News",
-   "summary_short": "The order is a response to a risk identified by GPA, not an announcement that widespread blackouts will occur. Its purpose is to give the utility more flexibili",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "The Trump administration issued a power order giving the Guam Power Authority flexibility to mitigate blackout risks.",
+   "why": "Grants emergency regulatory flexibility to prevent severe energy grid instability in a US territory.",
+   "effect": "Affects residents of the US territory by helping the utility manage power generation efficiently.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Energy Policy",
    "topics": [
     "Donald Trump"
    ],
@@ -1842,11 +3093,11 @@
    "source_name": "The Baltimore Sun",
    "published": "Wed, 30 Dec 2026 05:27:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.J4HN3L63q1Gsc0_bsFQ58A&pid=News",
-   "summary_short": "The attempt to sell the Red Cross headquarters for less than a quarter of its assessed value of $111 million, and potentially an even smaller fraction of its ma",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "A top Democratic lawmaker launched an investigation into proposed sub-market sales of the Red Cross headquarters by the administration.",
+   "why": "Raises questions about federal property management and potential undervaluation of historical public assets.",
+   "effect": "Affects the American Red Cross and administration officials under congressional investigation.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Government Oversight",
    "topics": [
     "Donald Trump"
    ],
@@ -1954,11 +3205,11 @@
    "source_name": "Newsweek on MSN",
    "published": "Wed, 30 Dec 2026 02:00:00 GMT",
    "image": "http://www.bing.com/th?id=ORMS.d2ee2c81a25f7e1e22d522ae12a8636a&pid=News",
-   "summary_short": "The president's support fell across every state in 2026, with some of the steepest declines in traditionally GOP strongholds.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
+   "summary_short": "Data reveals widespread declines in Donald Trump's approval ratings across all US states throughout 2026.",
+   "why": "Declining presidential approval across key states signals shifting electoral dynamics and political support.",
+   "effect": "Republican lawmakers, White House strategists, and national voters.",
    "impact": "🟡 Medium",
-   "category": "News",
+   "category": "Political Polling",
    "topics": [
     "Donald Trump"
    ],
@@ -35355,342 +36606,6 @@
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.05,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "f24e0c064540da16f452a527712feb1c",
-   "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xNzJoczFLSHN6cE9hMVhWRUdRdWZ1MFZhNW5CZ3FLcGVIWUZWbF9SSXJISENnQ0RBck5pclJSaGJjMV9TQndmeXM4NXNoRzVsQ3lOWVJpcFRoeEczVmNaTjN0VXRHMW03WF9GSkxJX3FjYzBTWEk4bXBwWdIBgAFBVV95cUxQb2JZNGpkNzVlUzFSTHhMN1YzZFNpRU5EN2V5c2NpbmxGcFIwbGo5OTAwTjRSNHdqUTAxdy0xVWdCMU5ySGpEVE1GQ0hDNENJd0xKd3VRRVdLY2JEMmhoVHhJN29ZczkzY1RTdW5CNDZvRDNxaVNGZUx6SklwWG95Tw?oc=5",
-   "sector": "Markets",
-   "source": "google_news",
-   "source_name": "CNBC",
-   "published": "Tue, 01 Dec 2026 18:00:14 GMT",
-   "image": "",
-   "summary_short": "Despite billions raised from donors, many eligible children have yet to claim funds from Trump Accounts.",
-   "why": "Reveals large-scale philanthropic or financial vehicle capitalization alongside widespread administrative underutilization.",
-   "effect": "Eligible families miss out on distributed funds while donors contribute heavily to the initiative.",
-   "impact": "🟡 Medium",
-   "category": "Financial Accounts",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "accounts",
-    "billions",
-    "children",
-    "claimed",
-    "donors"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.281,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "a1531c0fec13e4b273e5e955bc0c34bc",
-   "title": "Did FCC give Musk's SpaceX permission for up to 1M orbital data centers?",
-   "link": "https://www.msn.com/en-us/news/other/did-fcc-give-musks-spacex-permission-for-up-to-1m-orbital-data-centers/ar-AA2iFiiE",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Snopes on MSN",
-   "published": "Tue, 01 Dec 2026 16:49:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.r5A_AdN9XW2cS1T2Kq27eQ&pid=News",
-   "summary_short": "The FCC established deadlines regarding SpaceX's plans for orbital data centers.",
-   "why": "Regulatory approvals for novel space-based infrastructure set technological precedents.",
-   "effect": "SpaceX and the telecommunications sector advance toward long-term orbital infrastructure goals.",
-   "impact": "🟢 Low",
-   "category": "Space Tech",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "data",
-    "orbital",
-    "spacex",
-    "centers",
-    "give"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.05,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "859d2dde47f307aa807e9646360db7b9",
-   "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
-   "link": "https://www.yahoo.com/news/politics/articles/trump-scores-major-bipartisan-win-025512825.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Yahoo",
-   "published": "Tue, 01 Dec 2026 16:00:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.VJAiDig-vTcBx55BuubqZQ&pid=News",
-   "summary_short": "Congress passed a sweeping bipartisan energy and jobs bill, marking a legislative win for President Trump.",
-   "why": "Major bipartisan legislation impacts national energy policy, infrastructure permits, and consumer costs.",
-   "effect": "Consumers and energy companies experience regulatory changes and economic shifts.",
-   "impact": "🔴 High",
-   "category": "Legislation",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "bill",
-    "bipartisan",
-    "energy",
-    "major",
-    "trump"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.385,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "2c98ebc483dffad47a403d0a5f9f1329",
-   "title": "Exclusive: Trump administration rushed ICE training and stifled dissent, former acting agency leader tells CNN",
-   "link": "https://www.cnn.com/2026/12/01/politics/caleb-vitello-ice-training-trump",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "CNN",
-   "published": "Tue, 01 Dec 2026 15:10:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.iL_-lOqOnfjbpHi8xqe01w&pid=News",
-   "summary_short": "A former ICE leader stated the Trump administration rushed training and suppressed internal dissent.",
-   "why": "Whistleblower claims reveal internal turmoil and pressure within federal immigration enforcement agencies.",
-   "effect": "ICE operations and internal workplace culture are scrutinized following leadership departures.",
-   "impact": "🟡 Medium",
-   "category": "Government Oversight",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "acting",
-    "administration",
-    "agency",
-    "dissent",
-    "former"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.1,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "1544afffe4f35eacc7856aa7f0bdbe71",
-   "title": "Trump says Turkey has agreed to remove Russian defense systems so it can buy F-35 jets",
-   "link": "https://www.baltimoresun.com/2026/12/01/trump-turkey-f35/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The Baltimore Sun",
-   "published": "Tue, 01 Dec 2026 14:21:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.FytA5dXgDuiVXUFK4qwy3g&pid=News",
-   "summary_short": "President Trump announced Turkey agreed to remove Russian missile systems to purchase F-35 jets.",
-   "why": "A NATO ally altering missile systems to acquire advanced fighter jets impacts international security dynamics.",
-   "effect": "US-Turkey relations and regional defense postures shift as F-35 sales progress.",
-   "impact": "🔴 High",
-   "category": "Foreign Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "agreed",
-    "defense",
-    "jets",
-    "remove",
-    "systems"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": -0.033,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "d30269e6e4bead6b80fa707c940a8792",
-   "title": "New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Security Services",
-   "link": "https://www.huffpost.com/entry/new-evidence-shows-donald-trump-jrs-wedding-benefactor-works-closely-with-russias-security-services_n_6b0f4449e4b06e99eba30463",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "HuffPost",
-   "published": "Tue, 01 Dec 2026 14:18:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.1gZadnynl6U0yOW7bK8ljQ&pid=News",
-   "summary_short": "New evidence links Donald Trump Jr.’s wedding benefactor, Umar Kremlev, to Russian security services.",
-   "why": "Ties between a wedding benefactor of Donald Trump Jr. and Russian security services raise national security concerns.",
-   "effect": "Political scrutiny intensifies around associates of the Trump family and Russian influence.",
-   "impact": "🟡 Medium",
-   "category": "Political Investigation",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "security",
-    "wedding",
-    "benefactor",
-    "closely",
-    "donald"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.034,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "367da9f2ecfe6a58c4b89617877f35a4",
-   "title": "Why the end of Pedro Sánchez’s tenure in Spain has thrilled Trump and Europe’s far right",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXRoWXoyeUxodnhaOWprZVJFYjI2aVAwS3BSWjRPUHQxbzFraUFKU2x3MGE3T2dxVDdYc0dRZlQtZXZWeU1ES21XNVpxTDJMUDBsLUc4US1WXzNSV3lhU1g5aGhwTmx2NmZoc1ZldjFzXzE4dXR0TmoxaGMzZEk1czdHWXhGRU9BLXJvbkZkdDUwc3l6R0V1UjMyOS1ZY2VNeHBoQXVpNzUtSmg0N25IMThjV2xLZGM?oc=5",
-   "sector": "World",
-   "source": "google_news",
-   "source_name": "AP News",
-   "published": "Tue, 01 Dec 2026 13:55:00 GMT",
-   "image": "",
-   "summary_short": "The end of Pedro Sánchez's tenure in Spain has generated excitement among Donald Trump and Europe's far right.",
-   "why": "Shifts European political dynamics, delighting conservative and right-wing populist movements.",
-   "effect": "European politics and U.S. conservative figures react to the leadership change in Spain.",
-   "impact": "🟡 Medium",
-   "category": "Geopolitical Shift",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "europe",
-    "pedro",
-    "right",
-    "spain",
-    "tenure"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.329,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "644d75fc6452dfdea4e3ec6527477682",
-   "title": "Trump eyes Nvidia stake amid concerns about conflict of interest",
-   "link": "https://www.msn.com/en-us/news/other/trump-eyes-nvidia-stake-amid-concerns-about-conflict-of-interest/ar-AA2iEFBO",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "CBS News on MSN",
-   "published": "Tue, 01 Dec 2026 13:49:49 GMT",
-   "image": "",
-   "summary_short": "The Trump administration is reportedly considering taking a stake in Nvidia amid conflict of interest concerns.",
-   "why": "Government equity stakes in major technology corporations raise conflict of interest concerns.",
-   "effect": "Nvidia and corporate governance face scrutiny over potential federal market interventions.",
-   "impact": "🟡 Medium",
-   "category": "Government Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "interest",
-    "trump",
-    "concerns",
-    "conflict",
-    "eyes"
-   ],
-   "sentiment_label": "Negative 😞",
-   "sentiment_score": -0.25,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "51d90100e28ceddbe66073bd7b947f7a",
-   "title": "Trump says administration will clean up illegal immigrants in Fairfax County, Virginia",
-   "link": "https://www.msn.com/en-us/news/other/trump-says-administration-will-clean-up-illegal-immigrants-in-fairfax-county-virginia/ar-AA2iEy3M",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Washington Examiner on MSN",
-   "published": "Tue, 01 Dec 2026 13:31:51 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.GrA5TBSvmoZxYUyb5p0vvg&pid=News",
-   "summary_short": "President Trump announced plans to aggressively target and remove illegal immigrants in Fairfax County, Virginia.",
-   "why": "Federal immigration policies target local jurisdictions for enforcement actions.",
-   "effect": "Immigrant communities and local governance in Fairfax County face increased federal intervention.",
-   "impact": "🟡 Medium",
-   "category": "Immigration Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "clean",
-    "county",
-    "fairfax",
-    "illegal",
-    "immigrants"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.049,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "510b98b3333291e9775fb177f1d60ff2",
-   "title": "Senate Democrats demand investigation into Trump administration’s handling of campus sexual assault complaints",
-   "link": "https://www.msn.com/en-us/news/other/senate-democrats-demand-investigation-into-trump-administration-s-handling-of-campus-sexual-assault-complaints/ar-AA2iEj66",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "NBC News on MSN",
-   "published": "Tue, 01 Dec 2026 13:30:39 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.oj-D568oZc2MDEtRhjZiWw&pid=News",
-   "summary_short": "Democratic senators demanded an investigation into the Trump administration's enforcement of Title IX protections.",
-   "why": "Congressional Democrats challenge the administration's civil rights enforcement mechanisms.",
-   "effect": "Federal handling of campus sexual assault complaints faces heightened legislative oversight.",
-   "impact": "🟡 Medium",
-   "category": "Civil Rights",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "investigation",
-    "trump",
-    "assault",
-    "campus"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.3,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "9042aa618bd1a943833fcf2e88488341",
-   "title": "‘I Did Hear Him Say That’: Trump Pressed for Answers After Huang Throws His Administration Under the Bus Before Congress",
-   "link": "https://atlantablackstar.com/2026/12/01/trump-pressed-for-answers-after-huang-throws-his-administration-under-the-bus-before-congress/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Atlanta Black Star",
-   "published": "Tue, 01 Dec 2026 13:29:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.J17DJMVFRZg7O_Pd-xCTVQ&pid=News",
-   "summary_short": "President Trump faced questions after Jensen Huang made statements before Congress concerning the administration.",
-   "why": "Testimony from corporate leaders creates political complications for the administration.",
-   "effect": "The Trump administration faces increased pressure to clarify its knowledge of security lapses.",
-   "impact": "🟡 Medium",
-   "category": "Congressional Inquiry",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "huang",
-    "administration",
-    "answers",
-    "congress",
-    "hear"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-02T05:55:20+00:00"
-  },
-  {
-   "id": "71e0f43e6880eac977c4c72cca0c29d1",
-   "title": "Gov. Katie Hobbs passes on President Donald Trump's TSMC visit",
-   "link": "https://www.detroitnews.com/story/news/politics/2026/12/01/gov-katie-hobbs-president-donald-trump-semiconductor-groundbreaking/93034586007/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The Detroit News",
-   "published": "Tue, 01 Dec 2026 12:50:00 GMT",
-   "image": "",
-   "summary_short": "Arizona Governor Katie Hobbs passed on attending Donald Trump's visit to TSMC, sending a deputy instead.",
-   "why": "Arizona's governor skips a high-profile presidential visit to a major semiconductor plant.",
-   "effect": "State-federal political dynamics are highlighted by the substitution at the TSMC event.",
-   "impact": "🟢 Low",
-   "category": "Political Visit",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "visit",
-    "donald",
-    "hobbs",
-    "katie",
-    "passes"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.125,
    "first_seen": "2026-12-02T05:55:20+00:00"
   }
  ]

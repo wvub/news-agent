@@ -1,21 +1,14 @@
 {
-  "generated_at": "2026-12-31T09:39:07+00:00",
+  "generated_at": "2026-12-31T21:04:42+00:00",
   "total_articles": 223,
-  "disputed_articles": 2,
+  "disputed_articles": 1,
   "api_enabled": false,
   "disputed_items": [
     {
-      "title": "Study identifies invasive plants that can intensify wildfires in Chile",
-      "topic": "climate change",
+      "title": "Trump Rips Tucker Carlson’s Claim That Hegseth Supplies Him With ‘Graphic War Pornography:’ ‘FAKE NEWS!’",
+      "topic": "fake news",
       "source": "rss",
-      "link": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
-      "fact_checks": []
-    },
-    {
-      "title": "\"How many men could last through what Donald Trump has been through?\": MAGA supporter claims 'Trump is Jesus', lists reasons why she believes so",
-      "topic": "conspiracy",
-      "source": "rss",
-      "link": "https://www.primetimer.com/features/how-many-men-could-last-through-what-donald-trump-has-been-through-maga-supporter-claims-trump-is-jesus-lists-reasons-why-she-believes-so",
+      "link": "https://www.msn.com/en-us/entertainment/general/trump-rips-tucker-carlson-s-claim-that-hegseth-supplies-him-with-graphic-war-pornography-fake-news/ar-AA2kHNq7",
       "fact_checks": []
     }
   ]
