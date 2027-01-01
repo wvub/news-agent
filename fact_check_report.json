@@ -1,15 +1,7 @@
 {
-  "generated_at": "2026-12-31T21:04:42+00:00",
-  "total_articles": 223,
-  "disputed_articles": 1,
+  "generated_at": "2027-01-01T09:56:38+00:00",
+  "total_articles": 224,
+  "disputed_articles": 0,
   "api_enabled": false,
-  "disputed_items": [
-    {
-      "title": "Trump Rips Tucker Carlson’s Claim That Hegseth Supplies Him With ‘Graphic War Pornography:’ ‘FAKE NEWS!’",
-      "topic": "fake news",
-      "source": "rss",
-      "link": "https://www.msn.com/en-us/entertainment/general/trump-rips-tucker-carlson-s-claim-that-hegseth-supplies-him-with-graphic-war-pornography-fake-news/ar-AA2kHNq7",
-      "fact_checks": []
-    }
-  ]
+  "disputed_items": []
 }

@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Snapchat will add a 90-minute time limit for teens as part of child safety settlement\"?",
-      "answer": "Tech/AI",
+      "question": "Which sector does this story belong to: \"Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis\"?",
+      "answer": "Markets",
       "options": [
-        "Sports",
-        "Crypto",
-        "Tech/AI",
-        "Entertainment"
+        "Asia",
+        "Entertainment",
+        "Europe",
+        "Markets"
       ],
-      "explanation": "Establishes significant legal precedents for social media platforms' duty of care towards minor users.",
-      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "explanation": "Identifies major systemic risks like AI disruptions and debt crises that could shock global markets.",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Asia headline today?",
-      "answer": "New US Congress sets Trump on collision course with Democrats",
+      "question": "Which of these was a Middle East headline today?",
+      "answer": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
       "options": [
-        "JNU hostel murder: Roommate arrested; confesses to killing Andhra student with dumbbells after month of fights",
-        "Odd Lots: What Crandall Learned in His 44-Year Career (Podcast)",
-        "Russia, Ukraine swap more prisoners before 2nd holiday ceasefire",
-        "New US Congress sets Trump on collision course with Democrats"
+        "2026: a year in art on The Verge",
+        "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+        "California high court rejects governor's request to commute hundreds of death row sentences",
+        "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks"
       ],
-      "explanation": "Major shifts in legislative power set up intense domestic political conflict in the US.",
-      "link": "https://www.channelnewsasia.com/world/new-us-congress-donald-trump-collision-course-democrats-6744511",
+      "explanation": "Signals diplomatic posture regarding potential military escalation between the US and Iran.",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Trump meets with national security team to weigh fresh strikes on Iran\"?",
-      "answer": "Middle East",
+      "question": "Which sector does this story belong to: \"15 injured since ceasefire began on December 30, Kyiv says\"?",
+      "answer": "Europe",
       "options": [
+        "Tech/AI",
+        "Europe",
         "Middle East",
-        "India",
-        "Tech/AI",
-        "Europe"
+        "India"
       ],
-      "explanation": "Potential military conflict between the US and Iran could destabilize global markets.",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
+      "explanation": "Demonstrates the fragility of diplomatic truces during active international military conflicts.",
+      "link": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Asia headline today?",
-      "answer": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "question": "Which of these was a World headline today?",
+      "answer": "From Havana: Cuba on edge amid fears of another US attack",
       "options": [
-        "Judge lets Trump admin. move forward with vote on golf course",
-        "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-        "Samsung Is Bringing A TV-Sized OLED Gaming Monitor To CES",
-        "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
+        "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+        "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+        "Opinion: The most-read First Opinions of 2026",
+        "From Havana: Cuba on edge amid fears of another US attack"
       ],
-      "explanation": "Massive financial loss for a major retailer impacts corporate earnings and market confidence.",
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "explanation": "Involves direct U.S. military action against a sovereign Caribbean nation.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"Hacker steals Google's powerful AI code, feds search for attacker\"?",
-      "answer": "America",
+      "question": "Which sector does this story belong to: \"Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt\"?",
+      "answer": "Markets",
       "options": [
-        "Africa",
-        "Sports",
-        "America",
-        "Health"
+        "Crypto",
+        "Markets",
+        "Tech/AI",
+        "Africa"
       ],
-      "explanation": "The theft of core proprietary AI code from a major tech giant poses severe intellectual property and security risks.",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+      "explanation": "Marks a major milestone in China's ongoing real estate debt crisis involving a former industry giant.",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
       "difficulty": "easy"
     }
   ],
