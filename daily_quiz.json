@@ -1,69 +1,69 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "questions": [
     {
-      "question": "Which sector does this story belong to: \"Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis\"?",
-      "answer": "Markets",
+      "question": "Which sector does this story belong to: \"Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violation\"?",
+      "answer": "World",
       "options": [
-        "Asia",
-        "Entertainment",
-        "Europe",
-        "Markets"
+        "World",
+        "Middle East",
+        "Tech/AI",
+        "Science"
       ],
-      "explanation": "Identifies major systemic risks like AI disruptions and debt crises that could shock global markets.",
-      "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+      "explanation": "Mutual accusations and fatalities jeopardize a major internationally brokered truce effort.",
+      "link": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906",
       "difficulty": "easy"
     },
     {
-      "question": "Which of these was a Middle East headline today?",
-      "answer": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "question": "Which of these was a Africa headline today?",
+      "answer": "Congo-Kinshasa: DR Congo and Kabila's Rebels Begin Month of Truce After Fighting in East",
       "options": [
-        "2026: a year in art on The Verge",
-        "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-        "California high court rejects governor's request to commute hundreds of death row sentences",
-        "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks"
+        "Congo-Kinshasa: DR Congo and Kabila's Rebels Begin Month of Truce After Fighting in East",
+        "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "Exotic quantum vortexes can be modeled with soap bubbles",
+        "CNA Now: US-Iran strikes - Middle East on edge as conflict escalates"
       ],
-      "explanation": "Signals diplomatic posture regarding potential military escalation between the US and Iran.",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "explanation": "A ceasefire directly impacts hundreds of thousands of displaced civilians in an active conflict zone.",
+      "link": "https://allafrica.com/stories/202701010195.html",
       "difficulty": "medium"
     },
     {
-      "question": "Which sector does this story belong to: \"15 injured since ceasefire began on December 30, Kyiv says\"?",
+      "question": "Which sector does this story belong to: \"2027 should be the year the war in Ukraine ends. But it is very far from a done deal\"?",
+      "answer": "World",
+      "options": [
+        "Health",
+        "Tech/AI",
+        "Europe",
+        "World"
+      ],
+      "explanation": "Determines the timeline for resolving a major European conflict impacting global geopolitical stability.",
+      "link": "https://www.cnn.com/2026/12/31/europe/ukraine-russia-2027-peace-prospects-analysis",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which of these was a Health headline today?",
+      "answer": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "options": [
+        "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+        "Congo-Kinshasa: DR Congo and Kabila's Rebels Begin Month of Truce After Fighting in East",
+        "Early farmers in Spain baked stone to make blades 7,400 years ago",
+        "Trump administration probes supporters of Cuban government, citing controversial anti-communist law"
+      ],
+      "explanation": "Improves diagnostic accuracy for Alzheimer's, enabling earlier intervention.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Which sector does this story belong to: \"Six civilians killed in Ukraine truce\"?",
       "answer": "Europe",
       "options": [
-        "Tech/AI",
-        "Europe",
-        "Middle East",
-        "India"
+        "Health",
+        "Asia",
+        "Africa",
+        "Europe"
       ],
-      "explanation": "Demonstrates the fragility of diplomatic truces during active international military conflicts.",
-      "link": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says",
-      "difficulty": "easy"
-    },
-    {
-      "question": "Which of these was a World headline today?",
-      "answer": "From Havana: Cuba on edge amid fears of another US attack",
-      "options": [
-        "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-        "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-        "Opinion: The most-read First Opinions of 2026",
-        "From Havana: Cuba on edge amid fears of another US attack"
-      ],
-      "explanation": "Involves direct U.S. military action against a sovereign Caribbean nation.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-      "difficulty": "medium"
-    },
-    {
-      "question": "Which sector does this story belong to: \"Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt\"?",
-      "answer": "Markets",
-      "options": [
-        "Crypto",
-        "Markets",
-        "Tech/AI",
-        "Africa"
-      ],
-      "explanation": "Marks a major milestone in China's ongoing real estate debt crisis involving a former industry giant.",
-      "link": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+      "explanation": "Truce violations undermine potential peace negotiations in a major ongoing international conflict.",
+      "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
       "difficulty": "easy"
     }
   ],

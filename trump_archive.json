@@ -2,6 +2,436 @@
  "since": "2026-11-30T11:24:27+00:00",
  "items": [
   {
+   "id": "810c99287618d4eb87fa4cb448cb124b",
+   "title": "Iran Tracking Trump's Daily Movements To Target Him, Claims US Spy Chiefs",
+   "link": "https://www.ndtv.com/world-news/us-iran-war-iran-tracking-president-donald-trumps-daily-movements-to-target-him-claims-us-spy-chiefs-12541517#publisher=newsstand",
+   "sector": "India",
+   "source": "rss",
+   "source_name": "NDTV",
+   "published": "Sat, 02 Jan 2027 14:28:01 +0530",
+   "image": "https://c.ndtvimg.com/2024-11/6v4uurv_donald-trump_625x300_12_November_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+   "summary_short": "The two intelligence chiefs identified three broad areas of alleged Iranian activity",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "chiefs",
+    "claims",
+    "daily",
+    "iran",
+    "movements"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.013,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "56bbd4b66cd48d2e86dad0c8b9b11ecf",
+   "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+   "link": "https://www.youtube.com/shorts/8_Idz4QkHwQ",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · Al Jazeera",
+   "published": "2027-01-02T08:31:34+00:00",
+   "image": "https://i1.ytimg.com/vi/8_Idz4QkHwQ/hqdefault.jpg",
+   "summary_short": "[YouTube · Al Jazeera] US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran, saying Americans want affordable heal",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "abdul",
+    "el-sayed",
+    "iran",
+    "trump",
+    "aljazeera"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.2,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "08d10a0c27b0775f03aaf82cae6a8018",
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "CNBC",
+   "published": "Sat, 02 Jan 2027 08:16:55 GMT",
+   "image": "",
+   "summary_short": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "retaliates",
+    "tehran",
+    "trump",
+    "airstrikes",
+    "iran"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.136,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "6ae642ade370c444b9db2c0acf2434e1",
+   "title": "Why fresh US-Israel strikes on Iran risk a forever war under an unreined Trump",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump",
+   "sector": "Asia",
+   "source": "rss",
+   "source_name": "SCMP",
+   "published": "Sat, 02 Jan 2027 07:52:26 +0000",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/a12367e3-9097-4318-b008-da04c372db25_fd0f5366.jpg?itok=DWnq5qbD&v=1798876067",
+   "summary_short": "The US and Israel’s renewed war against Iran has driven an already war-torn Middle East further into chaos at the start of 2027, with one analyst warning of a w",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "strikes",
+    "forever",
+    "fresh",
+    "khamenei"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.08,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "effd3e7478dda61f36a18b1fdd5db962",
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "sector": "Middle East",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Sat, 02 Jan 2027 07:31:51 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+   "summary_short": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "strikes",
+    "alternative",
+    "burnham",
+    "call",
+    "iran"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "fc8ba6f405cffc2996c088e439c68eb5",
+   "title": "US, Israel Reignite Iran Conflict: What We Know So Far",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+   "sector": "Markets",
+   "source": "rss",
+   "source_name": "Bloomberg",
+   "published": "Sat, 02 Jan 2027 05:54:27 GMT",
+   "image": "",
+   "summary_short": "The US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil and reigniting a conflict that had failed to force the government",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "conflict",
+    "israel",
+    "know",
+    "reignite"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.021,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "9920e550d8bb3de2ada27aeebfc5572f",
+   "title": "LIVE: US and Israel strike Iran - how far will this go? | DW News",
+   "link": "https://www.youtube.com/watch?v=B17rqHdRpdM",
+   "sector": "Europe",
+   "source": "youtube",
+   "source_name": "YouTube · DW News",
+   "published": "2027-01-02T03:32:36+00:00",
+   "image": "https://i3.ytimg.com/vi/B17rqHdRpdM/hqdefault.jpg",
+   "summary_short": "[YouTube · DW News] President Donald Trump says the US has attacked Iran with drones and missiles, with Israel's prime minister confirming it's joined the US in",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "israel",
+    "live",
+    "strike",
+    "strikes"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.195,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "66ab56bde4302198a7d0012776923dcf",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "BBC",
+   "published": "Sat, 02 Jan 2027 03:28:53 GMT",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+   "summary_short": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "congress",
+    "iran",
+    "analysis",
+    "fight",
+    "readies"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.019,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "c8c4a52e14eff2156ae0ded55ecdd0eb",
+   "title": "US and Israel launch strikes on Iran | BBC News",
+   "link": "https://www.youtube.com/watch?v=udgug5qRCf0",
+   "sector": "World",
+   "source": "youtube",
+   "source_name": "YouTube · BBC News",
+   "published": "2027-01-02T01:41:08+00:00",
+   "image": "https://i2.ytimg.com/vi/udgug5qRCf0/hqdefault.jpg",
+   "summary_short": "[YouTube · BBC News] The US and Israel have launched a series of military strikes across Iran. Iranian state media is reporting that explosions have been heard ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "israel",
+    "strikes",
+    "aerial",
+    "iranian"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.05,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "76c284dd0d3ac65e54f93d3b5c3a58f2",
+   "title": "Andy Burnham urged Donald Trump to consider 'alternatives to military action' as the US attacks Iran",
+   "link": "https://www.mirror.co.uk/news/politics/iran-burnham-war-trump-bombing-38031327",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Mirror",
+   "published": "Sat, 02 Jan 2027 00:55:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.WFea8FfwgAqy2r6-grAaiw&pid=News",
+   "summary_short": "The PM had pressed for 'all alternatives to military action' against the Middle Eastern country in a call with the US president, asking for 'restraint on all si",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "action",
+    "alternatives",
+    "military",
+    "andy",
+    "attacks"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "04f5cce9c1f2300c0ad1814cb2241404",
+   "title": "US-Iran war LIVE: Israel's Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
+   "link": "https://www.msn.com/en-in/news/world/us-iran-war-live-israels-eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change/ar-AA2kMnzV?ocid=BingNewsVerp",
+   "sector": "World",
+   "source": "rss",
+   "source_name": "Hindustan Times on MSN",
+   "published": "Sat, 02 Jan 2027 00:55:00 GMT",
+   "image": "",
+   "summary_short": "US-Iran war LIVE updates: US President Donald Trump said on Friday that American and Israeli forces had launched fresh joint strikes against Iran. Meanwhile, Te",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "israel",
+    "live",
+    "strikes",
+    "us-iran"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.165,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "105b9f9b6689e1fbbee258c556852be0",
+   "title": "White House Says Iran Has Stepped Up Plots Against Trump, Administration Officials",
+   "link": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/XfGwYboHfhnLPqQVSv7g",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Wall Street Journal",
+   "published": "Sat, 02 Jan 2027 00:39:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.5cJNaJBgKkjnwSQW0NaKvA&pid=News",
+   "summary_short": "White House Press Secretary Mike Waltz wrote on X that Iran’s Revolutionary Guard has expanded the “scope and scale” of plots to assassinate President Trump and",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "house",
+    "iran",
+    "plots",
+    "trump",
+    "white"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.083,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "3939728cc233f2a891cd0d6ea62d2bda",
+   "title": "\"What the President's doing this evening is so critical for America's national security\": Former Secretary of State defends Trump's fresh military strikes in Iran",
+   "link": "https://www.primetimer.com/news/what-the-presidents-doing-this-evening-is-so-critical-for-americas-national-security-former-secretary-of-state-defends-trumps-fresh-military-strikes-in-iran",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Sat, 02 Jan 2027 00:22:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.jFPiX1hapByXikNrSxQscg&pid=News",
+   "summary_short": "The US renews its military offensive against Iran on January 1, 2027, carrying out missile, air, and drone strikes across the Islamic Republic of Iran ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "military",
+    "strikes",
+    "america",
+    "critical"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.02,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "6f13f376ba16442a77215bc9ad93ab8f",
+   "title": "“What a horrific way to start the New Year”: Code Pink co-founder Medea Benjamin slams Donald Trump over joint US-Israeli military strikes in Iran",
+   "link": "https://www.primetimer.com/features/what-a-horrific-way-to-start-the-new-year-code-pink-co-founder-medea-benjamin-slams-donald-trump-over-joint-us-israeli-military-strikes-in-iran",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Fri, 01 Jan 2027 23:28:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.IxIuwZZAfIRPIuP-PLo2Mw&pid=News",
+   "summary_short": "Medea Benjamin has shared her thoughts on the Trump administration and Israel's latest military strikes on Iran. The co-founder of Code Pink, the anti-war and a",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "War",
+    "Donald Trump"
+   ],
+   "keywords": [
+    "benjamin",
+    "co-founder",
+    "code",
+    "iran",
+    "medea"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.109,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
+   "id": "fa183621843aad47b7dd5367c1f5d4fc",
+   "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+   "link": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
+   "sector": "Europe",
+   "source": "rss",
+   "source_name": "DW",
+   "published": "2027-01-01T22:46:00Z",
+   "image": "",
+   "summary_short": "Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "israel",
+    "israeli",
+    "military",
+    "strikes"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.1,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
    "id": "b606b4900118f763182bcef0ea86a31f",
    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
    "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
@@ -88,6 +518,34 @@
    "first_seen": "2027-01-01T21:28:15+00:00"
   },
   {
+   "id": "0ff15183aab4c3845fdc18c8819211cf",
+   "title": "Trump cites declassified letter after US and Israel launch strikes on Iran",
+   "link": "https://www.msn.com/en-us/news/other/trump-cites-declassified-letter-after-us-and-israel-launch-strikes-on-iran/vi-AA2kMQOc",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "KOCO Oklahoma City on MSN",
+   "published": "Fri, 01 Jan 2027 20:04:02 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.iXLjwpOaDSC-LZyVNha8fQ&pid=News",
+   "summary_short": "Trump cites declassified letter after US and Israel launch strikes on Iran ...",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "cites",
+    "declassified",
+    "iran",
+    "israel",
+    "letter"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
    "id": "05166b61a535a04df65ce042317c30f0",
    "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
    "link": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
@@ -145,6 +603,34 @@
    "first_seen": "2027-01-01T21:28:15+00:00"
   },
   {
+   "id": "19af9293685bc6cc14eb3d212014959e",
+   "title": "‘It’s history repeating’: Donald Trump is not the first US president to want to control Cuba",
+   "link": "https://www.theguardian.com/world/2027/jan/01/its-history-repeating-donald-trump-is-not-the-first-us-president-to-want-to-control-cuba",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Guardian",
+   "published": "Fri, 01 Jan 2027 18:30:00 GMT",
+   "image": "",
+   "summary_short": "An analysis highlights historical parallels between Donald Trump's approach to Cuba and previous U.S. presidential policies toward the island.",
+   "why": "Contextualizes current U.S.-Cuba friction within a long historical trajectory of American foreign policy.",
+   "effect": "Informs historical understanding and public debate regarding American policy toward Cuba.",
+   "impact": "🟢 Low",
+   "category": "Foreign Policy",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "control",
+    "cuba",
+    "donald",
+    "history",
+    "president"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.25,
+   "first_seen": "2027-01-01T21:28:15+00:00"
+  },
+  {
    "id": "b56ac2f6117649be7269013730c1bb80",
    "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
    "link": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
@@ -171,6 +657,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.053,
    "first_seen": "2027-01-01T21:28:15+00:00"
+  },
+  {
+   "id": "efa7c1580d608b8a2e033ef4c3c1f1d6",
+   "title": "President Donald Trump announces U.S. military strikes against Iran, releases statement citing declassified intelligence",
+   "link": "https://www.primetimer.com/news/president-donald-trump-announces-u-s-military-strikes-against-iran-releases-statement-citing-declassified-intelligence",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "PRIMETIMER",
+   "published": "Fri, 01 Jan 2027 17:06:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.lcY4O9QU453dImPPy121jA&pid=News",
+   "summary_short": "Trump’s renewed military strikes against Iran are expected to last several days as a continuation of Operation Epic Fury, per Fox News. The news outlet also rep",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "iran",
+    "military",
+    "strikes",
+    "trump",
+    "announces"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": -0.033,
+   "first_seen": "2027-01-02T09:29:38+00:00"
   },
   {
    "id": "b0e5f8e860234b23e7c016e99f66a37d",
@@ -429,32 +943,32 @@
    "first_seen": "2027-01-01T21:28:15+00:00"
   },
   {
-   "id": "19af9293685bc6cc14eb3d212014959e",
-   "title": "‘It’s history repeating’: Donald Trump is not the first US president to want to control Cuba",
-   "link": "https://www.theguardian.com/world/2027/jan/01/its-history-repeating-donald-trump-is-not-the-first-us-president-to-want-to-control-cuba",
+   "id": "e037cbe868d06364554afa37f68d9621",
+   "title": "Donald Trump dictated bathroom designs for his White House ballroom on the day of his 2025 Putin summit, asking for 3 toilets, 4 urinals for the men's room and an extra sink ...",
+   "link": "https://www.wonderwall.com/politics/donald-trump-bathroom-designs-white-house-ballroom-day-2025-putin-summit-3-toilets-4-urinals-men-room-extra-sink-mirrored-walls-women/",
    "sector": "America",
    "source": "rss",
-   "source_name": "The Guardian",
-   "published": "Fri, 01 Jan 2027 10:39:00 GMT",
-   "image": "",
-   "summary_short": "An analysis highlights historical parallels between Donald Trump's approach to Cuba and previous U.S. presidential policies toward the island.",
-   "why": "Contextualizes current U.S.-Cuba friction within a long historical trajectory of American foreign policy.",
-   "effect": "Informs historical understanding and public debate regarding American policy toward Cuba.",
-   "impact": "🟢 Low",
-   "category": "Foreign Policy",
+   "source_name": "Wonderwall",
+   "published": "Fri, 01 Jan 2027 11:07:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.EPzTSniHeHGdQGbX7Qf3rA&pid=News",
+   "summary_short": "Donald Trump specified how many toilets, urinals and sinks he wanted in his White House ballroom on the day of his 2025 summit with Vladimir Putin.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],
    "keywords": [
-    "control",
-    "cuba",
+    "ballroom",
     "donald",
-    "history",
-    "president"
+    "house",
+    "putin",
+    "summit"
    ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.25,
-   "first_seen": "2027-01-01T21:28:15+00:00"
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.08,
+   "first_seen": "2027-01-02T09:29:38+00:00"
   },
   {
    "id": "097db6dae66528e10c2d1575e61dc7e0",
@@ -570,6 +1084,34 @@
    "first_seen": "2027-01-01T09:56:31+00:00"
   },
   {
+   "id": "9c852eb63197ebaad0cf4d0919312eed",
+   "title": "Donald Trump's new White House Press Secretary Mike Waltz won't identify who supplied attack drone components as CNN's Dana Bash presses him to justify military strikes: 'I can ...",
+   "link": "https://www.wonderwall.com/politics/donald-trump-new-white-house-press-secretary-mike-waltz-not-identify-supplier-attack-drone-components-cnn-dana-bash-justify-military-strikes-cuba/",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Wonderwall",
+   "published": "Fri, 01 Jan 2027 09:13:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.FogrG6uzhisVdZ1FWwyG_g&pid=News",
+   "summary_short": "White House Press Secretary Mike Waltz declined to identify drone component supplier as CNN pressed him to justify Donald Trump's Cuba strikes.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "donald",
+    "drone",
+    "house",
+    "identify",
+    "justify"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.009,
+   "first_seen": "2027-01-02T09:29:38+00:00"
+  },
+  {
    "id": "15b1f81d0b78e8ba5cccc86e7e5f56ed",
    "title": "Analyst discusses the way forward on Iran",
    "link": "https://www.npr.org/2027/01/01/nx-s1-6097382/analyst-discusses-the-way-forward-on-iran",
@@ -625,6 +1167,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.034,
    "first_seen": "2027-01-01T09:56:31+00:00"
+  },
+  {
+   "id": "a50bf3e208c863a78945aa62c8622ef2",
+   "title": "US shifts from sabotage to dealmaking on climate rule",
+   "link": "https://www.msn.com/en-us/news/other/us-shifts-from-sabotage-to-dealmaking-on-climate-rule/ar-AA2kKBJp",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Politico on MSN",
+   "published": "Fri, 01 Jan 2027 09:00:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.4ESbTFcwEH_j-OEiuGPgDw&pid=News",
+   "summary_short": "The Trump administration is changing tactics after showing an aggressive streak last year during climate negotiations.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "climate",
+    "dealmaking",
+    "rule",
+    "sabotage",
+    "shifts"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.0,
+   "first_seen": "2027-01-02T09:29:38+00:00"
   },
   {
    "id": "a6d15f044c4fb6877f3b6355cbd0968f",
@@ -684,34 +1254,6 @@
    "first_seen": "2027-01-01T09:56:31+00:00"
   },
   {
-   "id": "07a23bac82a4ca32b079ab27808fb518",
-   "title": "Map shows Donald Trump’s approval rating in every state on New Year’s Day",
-   "link": "https://www.msn.com/en-us/news/other/map-shows-donald-trump-s-approval-rating-in-every-state-on-new-year-s-day/ar-AA2kJdgd",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Newsweek on MSN",
-   "published": "Fri, 01 Jan 2027 07:46:00 GMT",
-   "image": "http://www.bing.com/th?id=ORMS.f9605b7aef5f27c2dff034014ac6e72f&pid=News",
-   "summary_short": "A new polling map indicates Donald Trump entered the year with a nationwide disapproval rating of 60 percent.",
-   "why": "Reflects public sentiment and signals potential difficulties for the administration's political agenda.",
-   "effect": "Affects the Trump administration, party strategists, and voters across the United States.",
-   "impact": "🟡 Medium",
-   "category": "Political Polling",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "rating",
-    "trump",
-    "approval",
-    "donald",
-    "state"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.045,
-   "first_seen": "2027-01-01T21:28:15+00:00"
-  },
-  {
    "id": "f1d530440319ca8319e9922f39a51791",
    "title": "Trump says US working to get stranded Americans out of Cuba",
    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
@@ -738,6 +1280,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.0,
    "first_seen": "2027-01-01T09:56:31+00:00"
+  },
+  {
+   "id": "0ddb0285b25f1829dd2bec2c30ac3dd1",
+   "title": "How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us.",
+   "link": "https://www.msn.com/en-us/news/other/how-likely-is-it-that-the-stock-market-crashes-under-president-donald-trump-in-2027-heres-what-history-tells-us/ar-AA2kKkbn",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "The Motley Fool on MSN",
+   "published": "Fri, 01 Jan 2027 07:06:02 GMT",
+   "image": "http://www.bing.com/th?id=ORMS.6b75e020ede93f2b12a6241b483c3d1d&pid=News",
+   "summary_short": "Headwinds are mounting for the Trump bull market in the new year.",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "market",
+    "trump",
+    "crashes",
+    "donald",
+    "history"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.068,
+   "first_seen": "2027-01-02T09:29:38+00:00"
   },
   {
    "id": "bea13770706860f3ae43e89a7eef3f25",
@@ -794,6 +1364,34 @@
    "sentiment_label": "Positive 😊",
    "sentiment_score": 0.275,
    "first_seen": "2027-01-01T21:28:15+00:00"
+  },
+  {
+   "id": "e4735582f4ea69a7757d18e2d5d77192",
+   "title": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-probes-supporters-of-cuban-government-citing-controversial-anti-communist-law/ar-AA2kJnQB",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Los Angeles Times on MSN",
+   "published": "Fri, 01 Jan 2027 06:49:42 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.XSxdfb3okoXlMYujT_-2dg&pid=News",
+   "summary_short": "The law was signed by President Dwight D. Eisenhower at the height of the Red Scare, when paranoia about communist infiltration in the U.S. government was at it",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "government",
+    "administration",
+    "anti-communist",
+    "citing",
+    "communist"
+   ],
+   "sentiment_label": "Positive 😊",
+   "sentiment_score": 0.275,
+   "first_seen": "2027-01-02T09:29:38+00:00"
   },
   {
    "id": "19c174c4d3cbbcf3c5d376e94649a74f",
@@ -963,6 +1561,34 @@
    "sentiment_label": "Negative 😞",
    "sentiment_score": -0.4,
    "first_seen": "2027-01-01T09:56:31+00:00"
+  },
+  {
+   "id": "07a23bac82a4ca32b079ab27808fb518",
+   "title": "Map shows Donald Trump’s approval rating in every state on New Year’s Day",
+   "link": "https://www.msn.com/en-us/news/other/map-shows-donald-trump-s-approval-rating-in-every-state-on-new-year-s-day/ar-AA2kJdgd",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "Newsweek on MSN",
+   "published": "Fri, 01 Jan 2027 03:52:16 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.Dq-JN58Akkhl6njf53ycOg&pid=News",
+   "summary_short": "A new polling map indicates Donald Trump entered the year with a nationwide disapproval rating of 60 percent.",
+   "why": "Reflects public sentiment and signals potential difficulties for the administration's political agenda.",
+   "effect": "Affects the Trump administration, party strategists, and voters across the United States.",
+   "impact": "🟡 Medium",
+   "category": "Political Polling",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "rating",
+    "trump",
+    "approval",
+    "donald",
+    "state"
+   ],
+   "sentiment_label": "Neutral 😐",
+   "sentiment_score": 0.045,
+   "first_seen": "2027-01-01T21:28:15+00:00"
   },
   {
    "id": "370e155ea0617c19a2add3dd109a23d7",
@@ -1411,6 +2037,34 @@
    "sentiment_label": "Neutral 😐",
    "sentiment_score": -0.055,
    "first_seen": "2027-01-01T21:28:15+00:00"
+  },
+  {
+   "id": "f5821e18b63dd8fdccbd545c7d4e6b5f",
+   "title": "Trump administration sues Newsom, Bonta over No Kings Act, other ICE-related laws",
+   "link": "https://www.msn.com/en-us/news/other/trump-administration-sues-newsom-bonta-over-no-kings-act-other-ice-related-laws/ar-AA2kHZIv",
+   "sector": "America",
+   "source": "rss",
+   "source_name": "San Francisco Chronicle on MSN",
+   "published": "Thu, 31 Dec 2026 20:15:00 GMT",
+   "image": "http://www.bing.com/th?id=ONUT.EL5nzAjZuL8HvTcIiHQ4wQ&pid=News",
+   "summary_short": "The Trump administration filed a lawsuit that attempts to overturn California laws that make it easier for people to sue ICE agents and prohibit officers from c",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
+   "impact": "🟡 Medium",
+   "category": "News",
+   "topics": [
+    "Donald Trump"
+   ],
+   "keywords": [
+    "administration",
+    "laws",
+    "trump",
+    "bonta",
+    "ice-related"
+   ],
+   "sentiment_label": "Negative 😞",
+   "sentiment_score": -0.125,
+   "first_seen": "2027-01-02T09:29:38+00:00"
   },
   {
    "id": "e5259dddb49be2fdcb03ace65620889c",
@@ -3039,11 +3693,11 @@
    "source_name": "Yahoo Finance",
    "published": "Thu, 31 Dec 2026 01:10:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.63tJbbpPmRTXE6WjGnpMQw&pid=News",
-   "summary_short": "Financial analysts examine 76 years of market data to forecast economic performance for the third year of Trump's term.",
-   "why": "Historical stock market trends during presidential term years inform financial investment expectations.",
-   "effect": "Stock market investors, financial analysts, and corporate planners.",
+   "summary_short": "Will 2027, the third year of President Donald Trump's second term, make it 18 out of 20? To get a better sense of the odds, it might help to understand why the ",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
    "impact": "🟡 Medium",
-   "category": "Market Forecast",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],
@@ -4450,11 +5104,11 @@
    "source_name": "Newsweek",
    "published": "Wed, 30 Dec 2026 09:05:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.D7eXA3ucRq9H8l2zF5Kfsg&pid=News",
-   "summary_short": "The Trump administration issued a power order giving the Guam Power Authority flexibility to mitigate blackout risks.",
-   "why": "Grants emergency regulatory flexibility to prevent severe energy grid instability in a US territory.",
-   "effect": "Affects residents of the US territory by helping the utility manage power generation efficiently.",
+   "summary_short": "The order is a response to a risk identified by GPA, not an announcement that widespread blackouts will occur. Its purpose is to give the utility more flexibili",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
    "impact": "🟡 Medium",
-   "category": "Energy Policy",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],
@@ -4732,11 +5386,11 @@
    "source_name": "The Baltimore Sun",
    "published": "Wed, 30 Dec 2026 05:27:00 GMT",
    "image": "http://www.bing.com/th?id=ONUT.J4HN3L63q1Gsc0_bsFQ58A&pid=News",
-   "summary_short": "A top Democratic lawmaker launched an investigation into proposed sub-market sales of the Red Cross headquarters by the administration.",
-   "why": "Raises questions about federal property management and potential undervaluation of historical public assets.",
-   "effect": "Affects the American Red Cross and administration officials under congressional investigation.",
+   "summary_short": "The attempt to sell the Red Cross headquarters for less than a quarter of its assessed value of $111 million, and potentially an even smaller fraction of its ma",
+   "why": "AI analysis pending — will retry next run.",
+   "effect": "",
    "impact": "🟡 Medium",
-   "category": "Government Oversight",
+   "category": "News",
    "topics": [
     "Donald Trump"
    ],
@@ -37150,427 +37804,6 @@
    ],
    "sentiment_label": "Neutral 😐",
    "sentiment_score": 0.062,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "03a961e8d48d3fb1f636c91e2e02140b",
-   "title": "Trump administration announces 1st draft research definition of ultra-processed foods",
-   "link": "https://www.msn.com/en-us/news/other/trump-administration-announces-1st-draft-research-definition-of-ultra-processed-foods/ar-AA2iJ5F1",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "ABC News on MSN",
-   "published": "Thu, 03 Dec 2026 09:16:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.EUZwyzfo4XEgEnSE7ym2uw&pid=News",
-   "summary_short": "The guidelines would encourage schools to serve more protein.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "announces",
-    "definition",
-    "draft",
-    "foods"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.5,
-   "first_seen": "2026-12-04T08:45:55+00:00"
-  },
-  {
-   "id": "9409d93e38c82285cbf6fe821f2786c0",
-   "title": "Trump Administration Urges California Not to Ban Quartz Countertops",
-   "link": "https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "The New York Times",
-   "published": "Thu, 03 Dec 2026 07:03:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.5BScYR62dXo1JPfRmQrQfA&pid=News",
-   "summary_short": "OSHA urged California to enhance safety education and inspections rather than ban quartz countertops.",
-   "why": "It addresses occupational safety and regulatory overreach regarding a hazardous construction material.",
-   "effect": "California regulators, manufacturers, and workers are affected by the debate over quartz countertop bans.",
-   "impact": "🟢 Low",
-   "category": "Regulation",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "california",
-    "countertops",
-    "quartz",
-    "trump"
-   ],
-   "sentiment_label": "Negative 😞",
-   "sentiment_score": -0.2,
-   "first_seen": "2026-12-04T08:45:55+00:00"
-  },
-  {
-   "id": "601523f6184a4e73bcd287f595db2b84",
-   "title": "Trump administration's proposed school lunch rules would cut sugar, boost protein",
-   "link": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "CBS News",
-   "published": "Thu, 03 Dec 2026 06:13:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT._l13oD6FsyAepHAwzoXOjg&pid=News",
-   "summary_short": "Federal officials proposed new school lunch rules aimed at reducing sugar and increasing protein to combat health conditions.",
-   "why": "It affects the dietary health and nutrition standards for millions of American school children.",
-   "effect": "School children and food suppliers will see changes in nutritional requirements for meals.",
-   "impact": "🟡 Medium",
-   "category": "Public Health",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "proposed",
-    "school",
-    "administration",
-    "boost",
-    "lunch"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.087,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "ba6ff6b3b9cc30cc015c6c2ae7a57f46",
-   "title": "Trump Administration Wades Into Legal Fight Over NYC's Pied-À-Terre Tax",
-   "link": "https://www.usnews.com/news/politics/articles/2026-12-03/trump-administration-wades-into-legal-fight-over-nycs-pied-a-terre-tax",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "U.S. News & World Report",
-   "published": "Thu, 03 Dec 2026 05:10:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.Ov7Utb7Y0N4HX1LGmqb10Q&pid=News",
-   "summary_short": "The Trump administration joined a legal challenge opposing New York City's controversial luxury second-home tax.",
-   "why": "Involves federal intervention in local tax policies targeting luxury real estate.",
-   "effect": "Affects New York City municipal revenue streams and luxury property owners.",
-   "impact": "🟡 Medium",
-   "category": "Tax Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "administration",
-    "fight",
-    "trump",
-    "legal",
-    "pied"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.112,
-   "first_seen": "2026-12-04T08:45:55+00:00"
-  },
-  {
-   "id": "941e0cbf631a943acccd6deee67bef77",
-   "title": "Meredith O’Rourke, a top Trump fundraiser, solicited Nvidia’s $25 million White House ballroom donation",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUG96TjNlVEV3cmpKVFJmclU0aDFfMUhYOHFhemZqdC1ORWNVZU1SNDVya2ZWRFNiay1JMERLVXJjdlZfOEFVMElhTVA5cnZrVWN5cW54TV9YUl9Xb0pCcEhXQklhblJOMjZDV0RLVEk4OElhTDVGaTQ0R3RjRVEwMUZzU056ZHFaa2RodDJWb3JSbFhNT2xDQ1Z3MV9jV0NPYmtneGMwOC1BNEQ4VnRpdFFnbC1mdkFmLWc?oc=5",
-   "sector": "Markets",
-   "source": "google_news",
-   "source_name": "NBC News",
-   "published": "Thu, 03 Dec 2026 03:16:00 GMT",
-   "image": "",
-   "summary_short": "",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "ballroom",
-    "donation",
-    "fundraiser",
-    "house",
-    "meredith"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.25,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "a7f91df32dab51794d0cb9ec44d28e7a",
-   "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "NPR",
-   "published": "Thu, 03 Dec 2026 02:00:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT._8D6PgILAplTO_NJv4GceQ&pid=News",
-   "summary_short": "Advocates are utilizing a 1940s law to sue the Trump administration over immigration crackdowns.",
-   "why": "It tests novel legal strategies to challenge federal immigration enforcement policies.",
-   "effect": "Immigration advocates attempt to hold the federal government accountable using vintage legislation.",
-   "impact": "🟡 Medium",
-   "category": "Immigration Law",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "immigration",
-    "obscure",
-    "trump",
-    "turning",
-    "administration"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "8cf77fa6ad6d5ea85047833460190a5e",
-   "title": "Donald Trump’s Approval Rating Plunges Among Right-Wing Voters",
-   "link": "https://www.newsweek.com/donald-trumps-approval-rating-plunges-among-right-wing-voters-12787217",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Newsweek",
-   "published": "Thu, 03 Dec 2026 02:00:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.-b_BTKgd-CM2_6STQasM8Q&pid=News",
-   "summary_short": "An ActiVote poll showed Donald Trump's approval rating shifting among right-wing voters.",
-   "why": "Measures political support among a core voter base.",
-   "effect": "Political analysts tracking right-wing voter sentiment.",
-   "impact": "🟢 Low",
-   "category": "Approval Rating",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "approval",
-    "among",
-    "right-wing",
-    "trump",
-    "voters"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.125,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "5bca3b7500a49050faf0d42a5a790072",
-   "title": "Former Canadian PM Finds A Wickedly Cutting Way To Thank Donald Trump",
-   "link": "https://www.msn.com/en-us/news/other/former-canadian-pm-finds-a-wickedly-cutting-way-to-thank-donald-trump/ar-AA2iLuyq",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "HuffPost on MSN",
-   "published": "Thu, 03 Dec 2026 01:51:45 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.wDijYYb1zBFPT-IPPS36zw&pid=News",
-   "summary_short": "Former Canadian Prime Minister Jean Chrétien remarked that Donald Trump helped unite Canadians.",
-   "why": "Illustrates Canadian political reactions and public sentiment toward Trump's international posture.",
-   "effect": "Highlights cross-border political rhetoric and national sentiment within Canada.",
-   "impact": "🟢 Low",
-   "category": "International Relations",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "canadian",
-    "cutting",
-    "donald",
-    "finds",
-    "former"
-   ],
-   "sentiment_label": "Negative 😞",
-   "sentiment_score": -0.3,
-   "first_seen": "2026-12-05T10:56:23+00:00"
-  },
-  {
-   "id": "103afdc27c1ddb2590ca84fb92b830ec",
-   "title": "Former Canadian PM Finds A Wickedly Cutting Way To Thank Donald Trump",
-   "link": "https://www.huffpost.com/entry/jean-chretien-donald-trump-punch-line_n_6b1111cbe4b06e99eba57d4f",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "HuffPost",
-   "published": "Thu, 03 Dec 2026 01:51:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.JX449qJwCg_1Y_8qnWlI5A&pid=News",
-   "summary_short": "Former Canadian Prime Minister Jean Chrétien took mocking swipes at Donald Trump while crediting him with bringing Canadians together. Chrétien, speaking alongs",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "former",
-    "canadian",
-    "donald",
-    "trump",
-    "cutting"
-   ],
-   "sentiment_label": "Negative 😞",
-   "sentiment_score": -0.15,
-   "first_seen": "2026-12-04T08:45:55+00:00"
-  },
-  {
-   "id": "f30018c49826d6d2d9eaf1f13904311e",
-   "title": "Is Donald Trump looking to replace Hegseth next? Here’s what he said.",
-   "link": "https://www.nj.com/politics/2026/12/is-donald-trump-looking-to-replace-hegseth-next-heres-what-he-said.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "NJ.com",
-   "published": "Thu, 03 Dec 2026 01:24:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.QnWARQOWS0AVkwn5I0yeQw&pid=News",
-   "summary_short": "Donald Trump denied circulating media reports suggesting he planned to replace Defense Secretary Pete Hegseth.",
-   "why": "Addresses leadership stability within the Department of Defense and executive cabinet.",
-   "effect": "Affects Pentagon leadership, national defense administration, and military policy oversight.",
-   "impact": "🟡 Medium",
-   "category": "Cabinet Leadership",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "donald",
-    "hegseth",
-    "replace",
-    "trump",
-    "looking"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-04T08:45:55+00:00"
-  },
-  {
-   "id": "9a9b8faa020f8ac88c2cc0a00d179e47",
-   "title": "Trump brokered a Gaza ceasefire – then Hamas turned its weapons against rival Palestinian clans",
-   "link": "https://www.msn.com/en-us/news/other/trump-brokered-a-gaza-ceasefire-then-hamas-turned-its-weapons-against-rival-palestinian-clans/vi-AA2iLYdK",
-   "sector": "World",
-   "source": "rss",
-   "source_name": "America Uncovered on MSN",
-   "published": "Thu, 03 Dec 2026 01:20:43 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.a-f6eV8NVOfrZlrZIeRQXw&pid=News",
-   "summary_short": "Chris Chappell examines the aftermath of the October 2025 Gaza ceasefire brokered by Donald Trump, as Hamas confronted rival armed Palestinian clans within the ",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "War",
-    "Donald Trump"
-   ],
-   "keywords": [
-    "brokered",
-    "ceasefire",
-    "clans",
-    "gaza",
-    "hamas"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "6feaad9b50a1a006209bb087ab29b8a2",
-   "title": "Donald Trump’s Gold-Filled Oval Office Makeover Comes With an 8-Figure Price Tag",
-   "link": "https://www.realitytea.com/2026/12/03/donald-trump-oval-office-gold-makeover-cost-10-million/",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Reality Tea",
-   "published": "Thu, 03 Dec 2026 00:30:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.A8LUMbURnUXKB7SwP8_vtg&pid=News",
-   "summary_short": "Donald Trump says his gold Oval Office makeover cost more than $10 million, with real gold accents throughout the room.",
-   "why": "AI analysis pending — will retry next run.",
-   "effect": "",
-   "impact": "🟡 Medium",
-   "category": "News",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "donald",
-    "makeover",
-    "office",
-    "oval",
-    "trump"
-   ],
-   "sentiment_label": "Positive 😊",
-   "sentiment_score": 0.35,
-   "first_seen": "2026-12-04T08:45:55+00:00"
-  },
-  {
-   "id": "2a3df749c300ea25c2e4b57928f7c3ba",
-   "title": "Donald Trump Goes on a Tariff Rant, Claims US Is Finally ‘Respected Again’",
-   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-goes-tariff-rant-082301241.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Yahoo",
-   "published": "Thu, 03 Dec 2026 00:23:00 GMT",
-   "image": "http://www.bing.com/th?id=ONUT.4OC1-Z3ZEN2ujKK1n4sfew&pid=News",
-   "summary_short": "Donald Trump defended his tariff policies on social media, claiming they successfully bring jobs back to the US.",
-   "why": "Emphasizes ongoing trade protectionism and economic policy arguments.",
-   "effect": "US businesses and foreign trade partners impacted by proposed tariff measures.",
-   "impact": "🟡 Medium",
-   "category": "Economic Policy",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "donald",
-    "trump",
-    "claims",
-    "finally",
-    "goes"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.017,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "ef879e6d1ab8f7716285192d134f6ea0",
-   "title": "Donald Trump’s Maine Trans Athlete Lawsuit Faces Pushback From Biden-Era Judge",
-   "link": "https://www.yahoo.com/news/politics/articles/donald-trump-maine-trans-athlete-081957029.html",
-   "sector": "America",
-   "source": "rss",
-   "source_name": "Yahoo",
-   "published": "Thu, 03 Dec 2026 00:19:00 GMT",
-   "image": "",
-   "summary_short": "A federal judge blocked the Trump administration's lawsuit aiming to enforce transgender athlete bans in Maine.",
-   "why": "Involves federal executive orders and legal battles over transgender rights in sports.",
-   "effect": "Transgender student-athletes in Maine and state enforcement bodies.",
-   "impact": "🟡 Medium",
-   "category": "Legal Battle",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "donald",
-    "judge",
-    "lawsuit",
-    "maine",
-    "trump"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
-   "first_seen": "2026-12-03T10:26:03+00:00"
-  },
-  {
-   "id": "da450fbba8b24634c7617063f8d06f30",
-   "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHdUQk93T0NFU25iUEVUbFg0ZGZPLXE3YnJwWkxUWFNqLWJtYzJ2TEVETTJlNzFvY1h3OGliTDJTdkRPeW92TnJKbFJDcUM1azJrUjlmNDJWZjJha2JCYnVyZ0pVWWlmYzZXSGNNWkJoc2lRdEhVYUVYS2lKUWJMOXJWZG5BWWtlR2dUQndrMkd5cWx0QTZFV0JHWEd2M21VQVdWOW1KTkw3TVVNb2lNRHJkdWRJRHo4WWVTaQ?oc=5",
-   "sector": "America",
-   "source": "google_news",
-   "source_name": "AP News",
-   "published": "Wed, 02 Dec 2026 23:27:53 GMT",
-   "image": "",
-   "summary_short": "A watchdog found that the Trump administration's ICE hiring surge resulted in steep training cuts.",
-   "why": "It reveals potential safety and operational compromises within federal law enforcement agencies.",
-   "effect": "ICE officers operate with reduced training following rapid workforce expansion under the administration.",
-   "impact": "🟡 Medium",
-   "category": "Government Oversight",
-   "topics": [
-    "Donald Trump"
-   ],
-   "keywords": [
-    "came",
-    "cuts",
-    "finds",
-    "hiring",
-    "officer"
-   ],
-   "sentiment_label": "Neutral 😐",
-   "sentiment_score": 0.0,
    "first_seen": "2026-12-03T10:26:03+00:00"
   }
  ]
